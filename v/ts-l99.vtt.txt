@@ -1,0 +1,463 @@
+WEBVTT
+
+00:00.120 --> 00:04.300
+This video is all about the calculator, for the Term Structure reading.
+
+00:04.300 --> 00:07.479
+Here's a B A two Plus, the one you'll use in the exam.
+
+00:07.479 --> 00:11.894
+We'll press every key you need, in order, so you can follow along on yours.
+
+00:12.514 --> 00:13.316
+Five things.
+
+00:13.316 --> 00:17.056
+The keyboard, and whether you're in A O S or chain mode.
+
+00:17.056 --> 00:19.193
+Discount factors and spot rates.
+
+00:19.193 --> 00:20.128
+Forward rates.
+
+00:20.128 --> 00:22.666
+Pricing a bond and checking its yield.
+
+00:22.666 --> 00:26.206
+And bootstrapping, swap rates and key rate durations.
+
+00:27.576 --> 00:28.911
+First, the keyboard.
+
+00:28.911 --> 00:31.513
+Every key has a main job printed on it,
+
+00:31.513 --> 00:34.782
+and many have a second job printed in gold above.
+
+00:34.782 --> 00:38.986
+To use the gold one, press second first, then the key under it.
+
+00:38.986 --> 00:41.854
+So second, then F V, gives you clear T V M.
+
+00:42.474 --> 00:43.768
+The keys you'll need.
+
+00:43.768 --> 00:48.944
+Y to the x, x squared and one over x, for discount factors, forward rates and roots.
+
+00:49.564 --> 00:55.046
+The time value of money keys: N, I over Y, P V, P M T, F V and compute,
+
+00:55.046 --> 00:57.208
+for a bond's price or yield.
+
+00:57.828 --> 01:00.504
+Store and recall, to keep discount factors.
+
+01:00.504 --> 01:02.247
+Brackets, for bootstrapping.
+
+01:02.247 --> 01:03.305
+And the sign key.
+
+01:04.675 --> 01:07.129
+Now the setting that catches people out.
+
+01:07.129 --> 01:10.196
+Your calculator works in chain mode or A O S mode,
+
+01:10.196 --> 01:13.387
+and the same key presses can give different answers.
+
+01:14.007 --> 01:18.963
+Take a bootstrapping step, with a two-year par rate of two and a half percent and a
+
+01:18.963 --> 01:23.024
+one-year discount factor of point nine eight oh three nine two: one,
+
+01:23.024 --> 01:26.966
+minus point oh two five, times point nine eight oh three nine two.
+
+01:26.966 --> 01:29.474
+You want the coupon's value taken off one.
+
+01:30.094 --> 01:34.601
+In chain mode, the factory setting, the calculator works left to right,
+
+01:34.601 --> 01:35.871
+like a till receipt.
+
+01:35.871 --> 01:39.425
+So one minus point oh two five is point nine seven five,
+
+01:39.425 --> 01:43.361
+then times point nine eight: nought point nine five five nine.
+
+01:43.361 --> 01:44.186
+That's wrong.
+
+01:44.806 --> 01:48.573
+In A O S mode it follows the rules of maths, like Excel.
+
+01:48.573 --> 01:54.090
+It multiplies first, point oh two five times point nine eight is point oh two four
+
+01:54.090 --> 01:58.194
+five, then one minus that: nought point nine seven five five.
+
+01:58.194 --> 01:59.068
+That's right.
+
+01:59.688 --> 02:01.584
+So here A O S gets it right.
+
+02:01.584 --> 02:04.833
+In the C D S upfront it was the other way round.
+
+02:04.833 --> 02:06.796
+Neither mode is always right.
+
+02:06.796 --> 02:08.150
+Brackets always are.
+
+02:09.520 --> 02:12.131
+So how do you know which mode you're in?
+
+02:12.131 --> 02:13.502
+Press second, format.
+
+02:13.502 --> 02:15.852
+The screen shows the decimal places.
+
+02:15.852 --> 02:19.966
+Then press down four times, and the screen says A O S or C H N.
+
+02:20.586 --> 02:22.417
+To swap it, press second, set.
+
+02:22.417 --> 02:24.127
+Then second, quit, to leave.
+
+02:24.747 --> 02:30.144
+And the fix that works in either mode: brackets round the part you want done first.
+
+02:30.144 --> 02:35.347
+One, minus, open bracket, point oh two five times point nine eight oh three nine
+
+02:35.347 --> 02:37.102
+two, close bracket, equals.
+
+02:37.102 --> 02:40.224
+Nought point nine seven five five in both modes.
+
+02:40.844 --> 02:45.533
+My suggestion: keep A O S, which works like Excel and like maths on paper,
+
+02:45.533 --> 02:48.828
+and put brackets round anything you want done first.
+
+02:50.198 --> 02:51.614
+Discount factors first.
+
+02:51.614 --> 02:55.738
+We'll use one curve for the rest of the video: spot rates of three,
+
+02:55.738 --> 03:00.416
+three and a half, and three point nine percent for one, two and three years.
+
+03:00.416 --> 03:05.032
+The three-year discount factor: one point oh three nine, y to the x, three,
+
+03:05.032 --> 03:07.433
+equals gives one point one two one six.
+
+03:07.433 --> 03:10.449
+Then one over x: nought point eight nine one six.
+
+03:11.069 --> 03:14.728
+And backwards, from a discount factor to the spot rate.
+
+03:14.728 --> 03:17.788
+Point eight nine one five six six, one over x.
+
+03:17.788 --> 03:20.648
+Then y to the x, three, one over x, equals.
+
+03:20.648 --> 03:23.974
+That takes the cube root: one point oh three nine.
+
+03:24.594 --> 03:27.445
+Minus one, equals: nought point oh three nine.
+
+03:27.445 --> 03:28.993
+Three point nine percent.
+
+03:29.613 --> 03:34.127
+Y to the x, then three, then one over x, means to the power of a third.
+
+03:34.127 --> 03:39.403
+The one over x turns the three into a third straight away, before you press equals.
+
+03:40.773 --> 03:41.736
+Forward rates.
+
+03:41.736 --> 03:46.275
+The one-year rate in one year: one point oh three five, x squared,
+
+03:46.275 --> 03:48.888
+divided by one point oh three, equals.
+
+03:48.888 --> 03:50.538
+One point oh four oh oh.
+
+03:50.538 --> 03:51.638
+So four percent.
+
+03:52.258 --> 03:57.468
+The one-year rate in two years: one point oh three nine, y to the x, three,
+
+03:57.468 --> 04:01.219
+divided by one point oh three five, x squared, equals.
+
+04:01.219 --> 04:03.095
+One point oh four seven oh.
+
+04:03.715 --> 04:08.962
+And a two-year forward starting in a year: one point oh three nine, y to the x,
+
+04:08.962 --> 04:13.611
+three, divided by one point oh three, equals: one point oh eight nine.
+
+04:13.611 --> 04:16.002
+Then y to the x, point five, equals,
+
+04:16.002 --> 04:19.323
+for the square root: one point oh four three five.
+
+04:19.943 --> 04:21.511
+Take off the one at the end.
+
+04:21.511 --> 04:24.423
+And a two-year forward always needs the square root,
+
+04:24.423 --> 04:26.215
+because its power is its length.
+
+04:27.585 --> 04:31.406
+Now price a three-year, five percent bond on that curve.
+
+04:31.406 --> 04:33.998
+Each cash flow gets its own spot rate.
+
+04:33.998 --> 04:37.137
+Year one: five, divided by one point oh three,
+
+04:37.137 --> 04:39.866
+equals: four point eight five four four.
+
+04:39.866 --> 04:41.435
+Store it in memory one.
+
+04:42.055 --> 04:46.394
+Year two: five, divided by one point oh three five, x squared,
+
+04:46.394 --> 04:48.983
+equals: four point six six seven six.
+
+04:48.983 --> 04:50.593
+Store it in memory two.
+
+04:51.213 --> 04:56.485
+Year three: a hundred and five, divided by one point oh three nine, y to the x,
+
+04:56.485 --> 04:59.955
+three, equals: ninety-three point six one four four.
+
+04:59.955 --> 05:02.625
+Then plus, recall one, plus, recall two,
+
+05:02.625 --> 05:06.229
+equals: a hundred and three point one three six three.
+
+05:06.849 --> 05:09.826
+In A O S, the power is done before the divide.
+
+05:09.826 --> 05:14.810
+In chain mode, a hundred and five divided by one point oh three nine would go
+
+05:14.810 --> 05:17.204
+first, and the answer would be wrong.
+
+05:17.204 --> 05:19.340
+One more reason to stay in A O S.
+
+05:20.710 --> 05:21.571
+Now check it.
+
+05:21.571 --> 05:26.601
+The bond's yield to maturity should sit just under the three-year spot rate.
+
+05:26.601 --> 05:29.315
+Second, clear T V M, to wipe old numbers.
+
+05:29.935 --> 05:30.583
+Three, N.
+
+05:30.583 --> 05:35.479
+A hundred and three point one three six three, change the sign, P V.
+
+05:35.479 --> 05:36.343
+Five, P M T.
+
+05:36.343 --> 05:37.423
+A hundred, F V.
+
+05:38.043 --> 05:41.233
+Compute, I over Y: three point eight seven percent.
+
+05:41.233 --> 05:44.047
+Just under three point nine, as it should be.
+
+05:44.667 --> 05:48.329
+And set this once before the exam: payments per year to one.
+
+05:48.329 --> 05:52.724
+It comes set to twelve, which quietly breaks every annual bond question.
+
+05:54.094 --> 05:58.887
+Bootstrapping, with par rates of two percent for one year and two and a half
+
+05:58.887 --> 06:00.275
+percent for two years.
+
+06:00.275 --> 06:04.754
+One, minus point oh two five, times point nine eight oh three nine two,
+
+06:04.754 --> 06:07.403
+equals: nought point nine seven five five.
+
+06:07.403 --> 06:09.106
+A O S does the times first.
+
+06:09.726 --> 06:14.607
+Divided by one point oh two five, equals: nought point nine five one seven.
+
+06:14.607 --> 06:16.950
+That's the two-year discount factor.
+
+06:16.950 --> 06:17.536
+Store it.
+
+06:18.156 --> 06:19.938
+A swap rate is a par rate.
+
+06:19.938 --> 06:25.283
+One, minus point eight nine one five six six, equals: point one oh eight four.
+
+06:25.283 --> 06:30.902
+Then divided by, open bracket, the three discount factors added up, close bracket,
+
+06:30.902 --> 06:31.382
+equals.
+
+06:31.382 --> 06:33.574
+Three point eight eight percent.
+
+06:34.194 --> 06:37.218
+The equals in the middle finishes the top line first.
+
+06:37.218 --> 06:40.585
+Then the bracket adds up the bottom line before it divides.
+
+06:41.955 --> 06:43.208
+Key rate durations.
+
+06:43.208 --> 06:47.693
+Take a portfolio with key rate durations of point five at two years,
+
+06:47.693 --> 06:50.726
+one point five at five years and three at ten.
+
+06:50.726 --> 06:55.607
+The two-year rate falls twenty basis points and the ten-year rises thirty.
+
+06:56.227 --> 06:59.033
+Point five, times point two, change the sign.
+
+06:59.033 --> 07:02.649
+Plus three, times point three, equals: nought point eight.
+
+07:02.649 --> 07:05.019
+The five-year didn't move, so skip it.
+
+07:05.639 --> 07:07.558
+Then change the sign once more,
+
+07:07.558 --> 07:11.518
+for the minus in front of the formula: minus nought point eight.
+
+07:11.518 --> 07:14.365
+The portfolio loses about point eight percent.
+
+07:14.985 --> 07:19.746
+The sign key flips the number you just typed, so point two becomes minus point two.
+
+07:21.116 --> 07:23.248
+Your turn, on your own calculator.
+
+07:23.248 --> 07:28.139
+One: spot rates of two percent for one year and two point six percent for two.
+
+07:28.139 --> 07:30.835
+What's the one-year rate one year from now?
+
+07:30.835 --> 07:35.664
+Two: the three-year swap rate from discount factors of point nine seven five,
+
+07:35.664 --> 07:38.611
+point nine four eight and point nine one eight.
+
+07:51.751 --> 07:56.265
+One: one point oh two six, x squared, divided by one point oh two,
+
+07:56.265 --> 08:00.504
+equals: one point oh three two oh, so three point two percent.
+
+08:00.504 --> 08:03.513
+Two: one minus point nine one eight, equals,
+
+08:03.513 --> 08:08.437
+divided by the three added up in brackets: two point eight nine percent.
+
+08:09.807 --> 08:10.364
+To recap.
+
+08:10.364 --> 08:13.521
+Y to the x, then one over x, for a discount factor,
+
+08:13.521 --> 08:16.306
+and the root trick to go back to a spot rate.
+
+08:16.306 --> 08:19.462
+Powers, divide, then minus one, for a forward rate.
+
+08:19.462 --> 08:22.495
+Store and recall to price a bond with spot rates.
+
+08:22.495 --> 08:24.290
+The T V M keys for its yield.
+
+08:24.290 --> 08:28.560
+Equals in the middle, and brackets, for bootstrapping and swap rates.
+
+08:28.560 --> 08:30.479
+And the sign key for key rates.
+
+08:31.099 --> 08:33.176
+Stay in A O S, and use brackets.
+
+08:33.176 --> 08:37.395
+Next up, every formula and must-remember fact for Term Structure.

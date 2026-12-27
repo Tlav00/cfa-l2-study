@@ -1,0 +1,1837 @@
+WEBVTT
+
+00:00.120 --> 00:03.032
+Term Structure, LOS 4: exam cases.
+
+00:03.652 --> 00:07.717
+The LOS: describe the strategy of rolling down the yield curve.
+
+00:08.337 --> 00:13.447
+In plain words: buy a bond longer than your horizon on an upward-sloping curve.
+
+00:13.447 --> 00:18.298
+If the curve stays put, the bond’s yield falls as it ages, its price rises,
+
+00:18.298 --> 00:21.920
+and you earn more than a bond that matches your horizon.
+
+00:22.540 --> 00:27.239
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+00:27.239 --> 00:32.003
+Then 3 full exam cases, four questions each, laid out like the real exam.
+
+00:32.003 --> 00:36.898
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+00:38.868 --> 00:42.247
+Price at the horizon if the curve does not move.
+
+00:42.247 --> 00:45.767
+After h years an N-year zero has N − h years left,
+
+00:45.767 --> 00:49.499
+so it is priced at today’s spot rate for N − h years.
+
+00:49.499 --> 00:54.568
+For a coupon bond, price each remaining cash flow at today’s spot rates.
+
+00:55.188 --> 00:56.546
+Holding period return.
+
+00:56.546 --> 01:00.621
+What you sell for plus what it paid you, divided by what you paid.
+
+01:00.621 --> 01:02.164
+Do not forget the coupon.
+
+01:02.784 --> 01:04.794
+Annualise a multi-year return.
+
+01:04.794 --> 01:06.937
+Two years means the square root.
+
+01:06.937 --> 01:08.813
+Never divide the total by 2.
+
+01:09.983 --> 01:11.399
+One-year roll on a zero.
+
+01:11.399 --> 01:14.350
+That is the forward rate for the bond’s last year,
+
+01:14.350 --> 01:18.009
+so the steeper the curve at its maturity, the bigger the roll.
+
+01:18.629 --> 01:20.674
+If the forwards come true instead.
+
+01:20.674 --> 01:25.486
+Every bond earns the horizon-matched spot rate, so the roll gives nothing extra.
+
+01:26.656 --> 01:31.820
+Rolling down adds return when the curve slopes up and future rates come in below
+
+01:31.820 --> 01:32.982
+the forward rates.
+
+01:32.982 --> 01:36.209
+An unchanged rising curve is one way that happens.
+
+01:36.209 --> 01:38.339
+To remember it: Steep and stable.
+
+01:38.959 --> 01:43.986
+The extra return comes from the bond’s yield falling as it ages along the curve,
+
+01:43.986 --> 01:45.620
+which pushes its price up.
+
+01:45.620 --> 01:49.893
+To remember it: Same curve, shorter bond, lower yield, higher price.
+
+01:50.513 --> 01:52.745
+If the forward rates are realized,
+
+01:52.745 --> 01:56.748
+rolling down earns exactly the horizon rate: no extra return.
+
+01:56.748 --> 02:00.555
+To remember it: Forwards come true, the roll is cancelled.
+
+02:01.175 --> 02:03.916
+The roll is biggest where the curve is steepest,
+
+02:03.916 --> 02:06.258
+which is not always the longest maturity.
+
+02:06.258 --> 02:08.428
+To remember it: Roll where it’s steep.
+
+02:09.598 --> 02:13.914
+Longer bonds lose more if rates rise, because they have more duration.
+
+02:13.914 --> 02:16.442
+To remember it: Longer roll, longer fall.
+
+02:17.062 --> 02:19.994
+On a flat curve there is nothing to roll down.
+
+02:19.994 --> 02:25.221
+On an inverted curve that stays put, longer bonds earn less than the horizon rate.
+
+02:25.221 --> 02:27.134
+To remember it: Flat: no roll.
+
+02:27.134 --> 02:29.683
+Inverted: you roll up, and up costs you.
+
+02:30.853 --> 02:36.121
+When it says “if the yield curve remains stable/unchanged … price at the end of the
+
+02:36.121 --> 02:39.802
+horizon”: Reprice at today’s spot rate for the years left.
+
+02:40.422 --> 02:47.106
+When it says “holding period return from rolling down”: (P h + coupons) ÷ P 0 − 1.
+
+02:47.106 --> 02:48.899
+Annualise with a root.
+
+02:49.519 --> 02:54.262
+When it says “compared with buying a bond that matches the horizon”: The roll wins
+
+02:54.262 --> 02:55.708
+on a stable rising curve.
+
+02:56.328 --> 03:00.713
+When it says “which maturity gives the higher rolldown return”: The one where the
+
+03:00.713 --> 03:01.687
+curve is steepest.
+
+03:02.307 --> 03:07.020
+When it says “the strategy will most likely underperform if”: Rates rise more than
+
+03:07.020 --> 03:08.112
+the forwards imply.
+
+03:08.732 --> 03:13.170
+When it says “if forward rates are realized”: Every bond earns the horizon spot
+
+03:13.170 --> 03:13.451
+rate.
+
+03:14.621 --> 03:18.842
+LOS 3: rolling down is the “below the forwards, buy long” bet.
+
+03:18.842 --> 03:24.357
+An unchanged rising curve is just one case of rates coming in below the forwards.
+
+03:24.977 --> 03:29.098
+LOS 1: forwards realized means every bond earns the short rate,
+
+03:29.098 --> 03:32.172
+which is why the roll gives nothing extra then.
+
+03:32.792 --> 03:37.067
+LOS 9 (factor exposures): the roll depends on the slope factor.
+
+03:37.067 --> 03:41.884
+A flattening, where long rates fall less than short rates or rise more,
+
+03:41.884 --> 03:42.766
+eats into it.
+
+03:43.386 --> 03:47.285
+Credit (FI2 LOS 7): credit spreads usually rise with maturity,
+
+03:47.285 --> 03:52.442
+so a corporate bond can roll down the government curve and the spread curve at the
+
+03:52.442 --> 03:53.071
+same time.
+
+03:53.691 --> 04:00.621
+Credit (FI2 refresher on duration): the “longer roll, longer fall” risk is duration.
+
+04:00.621 --> 04:04.499
+A 1% rise costs roughly duration × 1% of price.
+
+04:05.669 --> 04:07.988
+Case 1: Strand Asset Management.
+
+04:07.988 --> 04:12.120
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+04:12.740 --> 04:15.707
+Read the four questions first, so you know what to hunt for.
+
+04:16.327 --> 04:19.952
+Then read the case once, marking the numbers each question needs.
+
+04:20.572 --> 04:22.475
+Budget 3 minutes a question.
+
+04:22.475 --> 04:27.163
+A long calculation can take 4; a concept question should take 1 or 2.
+
+04:27.783 --> 04:29.104
+Stuck after 4 minutes?
+
+04:29.104 --> 04:31.147
+Pick your best answer and move on.
+
+04:31.147 --> 04:33.489
+There is no penalty for a wrong answer.
+
+04:34.659 --> 04:36.255
+Strand Asset Management.
+
+04:36.255 --> 04:38.515
+A two-year horizon, a steep curve,
+
+04:38.515 --> 04:43.368
+and a manager who wants to buy a 5-year zero and sell it after two years.
+
+04:43.988 --> 04:45.338
+Read the whole case now.
+
+04:45.338 --> 04:48.040
+Pause the video if you need longer on this page.
+
+04:50.710 --> 04:52.103
+And the four questions.
+
+04:52.103 --> 04:55.497
+Do them now, at exam pace: about 12 minutes for the set.
+
+04:56.667 --> 05:00.273
+Here is the whole case and all four questions on one screen.
+
+05:00.273 --> 05:02.978
+Pause the video now and do them at exam pace.
+
+05:02.978 --> 05:07.005
+Write down your answers, and how sure you are, before you carry on.
+
+05:11.625 --> 05:11.897
+Done?
+
+05:11.897 --> 05:15.488
+Let's go through it together, the way you'd tackle it in the exam.
+
+05:16.958 --> 05:18.624
+Let's read the case together.
+
+05:18.624 --> 05:22.242
+As we go, I'll mark what matters, and which question it is for.
+
+05:23.262 --> 05:25.394
+Paragraph 1: a two-year horizon.
+
+05:25.394 --> 05:28.524
+That matters: the benchmark is the 2-year rate,
+
+05:28.524 --> 05:31.055
+and the returns will need annualising.
+
+05:31.975 --> 05:34.175
+Exhibit 1, government spot rates.
+
+05:34.175 --> 05:36.908
+We will need it for Questions 1, 2 and 4.
+
+05:37.828 --> 05:43.301
+Paragraph 3: buy the 5-year zero, sell it after two years, and the curve stays put.
+
+05:43.301 --> 05:44.620
+That’s rolling down.
+
+05:44.620 --> 05:47.522
+In two years the bond will be a 3-year bond.
+
+05:48.442 --> 05:49.273
+Paragraph 4.
+
+05:49.273 --> 05:53.152
+Mark: where the extra return in her proposal comes from.
+
+05:53.152 --> 05:54.745
+That is for Question 3.
+
+05:55.665 --> 05:58.712
+Paragraph 5: what if the forwards are right instead?
+
+05:58.712 --> 06:02.520
+A different scenario, and then everything earns the horizon rate.
+
+06:03.440 --> 06:05.097
+That is everything we need.
+
+06:05.097 --> 06:06.692
+Now, question by question.
+
+06:08.262 --> 06:09.316
+Question 1.
+
+06:09.316 --> 06:12.767
+If Holloway’s house view is correct,
+
+06:12.767 --> 06:20.532
+the price of the 5-year zero at the end of the two-year horizon is closest to: A,
+
+06:20.532 --> 06:21.107
+88.39.
+
+06:21.107 --> 06:21.969
+B, 89.03.
+
+06:21.969 --> 06:22.832
+C, 89.93.
+
+06:23.452 --> 06:25.196
+So what is it really asking?
+
+06:25.196 --> 06:28.872
+Reprice the 5-year zero in two years on an unchanged curve.
+
+06:29.492 --> 06:30.530
+Where do we look?
+
+06:30.530 --> 06:33.033
+Paragraph 3: the curve stays where it is.
+
+06:33.033 --> 06:36.880
+Exhibit 1: the spot rate for the years the bond will have left.
+
+06:37.500 --> 06:38.968
+So, the numbers we need.
+
+06:39.588 --> 06:42.386
+Maturity today: 5 years, from paragraph 3.
+
+06:43.006 --> 06:46.566
+Years left at the horizon: 3, from paragraphs 1 and 3.
+
+06:47.186 --> 06:50.250
+S 3 : 3.60%, from Exhibit 1.
+
+06:51.420 --> 06:52.678
+The formula.
+
+06:52.678 --> 06:59.807
+P h = 100 ÷ (1 + S N−h ) to the power of N−h , with N = 5 and h = 2.
+
+06:59.807 --> 07:03.477
+And our numbers are right under it.
+
+07:04.097 --> 07:04.959
+Your turn first.
+
+07:04.959 --> 07:09.054
+Have a go with these numbers, then press play and we will check it together.
+
+07:12.174 --> 07:13.637
+Right, here's how I'd work it.
+
+07:14.457 --> 07:18.549
+First, in two years the 5-year zero has 3 years left,
+
+07:18.549 --> 07:23.412
+so an unchanged curve prices it at the 3-year spot rate, 3.60%.
+
+07:24.032 --> 07:31.074
+Then, P 2 = 100 ÷ 1.036 cubed = 89.93
+
+07:31.694 --> 07:40.170
+And finally, Today it costs 100 ÷ 1.042 to the power of 5 = 81.41,
+
+07:40.170 --> 07:45.179
+so the price rises from 81.41 to 89.93.
+
+07:46.349 --> 07:47.582
+Which one would you pick?
+
+07:47.582 --> 07:49.211
+Let us check each option in turn.
+
+07:51.031 --> 07:58.508
+A is incorrect because it keeps the 4.20% yield for the last three years: 100 ÷
+
+07:58.508 --> 08:00.401
+1.042 cubed = 88.39.
+
+08:00.401 --> 08:05.702
+On an unchanged curve the bond’s yield falls as it ages.
+
+08:06.322 --> 08:11.123
+B is incorrect because it uses the 4-year rate,
+
+08:11.123 --> 08:17.150
+as if only one year had passed: 100 ÷ 1.0395 cubed = 89.03.
+
+08:17.770 --> 08:25.805
+C is correct because with 3 years left on an unchanged curve the bond is priced at
+
+08:25.805 --> 08:30.509
+the 3-year spot rate: 100 ÷ 1.036 cubed = 89.93.
+
+08:31.129 --> 08:32.399
+So the answer is C.
+
+08:33.019 --> 08:37.629
+Remember it: Count the years left, then use today’s spot rate for that many years.
+
+08:38.249 --> 08:39.558
+Time: about a minute.
+
+08:40.178 --> 08:40.940
+Still unsure?
+
+08:40.940 --> 08:44.811
+Rewatch the Term Structure lesson on rolling down the yield curve.
+
+08:46.581 --> 08:47.678
+Question 2.
+
+08:47.678 --> 08:51.268
+If Holloway’s house view is correct,
+
+08:51.268 --> 08:59.346
+the annualised return on her proposal over the two years is closest to: A, 3.10%.
+
+08:59.346 --> 09:00.243
+B, 5.11%.
+
+09:00.243 --> 09:01.241
+C, 10.47%.
+
+09:01.861 --> 09:03.548
+So what is it really asking?
+
+09:03.548 --> 09:06.983
+Turn the price rise into an annual return over two years.
+
+09:07.603 --> 09:08.677
+Where do we look?
+
+09:08.677 --> 09:12.530
+Your price from Question 1, today’s 5-year rate in Exhibit 1,
+
+09:12.530 --> 09:15.056
+and the two-year horizon in paragraph 1.
+
+09:15.676 --> 09:17.145
+So, the numbers we need.
+
+09:17.765 --> 09:26.219
+P 0 : 100 ÷ 1.042 to the power of 5 = 81.41, from Exhibit 1.
+
+09:26.839 --> 09:31.001
+P 2 : 89.93, from your answer to Question 1.
+
+09:31.621 --> 09:34.088
+Horizon: 2 years, from paragraph 1.
+
+09:35.258 --> 09:36.281
+The formula.
+
+09:36.281 --> 09:41.059
+Annual return = (P h ÷ P 0 ) to the power of a half − 1.
+
+09:41.059 --> 09:44.044
+And our numbers are right under it.
+
+09:44.664 --> 09:45.526
+Your turn first.
+
+09:45.526 --> 09:49.621
+Have a go with these numbers, then press play and we will check it together.
+
+09:52.741 --> 09:54.205
+Right, here's how I'd work it.
+
+09:55.025 --> 10:06.229
+First, P 0 = 100 ÷ 1.042 to the power of 5 = 81.4069 and P 2 = 89.9333
+
+10:06.849 --> 10:18.118
+Then, total: 89.9333 ÷ 81.4069 = 1.104738, a 10.47% gain over two years
+
+10:18.738 --> 10:26.520
+And finally, annual: 1.104738 to the power of a half − 1 = 5.11% a year,
+
+10:26.520 --> 10:30.087
+against 3.10% on the 2-year zero.
+
+10:31.257 --> 10:32.490
+Which one would you pick?
+
+10:32.490 --> 10:34.119
+Let us check each option in turn.
+
+10:35.939 --> 10:40.057
+A is incorrect because 3.10% is what the 2-year zero earns,
+
+10:40.057 --> 10:43.826
+the horizon-matched choice, not the rolldown proposal.
+
+10:44.446 --> 10:50.763
+B is correct because the bond grows from 81.41 to 89.93,
+
+10:50.763 --> 10:56.291
+and the square root of 1.1047 gives 5.11% a year.
+
+10:56.911 --> 11:01.688
+C is incorrect because 10.47% is the total over two years.
+
+11:01.688 --> 11:03.911
+It has not been annualised.
+
+11:04.531 --> 11:05.835
+So the answer is B.
+
+11:06.455 --> 11:08.461
+Remember it: Two years: square root.
+
+11:08.461 --> 11:11.637
+If an answer is about double the others, it is the total.
+
+11:12.257 --> 11:13.566
+Time: about a minute.
+
+11:15.336 --> 11:16.092
+Question 3.
+
+11:16.092 --> 11:21.387
+Holloway’s best answer to her analyst is that the extra return comes from: A,
+
+11:21.387 --> 11:23.862
+reinvesting coupons at higher rates.
+
+11:23.862 --> 11:26.681
+B, buying a bond with higher credit risk.
+
+11:26.681 --> 11:32.182
+C, the bond’s yield falling as it moves to shorter maturities along an unchanged
+
+11:32.182 --> 11:32.594
+curve.
+
+11:33.214 --> 11:34.768
+So what is it really asking?
+
+11:34.768 --> 11:37.097
+Name where rolling-down return comes from.
+
+11:37.717 --> 11:38.674
+Where do we look?
+
+11:38.674 --> 11:42.387
+Paragraph 4, and the fact that all the bonds are government zeros.
+
+11:43.007 --> 11:44.475
+So, the numbers we need.
+
+11:45.096 --> 11:48.285
+Yield today: 4.20%, from Exhibit 1.
+
+11:48.905 --> 11:52.441
+Yield when sold: 3.60%, from Exhibit 1.
+
+11:53.061 --> 11:55.947
+Bond type: government zero, from paragraph 1.
+
+11:57.117 --> 11:57.671
+The rule.
+
+11:57.671 --> 12:00.871
+Same curve, shorter bond, lower yield, higher price.
+
+12:00.871 --> 12:03.025
+And our numbers are right under it.
+
+12:03.645 --> 12:04.507
+Your turn first.
+
+12:04.507 --> 12:08.602
+Have a go with these numbers, then press play and we will check it together.
+
+12:11.722 --> 12:13.185
+Right, here's how I'd work it.
+
+12:14.005 --> 12:18.897
+First, the bond is bought at a 4.20% yield and sold at 3.60%,
+
+12:18.897 --> 12:22.987
+because it is then a 3-year bond on the same curve.
+
+12:23.607 --> 12:25.981
+Then, A lower yield means a higher price.
+
+12:25.981 --> 12:28.760
+That price gain on top of the yield is the roll.
+
+12:29.380 --> 12:33.498
+And finally, zeros pay no coupons and these are government bonds,
+
+12:33.498 --> 12:35.905
+so the other two answers cannot apply.
+
+12:37.075 --> 12:38.309
+Which one would you pick?
+
+12:38.309 --> 12:39.937
+Let us check each option in turn.
+
+12:41.757 --> 12:46.312
+A is incorrect because zero-coupon bonds pay no coupons to reinvest.
+
+12:46.932 --> 12:50.238
+B is incorrect because both choices are government bonds,
+
+12:50.238 --> 12:52.442
+so there is no credit risk difference.
+
+12:53.062 --> 12:59.406
+C is correct because on an unchanged upward-sloping curve the bond’s yield falls
+
+12:59.406 --> 13:04.798
+from 4.20% to 3.60% as it ages, and the lower yield lifts its price.
+
+13:05.418 --> 13:06.689
+So the answer is C.
+
+13:07.309 --> 13:11.082
+Remember it: Same curve, shorter bond, lower yield, higher price.
+
+13:11.702 --> 13:13.080
+Time: 20 seconds.
+
+13:14.850 --> 13:15.873
+Question 4.
+
+13:15.873 --> 13:20.986
+If the forward rates implied by Exhibit 1 are realized,
+
+13:20.986 --> 13:28.516
+the annualised return on Holloway’s proposal over the two years is closest to: A,
+
+13:28.516 --> 13:29.074
+2.50%.
+
+13:29.074 --> 13:29.911
+B, 3.10%.
+
+13:29.911 --> 13:30.747
+C, 4.20%.
+
+13:31.367 --> 13:33.006
+So what is it really asking?
+
+13:33.006 --> 13:37.396
+Over a two-year horizon, what does any bond earn if the forwards come true?
+
+13:38.016 --> 13:39.097
+Where do we look?
+
+13:39.097 --> 13:42.338
+Paragraph 5, and the 2-year spot rate in Exhibit 1.
+
+13:42.958 --> 13:44.427
+So, the numbers we need.
+
+13:45.047 --> 13:47.514
+Horizon: 2 years, from paragraph 1.
+
+13:48.134 --> 13:51.178
+S 2 : 3.10%, from Exhibit 1.
+
+13:52.348 --> 13:52.953
+The rule.
+
+13:52.953 --> 13:56.585
+Forwards realized over h years: every bond earns S h .
+
+13:56.585 --> 13:58.938
+And our numbers are right under it.
+
+13:59.558 --> 14:00.420
+Your turn first.
+
+14:00.420 --> 14:04.515
+Have a go with these numbers, then press play and we will check it together.
+
+14:07.635 --> 14:09.099
+Right, here's how I'd work it.
+
+14:09.919 --> 14:18.681
+First, at the forwards, the zero sells in two years for 81.41 × 1.031 squared =
+
+14:18.681 --> 14:19.346
+86.53.
+
+14:19.966 --> 14:30.473
+Then, (86.53 ÷ 81.41) to the power of a half − 1 = 3.10%, the 2-year spot rate.
+
+14:31.093 --> 14:35.911
+So the proposal only beats the 2-year zero if rates come in below the forwards,
+
+14:35.911 --> 14:37.741
+which an unchanged curve does.
+
+14:38.911 --> 14:40.144
+Which one would you pick?
+
+14:40.144 --> 14:41.773
+Let us check each option in turn.
+
+14:43.593 --> 14:47.226
+A is incorrect because 2.50% is the 1-year rate.
+
+14:47.226 --> 14:49.496
+The horizon here is two years.
+
+14:50.116 --> 14:55.703
+B is correct because if the forwards come true every bond earns the spot rate for
+
+14:55.703 --> 14:58.669
+the horizon, here the 2-year rate of 3.10%.
+
+14:59.289 --> 15:03.468
+C is incorrect because 4.20% is the 5-year bond’s yield,
+
+15:03.468 --> 15:06.976
+which it earns only if held for all five years.
+
+15:07.596 --> 15:08.900
+So the answer is B.
+
+15:09.520 --> 15:11.449
+Remember it: Forwards come true,
+
+15:11.449 --> 15:14.766
+the roll is cancelled: everyone earns the horizon rate.
+
+15:15.386 --> 15:16.764
+Time: 20 seconds.
+
+15:17.384 --> 15:18.161
+Still unsure?
+
+15:18.161 --> 15:22.525
+Rewatch the Term Structure lesson on forward rates and active management.
+
+15:24.295 --> 15:25.082
+That's case 1.
+
+15:25.082 --> 15:26.935
+Check your answers against these.
+
+15:27.555 --> 15:29.085
+Here is what this case trained.
+
+15:31.255 --> 15:33.269
+Case 2: Glenrothes Partners.
+
+15:33.269 --> 15:37.368
+Questions 5 to 8, twelve points, 12 minutes at exam pace.
+
+15:37.988 --> 15:41.801
+Same routine: questions first, then the case, 3 minutes a question.
+
+15:42.971 --> 15:44.210
+Glenrothes Partners.
+
+15:44.210 --> 15:47.863
+This time a coupon bond, so the return includes the coupon,
+
+15:47.863 --> 15:51.703
+and there is a colleague with a shortcut that misses the roll.
+
+15:52.323 --> 15:53.673
+Read the whole case now.
+
+15:53.673 --> 15:56.375
+Pause the video if you need longer on this page.
+
+15:59.045 --> 16:00.439
+And the four questions.
+
+16:00.439 --> 16:03.832
+Do them now, at exam pace: about 12 minutes for the set.
+
+16:05.002 --> 16:08.608
+Here is the whole case and all four questions on one screen.
+
+16:08.608 --> 16:11.313
+Pause the video now and do them at exam pace.
+
+16:11.313 --> 16:15.340
+Write down your answers, and how sure you are, before you carry on.
+
+16:19.960 --> 16:20.232
+Done?
+
+16:20.232 --> 16:23.823
+Let's go through it together, the way you'd tackle it in the exam.
+
+16:25.293 --> 16:26.959
+Let's read the case together.
+
+16:26.959 --> 16:30.577
+As we go, I'll mark what matters, and which question it is for.
+
+16:31.597 --> 16:33.749
+Exhibit 1, government spot rates.
+
+16:33.749 --> 16:36.226
+We will need it for Questions 5 and 6.
+
+16:37.146 --> 16:41.020
+Paragraph 3: Bond G, a 3-year 3.5% coupon bond,
+
+16:41.020 --> 16:44.483
+sold after one year on an unchanged curve.
+
+16:44.483 --> 16:47.533
+Unchanged curve, not unchanged yield.
+
+16:47.533 --> 16:49.099
+I’d underline that.
+
+16:50.019 --> 16:53.942
+Paragraph 4: the colleague’s shortcut keeps the yield unchanged.
+
+16:53.942 --> 16:57.620
+That ignores the roll, so expect it among the wrong options.
+
+16:58.540 --> 16:59.345
+Paragraph 6.
+
+16:59.345 --> 17:01.357
+Mark: below the forward rates.
+
+17:01.357 --> 17:02.900
+That is for Question 8.
+
+17:03.820 --> 17:04.709
+Paragraph 7.
+
+17:04.709 --> 17:08.267
+Mark: rise by more than the forward rates imply.
+
+17:08.267 --> 17:09.972
+That is for Question 8.
+
+17:10.892 --> 17:12.548
+That is everything we need.
+
+17:12.548 --> 17:14.143
+Now, question by question.
+
+17:15.713 --> 17:17.191
+Question 5.
+
+17:17.191 --> 17:24.041
+The price of Bond G today is closest to: A, 100.85.
+
+17:24.041 --> 17:25.384
+B, 100.93.
+
+17:25.384 --> 17:26.727
+C, 104.92.
+
+17:27.347 --> 17:29.051
+So what is it really asking?
+
+17:29.051 --> 17:31.851
+Price a 3-year coupon bond off the spot curve.
+
+17:32.471 --> 17:33.589
+Where do we look?
+
+17:33.589 --> 17:37.075
+Paragraph 3 for Bond G, Exhibit 1 for the spot rates.
+
+17:37.695 --> 17:39.164
+So, the numbers we need.
+
+17:39.784 --> 17:43.720
+Coupon: 3.50 a year for 3 years, from paragraph 3.
+
+17:44.340 --> 17:51.712
+S 1 , S 2 , S 3 : 1.80%, 2.60%, 3.20%, from Exhibit 1.
+
+17:52.882 --> 17:54.445
+The formula.
+
+17:54.445 --> 18:04.606
+P 0 = 3.5 ÷ (1 + S 1 ) + 3.5 ÷ (1 + S 2 ) squared + 103.5 ÷ (1 + S 3 ) cubed .
+
+18:04.606 --> 18:09.165
+And our numbers are right under it.
+
+18:09.785 --> 18:10.647
+Your turn first.
+
+18:10.647 --> 18:14.742
+Have a go with these numbers, then press play and we will check it together.
+
+18:17.862 --> 18:19.326
+Right, here's how I'd work it.
+
+18:20.146 --> 18:38.229
+First, 3.5 ÷ 1.018 + 3.5 ÷ 1.026 squared + 103.5 ÷ 1.032 cubed = 3.4381 + 3.3249 +
+
+18:38.229 --> 18:39.772
+94.1675
+
+18:40.392 --> 18:43.165
+Then, P 0 = 100.93
+
+18:44.335 --> 18:45.569
+Which one would you pick?
+
+18:45.569 --> 18:47.197
+Let us check each option in turn.
+
+18:49.017 --> 18:54.814
+A is incorrect because it discounts every cash flow at the 3-year rate of 3.20%.
+
+18:55.434 --> 19:05.394
+B is correct because each cash flow is discounted at its own spot rate: 3.4381 +
+
+19:05.394 --> 19:08.631
+3.3249 + 94.1675 = 100.93.
+
+19:09.251 --> 19:15.404
+C is incorrect because it discounts every cash flow at the 1-year rate of 1.80%.
+
+19:16.024 --> 19:17.328
+So the answer is B.
+
+19:17.948 --> 19:21.429
+Remember it: Each cash flow at its own spot rate, as always.
+
+19:22.049 --> 19:23.358
+Time: about a minute.
+
+19:23.978 --> 19:24.881
+Still unsure?
+
+19:24.881 --> 19:29.397
+Rewatch the Term Structure lesson on spot rates forwards and YTM.
+
+19:31.167 --> 19:32.293
+Question 6.
+
+19:32.293 --> 19:38.842
+If the spot curve is unchanged, the price of Bond G in one year,
+
+19:38.842 --> 19:45.187
+just after its first coupon is paid, is closest to: A, 100.63.
+
+19:45.187 --> 19:46.210
+B, 101.76.
+
+19:46.210 --> 19:47.234
+C, 103.31.
+
+19:47.854 --> 19:49.518
+So what is it really asking?
+
+19:49.518 --> 19:54.153
+Reprice the bond in a year, when it has two cash flows left, on today’s curve.
+
+19:54.773 --> 19:55.832
+Where do we look?
+
+19:55.832 --> 19:57.825
+Paragraph 3: an unchanged curve.
+
+19:57.825 --> 20:00.938
+Paragraph 4: the colleague’s shortcut is the trap.
+
+20:01.558 --> 20:03.027
+So, the numbers we need.
+
+20:03.647 --> 20:10.156
+Cash flows left: 3.50 in 1 year, 103.50 in 2 years, from paragraph 3.
+
+20:10.776 --> 20:15.909
+S 1 , S 2 : 1.80%, 2.60%, from Exhibit 1.
+
+20:17.079 --> 20:18.531
+The formula.
+
+20:18.531 --> 20:24.945
+P 1 = 3.5 ÷ (1 + S 1 ) + 103.5 ÷ (1 + S 2 ) squared .
+
+20:24.945 --> 20:29.181
+And our numbers are right under it.
+
+20:29.801 --> 20:30.663
+Your turn first.
+
+20:30.663 --> 20:34.758
+Have a go with these numbers, then press play and we will check it together.
+
+20:37.878 --> 20:39.341
+Right, here's how I'd work it.
+
+20:40.161 --> 20:45.845
+First, in a year, the next coupon is 1 year away and the final payment 2 years away.
+
+20:45.845 --> 20:48.823
+On an unchanged curve they use S 1 and S 2 .
+
+20:49.443 --> 21:06.339
+Then, P 1 = 3.5 ÷ 1.018 + 103.5 ÷ 1.026 squared = 3.4381 + 98.3209 = 101.76
+
+21:07.509 --> 21:08.743
+Which one would you pick?
+
+21:08.743 --> 21:10.371
+Let us check each option in turn.
+
+21:12.191 --> 21:18.266
+A is incorrect because it is the colleague’s shortcut: keeping the 3.17% yield
+
+21:18.266 --> 21:22.704
+gives 100.63, which ignores the roll down to lower rates.
+
+21:23.324 --> 21:29.585
+B is correct because the two remaining cash flows are discounted at today’s 1-year
+
+21:29.585 --> 21:31.876
+and 2-year spot rates: 101.76.
+
+21:32.496 --> 21:36.616
+C is incorrect because it discounts both cash flows at the 1-year rate.
+
+21:37.236 --> 21:38.539
+So the answer is B.
+
+21:39.159 --> 21:42.339
+Remember it: Unchanged curve, not unchanged yield.
+
+21:42.339 --> 21:45.519
+The bond moves down the curve, so its yield falls.
+
+21:46.139 --> 21:47.448
+Time: about a minute.
+
+21:49.218 --> 21:50.494
+Question 7.
+
+21:50.494 --> 21:54.091
+If the spot curve is unchanged,
+
+21:54.091 --> 22:00.936
+Moreau’s one-year return on Bond G is closest to: A, 0.82%.
+
+22:00.936 --> 22:01.980
+B, 3.17%.
+
+22:01.980 --> 22:03.024
+C, 4.29%.
+
+22:03.644 --> 22:05.326
+So what is it really asking?
+
+22:05.326 --> 22:09.109
+Combine the price change and the coupon into a one-year return.
+
+22:09.729 --> 22:10.935
+Where do we look?
+
+22:10.935 --> 22:15.971
+Your prices from Questions 5 and 6, and the 3.50 coupon in paragraph 3.
+
+22:16.591 --> 22:18.059
+So, the numbers we need.
+
+22:18.679 --> 22:22.032
+P 0 : 100.93, from Question 5.
+
+22:22.652 --> 22:26.581
+P 1 : 101.76, from Question 6.
+
+22:27.201 --> 22:30.030
+Coupon: 3.50, from paragraph 3.
+
+22:31.200 --> 22:32.346
+The formula.
+
+22:32.346 --> 22:35.595
+Return = (P 1 + coupon) ÷ P 0 − 1.
+
+22:35.595 --> 22:38.939
+And our numbers are right under it.
+
+22:39.559 --> 22:40.421
+Your turn first.
+
+22:40.421 --> 22:44.516
+Have a go with these numbers, then press play and we will check it together.
+
+22:47.636 --> 22:49.100
+Right, here's how I'd work it.
+
+22:49.920 --> 23:03.150
+First, (101.7590 + 3.5) ÷ 100.9305 − 1 = 105.2590 ÷ 100.9305 − 1
+
+23:03.770 --> 23:09.688
+Then, return = 4.29%, well above the 1.80% benchmark.
+
+23:10.858 --> 23:12.091
+Which one would you pick?
+
+23:12.091 --> 23:13.720
+Let us check each option in turn.
+
+23:15.540 --> 23:20.191
+A is incorrect because 0.82% is the price change alone.
+
+23:20.191 --> 23:22.728
+It leaves out the 3.50 coupon.
+
+23:23.348 --> 23:27.385
+B is incorrect because 3.17% is the yield to maturity,
+
+23:27.385 --> 23:32.694
+which is what the bond earns in a year only if its yield does not move.
+
+23:32.694 --> 23:35.610
+On an unchanged rising curve, it falls.
+
+23:36.230 --> 23:48.512
+C is correct because the price rises to 101.76 and the bond pays 3.50: (101.76 +
+
+23:48.512 --> 23:52.656
+3.50) ÷ 100.93 − 1 = 4.29%.
+
+23:53.276 --> 23:54.547
+So the answer is C.
+
+23:55.167 --> 23:57.811
+Remember it: Price plus coupon over price.
+
+23:57.811 --> 24:01.022
+The coupon is most of the return, so never drop it.
+
+24:01.642 --> 24:02.951
+Time: about a minute.
+
+24:03.571 --> 24:04.334
+Still unsure?
+
+24:04.334 --> 24:08.205
+Rewatch the Term Structure lesson on rolling down the yield curve.
+
+24:09.975 --> 24:10.771
+Question 8.
+
+24:10.771 --> 24:13.666
+Which of Moreau’s statements is correct?
+
+24:13.666 --> 24:15.114
+A, Statement 1 only.
+
+24:15.114 --> 24:16.561
+B, Statement 2 only.
+
+24:16.561 --> 24:17.937
+C, Both statements.
+
+24:18.557 --> 24:20.161
+So what is it really asking?
+
+24:20.161 --> 24:24.343
+Judge one statement about when the roll pays and one about when it loses.
+
+24:24.963 --> 24:26.076
+Where do we look?
+
+24:26.076 --> 24:27.319
+Paragraphs 6 and 7.
+
+24:27.939 --> 24:29.544
+So, what we need from the case.
+
+24:30.164 --> 24:32.517
+Curve: upward-sloping, from Exhibit 1.
+
+24:33.687 --> 24:34.225
+The rule.
+
+24:34.225 --> 24:37.694
+Rates below the forwards: the roll beats the horizon rate.
+
+24:37.694 --> 24:40.147
+Rates above the forwards: the roll loses.
+
+24:40.147 --> 24:42.240
+And our numbers are right under it.
+
+24:42.860 --> 24:43.722
+Your turn first.
+
+24:43.722 --> 24:47.817
+Have a go with these numbers, then press play and we will check it together.
+
+24:50.937 --> 24:52.401
+Right, here's how I'd work it.
+
+24:53.221 --> 24:58.530
+First, Statement 1: an upward slope plus rates below the forwards is exactly when
+
+24:58.530 --> 25:00.824
+longer bonds beat the horizon rate.
+
+25:00.824 --> 25:01.349
+Correct.
+
+25:01.969 --> 25:06.033
+Then, Statement 2: if rates rise by more than the forwards imply,
+
+25:06.033 --> 25:08.972
+the bond sells for less than the forward price,
+
+25:08.972 --> 25:11.723
+so the fund earns less than the 1-year rate.
+
+25:11.723 --> 25:12.223
+Correct.
+
+25:13.393 --> 25:14.627
+Which one would you pick?
+
+25:14.627 --> 25:16.255
+Let us check each option in turn.
+
+25:18.075 --> 25:23.008
+A is incorrect because Statement 2 is also correct: rates above the forwards make
+
+25:23.008 --> 25:25.322
+the roll lose against the 1-year rate.
+
+25:25.942 --> 25:31.090
+B is incorrect because Statement 1 is also correct: the roll pays only on an upward
+
+25:31.090 --> 25:33.323
+slope with rates below the forwards.
+
+25:33.943 --> 25:39.036
+C is correct because the roll is a bet on rates staying below the forwards: it wins
+
+25:39.036 --> 25:43.087
+if they do and loses against the 1-year rate if they rise by more.
+
+25:43.707 --> 25:44.977
+So the answer is C.
+
+25:45.597 --> 25:48.131
+Remember it: The forwards are the tie line.
+
+25:48.131 --> 25:50.841
+Below them the roll wins, above them it loses.
+
+25:51.461 --> 25:52.770
+Time: about a minute.
+
+25:54.540 --> 25:55.327
+That's case 2.
+
+25:55.327 --> 25:57.181
+Check your answers against these.
+
+25:57.801 --> 25:59.330
+Here is what this case trained.
+
+26:01.500 --> 26:03.405
+Case 3: Ravensworth Trust.
+
+26:03.405 --> 26:07.654
+Questions 9 to 12, twelve points, 12 minutes at exam pace.
+
+26:08.274 --> 26:12.088
+Same routine: questions first, then the case, 3 minutes a question.
+
+26:13.258 --> 26:14.358
+Ravensworth Trust.
+
+26:14.358 --> 26:19.247
+Two bonds to roll down, a curve that is steep at the front and flat at the back,
+
+26:19.247 --> 26:22.608
+and a risk committee asking what happens if rates rise.
+
+26:23.228 --> 26:24.579
+Read the whole case now.
+
+26:24.579 --> 26:27.280
+Pause the video if you need longer on this page.
+
+26:29.950 --> 26:31.344
+And the four questions.
+
+26:31.344 --> 26:34.737
+Do them now, at exam pace: about 12 minutes for the set.
+
+26:35.907 --> 26:39.513
+Here is the whole case and all four questions on one screen.
+
+26:39.513 --> 26:42.218
+Pause the video now and do them at exam pace.
+
+26:42.218 --> 26:46.245
+Write down your answers, and how sure you are, before you carry on.
+
+26:50.865 --> 26:51.137
+Done?
+
+26:51.137 --> 26:54.728
+Let's go through it together, the way you'd tackle it in the exam.
+
+26:56.198 --> 26:57.864
+Let's read the case together.
+
+26:57.864 --> 27:01.483
+As we go, I'll mark what matters, and which question it is for.
+
+27:02.503 --> 27:07.106
+Paragraph 2: the curve is steep at the short end and flat beyond three years.
+
+27:07.106 --> 27:10.573
+That’s a huge clue for Question 11: roll where it’s steep.
+
+27:11.493 --> 27:13.923
+Exhibit 1, government spot rates.
+
+27:13.923 --> 27:17.384
+We will need it for Questions 9, 10, 11 and 12.
+
+27:18.304 --> 27:22.916
+Paragraph 3: Bond X is a 3-year zero and Bond Y a 5-year zero,
+
+27:22.916 --> 27:24.627
+both sold after a year.
+
+27:24.627 --> 27:27.974
+In a year they’ll be 2-year and 4-year bonds.
+
+27:28.894 --> 27:33.347
+Paragraph 4: every rate up 50 basis points straight after purchase.
+
+27:33.347 --> 27:35.940
+That’s a duration question in disguise.
+
+27:36.860 --> 27:38.516
+That is everything we need.
+
+27:38.516 --> 27:40.111
+Now, question by question.
+
+27:41.681 --> 27:42.847
+Question 9.
+
+27:42.847 --> 27:51.216
+If the spot curve is unchanged, the one-year return on Bond X is closest to: A,
+
+27:51.216 --> 27:51.852
+3.00%.
+
+27:51.852 --> 27:52.805
+B, 4.50%.
+
+27:52.805 --> 27:53.759
+C, 5.71%.
+
+27:54.379 --> 27:56.186
+So what is it really asking?
+
+27:56.186 --> 27:59.736
+One-year roll return on a 3-year zero, curve unchanged.
+
+28:00.356 --> 28:01.505
+Where do we look?
+
+28:01.505 --> 28:03.059
+Paragraph 3 for Bond X.
+
+28:03.059 --> 28:05.897
+Exhibit 1 for the 3-year and 2-year rates.
+
+28:06.517 --> 28:07.986
+So, the numbers we need.
+
+28:08.606 --> 28:11.705
+S 3 : 4.50%, from Exhibit 1.
+
+28:12.325 --> 28:15.299
+S 2 : 3.90%, from Exhibit 1.
+
+28:16.469 --> 28:17.530
+The formula.
+
+28:17.530 --> 28:22.039
+Return = (1 + S 3 ) cubed ÷ (1 + S 2 ) squared − 1.
+
+28:22.039 --> 28:25.133
+And our numbers are right under it.
+
+28:25.753 --> 28:26.615
+Your turn first.
+
+28:26.615 --> 28:30.710
+Have a go with these numbers, then press play and we will check it together.
+
+28:33.830 --> 28:35.293
+Right, here's how I'd work it.
+
+28:36.113 --> 28:42.025
+First, Today: 100 ÷ 1.045 cubed = 87.6297.
+
+28:42.025 --> 28:50.469
+In a year, at the 2-year rate: 100 ÷ 1.039 squared = 92.6337
+
+28:51.089 --> 28:53.143
+Then, return: 5.71%.
+
+28:53.143 --> 28:59.611
+The quick way: 1.045 cubed divided by 1.039 squared, minus one.
+
+28:59.611 --> 29:03.308
+That is the forward rate for year 3.
+
+29:04.478 --> 29:05.711
+Which one would you pick?
+
+29:05.711 --> 29:07.340
+Let us check each option in turn.
+
+29:09.160 --> 29:15.213
+A is incorrect because 3.00% is the 1-year rate, the benchmark, not Bond X’s return.
+
+29:15.833 --> 29:20.285
+B is incorrect because 4.50% is Bond X’s yield,
+
+29:20.285 --> 29:24.358
+which ignores the fall to 3.90% as it ages.
+
+29:24.978 --> 29:38.200
+C is correct because Bond X rolls from a 4.50% yield to 3.90%: 92.63 ÷ 87.63 − 1 =
+
+29:38.200 --> 29:39.168
+5.71%.
+
+29:39.788 --> 29:41.058
+So the answer is C.
+
+29:41.678 --> 29:46.302
+Remember it: One-year roll on a zero = the forward rate for its last year.
+
+29:46.922 --> 29:48.231
+Time: about a minute.
+
+29:50.001 --> 29:51.348
+Question 10.
+
+29:51.348 --> 30:00.216
+If the spot curve is unchanged, the one-year return on Bond Y is closest to: A,
+
+30:00.216 --> 30:00.890
+4.80%.
+
+30:00.890 --> 30:01.900
+B, 5.20%.
+
+30:01.900 --> 30:02.910
+C, 5.71%.
+
+30:03.530 --> 30:05.367
+So what is it really asking?
+
+30:05.367 --> 30:08.973
+One-year roll return on a 5-year zero, curve unchanged.
+
+30:09.593 --> 30:10.597
+Where do we look?
+
+30:10.597 --> 30:13.078
+Exhibit 1 for the 5-year and 4-year rates.
+
+30:13.698 --> 30:15.167
+So, the numbers we need.
+
+30:15.787 --> 30:18.831
+S 5 : 4.80%, from Exhibit 1.
+
+30:19.451 --> 30:22.600
+S 4 : 4.70%, from Exhibit 1.
+
+30:23.770 --> 30:24.850
+The formula.
+
+30:24.850 --> 30:31.420
+Return = (1 + S 5 ) to the power of 5 ÷ (1 + S 4 ) to the power of 4 − 1.
+
+30:31.420 --> 30:34.570
+And our numbers are right under it.
+
+30:35.190 --> 30:36.052
+Your turn first.
+
+30:36.052 --> 30:40.147
+Have a go with these numbers, then press play and we will check it together.
+
+30:43.267 --> 30:44.730
+Right, here's how I'd work it.
+
+30:45.550 --> 30:52.388
+First, Today: 100 ÷ 1.048 to the power of 5 = 79.1031.
+
+30:52.388 --> 31:01.251
+In a year, at the 4-year rate: 100 ÷ 1.047 to the power of 4 = 83.2172
+
+31:01.871 --> 31:10.008
+Then, return = 83.2172 ÷ 79.1031 − 1 = 5.20%
+
+31:10.628 --> 31:15.226
+And finally, its yield only falls from 4.80% to 4.70%,
+
+31:15.226 --> 31:18.291
+because the curve is flat out there.
+
+31:19.461 --> 31:20.695
+Which one would you pick?
+
+31:20.695 --> 31:22.323
+Let us check each option in turn.
+
+31:24.143 --> 31:29.041
+A is incorrect because 4.80% is Bond Y’s yield, with no roll.
+
+31:29.661 --> 31:42.859
+B is correct because Bond Y rolls from 4.80% to 4.70%: 83.22 ÷ 79.10 − 1 = 5.20%.
+
+31:43.479 --> 31:49.813
+C is incorrect because 5.71% is Bond X’s return from Question 9.
+
+31:50.433 --> 31:51.737
+So the answer is B.
+
+31:52.357 --> 31:54.207
+Remember it: Roll where it’s steep.
+
+31:54.207 --> 31:56.690
+Out where the curve is flat, the roll is small.
+
+31:57.310 --> 31:58.619
+Time: about a minute.
+
+32:00.389 --> 32:01.212
+Question 11.
+
+32:01.212 --> 32:06.492
+If the spot curve is unchanged, Lowther should most likely prefer: A, Bond X,
+
+32:06.492 --> 32:09.920
+because the curve is steepest around its maturity.
+
+32:09.920 --> 32:13.623
+B, Bond Y, because longer bonds always roll down more.
+
+32:13.623 --> 32:16.777
+C, neither, because both earn the 1-year rate.
+
+32:17.397 --> 32:18.935
+So what is it really asking?
+
+32:18.935 --> 32:20.748
+Pick the better roll and say why.
+
+32:21.368 --> 32:22.355
+Where do we look?
+
+32:22.355 --> 32:26.886
+Your answers to Questions 9 and 10, and paragraph 2 on the shape of the curve.
+
+32:27.506 --> 32:28.974
+So, the numbers we need.
+
+32:29.594 --> 32:33.803
+Bond X return: 5.71%, from Question 9.
+
+32:34.423 --> 32:38.164
+Bond Y return: 5.20%, from Question 10.
+
+32:39.334 --> 32:39.821
+The rule.
+
+32:39.821 --> 32:42.043
+Biggest roll where the curve is steepest.
+
+32:42.043 --> 32:43.940
+And our numbers are right under it.
+
+32:44.560 --> 32:45.422
+Your turn first.
+
+32:45.422 --> 32:49.517
+Have a go with these numbers, then press play and we will check it together.
+
+32:52.637 --> 32:54.101
+Right, here's how I'd work it.
+
+32:54.921 --> 32:57.676
+First, Bond X: 5.71%.
+
+32:57.676 --> 32:59.513
+Bond Y: 5.20%.
+
+32:59.513 --> 33:01.875
+Bond X earns more.
+
+33:02.495 --> 33:06.895
+Then, the 2-to-3-year part of the curve rises 60 basis points.
+
+33:06.895 --> 33:09.378
+The 4-to-5-year part rises only 10.
+
+33:09.998 --> 33:14.929
+And finally, Bond X also has less duration, so it earns more for less risk.
+
+33:16.099 --> 33:17.332
+Which one would you pick?
+
+33:17.332 --> 33:18.961
+Let us check each option in turn.
+
+33:20.781 --> 33:24.957
+A is correct because the curve is steepest between 2 and 3 years,
+
+33:24.957 --> 33:29.775
+so Bond X’s yield falls the most as it ages, and it carries less rate risk.
+
+33:30.395 --> 33:35.054
+B is incorrect because the roll depends on the slope at the bond’s maturity,
+
+33:35.054 --> 33:36.709
+not on the maturity itself.
+
+33:36.709 --> 33:38.303
+Here the long end is flat.
+
+33:38.923 --> 33:43.944
+C is incorrect because both bonds earn the 1-year rate only if the forwards are
+
+33:43.944 --> 33:46.487
+realized, not if the curve is unchanged.
+
+33:47.107 --> 33:48.366
+So the answer is A.
+
+33:48.986 --> 33:51.781
+Remember it: Roll where it’s steep, not where it’s long.
+
+33:52.401 --> 33:53.760
+Time: 30 seconds.
+
+33:54.380 --> 33:55.143
+Still unsure?
+
+33:55.143 --> 33:59.014
+Rewatch the Term Structure lesson on rolling down the yield curve.
+
+34:00.784 --> 34:01.618
+Question 12.
+
+34:01.618 --> 34:06.274
+In the risk committee’s scenario, compared with an unchanged curve,
+
+34:06.274 --> 34:09.679
+the one-year return falls by more for: A, Bond X.
+
+34:09.679 --> 34:10.374
+B, Bond Y.
+
+34:10.374 --> 34:13.779
+C, neither, because both fall by the same amount.
+
+34:14.399 --> 34:16.199
+So what is it really asking?
+
+34:16.199 --> 34:19.927
+Which bond is hurt more by a 50 basis point rise in rates?
+
+34:20.547 --> 34:21.613
+Where do we look?
+
+34:21.613 --> 34:26.129
+Paragraph 4: every spot rate up 50 basis points straight after purchase.
+
+34:26.749 --> 34:28.217
+So, the numbers we need.
+
+34:28.837 --> 34:33.741
+Rise in rates: 0.50% on every spot rate, from paragraph 4.
+
+34:34.361 --> 34:40.793
+Bond X sold at: 2-year rate: 3.90% + 0.50%, from Exhibit 1.
+
+34:41.413 --> 34:48.090
+Bond Y sold at: 4-year rate: 4.70% + 0.50%, from Exhibit 1.
+
+34:49.260 --> 34:49.834
+The rule.
+
+34:49.834 --> 34:53.406
+Longer bond, more duration, bigger loss when rates rise.
+
+34:53.406 --> 34:55.638
+And our numbers are right under it.
+
+34:56.258 --> 34:57.120
+Your turn first.
+
+34:57.120 --> 35:01.215
+Have a go with these numbers, then press play and we will check it together.
+
+35:04.335 --> 35:05.798
+Right, here's how I'd work it.
+
+35:06.618 --> 35:18.046
+First, Bond X sells at the 2-year rate + 0.50% = 4.40%: 100 ÷ 1.044 squared =
+
+35:18.046 --> 35:23.685
+91.75, return 4.70% (down from 5.71%).
+
+35:24.305 --> 35:36.019
+Then, Bond Y sells at the 4-year rate + 0.50% = 5.20%: 100 ÷ 1.052 to the power of
+
+35:36.019 --> 35:42.019
+4 = 81.65, return 3.22% (down from 5.20%).
+
+35:43.189 --> 35:49.679
+And finally, Bond X loses 1.01 points of return, Bond Y loses 1.99.
+
+35:49.679 --> 35:51.616
+Bond Y is hurt more.
+
+35:52.786 --> 35:54.020
+Which one would you pick?
+
+35:54.020 --> 35:55.648
+Let us check each option in turn.
+
+35:57.468 --> 36:01.714
+A is incorrect because Bond X has only 2 years left when it is sold,
+
+36:01.714 --> 36:04.648
+so the same rise in rates moves its price less.
+
+36:05.268 --> 36:10.372
+B is correct because Bond Y has 4 years left when it is sold,
+
+36:10.372 --> 36:16.481
+so its price is far more sensitive: its return drops from 5.20% to 3.22%.
+
+36:17.101 --> 36:21.910
+C is incorrect because the same rate rise hits a longer bond harder: that is
+
+36:21.910 --> 36:22.479
+duration.
+
+36:23.099 --> 36:24.403
+So the answer is B.
+
+36:25.023 --> 36:27.213
+Remember it: Longer roll, longer fall.
+
+36:27.833 --> 36:31.435
+Time: about 90 seconds, or 20 seconds by reasoning.
+
+36:33.205 --> 36:34.004
+That's case 3.
+
+36:34.004 --> 36:35.888
+Check your answers against these.
+
+36:36.508 --> 36:38.037
+Here is what this case trained.
+
+36:40.207 --> 36:41.177
+Steep and stable.
+
+36:41.177 --> 36:45.569
+Rolling down pays when the curve slopes up and rates stay below the forwards.
+
+36:46.189 --> 36:49.478
+Same curve, shorter bond, lower yield, higher price.
+
+36:49.478 --> 36:54.031
+Reprice at today’s spot rate for the years left, and include any coupon.
+
+36:54.651 --> 36:55.968
+Roll where it’s steep.
+
+36:55.968 --> 36:58.960
+The biggest roll is where the curve rises fastest,
+
+36:58.960 --> 37:01.055
+not always at the longest maturity.
+
+37:01.675 --> 37:04.386
+Forwards come true, the roll is cancelled.
+
+37:04.386 --> 37:06.645
+Rates rise, longer bonds fall more.
+
+37:06.645 --> 37:09.485
+The roll is a bet, and its risk is duration.
+
+37:10.105 --> 37:12.764
+Next: LOS 5, the swap rate curve.

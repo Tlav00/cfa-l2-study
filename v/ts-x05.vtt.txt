@@ -1,0 +1,1309 @@
+WEBVTT
+
+00:00.120 --> 00:03.054
+Term Structure, LOS 5: exam cases.
+
+00:03.674 --> 00:09.503
+The LOS: explain the swap rate curve and why and how market participants use it in
+
+00:09.503 --> 00:10.214
+valuation.
+
+00:10.834 --> 00:15.053
+In plain words: the swap curve is the par curve of the banking world.
+
+00:15.053 --> 00:19.882
+It exists at every maturity, it carries bank credit risk rather than government
+
+00:19.882 --> 00:24.162
+risk, and banks use it to value anything they fund at interbank rates.
+
+00:24.782 --> 00:29.466
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+00:29.466 --> 00:34.215
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+00:34.215 --> 00:39.094
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+00:41.064 --> 00:42.775
+A swap rate is a par rate.
+
+00:42.775 --> 00:44.619
+The swap rate is a par rate.
+
+00:44.619 --> 00:49.621
+The swap rate times the sum of one over each year’s growth factor equals one
+
+00:49.621 --> 00:53.176
+hundred minus one hundred over the last growth factor.
+
+00:53.796 --> 00:56.268
+Swap zero rates from swap rates.
+
+00:56.268 --> 00:58.971
+Bootstrapping, exactly as in LOS 2.
+
+00:58.971 --> 01:02.833
+The 1-year swap zero rate is the 1-year swap rate.
+
+01:03.453 --> 01:05.258
+Valuing with the swap curve.
+
+01:05.258 --> 01:07.644
+The same spot-rate pricing as always,
+
+01:07.644 --> 01:11.191
+using swap zero rates instead of government spot rates.
+
+01:12.361 --> 01:17.026
+The swap rate is the fixed rate that makes the fixed and floating legs of a swap
+
+01:17.026 --> 01:18.659
+equal in value at the start.
+
+01:18.659 --> 01:20.117
+That makes it a par rate.
+
+01:20.117 --> 01:24.140
+To remember it: The swap curve is the par curve of the banking world.
+
+01:24.760 --> 01:28.902
+Swap rates carry the credit risk of banks borrowing from each other,
+
+01:28.902 --> 01:32.313
+so they sit above government rates of the same maturity.
+
+01:32.313 --> 01:35.663
+To remember it: If it is a bank rate, it has bank risk.
+
+01:35.663 --> 01:37.612
+Swap rates are not default-free.
+
+01:38.232 --> 01:43.142
+Why the swap curve is a benchmark: bank-level credit risk that matches how banks
+
+01:43.142 --> 01:47.316
+fund themselves, a deep and liquid market, quotes at every maturity,
+
+01:47.316 --> 01:51.060
+no distortion from government bond supply, tax or regulation,
+
+01:51.060 --> 01:53.577
+and curves that compare across countries.
+
+01:53.577 --> 01:57.505
+To remember it: BLEND: Bank credit risk, Liquid, Every maturity,
+
+01:57.505 --> 02:01.003
+No government distortion, Different countries comparable.
+
+02:02.173 --> 02:07.178
+Banks and other wholesale borrowers value their assets and liabilities off the swap
+
+02:07.178 --> 02:10.736
+curve, because their funding is priced off interbank rates.
+
+02:10.736 --> 02:13.872
+To remember it: Fund like a bank, value like a bank.
+
+02:14.492 --> 02:19.743
+The gap between a swap rate and the government rate of the same maturity is the
+
+02:19.743 --> 02:21.072
+swap spread (LOS 6).
+
+02:21.072 --> 02:26.655
+To remember it: Swap minus government = the price of bank risk over government risk.
+
+02:27.825 --> 02:35.219
+When it says “the 3-year swap rate is closest to” + swap zero rates: Par rate: (100
+
+02:35.219 --> 02:40.207
+− 100 ÷ last growth factor) ÷ sum of 1 ÷ growth factors.
+
+02:40.827 --> 02:45.535
+When it says “the swap spot rate implied by the swap rates”: Bootstrap,
+
+02:45.535 --> 02:46.662
+exactly as LOS 2.
+
+02:47.282 --> 02:51.267
+When it says “a bank values its fixed-rate loans using”: The swap curve,
+
+02:51.267 --> 02:53.371
+because it matches the bank’s funding.
+
+02:53.991 --> 02:58.342
+When it says “least likely a reason the swap curve is used”: Anything that says
+
+02:58.342 --> 02:59.884
+swap rates are default-free.
+
+03:00.504 --> 03:04.999
+When it says “compared across countries”: Swap curves compare better: government
+
+03:04.999 --> 03:07.808
+curves carry each sovereign’s own risk and supply.
+
+03:08.978 --> 03:14.523
+LOS 2: swap zero rates are bootstrapped from swap rates in exactly the same way as
+
+03:14.523 --> 03:17.025
+government spot rates from par rates.
+
+03:17.645 --> 03:22.806
+LOS 6: the swap spread is the swap rate minus the government rate of the same
+
+03:22.806 --> 03:23.409
+maturity.
+
+03:24.029 --> 03:29.309
+Arbitrage-free valuation (FI4 LOS 4): a binomial tree can be calibrated to the swap
+
+03:29.309 --> 03:34.588
+curve instead of the government curve when you are valuing bank-quality cash flows.
+
+03:35.208 --> 03:40.783
+CDS (FI3 LOS 3): both legs of a CDS are discounted off a benchmark curve,
+
+03:40.783 --> 03:44.220
+and in practice that is usually a swap curve.
+
+03:44.840 --> 03:50.189
+Credit (FI2 LOS 5 and 6): a credit spread can be quoted over government bonds or
+
+03:50.189 --> 03:50.924
+over swaps.
+
+03:50.924 --> 03:52.996
+A spread over swaps is smaller,
+
+03:52.996 --> 03:56.740
+because the swap rate already includes bank credit risk.
+
+03:57.910 --> 03:59.501
+Case 1: Eastleigh Bank.
+
+03:59.501 --> 04:03.444
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+04:04.064 --> 04:07.031
+Read the four questions first, so you know what to hunt for.
+
+04:07.651 --> 04:11.276
+Then read the case once, marking the numbers each question needs.
+
+04:11.896 --> 04:13.799
+Budget 3 minutes a question.
+
+04:13.799 --> 04:18.487
+A long calculation can take 4; a concept question should take 1 or 2.
+
+04:19.107 --> 04:20.428
+Stuck after 4 minutes?
+
+04:20.428 --> 04:22.471
+Pick your best answer and move on.
+
+04:22.471 --> 04:24.813
+There is no penalty for a wrong answer.
+
+04:25.983 --> 04:26.905
+Eastleigh Bank.
+
+04:26.905 --> 04:30.899
+A bank treasury analyst has swap zero rates and government rates,
+
+04:30.899 --> 04:34.586
+and has to decide which curve to value the bank’s loans off.
+
+04:35.206 --> 04:36.556
+Read the whole case now.
+
+04:36.556 --> 04:39.258
+Pause the video if you need longer on this page.
+
+04:41.928 --> 04:43.321
+And the four questions.
+
+04:43.321 --> 04:46.715
+Do them now, at exam pace: about 12 minutes for the set.
+
+04:47.885 --> 04:51.491
+Here is the whole case and all four questions on one screen.
+
+04:51.491 --> 04:54.196
+Pause the video now and do them at exam pace.
+
+04:54.196 --> 04:58.223
+Write down your answers, and how sure you are, before you carry on.
+
+05:02.843 --> 05:03.115
+Done?
+
+05:03.115 --> 05:06.706
+Let's go through it together, the way you'd tackle it in the exam.
+
+05:08.176 --> 05:09.842
+Let's read the case together.
+
+05:09.842 --> 05:13.460
+As we go, I'll mark what matters, and which question it is for.
+
+05:14.480 --> 05:18.356
+Paragraph 1: the bank funds itself in the interbank market.
+
+05:18.356 --> 05:20.524
+That one fact answers Question 2.
+
+05:21.444 --> 05:25.199
+Exhibit 1 puts swap zero rates next to government spot rates.
+
+05:25.199 --> 05:28.401
+Swap rates are higher, because they carry bank risk.
+
+05:29.321 --> 05:32.963
+Paragraph 3: the 3-year swap rate from the zero curve.
+
+05:32.963 --> 05:36.943
+A swap rate is a par rate, so this is the par rate formula.
+
+05:37.863 --> 05:38.695
+Paragraph 4.
+
+05:38.695 --> 05:42.784
+Mark: simply value its loans off the government spot curve.
+
+05:42.784 --> 05:44.378
+That is for Question 2.
+
+05:45.298 --> 05:46.192
+Paragraph 5.
+
+05:46.192 --> 05:52.380
+Mark: 3-year loan with a 4.00% annual coupon; and in line with that of large banks.
+
+05:52.380 --> 05:54.095
+That is for Question 3.
+
+05:55.015 --> 05:55.893
+Paragraph 7.
+
+05:55.893 --> 05:58.161
+Mark: quoted at every maturity.
+
+05:58.161 --> 05:59.844
+That is for Question 4.
+
+06:00.764 --> 06:04.667
+Statement 2 says swap rates aren’t affected by bank credit risk.
+
+06:04.667 --> 06:09.363
+The exhibit already shows swap rates above government rates, so I’d doubt it.
+
+06:10.283 --> 06:11.939
+That is everything we need.
+
+06:11.939 --> 06:13.534
+Now, question by question.
+
+06:15.104 --> 06:16.498
+Question 1.
+
+06:16.498 --> 06:24.860
+The 3-year swap rate implied by Exhibit 1 is closest to: A, 3.37%.
+
+06:24.860 --> 06:26.000
+B, 3.87%.
+
+06:26.000 --> 06:27.140
+C, 3.90%.
+
+06:27.760 --> 06:29.476
+So what is it really asking?
+
+06:29.476 --> 06:32.417
+Find the 3-year par rate on the swap zero curve.
+
+06:33.037 --> 06:34.129
+Where do we look?
+
+06:34.129 --> 06:36.507
+Exhibit 1: the three swap zero rates.
+
+06:36.507 --> 06:39.463
+Paragraph 3: the swap rate, not the zero rate.
+
+06:40.083 --> 06:41.551
+So, the numbers we need.
+
+06:42.171 --> 06:50.502
+S 1 , S 2 , S 3 (swap zero): 2.80%, 3.40%, 3.90%, from Exhibit 1.
+
+06:51.122 --> 06:53.605
+Maturity: 3 years, from paragraph 3.
+
+06:54.775 --> 06:55.641
+The formula.
+
+06:55.641 --> 07:01.632
+The swap rate times the sum of one over each growth factor equals one hundred minus
+
+07:01.632 --> 07:03.725
+one hundred over 1.039 cubed.
+
+07:03.725 --> 07:06.251
+And our numbers are right under it.
+
+07:06.871 --> 07:07.733
+Your turn first.
+
+07:07.733 --> 07:11.828
+Have a go with these numbers, then press play and we will check it together.
+
+07:14.948 --> 07:16.411
+Right, here's how I'd work it.
+
+07:17.231 --> 07:21.747
+First the sum of one over each growth factor: 2.7996.
+
+07:21.747 --> 07:23.536
+Store it in memory 1.
+
+07:23.536 --> 07:30.096
+Watch the brackets around 1.039 to the power 3, or the one over x hits the 3.
+
+07:30.716 --> 07:40.768
+Then, 100 − 100 ÷ 1.039 cubed = 100 − 89.1566 = 10.8434
+
+07:41.388 --> 07:52.815
+And finally, s = 10.8434 ÷ 2.799646 = 3.8731, so the swap rate is 3.87%
+
+07:53.985 --> 07:55.219
+Which one would you pick?
+
+07:55.219 --> 07:56.847
+Let us check each option in turn.
+
+07:58.667 --> 08:02.097
+A is incorrect because it averages the three zero rates.
+
+08:02.097 --> 08:06.322
+A swap rate weights each year by its discounting, as a par rate does.
+
+08:06.942 --> 08:15.826
+B is correct because 3.87% is the coupon that prices a 3-year bond at par on the
+
+08:15.826 --> 08:19.602
+swap zero curve: 10.8434 ÷ 2.7996.
+
+08:20.222 --> 08:24.787
+C is incorrect because 3.90% is the 3-year swap zero rate.
+
+08:24.787 --> 08:28.722
+On a rising curve the par rate sits just below it.
+
+08:29.342 --> 08:30.646
+So the answer is B.
+
+08:31.266 --> 08:33.693
+Remember it: A swap rate is a par rate,
+
+08:33.693 --> 08:38.734
+so on a rising curve it sits just below the last zero rate, never at the average.
+
+08:39.354 --> 08:40.754
+Time: about 2 minutes.
+
+08:40.754 --> 08:43.107
+Store the sum in memory to save time.
+
+08:43.727 --> 08:44.484
+Still unsure?
+
+08:44.484 --> 08:47.802
+Rewatch the Term Structure lesson on the swap rate curve.
+
+08:49.572 --> 08:50.272
+Question 2.
+
+08:50.272 --> 08:55.490
+Nandakumar’s best reply to her manager is that the bank should value its loans off
+
+08:55.490 --> 08:59.435
+the swap curve because: A, swap rates are free of credit risk.
+
+08:59.435 --> 09:02.680
+B, government bonds are not traded beyond one year.
+
+09:02.680 --> 09:07.961
+C, the bank’s funding is priced off interbank rates, which the swap curve reflects.
+
+09:08.581 --> 09:10.217
+So what is it really asking?
+
+09:10.217 --> 09:13.663
+Give the reason a bank values its loans off the swap curve.
+
+09:14.283 --> 09:15.364
+Where do we look?
+
+09:15.364 --> 09:17.843
+Paragraph 1: how the bank funds itself.
+
+09:17.843 --> 09:20.131
+Paragraph 4: the manager’s question.
+
+09:20.751 --> 09:22.356
+So, what we need from the case.
+
+09:22.976 --> 09:26.857
+How the bank funds itself: the interbank market, from paragraph 1.
+
+09:28.027 --> 09:28.541
+The rule.
+
+09:28.541 --> 09:30.595
+Fund like a bank, value like a bank.
+
+09:30.595 --> 09:32.592
+And our numbers are right under it.
+
+09:33.212 --> 09:34.074
+Your turn first.
+
+09:34.074 --> 09:38.169
+Have a go with these numbers, then press play and we will check it together.
+
+09:41.289 --> 09:42.753
+Right, here's how I'd work it.
+
+09:43.573 --> 09:46.447
+First, eastleigh borrows in the interbank market,
+
+09:46.447 --> 09:49.909
+so its cost of money is a bank rate, not a government rate.
+
+09:50.529 --> 09:53.507
+Then, the swap curve is built from interbank rates,
+
+09:53.507 --> 09:56.018
+so it measures that cost at every maturity.
+
+09:56.638 --> 10:01.233
+And finally, valuing loans off the government curve would ignore the bank’s own
+
+10:01.233 --> 10:04.257
+funding cost and overstate what the loans are worth.
+
+10:05.427 --> 10:06.660
+Which one would you pick?
+
+10:06.660 --> 10:08.289
+Let us check each option in turn.
+
+10:10.109 --> 10:13.447
+A is incorrect because swap rates carry bank credit risk,
+
+10:13.447 --> 10:16.844
+which is why they sit above government rates in Exhibit 1.
+
+10:17.464 --> 10:21.299
+B is incorrect because government bonds trade at many maturities.
+
+10:21.299 --> 10:24.544
+Their curve is just the wrong one for a bank’s funding.
+
+10:25.164 --> 10:29.507
+C is correct because swap rates reflect the credit risk of banks borrowing from
+
+10:29.507 --> 10:32.641
+each other, which is what Eastleigh pays for its funding.
+
+10:33.262 --> 10:34.532
+So the answer is C.
+
+10:35.152 --> 10:37.929
+Remember it: Fund like a bank, value like a bank.
+
+10:38.549 --> 10:39.927
+Time: 20 seconds.
+
+10:41.697 --> 10:42.942
+Question 3.
+
+10:42.942 --> 10:51.658
+Using the swap zero rates in Exhibit 1, the value of Loan K is closest to: A,
+
+10:51.658 --> 10:52.451
+100.28.
+
+10:52.451 --> 10:53.583
+B, 100.36.
+
+10:53.583 --> 10:54.715
+C, 102.04.
+
+10:55.335 --> 10:57.056
+So what is it really asking?
+
+10:57.056 --> 11:00.622
+Value a bank-quality 3-year loan with the swap zero rates.
+
+11:01.242 --> 11:02.377
+Where do we look?
+
+11:02.377 --> 11:06.249
+Paragraph 5 for Loan K, Exhibit 1 for the swap zero rates.
+
+11:06.869 --> 11:08.338
+So, the numbers we need.
+
+11:08.958 --> 11:13.313
+Loan K: 4.00 a year for 3 years, face 100, from paragraph 5.
+
+11:13.933 --> 11:20.741
+Swap zero rates: 2.80%, 3.40%, 3.90%, from Exhibit 1.
+
+11:21.911 --> 11:23.568
+The formula.
+
+11:23.568 --> 11:31.162
+V = 4 ÷ 1.028 + 4 ÷ 1.034 squared + 104 ÷ 1.039 cubed .
+
+11:31.162 --> 11:35.995
+And our numbers are right under it.
+
+11:36.615 --> 11:37.477
+Your turn first.
+
+11:37.477 --> 11:41.572
+Have a go with these numbers, then press play and we will check it together.
+
+11:44.692 --> 11:46.155
+Right, here's how I'd work it.
+
+11:46.975 --> 12:04.702
+First, 4 ÷ 1.028 + 4 ÷ 1.034 squared + 104 ÷ 1.039 cubed = 3.8911 + 3.7413 + 92.7228
+
+12:05.321 --> 12:07.384
+Then, value: 100.36.
+
+12:07.384 --> 12:14.810
+Just above 100, because the 4% coupon is just above the 3.87% swap rate.
+
+12:15.980 --> 12:17.214
+Which one would you pick?
+
+12:17.214 --> 12:18.842
+Let us check each option in turn.
+
+12:20.662 --> 12:26.801
+A is incorrect because it discounts every cash flow at the 3-year swap zero rate of
+
+12:26.801 --> 12:27.245
+3.90%.
+
+12:27.865 --> 12:38.155
+B is correct because each cash flow is discounted at its own swap zero rate: 3.8911
+
+12:38.155 --> 12:41.626
++ 3.7413 + 92.7228 = 100.36.
+
+12:42.246 --> 12:46.444
+C is incorrect because it uses the government spot rates,
+
+12:46.444 --> 12:51.304
+which leave out bank credit risk and overvalue the loan at 102.04.
+
+12:51.924 --> 12:53.228
+So the answer is B.
+
+12:53.848 --> 12:56.026
+Remember it: Same pricing as always,
+
+12:56.026 --> 12:58.990
+swap zero rates instead of government spot rates.
+
+12:59.610 --> 13:00.919
+Time: about a minute.
+
+13:02.689 --> 13:03.501
+Question 4.
+
+13:03.501 --> 13:06.747
+Which of Nandakumar’s statements is correct?
+
+13:06.747 --> 13:08.222
+A, Statement 1 only.
+
+13:08.222 --> 13:09.698
+B, Statement 2 only.
+
+13:09.698 --> 13:11.099
+C, Both statements.
+
+13:11.719 --> 13:13.420
+So what is it really asking?
+
+13:13.420 --> 13:17.247
+Judge one statement about maturities and one about credit risk.
+
+13:17.867 --> 13:18.988
+Where do we look?
+
+13:18.988 --> 13:21.228
+Paragraphs 7 and 8, and Exhibit 1.
+
+13:21.848 --> 13:23.317
+So, the numbers we need.
+
+13:23.937 --> 13:30.791
+Swap zero vs government: 2.80% vs 2.30% at 1 year, from Exhibit 1.
+
+13:31.961 --> 13:32.509
+The rule.
+
+13:32.509 --> 13:37.013
+BLEND: Bank credit risk, Liquid, Every maturity, No government distortion,
+
+13:37.013 --> 13:38.900
+Different countries comparable.
+
+13:38.900 --> 13:41.031
+And our numbers are right under it.
+
+13:41.651 --> 13:42.513
+Your turn first.
+
+13:42.513 --> 13:46.608
+Have a go with these numbers, then press play and we will check it together.
+
+13:49.728 --> 13:51.191
+Right, here's how I'd work it.
+
+13:52.011 --> 13:55.725
+First, Statement 1: the swap market quotes every maturity,
+
+13:55.725 --> 13:57.582
+so there are no gaps to fill.
+
+13:57.582 --> 13:59.055
+That is the E in BLEND.
+
+13:59.055 --> 13:59.567
+Correct.
+
+14:00.187 --> 14:05.665
+Then, Statement 2: swap rates are interbank rates, so they include bank credit risk.
+
+14:05.665 --> 14:09.643
+That is why they sit above the government rates in Exhibit 1.
+
+14:09.643 --> 14:10.295
+Incorrect.
+
+14:11.465 --> 14:12.699
+Which one would you pick?
+
+14:12.699 --> 14:14.327
+Let us check each option in turn.
+
+14:16.147 --> 14:19.646
+A is correct because swap rates are quoted at every maturity,
+
+14:19.646 --> 14:22.112
+while swap rates do carry bank credit risk.
+
+14:22.732 --> 14:27.509
+B is incorrect because Statement 2 is wrong: the B in BLEND is bank credit risk.
+
+14:28.129 --> 14:30.665
+C is incorrect because Statement 2 is wrong.
+
+14:31.285 --> 14:32.544
+So the answer is A.
+
+14:33.164 --> 14:35.983
+Remember it: If it is a bank rate, it has bank risk.
+
+14:36.603 --> 14:37.912
+Time: about a minute.
+
+14:38.532 --> 14:39.288
+Still unsure?
+
+14:39.288 --> 14:42.606
+Rewatch the Term Structure lesson on the swap rate curve.
+
+14:44.376 --> 14:45.163
+That's case 1.
+
+14:45.163 --> 14:47.017
+Check your answers against these.
+
+14:47.637 --> 14:49.166
+Here is what this case trained.
+
+14:51.336 --> 14:53.447
+Case 2: Lindenmere Insurance.
+
+14:53.447 --> 14:57.596
+Questions 5 to 8, twelve points, 12 minutes at exam pace.
+
+14:58.216 --> 15:02.030
+Same routine: questions first, then the case, 3 minutes a question.
+
+15:03.200 --> 15:04.548
+Lindenmere Insurance.
+
+15:04.548 --> 15:08.401
+An analyst building benchmark curves across three countries,
+
+15:08.401 --> 15:13.667
+one bootstrapping step, and three questions on what swap curves are and why people
+
+15:13.667 --> 15:14.245
+use them.
+
+15:14.865 --> 15:16.215
+Read the whole case now.
+
+15:16.215 --> 15:18.917
+Pause the video if you need longer on this page.
+
+15:21.587 --> 15:22.980
+And the four questions.
+
+15:22.980 --> 15:26.373
+Do them now, at exam pace: about 12 minutes for the set.
+
+15:27.543 --> 15:31.150
+Here is the whole case and all four questions on one screen.
+
+15:31.150 --> 15:33.854
+Pause the video now and do them at exam pace.
+
+15:33.854 --> 15:37.881
+Write down your answers, and how sure you are, before you carry on.
+
+15:42.501 --> 15:42.773
+Done?
+
+15:42.773 --> 15:46.365
+Let's go through it together, the way you'd tackle it in the exam.
+
+15:47.835 --> 15:49.500
+Let's read the case together.
+
+15:49.500 --> 15:53.119
+As we go, I'll mark what matters, and which question it is for.
+
+15:54.139 --> 15:56.315
+Paragraph 1 is for Question 7.
+
+15:57.235 --> 15:58.102
+Paragraph 2.
+
+15:58.102 --> 16:00.127
+Mark: annual fixed payments.
+
+16:00.127 --> 16:02.297
+That is for Questions 5 and 6.
+
+16:03.217 --> 16:06.252
+Exhibit 1 gives swap rates, which are par rates.
+
+16:06.252 --> 16:08.591
+So Question 5 is bootstrapping again.
+
+16:09.511 --> 16:10.376
+Paragraph 4.
+
+16:10.376 --> 16:12.896
+Mark: what a swap rate actually is.
+
+16:12.896 --> 16:14.552
+That is for Question 6.
+
+16:15.472 --> 16:20.326
+Paragraph 5: government curves are hard to compare because of different credit
+
+16:20.326 --> 16:21.508
+quality and supply.
+
+16:21.508 --> 16:23.500
+That’s the D and the N in BLEND.
+
+16:24.420 --> 16:27.286
+Paragraph 6: one reason on her list is wrong.
+
+16:27.286 --> 16:31.935
+With swaps, the wrong reason is nearly always that they are default-free.
+
+16:32.855 --> 16:34.511
+That is everything we need.
+
+16:34.511 --> 16:36.106
+Now, question by question.
+
+16:37.676 --> 16:39.058
+Question 5.
+
+16:39.058 --> 16:47.472
+Using Exhibit 1, the 2-year swap zero rate is closest to: A, 2.70%.
+
+16:47.472 --> 16:48.602
+B, 2.71%.
+
+16:48.602 --> 16:49.733
+C, 3.22%.
+
+16:50.353 --> 16:52.020
+So what is it really asking?
+
+16:52.020 --> 16:56.130
+Bootstrap the 2-year zero rate from the 1-year and 2-year swap rates.
+
+16:56.750 --> 16:57.809
+Where do we look?
+
+16:57.809 --> 16:59.427
+Exhibit 1: the swap rates.
+
+16:59.427 --> 17:01.606
+Paragraph 2: annual fixed payments.
+
+17:02.226 --> 17:03.694
+So, the numbers we need.
+
+17:04.314 --> 17:08.850
+1-year swap rate = S 1 : 2.20%, from Exhibit 1.
+
+17:09.470 --> 17:17.319
+2-year swap rate: 2.70%, so the swap pays 2.70 then 102.70, from Exhibit 1.
+
+17:18.489 --> 17:19.748
+The formula.
+
+17:19.748 --> 17:26.150
+(1 + S 2 ) squared = (100 + s 2 ) ÷ (100 − s 2 ÷ (1 + S 1 )).
+
+17:26.150 --> 17:29.823
+And our numbers are right under it.
+
+17:30.443 --> 17:31.305
+Your turn first.
+
+17:31.305 --> 17:35.399
+Have a go with these numbers, then press play and we will check it together.
+
+17:38.519 --> 17:39.983
+Right, here's how I'd work it.
+
+17:40.803 --> 17:45.635
+First, the 1-year swap zero rate is the 1-year swap rate, 2.20%.
+
+17:45.635 --> 17:46.919
+Year one is free.
+
+17:47.539 --> 18:03.062
+Then, (1 + S 2 ) squared = 102.7 ÷ (100 − 2.7 ÷ 1.022) = 102.7 ÷ 97.358121 =
+
+18:03.062 --> 18:04.696
+1.054868
+
+18:05.316 --> 18:12.343
+And finally, S 2 = √1.054868 − 1 = 2.71%
+
+18:13.513 --> 18:14.746
+Which one would you pick?
+
+18:14.746 --> 18:16.375
+Let us check each option in turn.
+
+18:18.195 --> 18:24.441
+A is incorrect because 2.70% is the 2-year swap rate, a par rate, not the zero rate.
+
+18:25.061 --> 18:34.354
+B is correct because stripping the year-1 payment leaves 97.3581 for the 102.70,
+
+18:34.354 --> 18:40.278
+and the square root of 102.7 ÷ 97.3581 gives 2.71%.
+
+18:40.898 --> 18:50.035
+C is incorrect because 3.22% is the one-year forward rate one year from now,
+
+18:50.035 --> 18:52.559
+1.054868 ÷ 1.022 − 1.
+
+18:53.179 --> 18:54.483
+So the answer is B.
+
+18:55.103 --> 19:00.101
+Remember it: Swap rates are par rates, so bootstrap them exactly like LOS 2.
+
+19:00.721 --> 19:02.372
+Time: about 90 seconds.
+
+19:02.992 --> 19:03.753
+Still unsure?
+
+19:03.753 --> 19:07.383
+Rewatch the Term Structure lesson on bootstrapping spot rates.
+
+19:09.153 --> 19:09.869
+Question 6.
+
+19:09.869 --> 19:13.971
+Ostrowski’s best one-sentence description of a swap rate is: A,
+
+19:13.971 --> 19:19.115
+the yield on a government bond plus a spread for the insurer’s own credit risk.
+
+19:19.115 --> 19:24.389
+B, the fixed rate that makes the fixed and floating legs of a swap equal in value
+
+19:24.389 --> 19:25.235
+at the start.
+
+19:25.235 --> 19:29.142
+C, the zero-coupon rate for that maturity on the swap curve.
+
+19:29.762 --> 19:31.405
+So what is it really asking?
+
+19:31.405 --> 19:32.520
+Define a swap rate.
+
+19:33.140 --> 19:34.198
+Where do we look?
+
+19:34.198 --> 19:34.945
+Paragraph 4.
+
+19:35.565 --> 19:37.170
+So, what we need from the case.
+
+19:37.790 --> 19:41.728
+What a swap is: fixed payments for floating payments, from paragraph 2.
+
+19:42.898 --> 19:43.671
+The formula.
+
+19:43.671 --> 19:47.982
+Swap rate: value of fixed leg = value of floating leg at the start.
+
+19:47.982 --> 19:50.234
+And our numbers are right under it.
+
+19:50.854 --> 19:51.716
+Your turn first.
+
+19:51.716 --> 19:55.811
+Have a go with these numbers, then press play and we will check it together.
+
+19:58.931 --> 20:00.395
+Right, here's how I'd work it.
+
+20:01.215 --> 20:04.147
+First, at the start a swap costs nothing to enter,
+
+20:04.147 --> 20:07.549
+so the fixed rate is set to make both legs worth the same.
+
+20:08.169 --> 20:10.879
+That fixed rate is the par rate of the swap curve,
+
+20:10.879 --> 20:13.969
+which is why swap zero rates can be bootstrapped from it.
+
+20:15.139 --> 20:16.372
+Which one would you pick?
+
+20:16.372 --> 20:18.001
+Let us check each option in turn.
+
+20:19.821 --> 20:23.850
+A is incorrect because a swap rate reflects interbank credit risk,
+
+20:23.850 --> 20:27.086
+not a government yield plus the insurer’s own spread.
+
+20:27.706 --> 20:32.413
+B is correct because the swap rate is set so that the fixed leg and the floating
+
+20:32.413 --> 20:36.473
+leg have equal value when the swap starts, so the swap is worth zero.
+
+20:37.093 --> 20:41.476
+C is incorrect because a swap rate is a par rate, not a zero rate.
+
+20:41.476 --> 20:43.667
+Question 5 showed the two differ.
+
+20:44.287 --> 20:45.591
+So the answer is B.
+
+20:46.211 --> 20:50.654
+Remember it: A swap costs nothing to enter: fixed leg = floating leg.
+
+20:51.274 --> 20:52.652
+Time: 20 seconds.
+
+20:54.422 --> 20:55.172
+Question 7.
+
+20:55.172 --> 21:00.834
+Ostrowski’s observation in paragraph 5 best supports using swap curves because swap
+
+21:00.834 --> 21:03.495
+curves: A, are free of any credit risk.
+
+21:03.495 --> 21:06.360
+B, are set by each country’s central bank.
+
+21:06.360 --> 21:11.886
+C, reflect similar bank credit risk in each country and are not distorted by each
+
+21:11.886 --> 21:13.387
+government’s issuance.
+
+21:14.007 --> 21:15.589
+So what is it really asking?
+
+21:15.589 --> 21:19.770
+Why do swap curves compare better across countries than government curves?
+
+21:20.390 --> 21:21.310
+Where do we look?
+
+21:21.310 --> 21:25.210
+Paragraph 5: different government credit quality and different issuance.
+
+21:25.830 --> 21:27.434
+So, what we need from the case.
+
+21:28.054 --> 21:32.250
+The problem with government curves: different credit quality and supply,
+
+21:32.250 --> 21:33.241
+from paragraph 5.
+
+21:34.411 --> 21:34.941
+The rule.
+
+21:34.941 --> 21:37.706
+BLEND: the D is Different countries comparable.
+
+21:37.706 --> 21:39.765
+And our numbers are right under it.
+
+21:40.385 --> 21:41.247
+Your turn first.
+
+21:41.247 --> 21:45.341
+Have a go with these numbers, then press play and we will check it together.
+
+21:48.461 --> 21:49.925
+Right, here's how I'd work it.
+
+21:50.745 --> 21:55.466
+First, government curves differ across countries because each government has its
+
+21:55.466 --> 21:58.062
+own credit risk and its own supply of bonds.
+
+21:58.682 --> 22:03.432
+Then, swap curves in each country reflect bank credit risk of a similar quality,
+
+22:03.432 --> 22:05.985
+and no government’s issuance distorts them.
+
+22:07.155 --> 22:08.389
+Which one would you pick?
+
+22:08.389 --> 22:10.017
+Let us check each option in turn.
+
+22:11.837 --> 22:16.035
+A is incorrect because swap rates do carry credit risk: bank credit risk.
+
+22:16.655 --> 22:20.737
+B is incorrect because swap rates are set in the market by dealers,
+
+22:20.737 --> 22:22.017
+not by central banks.
+
+22:22.637 --> 22:27.428
+C is correct because swap curves carry similar bank credit risk everywhere and are
+
+22:27.428 --> 22:30.175
+not shaped by any one government’s debt supply,
+
+22:30.175 --> 22:32.395
+so they compare well across countries.
+
+22:33.015 --> 22:34.285
+So the answer is C.
+
+22:34.905 --> 22:39.171
+Remember it: BLEND: Different countries comparable, and No government distortion.
+
+22:39.791 --> 22:41.150
+Time: 30 seconds.
+
+22:42.920 --> 22:43.672
+Question 8.
+
+22:43.672 --> 22:49.008
+Which of the following is least likely a valid reason for using swap curves as
+
+22:49.008 --> 22:49.761
+benchmarks?
+
+22:49.761 --> 22:52.429
+A, The swap market is deep and liquid..
+
+22:52.429 --> 22:55.507
+B, Swap rates are quoted at many maturities..
+
+22:55.507 --> 22:58.243
+C, Swap rates are free of default risk..
+
+22:58.863 --> 23:00.430
+So what is it really asking?
+
+23:00.430 --> 23:02.110
+Spot the reason that is wrong.
+
+23:02.730 --> 23:03.768
+Where do we look?
+
+23:03.768 --> 23:06.517
+Paragraph 6: one reason on her list is wrong.
+
+23:07.137 --> 23:08.742
+So, what we need from the case.
+
+23:09.362 --> 23:13.959
+Reasons on her list: depth, maturities, and one wrong one, from paragraph 6.
+
+23:15.129 --> 23:15.677
+The rule.
+
+23:15.677 --> 23:20.181
+BLEND: Bank credit risk, Liquid, Every maturity, No government distortion,
+
+23:20.181 --> 23:22.068
+Different countries comparable.
+
+23:22.068 --> 23:24.199
+And our numbers are right under it.
+
+23:24.819 --> 23:25.681
+Your turn first.
+
+23:25.681 --> 23:29.776
+Have a go with these numbers, then press play and we will check it together.
+
+23:32.896 --> 23:34.359
+Right, here's how I'd work it.
+
+23:35.179 --> 23:37.619
+First, deep and liquid: the L in BLEND.
+
+23:37.619 --> 23:37.994
+Valid.
+
+23:38.614 --> 23:40.972
+Then, many maturities: the E in BLEND.
+
+23:40.972 --> 23:41.344
+Valid.
+
+23:41.964 --> 23:44.025
+And finally, default-free: wrong.
+
+23:44.025 --> 23:46.148
+Swap rates carry bank credit risk.
+
+23:46.148 --> 23:47.835
+That is the invalid reason.
+
+23:49.005 --> 23:50.238
+Which one would you pick?
+
+23:50.238 --> 23:51.867
+Let us check each option in turn.
+
+23:53.687 --> 23:57.220
+A is incorrect because depth and liquidity are a valid reason.
+
+23:57.840 --> 24:01.967
+B is incorrect because quotes at many maturities are a valid reason.
+
+24:02.587 --> 24:05.891
+C is correct because swap rates carry bank credit risk,
+
+24:05.891 --> 24:08.956
+so calling them default-free is not a valid reason.
+
+24:09.576 --> 24:10.846
+So the answer is C.
+
+24:11.466 --> 24:16.041
+Remember it: “Least likely” plus “default-free” next to swaps: that is the answer
+
+24:16.041 --> 24:17.058
+nearly every time.
+
+24:17.678 --> 24:19.056
+Time: 20 seconds.
+
+24:19.676 --> 24:20.432
+Still unsure?
+
+24:20.432 --> 24:23.750
+Rewatch the Term Structure lesson on the swap rate curve.
+
+24:25.520 --> 24:26.307
+That's case 2.
+
+24:26.307 --> 24:28.161
+Check your answers against these.
+
+24:28.781 --> 24:30.310
+Here is what this case trained.
+
+24:32.480 --> 24:36.126
+The swap curve is the par curve of the banking world.
+
+24:36.126 --> 24:41.080
+Swap rate = the coupon that prices a bond at 100 on the swap zero curve.
+
+24:41.700 --> 24:43.669
+Swap rates carry bank credit risk.
+
+24:43.669 --> 24:47.434
+They sit above government rates, and they are never default-free.
+
+24:48.054 --> 24:48.409
+BLEND.
+
+24:48.409 --> 24:52.379
+Bank credit risk, Liquid, Every maturity, No government distortion,
+
+24:52.379 --> 24:54.215
+Different countries comparable.
+
+24:54.835 --> 24:57.131
+Fund like a bank, value like a bank.
+
+24:57.131 --> 25:00.638
+Bank-quality cash flows are valued off swap zero rates.
+
+25:01.258 --> 25:04.499
+Next: LOS 6, the swap spread and the I-spread.

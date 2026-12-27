@@ -1,0 +1,310 @@
+WEBVTT
+
+00:00.120 --> 00:03.405
+Here's a simple way to read any piece of economic news.
+
+00:03.405 --> 00:05.018
+Ask yourself two questions.
+
+00:05.638 --> 00:05.984
+First.
+
+00:05.984 --> 00:10.075
+Does it change what the central bank will do over the next year or two?
+
+00:10.075 --> 00:12.956
+If so, it mostly moves the short end of the curve.
+
+00:13.576 --> 00:14.010
+Second.
+
+00:14.010 --> 00:18.537
+Does it change inflation, growth or government borrowing over many years?
+
+00:18.537 --> 00:20.459
+That mostly moves the long end.
+
+00:21.079 --> 00:24.843
+Once you know which end it hits, you can say how the curve should move,
+
+00:24.843 --> 00:26.274
+and how to position for it.
+
+00:27.544 --> 00:29.336
+Here's what moves which part.
+
+00:29.336 --> 00:32.983
+Monetary policy, meaning rate changes and forward guidance,
+
+00:32.983 --> 00:34.529
+moves the short end most.
+
+00:35.149 --> 00:37.635
+Expected inflation moves the long end.
+
+00:37.635 --> 00:40.776
+Higher expected inflation pushes up long yields.
+
+00:40.776 --> 00:44.048
+Growth shows up in real yields and credit spreads.
+
+00:44.048 --> 00:48.040
+Stronger growth means higher real yields and tighter spreads.
+
+00:48.660 --> 00:51.810
+Government borrowing hits the long end too.
+
+00:51.810 --> 00:57.158
+More borrowing means more long bonds to absorb, and higher term premiums.
+
+00:57.158 --> 00:58.476
+So do Q E and Q T.
+
+00:58.476 --> 01:02.432
+Q E pushes long yields down, and Q T does the reverse.
+
+01:03.052 --> 01:07.130
+And in a flight to quality, government yields fall while credit spreads widen.
+
+01:08.400 --> 01:11.929
+Curve moves have names, and they're just two words each.
+
+01:11.929 --> 01:14.765
+Bull or bear tells you which way yields went.
+
+01:14.765 --> 01:17.222
+Bull means yields fell and prices rose.
+
+01:17.222 --> 01:18.672
+Bear means yields rose.
+
+01:18.672 --> 01:22.201
+Steepening or flattening tells you which end moved more.
+
+01:22.821 --> 01:23.875
+Bear flattening.
+
+01:23.875 --> 01:26.577
+Rates rise, and the short end rises more.
+
+01:26.577 --> 01:31.057
+Usually a central bank hiking into strong growth, or high inflation.
+
+01:31.677 --> 01:32.824
+Bear steepening.
+
+01:32.824 --> 01:35.691
+Rates rise, but the long end rises more.
+
+01:35.691 --> 01:40.851
+Think rising inflation expectations, heavy government borrowing, or Q T.
+
+01:41.471 --> 01:42.419
+Bull steepening.
+
+01:42.419 --> 01:44.847
+Rates fall, and the short end falls more.
+
+01:44.847 --> 01:47.037
+A central bank cutting in a slowdown.
+
+01:47.658 --> 01:49.049
+And bull flattening.
+
+01:49.049 --> 01:50.858
+Rates fall, long end more.
+
+01:50.858 --> 01:55.241
+Falling inflation expectations, a rush into long bonds, or Q E.
+
+01:56.511 --> 01:58.728
+You've seen all of this in real life.
+
+01:58.728 --> 02:02.623
+In twenty thirteen, the Fed hinted it would slow its bond buying.
+
+02:02.623 --> 02:07.476
+The US ten-year yield went from under two percent to about three in a few months.
+
+02:07.476 --> 02:11.192
+That's a bear steepening, and it got called the taper tantrum.
+
+02:11.812 --> 02:16.322
+In March twenty twenty, Covid hit, and the Fed cut rates to near zero.
+
+02:16.322 --> 02:17.353
+Bull steepening.
+
+02:17.973 --> 02:21.879
+In twenty twenty-two, the Fed hiked faster than it had in decades,
+
+02:21.879 --> 02:24.306
+and the two-year rose above the ten-year.
+
+02:24.306 --> 02:26.200
+Bear flattening, then inversion.
+
+02:26.820 --> 02:29.120
+And in September twenty twenty-two,
+
+02:29.120 --> 02:34.114
+the UK mini-budget's unfunded tax cuts sent long gilt yields sharply higher.
+
+02:34.114 --> 02:39.174
+A sell-off led by the long end, driven by worries about government borrowing.
+
+02:40.444 --> 02:41.363
+One more tool.
+
+02:41.363 --> 02:45.040
+Breakeven inflation is a normal government bond's yield,
+
+02:45.040 --> 02:48.979
+minus an inflation-linked bond's yield at the same maturity.
+
+02:49.599 --> 02:54.430
+If a ten-year gilt yields four point six percent and a ten-year index-linked gilt
+
+02:54.430 --> 02:58.127
+yields two point one, the breakeven is two and a half percent.
+
+02:58.747 --> 03:01.704
+That's roughly the inflation the market expects,
+
+03:01.704 --> 03:04.968
+plus a premium for the risk that inflation surprises.
+
+03:04.968 --> 03:08.787
+If it's rising, inflation worries are pushing on the long end.
+
+03:10.057 --> 03:12.562
+Then you turn the view into a position.
+
+03:12.562 --> 03:16.607
+If you think rates will fall across the curve, extend duration,
+
+03:16.607 --> 03:19.112
+with long bonds or receive-fixed swaps.
+
+03:19.112 --> 03:22.194
+If they'll rise, shorten duration, or pay fixed.
+
+03:22.814 --> 03:26.077
+If you think the curve will steepen, put on a steepener.
+
+03:26.077 --> 03:30.155
+Long the short end, short the long end, sized so the durations cancel.
+
+03:30.155 --> 03:34.991
+If you think it'll flatten, do the opposite, or hold a barbell instead of a bullet.
+
+03:35.611 --> 03:39.510
+And if you think an upward-sloping curve will stay put, roll down it,
+
+03:39.510 --> 03:41.205
+like in learning outcome four.
+
+03:42.475 --> 03:44.703
+Sizing it is just duration matching.
+
+03:44.703 --> 03:48.105
+Say you're short ten million dollars of ten-year bonds,
+
+03:48.105 --> 03:50.332
+with a duration of eight and a half.
+
+03:50.332 --> 03:54.477
+How much two-year, with a duration of one point nine, offsets that?
+
+03:55.097 --> 03:58.573
+Ten times eight and a half, divided by one point nine.
+
+03:58.573 --> 04:02.627
+About forty-four point seven million dollars of two-year bonds.
+
+04:03.247 --> 04:05.558
+Now a parallel move roughly cancels out,
+
+04:05.558 --> 04:08.793
+and what's left is a pure bet on the slope of the curve.
+
+04:10.063 --> 04:10.701
+Your turn.
+
+04:10.701 --> 04:15.294
+A central bank starts cutting rates fast, because a recession is coming.
+
+04:15.294 --> 04:18.164
+Long-term inflation expectations barely move.
+
+04:18.164 --> 04:21.481
+What curve move do you expect, and what's it called?
+
+04:28.621 --> 04:31.203
+Short rates fall much more than long rates.
+
+04:31.203 --> 04:36.185
+Yields are falling, so it's bull, and the short end moves more, so it's steepening.
+
+04:36.185 --> 04:37.266
+A bull steepening.
+
+04:38.536 --> 04:39.051
+Last one.
+
+04:39.051 --> 04:43.514
+You expect a bear flattening, but you don't want a bet on the overall level of
+
+04:43.514 --> 04:43.857
+rates.
+
+04:43.857 --> 04:45.345
+What position do you take?
+
+04:52.485 --> 04:54.393
+A duration-neutral flattener.
+
+04:54.393 --> 04:59.195
+Short the short end and long the long end, sized so the durations offset.
+
+04:59.195 --> 05:04.128
+A barbell in place of a bullet, with the same duration, would also benefit.
+
+05:05.398 --> 05:06.863
+So, three things to keep.
+
+05:07.483 --> 05:07.768
+One.
+
+05:07.768 --> 05:09.689
+Policy moves the short end.
+
+05:09.689 --> 05:14.884
+Inflation, growth, government borrowing and Q E or Q T move the long end.
+
+05:15.504 --> 05:15.751
+Two.
+
+05:15.751 --> 05:18.411
+Bull or bear is the direction yields moved.
+
+05:18.411 --> 05:21.441
+Steepening or flattening is which end moved more.
+
+05:22.061 --> 05:22.416
+Three.
+
+05:22.416 --> 05:26.856
+Turn your view into a trade, and size curve trades so the durations cancel.
+
+05:27.476 --> 05:30.478
+That's the whole of the first fixed income module.
+
+05:30.478 --> 05:32.579
+Next up, the end-of-chapter videos,
+
+05:32.579 --> 05:35.640
+starting with every formula and must-remember fact.
+
+05:35.640 --> 05:36.241
+Good luck.

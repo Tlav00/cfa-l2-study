@@ -1,0 +1,286 @@
+WEBVTT
+
+00:00.120 --> 00:03.605
+Say an instant-access savings account pays three percent,
+
+00:03.605 --> 00:06.540
+and a two-year fixed bond pays three and a half,
+
+00:06.540 --> 00:09.169
+even though nobody expects rates to change.
+
+00:09.649 --> 00:13.543
+That extra half a percent is your reward for locking the money away.
+
+00:14.023 --> 00:17.645
+Every term structure theory is really answering one question.
+
+00:17.645 --> 00:21.148
+Is a forward rate just the market's guess of a future rate,
+
+00:21.148 --> 00:22.989
+or is something extra built in?
+
+00:22.989 --> 00:24.295
+Let's go through them.
+
+00:25.565 --> 00:30.449
+The simplest is pure expectations, sometimes called unbiased expectations.
+
+00:30.449 --> 00:32.429
+It says there's nothing extra.
+
+00:32.429 --> 00:35.531
+A forward rate is simply the market's forecast.
+
+00:36.011 --> 00:38.746
+That works if investors are risk-neutral,
+
+00:38.746 --> 00:42.881
+so every bond earns the same expected return over any horizon.
+
+00:42.881 --> 00:47.950
+Under this theory, an upward-sloping curve means rates are expected to rise.
+
+00:48.430 --> 00:52.232
+It's like two single train tickets costing the same as a return,
+
+00:52.232 --> 00:54.371
+when nobody cares about flexibility.
+
+00:54.851 --> 00:57.462
+Local expectations is a softer version.
+
+00:57.462 --> 01:00.877
+It says that only holds over short holding periods.
+
+01:00.877 --> 01:04.091
+Over longer horizons, risk premiums are allowed.
+
+01:05.361 --> 01:08.644
+Liquidity preference says there's always something extra.
+
+01:08.644 --> 01:13.078
+Investors want paying for tying their money up, and the longer you tie it up,
+
+01:13.078 --> 01:14.518
+the more extra they want.
+
+01:14.998 --> 01:17.336
+Here, nobody expects rates to change.
+
+01:17.336 --> 01:21.506
+Under pure expectations, the curve would be flat at three percent.
+
+01:21.506 --> 01:22.833
+That's the grey line.
+
+01:23.313 --> 01:27.478
+Add a premium that grows with maturity, and the curve slopes up anyway.
+
+01:27.478 --> 01:28.827
+That's the orange line.
+
+01:29.307 --> 01:34.189
+So under liquidity preference, an upward-sloping curve doesn't prove rates will
+
+01:34.189 --> 01:34.498
+rise.
+
+01:34.498 --> 01:37.402
+Forwards are the expected rates plus a premium,
+
+01:37.402 --> 01:39.936
+which makes them upward-biased forecasts.
+
+01:41.206 --> 01:43.517
+The last two are about who's buying.
+
+01:43.517 --> 01:47.049
+Segmented markets says each maturity is its own market.
+
+01:47.049 --> 01:51.223
+Buyers stick to their segment and never cross over, at any price.
+
+01:51.223 --> 01:54.947
+Often that's because of liability matching, or regulation.
+
+01:55.427 --> 01:57.940
+Preferred habitat is the softer version.
+
+01:57.940 --> 02:02.777
+Investors have favourite maturities, but they'll move if they're paid enough.
+
+02:02.777 --> 02:05.478
+So the premium can be positive or negative.
+
+02:05.958 --> 02:07.535
+Think of UK pension funds.
+
+02:07.535 --> 02:11.901
+They need very long gilts to match pensions they'll pay out for decades,
+
+02:11.901 --> 02:15.114
+so they'll accept a lower yield on thirty-year gilts.
+
+02:15.114 --> 02:19.541
+But they'd switch to twenty-year gilts if the extra yield got big enough.
+
+02:19.541 --> 02:21.057
+That's preferred habitat.
+
+02:21.537 --> 02:26.635
+And you saw one group dominate one part of the curve in September twenty twenty-two.
+
+02:26.635 --> 02:31.430
+After the mini-budget, pension funds using L D I had to sell long gilts to meet
+
+02:31.430 --> 02:34.708
+collateral calls, which pushed yields up even further,
+
+02:34.708 --> 02:36.953
+until the Bank of England stepped in.
+
+02:38.223 --> 02:40.019
+Here are all five on one page.
+
+02:40.019 --> 02:44.568
+What each one says a forward rate really is, and what an upward slope means.
+
+02:45.048 --> 02:50.886
+Pure expectations: no premium, so an upward slope means rates are expected to rise.
+
+02:50.886 --> 02:54.965
+Local expectations: the same, but only over short periods.
+
+02:55.445 --> 02:59.590
+Liquidity preference: a positive premium that grows with maturity,
+
+02:59.590 --> 03:02.730
+so the curve can slope up even if rates stay flat.
+
+03:03.210 --> 03:06.930
+Segmented markets: nothing to do with expectations at all.
+
+03:06.930 --> 03:10.522
+And preferred habitat: a premium that can go either way.
+
+03:10.522 --> 03:12.960
+With those two, any shape is possible.
+
+03:14.230 --> 03:18.191
+Exam questions usually test whether you can tell these apart.
+
+03:18.191 --> 03:22.153
+The big one is liquidity preference versus preferred habitat.
+
+03:22.153 --> 03:27.349
+In liquidity preference, the premium is always positive and rises with maturity.
+
+03:27.349 --> 03:30.207
+In preferred habitat, it can be either sign.
+
+03:30.687 --> 03:35.877
+Segmented markets versus preferred habitat comes down to whether investors will
+
+03:35.877 --> 03:36.534
+ever move.
+
+03:36.534 --> 03:39.556
+Segmented investors never leave their segment.
+
+03:39.556 --> 03:43.301
+Preferred-habitat investors will, for enough extra yield.
+
+03:43.781 --> 03:47.644
+And pure versus local expectations is about the horizon.
+
+03:47.644 --> 03:49.645
+Pure applies to all horizons.
+
+03:49.645 --> 03:52.128
+Local only to short holding periods.
+
+03:53.398 --> 03:54.010
+Your turn.
+
+03:54.010 --> 03:56.153
+The one-year rate is three percent,
+
+03:56.153 --> 03:59.643
+and everyone expects it to stay at three percent forever.
+
+03:59.643 --> 04:04.540
+What shape is the curve under pure expectations, and under liquidity preference?
+
+04:11.540 --> 04:13.727
+Under pure expectations, it's flat,
+
+04:13.727 --> 04:17.412
+because the forwards just equal the expected three percent.
+
+04:17.412 --> 04:19.974
+Under liquidity preference, it slopes up,
+
+04:19.974 --> 04:24.909
+because a positive premium that grows with maturity gets added to each forward.
+
+04:26.179 --> 04:26.732
+One more.
+
+04:26.732 --> 04:30.170
+The curve is inverted, but nobody expects rates to fall.
+
+04:30.170 --> 04:32.134
+Which theories can explain that?
+
+04:39.134 --> 04:41.740
+Segmented markets and preferred habitat.
+
+04:41.740 --> 04:46.039
+For example, heavy demand for long bonds pushing long yields down.
+
+04:46.039 --> 04:49.817
+Pure expectations would need rates to be expected to fall.
+
+04:49.817 --> 04:53.204
+And liquidity preference, with its positive premium,
+
+04:53.204 --> 04:55.810
+would need an even bigger expected fall.
+
+04:57.080 --> 04:58.544
+So, three things to keep.
+
+04:59.025 --> 04:59.263
+One.
+
+04:59.263 --> 05:03.140
+Every theory is asking whether a forward rate is just a forecast,
+
+05:03.140 --> 05:05.466
+or whether something extra is built in.
+
+05:05.946 --> 05:06.196
+Two.
+
+05:06.196 --> 05:11.384
+Under liquidity preference, the premium is always positive and grows with maturity.
+
+05:11.384 --> 05:14.447
+So an upward slope doesn't prove rates will rise.
+
+05:14.927 --> 05:15.294
+Three.
+
+05:15.294 --> 05:18.111
+Preferred habitat allows a premium either way,
+
+05:18.111 --> 05:21.418
+while segmented markets says buyers never move at all.
+
+05:21.898 --> 05:23.490
+Next, learning outcome nine.
+
+05:23.490 --> 05:27.358
+How to measure which curve moves would actually hurt your portfolio.

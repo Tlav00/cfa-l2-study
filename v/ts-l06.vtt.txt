@@ -1,0 +1,184 @@
+WEBVTT
+
+00:00.120 --> 00:03.932
+Take a three-year corporate bond yielding five point one percent.
+
+00:03.932 --> 00:06.101
+You can split that yield into layers.
+
+00:06.581 --> 00:10.882
+At the bottom is the government bond yield, three point seven two percent.
+
+00:10.882 --> 00:12.102
+That's the safe rate.
+
+00:12.582 --> 00:15.643
+On top of that sits a thin slice for bank-level risk.
+
+00:15.643 --> 00:16.972
+That's the swap spread.
+
+00:17.452 --> 00:21.884
+And on top of that, the extra the market wants for this company's own credit risk.
+
+00:21.884 --> 00:22.966
+That's the I-spread.
+
+00:23.446 --> 00:25.576
+Let's take those two spreads one at a time.
+
+00:26.846 --> 00:30.847
+The swap spread is the swap rate minus the government bond yield,
+
+00:30.847 --> 00:32.140
+at the same maturity.
+
+00:32.620 --> 00:37.413
+Take the three-year swap rate from the last video, about three point eight eight,
+
+00:37.413 --> 00:40.254
+and a government yield of three point seven two.
+
+00:40.254 --> 00:42.976
+The swap spread is about sixteen basis points.
+
+00:43.456 --> 00:44.563
+Two things move it.
+
+00:44.563 --> 00:48.526
+The credit and liquidity risk of banks compared with the government,
+
+00:48.526 --> 00:51.032
+and supply and demand for government bonds.
+
+00:51.512 --> 00:56.333
+So a wider spread means more worry about banks, or that government bonds are scarce.
+
+00:56.813 --> 00:58.351
+It can even go negative.
+
+00:58.351 --> 01:02.066
+Long-dated US swap spreads have been below zero for years,
+
+01:02.066 --> 01:05.525
+partly because there are so many Treasuries to absorb.
+
+01:06.795 --> 01:08.692
+The I-spread goes one layer up.
+
+01:08.692 --> 01:12.546
+It's the bond's yield minus the swap rate at the same maturity.
+
+01:13.026 --> 01:17.598
+For our bond, five point one minus three point eight eight is about a hundred and
+
+01:17.598 --> 01:18.952
+twenty-two basis points.
+
+01:19.432 --> 01:23.579
+That's what the market wants for this company's own credit and liquidity risk,
+
+01:23.579 --> 01:24.908
+on top of the swap curve.
+
+01:25.388 --> 01:27.148
+You'll also see the Z-spread.
+
+01:27.148 --> 01:31.213
+That's one constant spread you add to every spot rate on the curve,
+
+01:31.213 --> 01:33.944
+so the bond's cash flows add up to its price.
+
+01:35.214 --> 01:35.846
+Your turn.
+
+01:35.846 --> 01:39.321
+The five-year swap rate is four point two five percent,
+
+01:39.321 --> 01:42.923
+and the five-year government yield is four point oh five.
+
+01:42.923 --> 01:46.019
+A five-year corporate bond yields five point six.
+
+01:46.019 --> 01:48.673
+What are the swap spread and the I-spread?
+
+01:55.673 --> 01:59.839
+The swap spread is four point two five minus four point oh five,
+
+01:59.839 --> 02:01.140
+twenty basis points.
+
+02:01.140 --> 02:04.850
+The I-spread is five point six minus four point two five,
+
+02:04.850 --> 02:07.388
+a hundred and thirty-five basis points.
+
+02:07.868 --> 02:11.008
+Remember, the swap spread starts from the government yield.
+
+02:11.008 --> 02:13.083
+The I-spread starts from the swap rate.
+
+02:14.353 --> 02:17.249
+This one's straight out of the practice item set.
+
+02:17.249 --> 02:20.323
+Government yields are three point six for two years,
+
+02:20.323 --> 02:24.342
+three point nine for three years, and four point one for four years.
+
+02:24.342 --> 02:27.120
+The three-year swap rate is four point one two.
+
+02:27.120 --> 02:29.129
+What's the three-year swap spread?
+
+02:36.129 --> 02:38.921
+Four point one two minus three point nine.
+
+02:38.921 --> 02:40.517
+Twenty-two basis points.
+
+02:40.517 --> 02:45.702
+The wrong answers in the exam use the two-year or the four-year yield instead.
+
+02:45.702 --> 02:47.564
+Always match the maturities.
+
+02:48.834 --> 02:50.299
+So, three things to keep.
+
+02:50.779 --> 02:51.023
+One.
+
+02:51.023 --> 02:56.034
+The swap spread is the swap rate minus the government yield, at the same maturity.
+
+02:56.034 --> 03:00.066
+It tells you about bank risk, and how scarce government bonds are.
+
+03:00.546 --> 03:00.785
+Two.
+
+03:00.785 --> 03:03.947
+The I-spread is the bond's yield minus the swap rate.
+
+03:03.947 --> 03:05.736
+That's the company's own risk.
+
+03:06.216 --> 03:06.569
+Three.
+
+03:06.569 --> 03:08.216
+Always match the maturities.
+
+03:08.696 --> 03:10.431
+Next, learning outcome seven.
+
+03:10.431 --> 03:13.304
+Short-term spreads, and the market's fear gauge.

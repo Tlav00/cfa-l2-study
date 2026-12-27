@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00.120 --> 00:04.013
+Lending to the government for three months is about as safe as it gets.
+
+00:04.493 --> 00:08.643
+Lending to a bank for three months is a bit riskier, so it pays a bit more.
+
+00:09.123 --> 00:11.216
+Most of the time, that gap is small.
+
+00:11.216 --> 00:14.646
+But when people start to worry about banks, it widens fast.
+
+00:14.646 --> 00:18.657
+That's why these spreads work as a fear gauge for the banking system.
+
+00:19.927 --> 00:21.861
+The first one is the TED spread.
+
+00:21.861 --> 00:26.394
+A three-month bank lending rate, minus the three-month Treasury bill yield.
+
+00:26.874 --> 00:30.697
+In calm times the two are close together, and the spread is small.
+
+00:30.697 --> 00:32.202
+Maybe twenty basis points.
+
+00:32.682 --> 00:36.188
+When people worry about banks, two things happen at once.
+
+00:36.188 --> 00:38.586
+Banks charge each other more to borrow.
+
+00:38.586 --> 00:43.629
+And investors pile into Treasury bills for safety, which pushes their yields down.
+
+00:43.629 --> 00:44.921
+So the gap blows out.
+
+00:45.401 --> 00:49.724
+In October two thousand and eight, as banks stopped trusting each other,
+
+00:49.724 --> 00:52.667
+the TED spread went above four percentage points.
+
+00:53.937 --> 00:56.747
+The second one is the Lie-bor, O I S spread.
+
+00:56.747 --> 00:58.728
+An unsecured bank lending rate,
+
+00:58.728 --> 01:02.305
+minus the overnight indexed swap rate for the same term.
+
+01:02.785 --> 01:07.478
+The O I S rate tracks where the market expects the central bank's rate to go.
+
+01:07.478 --> 01:11.927
+It's a swap on the overnight rate, so it carries very little credit risk.
+
+01:12.407 --> 01:14.908
+So when you take it away from the bank rate,
+
+01:14.908 --> 01:18.148
+what's left is bank credit and liquidity risk on its own.
+
+01:18.148 --> 01:20.024
+That's what this spread isolates.
+
+01:21.294 --> 01:22.856
+A quick word on Lie-bor.
+
+01:22.856 --> 01:27.346
+It was the old benchmark for what banks charged each other to borrow.
+
+01:27.346 --> 01:32.747
+After the rigging scandal, it was replaced by Sonia in the UK, and Sofer in the US.
+
+01:33.227 --> 01:37.087
+So your curriculum may use updated names for these spreads.
+
+01:37.087 --> 01:38.985
+The idea is exactly the same.
+
+01:38.985 --> 01:42.060
+A risky bank rate, minus a near risk-free rate.
+
+01:43.330 --> 01:44.009
+Your turn.
+
+01:44.009 --> 01:45.231
+A bank scare hits.
+
+01:45.231 --> 01:49.983
+What happens to the TED spread and the Lie-bor, O I S spread, and why?
+
+01:56.983 --> 01:58.053
+They both widen.
+
+01:58.053 --> 02:03.541
+Unsecured bank rates go up, because lenders want more for bank risk and hang on to
+
+02:03.541 --> 02:04.277
+their cash.
+
+02:04.277 --> 02:07.890
+Treasury bill yields fall, as investors run to safety.
+
+02:07.890 --> 02:11.437
+And O I S stays anchored to the expected policy rate.
+
+02:12.707 --> 02:14.172
+So, three things to keep.
+
+02:14.652 --> 02:14.890
+One.
+
+02:14.890 --> 02:19.353
+These short-term spreads are a risky bank rate minus a near risk-free rate.
+
+02:19.353 --> 02:22.269
+They tell you how stressed the banking system is.
+
+02:22.749 --> 02:23.017
+Two.
+
+02:23.017 --> 02:28.174
+The TED spread is a three-month bank rate minus the three-month T-bill yield.
+
+02:28.654 --> 02:29.040
+Three.
+
+02:29.040 --> 02:33.024
+The Lie-bor, O I S spread strips out the expected policy rate,
+
+02:33.024 --> 02:34.824
+so what's left is bank risk.
+
+02:35.304 --> 02:36.970
+Next, learning outcome eight.
+
+02:36.970 --> 02:40.705
+Why the curve has the shape it does: the term structure theories.

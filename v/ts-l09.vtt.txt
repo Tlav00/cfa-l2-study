@@ -1,0 +1,256 @@
+WEBVTT
+
+00:00.120 --> 00:03.888
+Think of the yield curve as a music equaliser, with three sliders.
+
+00:04.368 --> 00:06.012
+Level is the master volume.
+
+00:06.012 --> 00:08.203
+Everything goes up or down together.
+
+00:08.683 --> 00:10.726
+Steepness is bass against treble.
+
+00:10.726 --> 00:14.131
+The short and long ends move apart, or closer together.
+
+00:14.611 --> 00:16.378
+And curvature is the mid-range.
+
+00:16.378 --> 00:20.083
+The middle of the curve bends up or down, compared with the ends.
+
+00:21.353 --> 00:23.167
+Here's what each one looks like.
+
+00:23.167 --> 00:26.226
+The grey line is before, and the orange line is after.
+
+00:26.706 --> 00:29.902
+A level move shifts every rate by about the same amount.
+
+00:29.902 --> 00:31.499
+It's by far the most common.
+
+00:31.979 --> 00:36.679
+A steepness move pulls the short and long ends apart, or pushes them together.
+
+00:36.679 --> 00:38.245
+That's the second biggest.
+
+00:38.725 --> 00:42.320
+And a curvature move bends the middle compared with the ends.
+
+00:42.320 --> 00:43.498
+That's the smallest.
+
+00:43.498 --> 00:47.034
+Together, these three explain nearly all of how curves move.
+
+00:48.304 --> 00:52.697
+A key rate duration measures what happens when you push just one slider.
+
+00:52.697 --> 00:57.700
+It's the percentage change in price for a one percent move in one maturity's rate,
+
+00:57.700 --> 00:59.713
+with every other rate held still.
+
+01:00.193 --> 01:04.934
+Take a portfolio with key rate durations of nought point five at two years,
+
+01:04.934 --> 01:08.285
+one point five at five years, and three at ten years.
+
+01:08.765 --> 01:10.493
+Add them up and you get five.
+
+01:10.493 --> 01:12.996
+That's the portfolio's effective duration.
+
+01:12.996 --> 01:16.632
+But notice most of the risk is sitting at the ten-year point.
+
+01:17.902 --> 01:19.512
+First, a parallel shift.
+
+01:19.512 --> 01:22.127
+Every rate goes up twenty basis points.
+
+01:22.127 --> 01:26.151
+Multiply each key rate duration by the move and add them up.
+
+01:26.151 --> 01:28.699
+The portfolio loses about one percent,
+
+01:28.699 --> 01:32.052
+the same answer you'd get from effective duration.
+
+01:32.532 --> 01:33.582
+Now a steepening.
+
+01:33.582 --> 01:38.027
+The two-year rate falls twenty basis points, the five-year doesn't move,
+
+01:38.027 --> 01:39.879
+and the ten-year rises thirty.
+
+01:40.359 --> 01:43.745
+The two-year part gains about nought point one percent.
+
+01:43.745 --> 01:46.699
+The ten-year part loses about nought point nine.
+
+01:46.699 --> 01:49.777
+Net, you're down about nought point eight percent.
+
+01:49.777 --> 01:53.101
+On ten million pounds, that's roughly eighty thousand.
+
+01:53.581 --> 01:56.183
+Effective duration on its own would miss this,
+
+01:56.183 --> 01:58.730
+because it assumes everything moves together.
+
+01:58.730 --> 02:01.728
+Where your risk sits along the curve is what matters.
+
+02:02.998 --> 02:05.136
+You saw this in twenty twenty-two.
+
+02:05.136 --> 02:09.977
+The Fed raised rates fast, so US two-year yields rose much more than ten-year
+
+02:09.977 --> 02:10.417
+yields.
+
+02:10.897 --> 02:13.698
+By July, the two-year was above the ten-year.
+
+02:13.698 --> 02:16.001
+That's a twist, not a parallel shift.
+
+02:16.001 --> 02:21.166
+A single duration number would have misjudged what happened to a lot of portfolios.
+
+02:22.436 --> 02:25.921
+A bullet holds bonds of one maturity, often in the middle.
+
+02:25.921 --> 02:30.066
+A barbell holds short and long bonds, with very little in the middle.
+
+02:30.546 --> 02:35.060
+Give them the same duration, and they still react differently when the curve
+
+02:35.060 --> 02:35.891
+changes shape.
+
+02:35.891 --> 02:38.682
+If the curve flattens, the barbell does better,
+
+02:38.682 --> 02:41.473
+because its long bonds gain as long rates fall.
+
+02:41.473 --> 02:45.273
+If the curve steepens around the middle, the bullet does better.
+
+02:46.543 --> 02:47.154
+Your turn.
+
+02:47.154 --> 02:50.693
+Key rate durations of one at two years, two at five years,
+
+02:50.693 --> 02:54.598
+two and a half at ten years, and one and a half at thirty years.
+
+02:54.598 --> 02:58.381
+The two-year rises ten basis points, the five-year rises five,
+
+02:58.381 --> 03:01.859
+the ten-year doesn't move, and the thirty-year falls ten.
+
+03:01.859 --> 03:05.032
+What's the effective duration, and the price change?
+
+03:14.032 --> 03:16.975
+Add them up for the effective duration: seven.
+
+03:16.975 --> 03:20.302
+For the price change, multiply each one by its move.
+
+03:20.302 --> 03:25.293
+The two-year and five-year rises cost you about nought point one percent each.
+
+03:25.293 --> 03:28.748
+The thirty-year fall gives back nought point one five.
+
+03:28.748 --> 03:31.947
+Net, about minus nought point nought five percent.
+
+03:31.947 --> 03:32.907
+Almost nothing.
+
+03:34.177 --> 03:34.763
+One more.
+
+03:34.763 --> 03:37.238
+Two portfolios with the same duration.
+
+03:37.238 --> 03:40.886
+A five-year bullet, and a two-year and ten-year barbell.
+
+03:40.886 --> 03:44.599
+The curve flattens: short rates rise and long rates fall.
+
+03:44.599 --> 03:45.771
+Which does better?
+
+03:52.771 --> 03:53.514
+The barbell.
+
+03:53.514 --> 03:55.868
+Its long end gains as long rates fall,
+
+03:55.868 --> 03:59.337
+and it has more duration out there than the bullet does.
+
+03:59.337 --> 04:03.735
+Its short end loses a little, but short bonds don't have much duration.
+
+04:05.005 --> 04:06.470
+So, three things to keep.
+
+04:06.950 --> 04:07.205
+One.
+
+04:07.205 --> 04:10.904
+Curves move in three ways: level, steepness and curvature.
+
+04:10.904 --> 04:12.689
+Level is by far the biggest.
+
+04:13.169 --> 04:13.407
+Two.
+
+04:13.407 --> 04:17.258
+Key rate durations show you where along the curve your risk sits,
+
+04:17.258 --> 04:19.510
+and they add up to effective duration.
+
+04:19.990 --> 04:20.366
+Three.
+
+04:20.366 --> 04:23.124
+Effective duration assumes a parallel shift.
+
+04:23.124 --> 04:26.320
+When the curve twists, you need key rate durations.
+
+04:26.800 --> 04:28.465
+Next, learning outcome ten.
+
+04:28.465 --> 04:33.088
+Why short rates jump around more, but long bonds still swing more in price.
