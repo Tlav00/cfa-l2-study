@@ -1,0 +1,241 @@
+WEBVTT
+
+00:00.120 --> 00:02.304
+This module starts with one question.
+
+00:02.304 --> 00:06.258
+What is a bond worth, if nobody can make free money from its price?
+
+00:06.878 --> 00:09.852
+An arbitrage is a trade that makes a sure profit,
+
+00:09.852 --> 00:12.038
+with none of your own money at risk.
+
+00:12.038 --> 00:15.740
+In a market full of people hunting for them, they don't last.
+
+00:15.740 --> 00:19.625
+Everyone piles in, and prices move until the free money is gone.
+
+00:20.245 --> 00:25.243
+So the right value for a bond is the price that leaves no sure profit for anyone.
+
+00:25.243 --> 00:27.217
+That's its arbitrage-free value.
+
+00:27.837 --> 00:29.492
+Think of a concert ticket.
+
+00:29.492 --> 00:33.564
+If it's forty pounds at the box office and forty-five on resale,
+
+00:33.564 --> 00:36.300
+people buy and resell until the gap closes.
+
+00:36.300 --> 00:39.100
+Where it closes is the arbitrage-free price.
+
+00:40.470 --> 00:42.642
+The exam names two kinds of arbitrage.
+
+00:43.262 --> 00:47.628
+The first is value additivity, also called the law of one price.
+
+00:47.628 --> 00:51.926
+Two things with exactly the same cash flows must cost the same.
+
+00:51.926 --> 00:56.975
+A coupon bond is just a bundle of zero-coupon bonds, one for each payment.
+
+00:56.975 --> 01:00.114
+So it must cost exactly what the bundle costs.
+
+01:00.734 --> 01:02.212
+The second is dominance.
+
+01:02.212 --> 01:06.954
+If one security pays more than another whatever happens, it has to cost more.
+
+01:06.954 --> 01:10.958
+If it doesn't, you buy the one that pays more and sell the other.
+
+01:11.578 --> 01:15.543
+In everyday terms: a meal deal can't stay dearer than the sandwich,
+
+01:15.543 --> 01:17.614
+crisps and drink bought separately.
+
+01:17.614 --> 01:19.508
+People would just buy the parts.
+
+01:20.878 --> 01:22.787
+Here's the example we'll use.
+
+01:22.787 --> 01:27.263
+Nadia, an analyst at Halsey Capital, is looking at government bonds.
+
+01:27.263 --> 01:32.133
+Zero-coupon government bonds trade at these prices, per one of face value.
+
+01:32.753 --> 01:36.892
+A three-year government bond pays a four percent coupon once a year.
+
+01:36.892 --> 01:39.691
+So it pays four, four, and a hundred and four.
+
+01:39.691 --> 01:44.073
+That's the same as four of the one-year zero, four of the two-year zero,
+
+01:44.073 --> 01:46.872
+and a hundred and four of the three-year zero.
+
+01:47.492 --> 01:52.075
+Add up what those cost: three point nine two, plus three point eight one,
+
+01:52.075 --> 01:54.021
+plus ninety-five point one two.
+
+01:54.021 --> 01:56.218
+A hundred and two point eight five.
+
+01:56.218 --> 01:58.666
+That's the bond's arbitrage-free value.
+
+01:59.286 --> 02:01.342
+On the calculator, in A O S mode,
+
+02:01.342 --> 02:05.143
+it's one line: four times point nine eight oh three nine two,
+
+02:05.143 --> 02:08.321
+plus four times point nine five one six nine eight,
+
+02:08.321 --> 02:12.870
+plus a hundred and four times point nine one four five nine nine, equals.
+
+02:14.240 --> 02:16.307
+Now suppose the market price is wrong.
+
+02:16.927 --> 02:21.037
+If the bond trades at a hundred and two point two oh, it's too cheap.
+
+02:21.037 --> 02:23.301
+Buy it, strip it into the three zeros,
+
+02:23.301 --> 02:26.458
+and sell them for a hundred and two point eight five.
+
+02:26.458 --> 02:29.615
+That's a profit of nought point six five per hundred.
+
+02:30.235 --> 02:34.127
+If it trades at a hundred and three point three oh, it's too dear.
+
+02:34.127 --> 02:35.070
+Do the opposite.
+
+02:35.070 --> 02:38.549
+Buy the three zeros for a hundred and two point eight five,
+
+02:38.549 --> 02:42.618
+put them back together into the bond, which is called reconstituting,
+
+02:42.618 --> 02:45.448
+and sell it for a hundred and three point three.
+
+02:45.448 --> 02:47.276
+Profit, nought point four five.
+
+02:47.896 --> 02:49.498
+Either way there's no risk.
+
+02:49.498 --> 02:54.067
+The cash flows you receive match the ones you owe, whatever happens to rates.
+
+02:54.067 --> 02:58.873
+The profit is just the gap between the market price and the arbitrage-free value.
+
+03:00.243 --> 03:02.554
+This idea runs through the whole module.
+
+03:03.174 --> 03:07.767
+Every model you'll meet is built to be arbitrage-free: the binomial tree,
+
+03:07.767 --> 03:12.422
+pathwise valuation, Monte Carlo, and the term structure models at the end.
+
+03:13.042 --> 03:18.173
+In practice, that means the model prices the benchmark government bonds exactly
+
+03:18.173 --> 03:18.562
+right.
+
+03:19.182 --> 03:22.739
+Because a model that got those wrong could itself be arbitraged.
+
+03:22.739 --> 03:25.295
+You'd trade against it and make a sure profit.
+
+03:26.665 --> 03:27.255
+Your turn.
+
+03:27.255 --> 03:31.794
+Zero-coupon bonds are worth nought point nine seven five six for one year and
+
+03:31.794 --> 03:35.862
+nought point nine four seven oh for two years, per one of face value.
+
+03:35.862 --> 03:38.338
+What's a two-year five percent bond worth?
+
+03:38.338 --> 03:42.405
+And if it trades at a hundred and three point one oh, what do you do,
+
+03:42.405 --> 03:43.702
+and what's the profit?
+
+03:54.842 --> 03:57.817
+It's five times nought point nine seven five six,
+
+03:57.817 --> 04:01.399
+plus a hundred and five times nought point nine four seven,
+
+04:01.399 --> 04:04.070
+which is a hundred and four point three one.
+
+04:04.690 --> 04:07.716
+At a hundred and three point one oh, it's cheap.
+
+04:07.716 --> 04:10.678
+Buy the bond, strip it, and sell the two zeros.
+
+04:10.678 --> 04:13.073
+Profit, one point two one per hundred.
+
+04:14.443 --> 04:15.011
+To recap.
+
+04:15.011 --> 04:19.051
+An arbitrage is a sure profit with no money of your own at risk,
+
+04:19.051 --> 04:20.755
+and markets remove it fast.
+
+04:21.375 --> 04:25.718
+Value additivity says the same cash flows have the same price.
+
+04:25.718 --> 04:28.170
+A coupon bond is a bundle of zeros.
+
+04:28.790 --> 04:32.703
+Dominance says what pays more in every situation must cost more.
+
+04:33.323 --> 04:37.033
+If the bond is cheap, buy it, strip it and sell the zeros.
+
+04:37.033 --> 04:38.888
+If it's dear, do the reverse.
+
+04:38.888 --> 04:43.814
+Next up, valuing an option-free bond, with spot rates and with forward rates.

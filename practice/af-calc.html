@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arbitrage-Free Valuation calculation drill</title>
+<meta name="claude:search" content="CFA Level II Arbitrage-Free Valuation calculation drill: bootstrapping spot rates, forward rates, value at the spot curve, arbitrage profit, binomial tree rates and volatility, node values, two-year trees, path counts, one path and pathwise valuation, with new numbers every time, answer checking, working and BA II Plus keys.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Libre+Caslon+Text&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--muted:light-dark(#596067,#9eabad);--rule:light-dark(#dde1e3,#26363c);--panel:light-dark(#f2f5f5,#132228);--teal:light-dark(#0b5d63,#72c9ce);--head:light-dark(#0b5d63,#0c3a3f);--green:light-dark(#1b7442,#66d398);--red:light-dark(#b3261e,#ff9188);--gbg:light-dark(#e7f3eb,#123026);--rbg:light-dark(#fbeceb,#3a1d1c);--orange:light-dark(#b0530f,#f0a060)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.w{max-width:860px;margin:0 auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0 0 12px}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:clamp(24px,4vw,30px)}h3{font-size:19px}
+p{margin:0 0 12px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.top{background:var(--head);color:#fff}
+.top .sub{opacity:.85;font-size:15px}
+.top .lede{font-size:17px;max-width:62ch;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));gap:12px;margin-top:20px}
+.stats>div{border-top:1px solid rgba(255,255,255,.35);padding-top:10px;display:flex;flex-direction:column}
+.big{font-family:"Libre Caslon Text",Georgia,serif;font-size:36px;line-height:1.05}
+.m{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.chip{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px}
+.chip.on{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.card{border:1px solid var(--rule);border-radius:16px;padding:20px clamp(16px,3vw,28px);background:var(--bg);box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.tag{display:inline-block;font-size:13px;color:var(--teal);border:1px solid var(--rule);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+.q{font-size:20px;margin:4px 0 16px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;border:1px solid var(--rule);background:var(--bg);border-radius:12px;padding:12px 14px;min-height:48px;display:flex;gap:12px;align-items:flex-start}
+.opt .L{font-weight:600;color:var(--teal);flex:none}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.ok{background:var(--gbg);border-color:var(--green)}
+.opt.no{background:var(--rbg);border-color:var(--red)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--panel)}
+.fb b.ok{color:var(--green)}.fb b.no{color:var(--red)}
+.hook{color:var(--orange);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.btn{border:1px solid var(--teal);background:var(--teal);color:var(--bg);border-radius:999px;padding:10px 20px;min-height:44px;font-weight:600}
+.btn.ghost{background:none;color:var(--teal)}
+.bar{height:8px;border-radius:99px;background:var(--panel);overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:var(--teal);width:0}
+ul.miss{padding-left:20px}
+ul.miss li{margin-bottom:6px}
+textarea{width:100%;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:10px;padding:10px;background:var(--panel);color:var(--ink)}
+.inp{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.inp label{font-weight:600}
+.inp input,.inp select{font:inherit;font-size:18px;border:1px solid var(--rule);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);min-height:46px;width:min(240px,100%)}
+.steps{margin:10px 0 0;padding-left:22px}
+.steps li{margin-bottom:6px}
+.keys{margin-top:10px;font-size:15px}
+kbd{display:inline-block;border:1px solid var(--muted);border-bottom-width:2px;border-radius:6px;padding:0 6px;margin:0 1px;font:600 13px/1.6 Inter,system-ui,sans-serif;background:var(--panel)}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:8px;font-size:15px}
+.tally div{border:1px solid var(--rule);border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;gap:8px}
+</style></head><body>
+<header class="top band"><div class="w"><p class="sub">CFA Level II · Fixed Income: The Arbitrage-Free Valuation Framework</p><h1>Arbitrage-free valuation calculation drill</h1>
+<p class="lede">Eleven kinds of calculation from this module, with new numbers every time. Type your answer, check it, then see the working and the BA II Plus keys. Do each type until it's automatic.</p>
+<div class="stats"><div><span class="big" id="s-done">0</span><span>attempted</span></div><div><span class="big" id="s-right">0</span><span>all right</span></div></div>
+</div></header>
+<section class="band"><div class="w">
+<p class="m" style="margin-bottom:4px">Pick a type, or mix them up like the exam:</p><div class="chips"><button type="button" class="chip on" data-t="mix">Mixed</button><button type="button" class="chip" data-t="spot">Bootstrap spot rates</button><button type="button" class="chip" data-t="fwd">Forward rate</button><button type="button" class="chip" data-t="value">Value at the spot curve</button><button type="button" class="chip" data-t="arb">Arbitrage profit</button><button type="button" class="chip" data-t="up">Next rate up the tree</button><button type="button" class="chip" data-t="sig">σ from two rates</button><button type="button" class="chip" data-t="node">One node</button><button type="button" class="chip" data-t="tree2">Two-year tree</button><button type="button" class="chip" data-t="paths">Counting paths</button><button type="button" class="chip" data-t="path">One path</button><button type="button" class="chip" data-t="pathwise">Pathwise value</button></div>
+<div class="card" id="card" style="margin-top:16px"></div>
+<p class="m" style="margin-top:12px">Type numbers as you like: 2.208 or 2.208% both work. Values are per 100 of par. Rates are in %.</p>
+<h2 style="margin-top:28px">Your scores</h2><div class="tally" id="tally"></div>
+<div class="row"><button type="button" class="btn ghost" id="copybtn">Copy my scores for Claude</button><button type="button" class="btn ghost" id="resetc">Clear scores</button><span class="m" id="copymsg"></span></div>
+<textarea id="copytext" rows="6" hidden aria-label="Your scores as text"></textarea>
+</div></section>
+<script>
+const KEY = 'afv-calc-v1';
+let st = {}; try { st = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { st = {}; }
+st.t = st.t || {}; st.mode = st.mode || 'mix';
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const $ = id => document.getElementById(id);
+const R = (lo, hi, step) => { const n = Math.round((hi - lo) / step); return +(lo + step * Math.floor(Math.random() * (n + 1))).toFixed(6); };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const f = (x, d) => (+x).toLocaleString('en-GB', { minimumFractionDigits: d, maximumFractionDigits: d });
+const money = x => (x < 0 ? '−$' : '$') + f(Math.abs(x), 0);
+const K = s => s.replace(/\[([^\]]+)\]/g, '<kbd>$1</kbd>');
+const pct = x => f(x, 2) + '%';
+const gr = r => f(1 + r / 100, 4);   // 1 + r as text
+function parRates(n) { const p = [R(1, 3, 0.1)]; while (p.length < n) p.push(+(p[p.length - 1] + R(0.2, 0.8, 0.1)).toFixed(2)); return p; }
+function spotsFromPar(p) {
+  const z = []; p.forEach((c, i) => { const s = z.reduce((a, b) => a + b, 0); z.push((1 - c / 100 * s) / (1 + c / 100)); });
+  return z.map((d, i) => (Math.pow(1 / d, 1 / (i + 1)) - 1) * 100);
+}
+function spotSet(n) { const s = [R(1.5, 3, 0.05)]; while (s.length < n) s.push(+(s[s.length - 1] + R(0.25, 0.7, 0.05)).toFixed(2)); return s; }
+function bondVal(c, s) { let v = 0; s.forEach((r, i) => { v += (i === s.length - 1 ? 100 + c : c) / Math.pow(1 + r / 100, i + 1); }); return v; }
+function valKeys(c, s) { return s.map((r, i) => `${f(i === s.length - 1 ? 100 + c : c, 2)} [÷] ${gr(r)}${i === 0 ? '' : i === 1 ? ' [x²]' : ' [yˣ] ' + (i + 1)}`).join(' [+] ') + ' [=]'; }
+function makeTree() {
+  const sig = R(10, 25, 1), e2 = Math.exp(2 * sig / 100), r0 = R(1.5, 3, 0.05), d1 = R(2, 3.5, 0.05), dd = R(2.2, 4, 0.05);
+  const t = [[r0], [+(d1 * e2).toFixed(2), d1], [+(dd * e2 * e2).toFixed(2), +(dd * e2).toFixed(2), dd]];
+  return { sig, t };
+}
+const disc = (v, r) => v / (1 + r / 100);
+const G = {
+  spot() {
+    const n = pick([2, 3]), p = parRates(n), s = spotsFromPar(p);
+    const a = [{ lab: '2-year spot rate (%)', v: s[1], tol: 0.006 }]; if (n === 3) a.push({ lab: '3-year spot rate (%)', v: s[2], tol: 0.006 });
+    const z1 = 1 / (1 + p[0] / 100), z2 = 1 / Math.pow(1 + s[1] / 100, 2);
+    const steps = [`The 1-year spot rate is the 1-year par rate: ${pct(p[0])}`,
+      `2-year par bond: 100 = ${f(p[1], 2)} ÷ ${gr(p[0])} + ${f(100 + p[1], 2)} ÷ (1 + S₂)²`,
+      `(1 + S₂)² = ${f(100 + p[1], 2)} ÷ (100 − ${f(p[1] * z1, 4)}) = ${f(Math.pow(1 + s[1] / 100, 2), 6)}, so S₂ = <b>${f(s[1], 3)}%</b>`];
+    let keys = `${f(p[1], 2)} [÷] ${gr(p[0])} [=] [+|−] [+] 100 [=] [STO] 1, then ${f(100 + p[1], 2)} [÷] [RCL] 1 [=] [√x] [−] 1 [=]`;
+    if (n === 3) {
+      steps.push(`3-year par bond: 100 = ${f(p[2], 2)} × (${f(z1, 6)} + ${f(z2, 6)}) + ${f(100 + p[2], 2)} ÷ (1 + S₃)³`);
+      steps.push(`(1 + S₃)³ = ${f(100 + p[2], 2)} ÷ (100 − ${f(p[2] * (z1 + z2), 4)}), so S₃ = <b>${f(s[2], 3)}%</b>`);
+      keys += `; for S₃: 100 [−] ${f(p[2], 2)} [×] ${f(z1 + z2, 6)} [=] [STO] 2, ${f(100 + p[2], 2)} [÷] [RCL] 2 [=] [yˣ] 3 [1/x] [=] [−] 1 [=]`;
+    }
+    return { los: 2, q: `Annual-pay par rates are <b>${p.map((x, i) => (i + 1) + ' year ' + pct(x)).join(', ')}</b>. Bootstrap the spot rate${n === 3 ? 's' : ''}. (in %, 3 decimals)`,
+      a, steps, keys, trap: 'Use the spot rates you have already found for the earlier coupons, not the par rates.' };
+  },
+  fwd() {
+    const s = spotSet(3), k = pick([1, 2]);
+    const v = k === 1 ? (Math.pow(1 + s[1] / 100, 2) / (1 + s[0] / 100) - 1) * 100 : (Math.pow(1 + s[2] / 100, 3) / Math.pow(1 + s[1] / 100, 2) - 1) * 100;
+    return { los: 2, q: `Spot rates are <b>${s.map((x, i) => (i + 1) + ' year ' + pct(x)).join(', ')}</b>. What is the one-year rate <b>${k === 1 ? 'one year' : 'two years'} from now</b>? (in %, 3 decimals)`,
+      a: [{ lab: 'Forward rate (%)', v, tol: 0.006 }],
+      steps: k === 1 ? [`(1 + S₂)² ÷ (1 + S₁) − 1`, `${gr(s[1])}² ÷ ${gr(s[0])} − 1 = <b>${f(v, 3)}%</b>`] : [`(1 + S₃)³ ÷ (1 + S₂)² − 1`, `${gr(s[2])}³ ÷ ${gr(s[1])}² − 1 = <b>${f(v, 3)}%</b>`],
+      keys: k === 1 ? `${gr(s[1])} [x²] [÷] ${gr(s[0])} [=] [−] 1 [=]` : `${gr(s[2])} [yˣ] 3 [÷] ${gr(s[1])} [x²] [=] [−] 1 [=]`,
+      trap: 'Not the difference between the spot rates: the forward links the two growth factors.' };
+  },
+  value() {
+    const n = pick([2, 3]), s = spotSet(n), c = R(2, 6, 0.25), v = bondVal(c, s);
+    return { los: 2, q: `Spot rates are <b>${s.map((x, i) => (i + 1) + ' year ' + pct(x)).join(', ')}</b>. What is the arbitrage-free value of a <b>${n}-year, ${f(c, 2)}%</b> annual-coupon bond? (per 100)`,
+      a: [{ lab: 'Value (per 100)', v, tol: 0.011 }],
+      steps: [`Discount each cash flow at the spot rate for its own year`, s.map((r, i) => `${f(i === n - 1 ? 100 + c : c, 2)} ÷ ${gr(r)}${i ? '<sup>' + (i + 1) + '</sup>' : ''} = ${f((i === n - 1 ? 100 + c : c) / Math.pow(1 + r / 100, i + 1), 4)}`).join('; '), `Total = <b>${f(v, 4)}</b>`],
+      keys: valKeys(c, s) + ' (AOS mode)', trap: 'One rate for every cash flow is a yield, not the arbitrage-free value.' };
+  },
+  arb() {
+    const n = pick([2, 3]), s = spotSet(n), c = R(2, 6, 0.25), v = bondVal(c, s), gap = R(0.2, 0.9, 0.05) * pick([-1, 1]), p = +(v + gap).toFixed(2), prof = Math.abs(p - v);
+    const tr = p > v ? 'sell the bond, buy the strips' : 'buy the bond, sell the strips';
+    return { los: 1, q: `Spot rates are <b>${s.map((x, i) => (i + 1) + ' year ' + pct(x)).join(', ')}</b>. A <b>${n}-year, ${f(c, 2)}%</b> annual-coupon government bond trades at <b>${f(p, 2)}</b>. Which trade makes an arbitrage profit, and how much per 100?`,
+      a: [{ lab: 'Trade', choice: ['buy the bond, sell the strips', 'sell the bond, buy the strips'], v: tr }, { lab: 'Profit (per 100)', v: prof, tol: 0.011 }],
+      steps: [`Arbitrage-free value at the spot rates = ${f(v, 4)}`, `Price ${f(p, 2)} is ${p > v ? 'above' : 'below'} the value, so the bond is ${p > v ? 'dear' : 'cheap'}: <b>${tr}</b>`, `Profit = |${f(p, 2)} − ${f(v, 4)}| = <b>${f(prof, 2)}</b>`],
+      keys: valKeys(c, s) + ` [−] ${f(p, 2)} [=]`, trap: 'Sell whichever is dear. Check the direction before you write the trade.' };
+  },
+  up() {
+    const sig = R(10, 25, 1), yr = pick([1, 2]), lo = R(1.8, 4, 0.05), e2 = Math.exp(2 * sig / 100);
+    const a = yr === 1 ? [{ lab: 'Upper year-1 rate (%)', v: lo * e2, tol: 0.006 }] : [{ lab: 'Middle year-2 rate (%)', v: lo * e2, tol: 0.006 }, { lab: 'Top year-2 rate (%)', v: lo * e2 * e2, tol: 0.006 }];
+    return { los: 3, q: `In a binomial tree with σ = <b>${sig}%</b>, the lowest year-${yr} rate is <b>${pct(lo)}</b>. Find the ${yr === 1 ? 'upper year-1 rate' : 'other two year-2 rates'}. (in %, 3 decimals)`,
+      a, steps: [`Adjacent rates in one year sit e<sup>2σ</sup> apart: e<sup>${f(2 * sig / 100, 2)}</sup> = ${f(e2, 4)}`, yr === 1 ? `${pct(lo)} × ${f(e2, 4)} = <b>${f(lo * e2, 3)}%</b>` : `Middle = ${pct(lo)} × ${f(e2, 4)} = <b>${f(lo * e2, 3)}%</b>; top = ${pct(lo)} × e<sup>4σ</sup> = <b>${f(lo * e2 * e2, 3)}%</b>`],
+      keys: `${f(lo, 2)} [×] ${f(2 * sig / 100, 2)} [2ND] [eˣ] [=]` + (yr === 2 ? `, then [×] ${f(2 * sig / 100, 2)} [2ND] [eˣ] [=] again` : ''), trap: 'e<sup>2σ</sup>, not e<sup>σ</sup>: neighbours are two standard deviations apart.' };
+  },
+  sig() {
+    const sig = R(10, 25, 1), wide = Math.random() < 0.35, lo = R(1.8, 4, 0.05), hi = +(lo * Math.exp((wide ? 4 : 2) * sig / 100)).toFixed(2), v = Math.log(hi / lo) / (wide ? 4 : 2) * 100;
+    return { los: 3, q: wide ? `The top and bottom year-2 rates in a binomial tree are <b>${pct(hi)}</b> and <b>${pct(lo)}</b>. What volatility does the tree assume? (in %)` : `Two adjacent year-1 rates in a binomial tree are <b>${pct(hi)}</b> and <b>${pct(lo)}</b>. What volatility does the tree assume? (in %)`,
+      a: [{ lab: 'σ (%)', v, tol: 0.06 }], steps: [wide ? 'Top and bottom of year 2 are two steps apart: e<sup>4σ</sup>' : 'Adjacent rates are e<sup>2σ</sup> apart', `σ = ln(${f(hi, 2)} ÷ ${f(lo, 2)}) ÷ ${wide ? 4 : 2} = <b>${f(v, 2)}%</b>`],
+      keys: `${f(hi, 2)} [÷] ${f(lo, 2)} [=] [LN] [÷] ${wide ? 4 : 2} [=]`, trap: wide ? 'Top to bottom of year 2 is 4σ, not 2σ.' : 'Halve the log: neighbours are 2σ apart.' };
+  },
+  node() {
+    const r = R(1.5, 5, 0.05), c = R(2, 6, 0.25), vu = R(97, 101, 0.05), vd = +(vu + R(0.6, 2.2, 0.05)).toFixed(2), v = 0.5 * (vu + c + vd + c) / (1 + r / 100);
+    return { los: 5, q: `At a node with a one-year rate of <b>${pct(r)}</b>, the bond is worth <b>${f(vu, 2)}</b> at the upper node and <b>${f(vd, 2)}</b> at the lower node a year later. Each pays a coupon of <b>${f(c, 2)}</b>. What is the value at this node?`,
+      a: [{ lab: 'Node value', v, tol: 0.011 }], steps: [`Add the coupon to each: ${f(vu + c, 2)} and ${f(vd + c, 2)}`, `Average: ${f((vu + vd) / 2 + c, 4)}`, `Discount one year at ${pct(r)}: <b>${f(v, 4)}</b>`],
+      keys: `[(] ${f(vu, 2)} [+] ${f(vd, 2)} [)] [÷] 2 [+] ${f(c, 2)} [=] [÷] ${gr(r)} [=]`, trap: 'Add the coupon before discounting, and discount at this node\u2019s rate.' };
+  },
+  tree2() {
+    const T = makeTree(), t = T.t, c = R(2, 6, 0.25), u = (100 + c) / (1 + t[1][0] / 100), d = (100 + c) / (1 + t[1][1] / 100), v = 0.5 * (u + c + d + c) / (1 + t[0][0] / 100);
+    return { los: 5, q: `A tree has <b>${pct(t[0][0])}</b> today and <b>${pct(t[1][0])}</b> / <b>${pct(t[1][1])}</b> at year 1. Value a <b>2-year, ${f(c, 2)}%</b> annual-coupon bond: both year-1 node values, then today's value.`,
+      a: [{ lab: 'Upper year-1 node', v: u, tol: 0.011 }, { lab: 'Lower year-1 node', v: d, tol: 0.011 }, { lab: 'Value today', v, tol: 0.011 }],
+      steps: [`Year 1: the bond pays ${f(100 + c, 2)} at year 2. Upper: ${f(100 + c, 2)} ÷ ${gr(t[1][0])} = <b>${f(u, 4)}</b>; lower: ${f(100 + c, 2)} ÷ ${gr(t[1][1])} = <b>${f(d, 4)}</b>`, `Today: ½ × (${f(u, 4)} + ${f(c, 2)} + ${f(d, 4)} + ${f(c, 2)}) ÷ ${gr(t[0][0])} = <b>${f(v, 4)}</b>`],
+      keys: `${f(100 + c, 2)} [÷] ${gr(t[1][0])} [=] [STO] 1, ${f(100 + c, 2)} [÷] ${gr(t[1][1])} [=] [STO] 2, [(] [RCL] 1 [+] [RCL] 2 [)] [÷] 2 [+] ${f(c, 2)} [=] [÷] ${gr(t[0][0])} [=]`, trap: 'Each year-1 node uses its own rate; today uses today\u2019s rate.' };
+  },
+  paths() {
+    const n = R(3, 8, 1);
+    return { los: 7, q: `A <b>${n}-year</b> annual-pay bond is valued in a binomial tree. How many interest rate paths are there, and how many nodes does the tree have?`,
+      a: [{ lab: 'Paths', v: Math.pow(2, n - 1), tol: 0.1 }, { lab: 'Nodes', v: n * (n + 1) / 2, tol: 0.1 }],
+      steps: [`Rates are needed at years 0 to ${n - 1}: ${n - 1} up-or-down choices`, `Paths = 2<sup>${n - 1}</sup> = <b>${Math.pow(2, n - 1)}</b>`, `Nodes = 1 + 2 + … + ${n} = <b>${n * (n + 1) / 2}</b>`],
+      keys: `2 [yˣ] ${n - 1} [=]`, trap: `Not 2<sup>${n}</sup>: no rate is needed for the final cash flow.` };
+  },
+  path() {
+    const T = makeTree(), t = T.t, c = R(2, 6, 0.25), m = pick([0, 1, 2, 3]), names = ['up, up', 'up, down', 'down, up', 'down, down'];
+    const r1 = t[1][m < 2 ? 0 : 1], r2 = t[2][[0, 1, 1, 2][m]], r0 = t[0][0];
+    const g0 = 1 + r0 / 100, g1 = g0 * (1 + r1 / 100), g2 = g1 * (1 + r2 / 100), v = c / g0 + c / g1 + (100 + c) / g2;
+    return { los: 7, q: `Tree: <b>${pct(t[0][0])}</b> | <b>${pct(t[1][0])}</b>, <b>${pct(t[1][1])}</b> | <b>${pct(t[2][0])}</b>, <b>${pct(t[2][1])}</b>, <b>${pct(t[2][2])}</b>. What is a <b>3-year, ${f(c, 2)}%</b> bond worth along the path <b>${names[m]}</b>?`,
+      a: [{ lab: 'Value on this path', v, tol: 0.011 }],
+      steps: [`The path's rates: ${pct(r0)} → ${pct(r1)} → ${pct(r2)}`, `${f(c, 2)} ÷ ${gr(r0)} + ${f(c, 2)} ÷ (${gr(r0)} × ${gr(r1)}) + ${f(100 + c, 2)} ÷ (${gr(r0)} × ${gr(r1)} × ${gr(r2)})`, `= ${f(c / g0, 4)} + ${f(c / g1, 4)} + ${f((100 + c) / g2, 4)} = <b>${f(v, 4)}</b>`],
+      keys: `${f(c, 2)} [÷] ${gr(r0)} [+] ${f(c, 2)} [÷] [(] ${gr(r0)} [×] ${gr(r1)} [)] [+] ${f(100 + c, 2)} [÷] [(] ${gr(r0)} [×] ${gr(r1)} [×] ${gr(r2)} [)] [=]`, trap: 'Up then down is not down then up: they pass through different year-1 rates.' };
+  },
+  pathwise() {
+    const T = makeTree(), t = T.t, c = R(2, 6, 0.25), idx = [[0, 0], [0, 1], [1, 1], [1, 2]], names = ['Up, up', 'Up, down', 'Down, up', 'Down, down'];
+    const vals = idx.map(([a, b]) => { const g0 = 1 + t[0][0] / 100, g1 = g0 * (1 + t[1][a] / 100), g2 = g1 * (1 + t[2][b] / 100); return c / g0 + c / g1 + (100 + c) / g2; });
+    const v = vals.reduce((x, y) => x + y, 0) / 4;
+    return { los: 7, q: `Tree: <b>${pct(t[0][0])}</b> | <b>${pct(t[1][0])}</b>, <b>${pct(t[1][1])}</b> | <b>${pct(t[2][0])}</b>, <b>${pct(t[2][1])}</b>, <b>${pct(t[2][2])}</b>. Use pathwise valuation to value a <b>3-year, ${f(c, 2)}%</b> annual-coupon bond.`,
+      a: [{ lab: 'Pathwise value', v, tol: 0.011 }],
+      steps: idx.map(([a, b], k) => `${names[k]}: ${pct(t[0][0])} → ${pct(t[1][a])} → ${pct(t[2][b])} gives ${f(vals[k], 4)}`).concat([`Average of the four = <b>${f(v, 4)}</b> (backward induction gives the same)`]),
+      keys: `each path as in the one-path drill, [STO] 1 to 4, then [(] [RCL] 1 [+] [RCL] 2 [+] [RCL] 3 [+] [RCL] 4 [)] [÷] 4 [=]`, trap: 'Four paths for a 3-year bond: the middle node is reached two ways.' };
+  },
+};
+const NAMES = {"spot": "Bootstrap spot rates", "fwd": "Forward rate", "value": "Value at the spot curve", "arb": "Arbitrage profit", "up": "Next rate up the tree", "sig": "σ from two rates", "node": "One node", "tree2": "Two-year tree", "paths": "Counting paths", "path": "One path", "pathwise": "Pathwise value"};
+function parse(x) {
+  if (x == null) return NaN; let s = String(x).trim().toLowerCase().replace(/[,\s$£€%]/g, '').replace('−', '-').replace('–', '-');
+  let mult = 1; if (/k$/.test(s)) { mult = 1e3; s = s.slice(0, -1); } else if (/m$/.test(s)) { mult = 1e6; s = s.slice(0, -1); } else if (/bp$/.test(s)) s = s.slice(0, -2);
+  const v = parseFloat(s); return isNaN(v) ? NaN : v * mult;
+}
+let cur = null, curType = null;
+function newQ(type) {
+  curType = type || (st.mode === 'mix' ? pick(Object.keys(G)) : st.mode);
+  cur = G[curType]();
+  const card = $('card'); card.textContent = '';
+  card.insertAdjacentHTML('beforeend', `<span class="tag">LOS ${cur.los} · ${NAMES[curType]}</span><p class="q">${cur.q}</p>`);
+  cur.a.forEach((a, k) => {
+    const id = 'in' + k;
+    const ctl = a.choice ? `<select id="${id}"><option value="">Choose</option>${a.choice.map(c => `<option>${c}</option>`).join('')}</select>` : `<input id="${id}" inputmode="decimal" autocomplete="off" placeholder="your answer">`;
+    card.insertAdjacentHTML('beforeend', `<div class="inp"><label for="${id}">${a.lab}</label>${ctl}<span id="r${k}"></span></div>`);
+  });
+  card.insertAdjacentHTML('beforeend', `<div class="row"><button type="button" class="btn" id="check">Check</button><button type="button" class="btn ghost" id="show">Show the working</button></div><div id="work"></div>`);
+  $('check').addEventListener('click', check); $('show').addEventListener('click', () => reveal(false));
+  card.querySelectorAll('input').forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter') check(); }));
+  const first = card.querySelector('input,select'); if (first) first.focus({ preventScroll: true });
+}
+function check() {
+  let all = true;
+  cur.a.forEach((a, k) => {
+    const el = $('in' + k), out = $('r' + k); let ok;
+    if (a.choice) ok = el.value === a.v;
+    else { let v = parse(el.value); if (a.abs) v = Math.abs(v); ok = !isNaN(v) && Math.abs(v - a.v) <= a.tol + 1e-9; }
+    all = all && ok;
+    out.innerHTML = ok ? '<b style="color:var(--green)">✓</b>' : `<b style="color:var(--red)">×</b> <span class="m">${a.choice ? a.v : f(a.v, a.tol < 0.01 ? 3 : a.tol < 1 ? 2 : 0)}</span>`;
+  });
+  reveal(all);
+}
+function reveal(ok) {
+  if (cur.logged == null) {
+    cur.logged = true; const t = st.t[curType] || (st.t[curType] = { r: 0, n: 0 }); t.n++; if (ok) t.r++; save(); tally();
+  }
+  $('check').disabled = true; $('show').disabled = true;
+  $('work').innerHTML = `<div class="fb"><b class="${ok ? 'ok' : 'no'}">${ok ? 'All right.' : 'Here\u2019s the working.'}</b><ol class="steps">${cur.steps.map(s => `<li>${s}</li>`).join('')}</ol>
+    <p class="keys"><b>On the BA II Plus:</b> ${K(cur.keys)}</p><p><span class="hook">Trap:</span> ${cur.trap}</p></div>
+    <div class="row"><button type="button" class="btn" id="again">New numbers, same type</button><button type="button" class="btn ghost" id="mix">Next question</button></div>`;
+  $('again').addEventListener('click', () => newQ(curType)); $('mix').addEventListener('click', () => newQ());
+}
+function tally() {
+  const box = $('tally'); box.textContent = ''; let r = 0, n = 0;
+  Object.keys(G).forEach(k => { const t = st.t[k] || { r: 0, n: 0 }; r += t.r; n += t.n;
+    box.insertAdjacentHTML('beforeend', `<div><span>${NAMES[k]}</span><span>${t.n ? t.r + '/' + t.n : '–'}</span></div>`); });
+  $('s-right').textContent = r; $('s-done').textContent = n;
+}
+document.querySelectorAll('.chip').forEach(c => { c.classList.toggle('on', c.dataset.t === st.mode); c.addEventListener('click', () => {
+  st.mode = c.dataset.t; save(); document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c)); newQ(); }); });
+$('copybtn').addEventListener('click', () => {
+  const lines = ['AFV calculation drill: my scores']; Object.keys(G).forEach(k => { const t = st.t[k]; if (t && t.n) lines.push('- ' + NAMES[k] + ': ' + t.r + '/' + t.n); });
+  const ta = $('copytext'); ta.value = lines.join('\n'); ta.hidden = false; ta.select();
+  try { navigator.clipboard.writeText(ta.value).then(() => $('copymsg').textContent = 'Copied. Paste it into the chat with Claude.', () => {}); } catch (e) {}
+});
+$('resetc').addEventListener('click', () => { if (confirm('Clear your scores?')) { st.t = {}; save(); tally(); } });
+tally(); newQ();
+</script></body></html>

@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fixed Income 1 item sets</title>
+<meta name="claude:search" content="Interactive CFA Level II practice page for Fixed Income 1, term structure and interest rate dynamics. Five item sets with a short case, exhibits and four multiple-choice questions each. For every question you name the pattern, pick A, B or C, rate your confidence, then see the working, the trap behind each wrong answer and a rule to keep. The case stays beside the questions with your answers so far, any text can be highlighted, and results can be copied as text.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--muted:light-dark(#596067,#9eabad);--rule:light-dark(#dde1e3,#26363c);--panel:light-dark(#f2f5f5,#132228);--teal:light-dark(#0b5d63,#72c9ce);--head:light-dark(#0b5d63,#0c3a3f);--green:light-dark(#1b7442,#66d398);--red:light-dark(#b3261e,#ff9188);--gbg:light-dark(#e7f3eb,#123026);--rbg:light-dark(#fbeceb,#3a1d1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:920px;margin-left:auto;margin-right:auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.1;margin:0 0 12px}
+h1{font-size:clamp(34px,6vw,50px)}h2{font-size:clamp(26px,4vw,34px)}h3{font-size:20px}
+h4{font-size:15px;margin:16px 0 6px}
+p{margin:0 0 12px}
+q{font-style:italic}
+.m{color:var(--muted)}.t{color:var(--teal)}.g{color:var(--green)}.r{color:var(--red)}
+.scroll{overflow-x:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.top{background:var(--head);color:#fff}
+.top .sub{opacity:.85;font-size:15px}
+.top .lede{font-size:17px;max-width:62ch;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:12px;margin-top:24px}
+.stats>div{border-top:1px solid rgba(255,255,255,.35);padding-top:10px;display:flex;flex-direction:column}
+.big{font-family:"Libre Caslon Text",Georgia,serif;font-size:40px;line-height:1.05}
+.how{border-bottom:1px solid var(--rule)}
+.flow{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;counter-reset:f}
+.flow li{counter-increment:f;background:var(--panel);border-radius:12px;padding:14px 16px}
+.flow li::before{content:counter(f);display:block;font-family:"Libre Caslon Text",Georgia,serif;font-size:28px;color:var(--teal);line-height:1}
+.setnav{display:flex;gap:8px;padding-bottom:4px}
+.setnav a{flex:none;color:var(--ink);text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:9px 14px;font-size:15px}
+.setnav a:hover{border-color:var(--teal);color:var(--teal)}
+.set{border-bottom:1px solid var(--rule)}
+.sethead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:16px}
+.lvl{color:var(--teal);font-weight:600;margin:0 0 4px}
+.tbtn{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:10px 16px;min-height:44px}
+.tbtn.on{border-color:var(--teal);color:var(--teal);font-variant-numeric:tabular-nums}
+.case{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start;margin-bottom:8px}
+@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr)}}
+.vig p{max-width:66ch}
+.ex{margin:0 0 16px;background:var(--panel);border-radius:12px;padding:14px 16px}
+.ex figcaption{font-weight:600;margin-bottom:6px}
+table{border-collapse:collapse;width:100%}
+th{font-size:13px;font-weight:500;color:var(--muted);text-align:left;padding:4px 8px 6px 0;border-bottom:1px solid var(--rule)}
+td{padding:7px 8px 7px 0;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}
+th:not(:first-child),td:not(:first-child){text-align:right}
+tr:last-child td{border-bottom:0}
+.q{border-top:1px solid var(--rule);padding-block:26px}
+.q h3{font-size:15px;font-family:Inter,"Segoe UI",system-ui,sans-serif;font-weight:600;color:var(--teal);margin-bottom:6px}
+.stem{font-size:18px;max-width:66ch}
+.step{margin:16px 0}
+.step label,.lab{display:block;font-weight:600;margin-bottom:8px}
+.n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--panel);color:var(--teal);font-size:13px;margin-right:6px}
+.pat{font:inherit;font-size:16px;min-height:44px;width:100%;max-width:440px;padding:8px 10px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink)}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;min-height:48px;padding:11px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--bg)}
+.opt .L{font-weight:600;color:var(--teal);flex:none;width:18px}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.sel{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.opt.is-ans{border-color:var(--green);background:var(--gbg);box-shadow:none}
+.opt.is-wrong{border-color:var(--red);background:var(--rbg);box-shadow:none}
+.opt:disabled{cursor:default}
+.cfs{display:flex;flex-wrap:wrap;gap:8px}
+.cf{display:flex;flex-direction:column;align-items:center;min-width:92px;min-height:48px;padding:8px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);font-weight:600}
+.cf small{font-weight:400;color:var(--muted);font-size:13px}
+.cf.sel{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.cf:disabled{cursor:default}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.check{background:var(--teal);color:var(--bg);border:0;border-radius:10px;padding:12px 22px;min-height:48px;font-weight:600}
+.check:disabled{opacity:.4;cursor:default}
+.nudge{background:none;border:0;color:var(--teal);text-decoration:underline;min-height:44px;padding:0 6px}
+.nudgetext{background:var(--panel);border-radius:10px;padding:10px 14px;margin-top:10px}
+.verdict{font-size:18px;margin:18px 0 10px}
+.verdict.ok b{color:var(--green)}.verdict.no b{color:var(--red)}
+.verdict .pl{display:block;font-size:15px;color:var(--muted);margin-top:4px}
+.sure{border:1px solid var(--red);border-radius:10px;padding:10px 14px;margin:10px 0}
+.exp{background:var(--panel);border-radius:12px;padding:14px 18px;margin:10px 0}
+.exp ol,.exp ul{padding-left:22px;margin:0}
+.exp li{margin:4px 0}
+.traps{list-style:none;padding-left:0!important}
+.trap{color:var(--red);font-weight:600}
+.rule{margin:14px 0 0;border-top:1px solid var(--rule);padding-top:10px}
+.key{margin-bottom:4px}
+.setfoot{padding-top:10px}
+.reset{background:none;border:1px solid var(--rule);border-radius:999px;padding:10px 16px;min-height:44px;color:var(--muted)}
+.akey{margin-top:24px}
+.js .akey{display:none}
+.results .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:24px;margin-bottom:20px}
+.results ul{padding-left:20px;margin:0}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 44px;align-items:center;gap:8px;margin:6px 0;font-size:15px}
+.bar .tr{display:block;height:10px;background:var(--panel);border-radius:5px;overflow:hidden}
+.bar .fl{display:block;height:100%;background:var(--teal)}
+.copy{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#copybtn{background:var(--teal);color:var(--bg);border:0;border-radius:10px;padding:12px 20px;min-height:48px;font-weight:600}
+#copytext[hidden]{display:none}#copytext{display:block;width:100%;margin-top:12px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:10px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.wide{max-width:1240px;margin-left:auto;margin-right:auto}
+.ck{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.ccol{margin-bottom:8px}
+.cin .vig p{max-width:66ch}
+.sofar{border-top:1px solid var(--rule);padding-top:12px;margin-top:4px}
+.sofar h3{font-size:17px;margin-bottom:8px}
+.sf{list-style:none;padding:0;margin:0;font-size:15px}
+.sf li{padding:5px 0;border-bottom:1px solid var(--rule)}
+.sf li:last-child{border-bottom:0}
+.sf li b{margin-right:6px}
+.sf li.ok b{color:var(--green)}.sf li.no b{color:var(--red)}
+@media(min-width:1080px){
+.sgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:start}
+.ccol{position:sticky;top:12px;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;background:var(--panel);border-radius:14px;padding:18px 20px;margin-bottom:0}
+.ccol .ex{background:var(--bg)}
+.ccol .vig p{font-size:15.5px}
+.qcol>.q:first-child{border-top:0;padding-top:4px}
+}
+mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hltool{position:fixed;z-index:70;left:0;top:0}
+.hltool[hidden]{display:none}
+.hltool button{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:600;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap}
+.tip{display:flex;gap:12px;align-items:flex-start;background:var(--panel);border-radius:12px;padding:12px 14px;max-width:72ch}
+.tip .sw{flex:none;width:18px;height:18px;border-radius:4px;background:light-dark(#ffe27a,#6a5412);margin-top:3px}
+.hlreset{margin-left:8px}
+.setfoot{display:flex;flex-wrap:wrap;gap:8px}.setfoot .hlreset{margin-left:0}
+.hls{margin-bottom:20px}.hls ul{padding-left:20px}.hls li{margin:6px 0}
+.casefab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:var(--teal);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:600;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.casefab[hidden]{display:none}
+@media(min-width:1080px){.casefab{display:none!important}}
+.shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4)}
+.shade[hidden],.sheet[hidden]{display:none}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.shhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--rule)}
+.shhead p{margin:0;font-family:"Libre Caslon Text",Georgia,serif;font-size:20px}
+#sheetx{background:none;border:1px solid var(--rule);border-radius:999px;padding:8px 16px;min-height:44px}
+.shbody{overflow:auto;overscroll-behavior:contain;padding:14px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+body.noscroll{overflow:hidden}
+
+.calc{background:var(--panel);border-radius:10px;padding:10px 12px;margin:10px 0;line-height:2}
+.calc kbd{display:inline-block;font:600 13px/1 Inter,system-ui,sans-serif;border:1px solid var(--ink);border-radius:5px;padding:4px 6px;margin:0 1px;background:var(--bg);white-space:nowrap}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="top band"><div class="w">
+<p class="sub">CFA Level II · Fixed Income 1: term structure and interest rate dynamics</p>
+<h1>Fixed Income 1 item sets</h1>
+<p class="lede">Five cases, four questions each, getting harder as you go. Every number is new: nothing from the guide or the videos.</p>
+<div class="stats" aria-live="polite">
+<div><span class="big" id="st-done">0/20</span><span>answered</span></div>
+<div><span class="big" id="st-right">0</span><span>correct</span></div>
+<div><span class="big" id="st-pat">0</span><span>patterns named right</span></div>
+<div><span class="big" id="st-sure">0</span><span>sure and wrong</span></div>
+</div>
+</div></header>
+<section class="band how"><div class="w">
+<h2>How each question works</h2>
+<ol class="flow">
+<li><b>Name the pattern.</b> Spotting the type of question is half the battle in the exam.</li>
+<li><b>Pick A, B or C.</b> Answer before you see anything: recalling it yourself is what makes it stick.</li>
+<li><b>Say how sure you are.</b> If you were certain and wrong, that's the one to write down.</li>
+<li><b>Check.</b> See the working, the trap behind each wrong answer, and a rule to keep.</li>
+</ol>
+<p class="tip"><span class="sw" aria-hidden="true"></span><span><b>Highlight as you read.</b> Select any words in a case, exhibit, question or working, then tap <b>Highlight</b>. Tap a highlight to remove it. Your highlights are listed in the results.</span></p>
+<p class="m">The case stays beside the questions on a wide screen, with your answers so far under it. On a phone, tap <b>Case</b> at the bottom of the screen. Exam pace is about 3 minutes a question, so 12 minutes a set. Everything stays in this browser.</p>
+<nav class="scroll setnav"><a href="#set-1">1. Ashdown Partners</a><a href="#set-2">2. Calder Insurance</a><a href="#set-3">3. Mendip Bank</a><a href="#set-4">4. Harwick Pension Scheme</a><a href="#set-5">5. Orwell Macro Fund</a><a href="#results">Results</a></nav>
+</div></section>
+<section class="set band" id="set-1" data-set="1"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 1 · Warm-up</p><h2>Ashdown Partners</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-1" data-set="1">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-1" aria-label="Case for item set 1"><div class="cin" id="cin-1">
+<p class="ck">The case · Ashdown Partners</p>
+<div class="vig"><p data-hl data-hll="Item set 1 case" id="hb-1-c0">Lena Fischer is a junior analyst at Ashdown Partners, which manages sterling government bond portfolios. Her manager asks her to value bonds using the government spot curve in Exhibit 1. All bonds pay annual coupons and have a face value of 100.</p><p data-hl data-hll="Item set 1 case" id="hb-1-c1">First, Fischer must price a 3-year government bond with a <b>3.50%</b> annual coupon. She then works out a forward rate and the 3-year par rate for a client report.</p><p data-hl data-hll="Item set 1 case" id="hb-1-c2">A client asks about returns. Fischer replies: <q>If you buy the 3-year bond today and hold it to maturity, your realised return will be the bond's yield to maturity.</q></p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 1, Exhibit 1: Government spot rates" id="hb-1-x0"><figcaption>Exhibit 1: Government spot rates</figcaption><div class="scroll"><table><thead><tr><th>Maturity</th><th>Spot rate</th></tr></thead><tbody><tr><td>1 year</td><td>1.80%</td></tr><tr><td>2 years</td><td>2.30%</td></tr><tr><td>3 years</td><td>2.70%</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-1"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-1">
+<article class="q" id="q-1-1" data-q="1-1" data-ans="2" data-pats="price" data-short="102.33">
+<h3>Question 1.1</h3>
+<p class="stem" data-hl data-hll="Question 1.1" id="hb-1-s1">The price of the 3-year, 3.50% coupon bond is closest to:</p>
+<div class="step"><label for="pat-1-1"><span class="n">1</span> What type of question is this?</label><select id="pat-1-1" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-1-0" data-i="0" data-trap="forgot the last coupon"><span class="L">A</span><span>99.10</span></button><button type="button" class="opt" id="opt-1-1-1" data-i="1" data-trap="one rate for everything"><span class="L">B</span><span>102.28</span></button><button type="button" class="opt" id="opt-1-1-2" data-i="2" data-trap=""><span class="L">C</span><span>102.33</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-1" hidden>Each cash flow gets the spot rate for its own year. There are three cash flows.</p>
+<div class="slot" id="slot-1-1"></div>
+</article><article class="q" id="q-1-2" data-q="1-2" data-ans="1" data-pats="fwd" data-short="3.50%">
+<h3>Question 1.2</h3>
+<p class="stem" data-hl data-hll="Question 1.2" id="hb-1-s2">The 1-year forward rate starting two years from now is closest to:</p>
+<div class="step"><label for="pat-1-2"><span class="n">1</span> What type of question is this?</label><select id="pat-1-2" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-2-0" data-i="0" data-trap="simple average"><span class="L">A</span><span>2.50%</span></button><button type="button" class="opt" id="opt-1-2-1" data-i="1" data-trap=""><span class="L">B</span><span>3.50%</span></button><button type="button" class="opt" id="opt-1-2-2" data-i="2" data-trap="wrong starting point"><span class="L">C</span><span>6.40%</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-2" hidden>Three years at the 3-year rate must match two years at the 2-year rate, then one more year at the forward.</p>
+<div class="slot" id="slot-1-2"></div>
+</article><article class="q" id="q-1-3" data-q="1-3" data-ans="0" data-pats="par" data-short="2.68%">
+<h3>Question 1.3</h3>
+<p class="stem" data-hl data-hll="Question 1.3" id="hb-1-s3">The 3-year par rate is closest to:</p>
+<div class="step"><label for="pat-1-3"><span class="n">1</span> What type of question is this?</label><select id="pat-1-3" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-3-0" data-i="0" data-trap=""><span class="L">A</span><span>2.68%</span></button><button type="button" class="opt" id="opt-1-3-1" data-i="1" data-trap="spot for par"><span class="L">B</span><span>2.70%</span></button><button type="button" class="opt" id="opt-1-3-2" data-i="2" data-trap="mirror image"><span class="L">C</span><span>2.72%</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-3" hidden>A par bond prices at exactly 100. You need the three discount factors first.</p>
+<div class="slot" id="slot-1-3"></div>
+</article><article class="q" id="q-1-4" data-q="1-4" data-ans="2" data-pats="realised" data-short="correct only if the coupons are reinvested at…">
+<h3>Question 1.4</h3>
+<p class="stem" data-hl data-hll="Question 1.4" id="hb-1-s4">Fischer's statement about realised return is:</p>
+<div class="step"><label for="pat-1-4"><span class="n">1</span> What type of question is this?</label><select id="pat-1-4" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-4-0" data-i="0" data-trap="missing assumptions"><span class="L">A</span><span>correct, with no further conditions</span></button><button type="button" class="opt" id="opt-1-4-1" data-i="1" data-trap="wrong rate"><span class="L">B</span><span>incorrect, because realised return always equals the 3-year spot rate</span></button><button type="button" class="opt" id="opt-1-4-2" data-i="2" data-trap=""><span class="L">C</span><span>correct only if the coupons are reinvested at the yield to maturity and the bond doesn't default</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-4" hidden>What happens to the coupons while you wait for maturity?</p>
+<div class="slot" id="slot-1-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-1" data-set="1">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-1" data-set="1">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-1"><h3>Answer key: item set 1</h3><div class="exp" id="exp-1-1"><div id="hb-1-w1" class="hbw" data-hl data-hll="Question 1.1 working">
+<p class="key"><b>Question 1.1: C</b> · Pattern: <b class="t">Price a bond with spot rates</b></p>
+<h4>Working</h4><ol><li>Cash flows per 100: <b>3.50</b> in year 1, <b>3.50</b> in year 2, <b>103.50</b> in year 3 (the last coupon plus the 100 back).</li><li>Year 1: 3.50 ÷ 1.018 = <b>3.44</b></li><li>Year 2: 3.50 ÷ 1.023² = <b>3.34</b></li><li>Year 3: 103.50 ÷ 1.027³ = <b>95.55</b></li><li>Price = 3.44 + 3.34 + 95.55 = <b class="g">102.33</b></li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: forgot the last coupon.</span> Discounts only the 100 in year 3, not 103.50.</li><li><b class="r">B</b> <span class="trap">Trap: one rate for everything.</span> Discounts every cash flow at 2.70%.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Each cash flow gets the spot rate for its own year.</p>
+</div></div><div class="exp" id="exp-1-2"><div id="hb-1-w2" class="hbw" data-hl data-hll="Question 1.2 working">
+<p class="key"><b>Question 1.2: B</b> · Pattern: <b class="t">Spot rates → forward rate</b></p>
+<h4>Working</h4><ol><li>Two routes over three years must end up the same: (1 + S₃)³ = (1 + S₂)² × (1 + f₂).</li><li>(1.027)³ ÷ (1.023)² = 1.0832 ÷ 1.0465 = 1.0350</li><li>f₂ = <b class="g">3.50%</b></li><li>Gut check: three years average 2.70% and the first two average only 2.30%, so year 3 must pay well above 2.70%.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: simple average.</span> The midpoint of the 2-year and 3-year spot rates.</li><li><b class="r">C</b> <span class="trap">Trap: wrong starting point.</span> 1.027³ ÷ 1.018 − 1 is a two-year rate starting in one year, and it isn't annualised.</li></ul>
+<p class="rule"><b>Rule to keep:</b> (1 + S₃)³ ÷ (1 + S₂)² = 1 + f₂. The number in f₂ says when it starts.</p>
+</div></div><div class="exp" id="exp-1-3"><div id="hb-1-w3" class="hbw" data-hl data-hll="Question 1.3 working">
+<p class="key"><b>Question 1.3: A</b> · Pattern: <b class="t">Par rate vs spot rate</b></p>
+<h4>Working</h4><ol><li>Discount factors: 1 ÷ 1.018 = 0.9823,  1 ÷ 1.023² = 0.9555,  1 ÷ 1.027³ = 0.9232</li><li>A par bond pays coupon c each year and 100 at the end, and is worth 100. So c × (sum of discount factors) + 100 × 0.9232 = 100.</li><li>Par rate = (1 − 0.9232) ÷ (0.9823 + 0.9555 + 0.9232) = 0.0768 ÷ 2.8610 = <b class="g">2.68%</b></li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: spot for par.</span> That's the 3-year spot rate.</li><li><b class="r">C</b> <span class="trap">Trap: mirror image.</span> On an upward curve, par sits a little below spot, not above.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Upward curve: par rate a little below the spot rate. Downward curve: a little above.</p>
+</div></div><div class="exp" id="exp-1-4"><div id="hb-1-w4" class="hbw" data-hl data-hll="Question 1.4 working">
+<p class="key"><b>Question 1.4: C</b> · Pattern: <b class="t">Realised vs expected return</b></p>
+<h4>Working</h4><ol><li>The yield to maturity is your realised return only if three things hold:</li><li>1. You hold the bond to maturity.</li><li>2. Every coupon is reinvested at the yield to maturity.</li><li>3. The bond pays everything it promised (no default).</li><li>If coupons are reinvested at lower rates, the realised return comes in below the yield, and the other way round.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: missing assumptions.</span> Holding to maturity is not enough: reinvestment and default matter too.</li><li><b class="r">B</b> <span class="trap">Trap: wrong rate.</span> A coupon bond has cash flows at several dates, so no single spot rate is its return.</li></ul>
+<p class="rule"><b>Rule to keep:</b> YTM = realised return only if: held to maturity, coupons reinvested at the YTM, no default.</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-2" data-set="2"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 2 · Core</p><h2>Calder Insurance</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-2" data-set="2">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-2" aria-label="Case for item set 2"><div class="cin" id="cin-2">
+<p class="ck">The case · Calder Insurance</p>
+<div class="vig"><p data-hl data-hll="Item set 2 case" id="hb-2-c0">Marcus Tan manages a euro government bond portfolio at Calder Insurance, with a one-year investment horizon. Exhibit 2 shows today's par curve. All bonds pay annual coupons.</p><p data-hl data-hll="Item set 2 case" id="hb-2-c1">Tan's colleague, Ada Moreno, suggests buying 3-year zero-coupon bonds and selling them after a year. She says: <q>If the curve doesn't move, the 3-year zero will earn more over the year than its own yield.</q></p><p data-hl data-hll="Item set 2 case" id="hb-2-c2">Tan's own view is that next year's 1-year rate will be <b>5.40%</b>.</p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 2, Exhibit 2: Par yields" id="hb-2-x0"><figcaption>Exhibit 2: Par yields</figcaption><div class="scroll"><table><thead><tr><th>Maturity</th><th>Par yield</th></tr></thead><tbody><tr><td>1 year</td><td>4.20%</td></tr><tr><td>2 years</td><td>4.60%</td></tr><tr><td>3 years</td><td>4.85%</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-2"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-2">
+<article class="q" id="q-2-1" data-q="2-1" data-ans="2" data-pats="boot" data-short="4.87%">
+<h3>Question 2.1</h3>
+<p class="stem" data-hl data-hll="Question 2.1" id="hb-2-s1">The 3-year spot rate is closest to:</p>
+<div class="step"><label for="pat-2-1"><span class="n">1</span> What type of question is this?</label><select id="pat-2-1" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-1-0" data-i="0" data-trap="simple average"><span class="L">A</span><span>4.55%</span></button><button type="button" class="opt" id="opt-2-1-1" data-i="1" data-trap="par for spot"><span class="L">B</span><span>4.85%</span></button><button type="button" class="opt" id="opt-2-1-2" data-i="2" data-trap=""><span class="L">C</span><span>4.87%</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-1" hidden>A par bond is worth 100. Value the coupons you can, and the rest belongs to the last payment. Two rounds.</p>
+<div class="slot" id="slot-2-1"></div>
+</article><article class="q" id="q-2-2" data-q="2-2" data-ans="1" data-pats="fwd boot" data-short="5.02%">
+<h3>Question 2.2</h3>
+<p class="stem" data-hl data-hll="Question 2.2" id="hb-2-s2">The 1-year forward rate starting one year from now is closest to:</p>
+<div class="step"><label for="pat-2-2"><span class="n">1</span> What type of question is this?</label><select id="pat-2-2" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-2-0" data-i="0" data-trap="par for spot"><span class="L">A</span><span>5.00%</span></button><button type="button" class="opt" id="opt-2-2-1" data-i="1" data-trap=""><span class="L">B</span><span>5.02%</span></button><button type="button" class="opt" id="opt-2-2-2" data-i="2" data-trap="wrong starting point"><span class="L">C</span><span>5.39%</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-2" hidden>Use spot rates, not par yields. The 1-year par yield is also the 1-year spot rate.</p>
+<div class="slot" id="slot-2-2"></div>
+</article><article class="q" id="q-2-3" data-q="2-3" data-ans="0" data-pats="roll" data-short="correct, because the bond rolls down the curve">
+<h3>Question 2.3</h3>
+<p class="stem" data-hl data-hll="Question 2.3" id="hb-2-s3">Moreno's statement is:</p>
+<div class="step"><label for="pat-2-3"><span class="n">1</span> What type of question is this?</label><select id="pat-2-3" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-3-0" data-i="0" data-trap=""><span class="L">A</span><span>correct, because the bond rolls down the curve</span></button><button type="button" class="opt" id="opt-2-3-1" data-i="1" data-trap="curve vs bond"><span class="L">B</span><span>incorrect, because if the curve doesn't move the bond earns exactly its yield</span></button><button type="button" class="opt" id="opt-2-3-2" data-i="2" data-trap="wrong direction"><span class="L">C</span><span>incorrect, because the bond's price falls as it gets shorter</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-3" hidden>A year from now the bond is a 2-year bond. What yield does a 2-year bond have on this curve?</p>
+<div class="slot" id="slot-2-3"></div>
+</article><article class="q" id="q-2-4" data-q="2-4" data-ans="2" data-pats="view" data-short="buy 1-year bonds and roll them">
+<h3>Question 2.4</h3>
+<p class="stem" data-hl data-hll="Question 2.4" id="hb-2-s4">Given his view, Tan's most appropriate strategy is to:</p>
+<div class="step"><label for="pat-2-4"><span class="n">1</span> What type of question is this?</label><select id="pat-2-4" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-4-0" data-i="0" data-trap="wrong direction"><span class="L">A</span><span>buy the 3-year bond</span></button><button type="button" class="opt" id="opt-2-4-1" data-i="1" data-trap="no-view answer"><span class="L">B</span><span>be indifferent between maturities</span></button><button type="button" class="opt" id="opt-2-4-2" data-i="2" data-trap=""><span class="L">C</span><span>buy 1-year bonds and roll them</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-4" hidden>What rate for next year is already priced in? Compare Tan's view with it.</p>
+<div class="slot" id="slot-2-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-2" data-set="2">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-2" data-set="2">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-2"><h3>Answer key: item set 2</h3><div class="exp" id="exp-2-1"><div id="hb-2-w1" class="hbw" data-hl data-hll="Question 2.1 working">
+<p class="key"><b>Question 2.1: C</b> · Pattern: <b class="t">Bootstrap from par yields</b></p>
+<h4>Working</h4><ol><li>1-year discount factor: 1 ÷ 1.042 = <b>0.9597</b></li><li>2-year par bond: coupon 4.60 × 0.9597 = 4.41, so 95.59 belongs to the 104.60. Discount factor = 95.59 ÷ 104.60 = <b>0.9138</b></li><li>3-year par bond: coupons 4.85 × (0.9597 + 0.9138) = 9.09, so 90.91 belongs to the 104.85. Discount factor = 90.91 ÷ 104.85 = <b>0.8671</b></li><li>Spot rate: (1 ÷ 0.8671)<sup>1/3</sup> − 1 = <b class="g">4.87%</b></li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: simple average.</span> The average of the three par yields.</li><li><b class="r">B</b> <span class="trap">Trap: par for spot.</span> That's the 3-year par yield.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Bootstrap one year at a time. On an upward curve, the spot rate ends up a little above the par yield.</p>
+</div></div><div class="exp" id="exp-2-2"><div id="hb-2-w2" class="hbw" data-hl data-hll="Question 2.2 working">
+<p class="key"><b>Question 2.2: B</b> · Pattern: <b class="t">Spot rates → forward rate or Bootstrap from par yields</b></p>
+<h4>Working</h4><ol><li>Spot rates: 1 year 4.20% (a 1-year bond is a single payment), 2 years 4.61% (bootstrapped).</li><li>(1 + S₂)² ÷ (1 + S₁) = 1 + f₁:  1.0461² ÷ 1.042 = 1.0502</li><li>f₁ = <b class="g">5.02%</b>. Same answer from discount factors: 0.9597 ÷ 0.9138 − 1.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: par for spot.</span> The right sum done with par yields: 1.046² ÷ 1.042 − 1.</li><li><b class="r">C</b> <span class="trap">Trap: wrong starting point.</span> That's the forward for year 3 (0.9138 ÷ 0.8671 − 1).</li></ul>
+<p class="rule"><b>Rule to keep:</b> Forwards always come from spot rates. Bootstrap first if you are given par yields.</p>
+</div></div><div class="exp" id="exp-2-3"><div id="hb-2-w3" class="hbw" data-hl data-hll="Question 2.3 working">
+<p class="key"><b>Question 2.3: A</b> · Pattern: <b class="t">Roll-down (unchanged curve)</b></p>
+<h4>Working</h4><ol><li>Buy the 3-year zero at 0.8671 (its spot rate is 4.87%).</li><li>A year later it's a 2-year zero. The curve hasn't moved, so it's priced at the 2-year spot rate, 4.61%: 0.9138.</li><li>Return = 0.9138 ÷ 0.8671 − 1 = <b class="g">5.39%</b>, more than its 4.87% yield.</li><li>Its yield fell from 4.87% to 4.61% as it got shorter, so its price rose. That extra is the roll-down return.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: curve vs bond.</span> The curve stays put, but the bond moves along it to a lower yield.</li><li><b class="r">C</b> <span class="trap">Trap: wrong direction.</span> On an upward curve the yield falls as the bond shortens, so the price rises.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Unchanged upward curve: a bond's yield falls as it shortens, so it earns more than its yield.</p>
+</div></div><div class="exp" id="exp-2-4"><div id="hb-2-w4" class="hbw" data-hl data-hll="Question 2.4 working">
+<p class="key"><b>Question 2.4: C</b> · Pattern: <b class="t">View vs forward rates</b></p>
+<h4>Working</h4><ol><li>What's priced in: the 1-year rate one year from now is the forward, <b>5.02%</b>.</li><li>Tan expects 5.40%, which is <b>above</b> the forward.</li><li>Higher rates than priced in means bond prices end up lower than priced in, so longer bonds lose.</li><li>Check with a 2-year bond: buy at 0.9138; if next year's rate is 5.40%, it's worth 1 ÷ 1.054 = 0.9488. Return 3.83%, below the 4.20% on a 1-year bond.</li><li>So stay short and roll: <b class="g">C</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: wrong direction.</span> Going longer is right only if you expect rates below 5.02%.</li><li><b class="r">B</b> <span class="trap">Trap: no-view answer.</span> Only true if his view matched the forward exactly.</li></ul>
+<p class="rule"><b>Rule to keep:</b> View above the forward: stay short and roll. View below: go longer.</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-3" data-set="3"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 3 · Core</p><h2>Mendip Bank</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-3" data-set="3">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-3" aria-label="Case for item set 3"><div class="cin" id="cin-3">
+<p class="ck">The case · Mendip Bank</p>
+<div class="vig"><p data-hl data-hll="Item set 3 case" id="hb-3-c0">Isla Brennan works in the treasury team at Mendip Bank, which prices loans and derivatives for corporate clients. Exhibit 3 shows government bond yields and swap rates. A client's 5-year bond yields <b>5.35%</b>.</p><p data-hl data-hll="Item set 3 case" id="hb-3-c1">Brennan's manager makes two statements about pricing:</p><p data-hl data-hll="Item set 3 case" id="hb-3-c2"><b>Statement 1:</b> <q>We price off the swap curve because it reflects the funding cost of banks like us.</q><br><b>Statement 2:</b> <q>We price off the swap curve because it carries no credit risk.</q></p><p data-hl data-hll="Item set 3 case" id="hb-3-c3">Over the past month, the 3-month TED spread has widened from <b>22bp</b> to <b>95bp</b>, and the 3-month Libor–OIS spread from <b>10bp</b> to <b>70bp</b>.</p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 3, Exhibit 3: Government yields and swap rates" id="hb-3-x0"><figcaption>Exhibit 3: Government yields and swap rates</figcaption><div class="scroll"><table><thead><tr><th>Maturity</th><th>Government yield</th><th>Swap rate</th></tr></thead><tbody><tr><td>2 years</td><td>3.65%</td><td>3.92%</td></tr><tr><td>5 years</td><td>3.80%</td><td>4.18%</td></tr><tr><td>7 years</td><td>3.95%</td><td>4.29%</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-3"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-3">
+<article class="q" id="q-3-1" data-q="3-1" data-ans="0" data-pats="swapspread" data-short="34bp">
+<h3>Question 3.1</h3>
+<p class="stem" data-hl data-hll="Question 3.1" id="hb-3-s1">The 7-year swap spread is closest to:</p>
+<div class="step"><label for="pat-3-1"><span class="n">1</span> What type of question is this?</label><select id="pat-3-1" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-1-0" data-i="0" data-trap=""><span class="L">A</span><span>34bp</span></button><button type="button" class="opt" id="opt-3-1-1" data-i="1" data-trap="wrong maturity"><span class="L">B</span><span>38bp</span></button><button type="button" class="opt" id="opt-3-1-2" data-i="2" data-trap="mixed maturities"><span class="L">C</span><span>49bp</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-1" hidden>Swap rate minus government yield, at the same maturity.</p>
+<div class="slot" id="slot-3-1"></div>
+</article><article class="q" id="q-3-2" data-q="3-2" data-ans="1" data-pats="swapspread" data-short="117bp">
+<h3>Question 3.2</h3>
+<p class="stem" data-hl data-hll="Question 3.2" id="hb-3-s2">The I-spread on the client's 5-year bond is closest to:</p>
+<div class="step"><label for="pat-3-2"><span class="n">1</span> What type of question is this?</label><select id="pat-3-2" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-2-0" data-i="0" data-trap="wrong spread"><span class="L">A</span><span>38bp</span></button><button type="button" class="opt" id="opt-3-2-1" data-i="1" data-trap=""><span class="L">B</span><span>117bp</span></button><button type="button" class="opt" id="opt-3-2-2" data-i="2" data-trap="wrong benchmark"><span class="L">C</span><span>155bp</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-2" hidden>The I-spread uses the swap curve as its benchmark.</p>
+<div class="slot" id="slot-3-2"></div>
+</article><article class="q" id="q-3-3" data-q="3-3" data-ans="0" data-pats="swapcurve" data-short="Statement 1 only">
+<h3>Question 3.3</h3>
+<p class="stem" data-hl data-hll="Question 3.3" id="hb-3-s3">Which of the manager's statements is correct?</p>
+<div class="step"><label for="pat-3-3"><span class="n">1</span> What type of question is this?</label><select id="pat-3-3" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-3-0" data-i="0" data-trap=""><span class="L">A</span><span>Statement 1 only</span></button><button type="button" class="opt" id="opt-3-3-1" data-i="1" data-trap="risk-free myth"><span class="L">B</span><span>Statement 2 only</span></button><button type="button" class="opt" id="opt-3-3-2" data-i="2" data-trap="risk-free myth"><span class="L">C</span><span>Both statements</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-3" hidden>Does a swap rate include any bank risk?</p>
+<div class="slot" id="slot-3-3"></div>
+</article><article class="q" id="q-3-4" data-q="3-4" data-ans="2" data-pats="short" data-short="The Libor–OIS spread">
+<h3>Question 3.4</h3>
+<p class="stem" data-hl data-hll="Question 3.4" id="hb-3-s4">Which spread better isolates bank credit and liquidity risk from investors rushing into government bills?</p>
+<div class="step"><label for="pat-3-4"><span class="n">1</span> What type of question is this?</label><select id="pat-3-4" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-4-0" data-i="0" data-trap="flight to quality mixed in"><span class="L">A</span><span>The TED spread</span></button><button type="button" class="opt" id="opt-3-4-1" data-i="1" data-trap="wrong spread"><span class="L">B</span><span>The swap spread</span></button><button type="button" class="opt" id="opt-3-4-2" data-i="2" data-trap=""><span class="L">C</span><span>The Libor–OIS spread</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-4" hidden>What is each spread measured against?</p>
+<div class="slot" id="slot-3-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-3" data-set="3">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-3" data-set="3">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-3"><h3>Answer key: item set 3</h3><div class="exp" id="exp-3-1"><div id="hb-3-w1" class="hbw" data-hl data-hll="Question 3.1 working">
+<p class="key"><b>Question 3.1: A</b> · Pattern: <b class="t">Swap spread or I-spread</b></p>
+<h4>Working</h4><ol><li>Swap spread = swap rate − government yield, same maturity.</li><li>7 years: 4.29% − 3.95% = 0.34% = <b class="g">34bp</b></li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: wrong maturity.</span> That's the 5-year spread: 4.18% − 3.80%.</li><li><b class="r">C</b> <span class="trap">Trap: mixed maturities.</span> 7-year swap rate minus the 5-year government yield.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Swap spread: swap rate − government yield, always the same maturity.</p>
+</div></div><div class="exp" id="exp-3-2"><div id="hb-3-w2" class="hbw" data-hl data-hll="Question 3.2 working">
+<p class="key"><b>Question 3.2: B</b> · Pattern: <b class="t">Swap spread or I-spread</b></p>
+<h4>Working</h4><ol><li>I-spread = bond yield − swap rate at the same maturity.</li><li>5.35% − 4.18% = 1.17% = <b class="g">117bp</b></li><li>It measures the bond's credit and liquidity risk over the swap curve.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: wrong spread.</span> That's the 5-year swap spread, not the bond's spread.</li><li><b class="r">C</b> <span class="trap">Trap: wrong benchmark.</span> That's the spread over the government yield (5.35% − 3.80%), a G-spread.</li></ul>
+<p class="rule"><b>Rule to keep:</b> I-spread: bond yield minus the swap rate. Swap spread: swap rate minus the government yield.</p>
+</div></div><div class="exp" id="exp-3-3"><div id="hb-3-w3" class="hbw" data-hl data-hll="Question 3.3 working">
+<p class="key"><b>Question 3.3: A</b> · Pattern: <b class="t">Why the swap curve</b></p>
+<h4>Working</h4><ol><li>Statement 1 is right. Swap rates reflect the credit risk of banks, so they sit close to what a bank pays to fund a loan.</li><li>The swap curve also exists at every maturity, trades in huge volume, and isn't distorted by government bond supply, tax or central bank buying.</li><li>Statement 2 is wrong. Swap rates carry bank credit risk. That's why they sit above government yields.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: risk-free myth.</span> The swap curve carries bank credit risk.</li><li><b class="r">C</b> <span class="trap">Trap: risk-free myth.</span> Needs Statement 2 to be right, and it isn't.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Banks price off the swap curve because it reflects bank funding costs and is liquid at every maturity. It is not risk-free.</p>
+</div></div><div class="exp" id="exp-3-4"><div id="hb-3-w4" class="hbw" data-hl data-hll="Question 3.4 working">
+<p class="key"><b>Question 3.4: C</b> · Pattern: <b class="t">Short-term spreads (TED, Libor–OIS)</b></p>
+<h4>Working</h4><ol><li>TED spread = 3-month bank rate − 3-month Treasury bill yield. In a scare, investors pile into T-bills and push their yields down, so TED widens partly from that flight to quality.</li><li>Libor–OIS = 3-month bank rate − OIS for the same term. OIS tracks the expected policy rate and has almost no credit risk, and no T-bill demand in it.</li><li>So Libor–OIS isolates bank credit and liquidity risk: <b class="g">C</b>. Here both widened, which points to stress in the banking system.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: flight to quality mixed in.</span> TED compares with T-bills, whose yields fall when investors rush to safety.</li><li><b class="r">B</b> <span class="trap">Trap: wrong spread.</span> A swap spread is a longer-term gap between swap rates and government yields.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Libor–OIS: pure bank stress. TED: bank stress plus the flight into T-bills.</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-4" data-set="4"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 4 · Harder</p><h2>Harwick Pension Scheme</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-4" data-set="4">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-4" aria-label="Case for item set 4"><div class="cin" id="cin-4">
+<p class="ck">The case · Harwick Pension Scheme</p>
+<div class="vig"><p data-hl data-hll="Item set 4 case" id="hb-4-c0">Sam Adeyemi is an analyst at Harwick Pension Scheme. The 1-year government rate is <b>2.40%</b>, and the 1-year forward rate one year from now is <b>3.10%</b>. Adeyemi expects next year's 1-year rate to be <b>2.75%</b>, and believes investors need extra return for tying their money up for longer.</p><p data-hl data-hll="Item set 4 case" id="hb-4-c1">A colleague describes a different theory: <q>Over a short holding period, every bond is expected to earn the risk-free rate. Over longer horizons, risk premiums can exist.</q></p><p data-hl data-hll="Item set 4 case" id="hb-4-c2">Harwick holds a <b>£40 million</b> portfolio with the key rate durations in Exhibit 4. The investment committee is also choosing between a bullet (5- to 7-year bonds) and a barbell (2-year and 20-year bonds) with the same duration. It expects the curve to flatten.</p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 4, Exhibit 4: Key rate durations" id="hb-4-x0"><figcaption>Exhibit 4: Key rate durations</figcaption><div class="scroll"><table><thead><tr><th>Key rate</th><th>Duration</th></tr></thead><tbody><tr><td>2 years</td><td>1.2</td></tr><tr><td>7 years</td><td>2.6</td></tr><tr><td>20 years</td><td>3.7</td></tr><tr><td>Total (effective)</td><td>7.5</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-4"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-4">
+<article class="q" id="q-4-1" data-q="4-1" data-ans="1" data-pats="theory" data-short="liquidity preference theory">
+<h3>Question 4.1</h3>
+<p class="stem" data-hl data-hll="Question 4.1" id="hb-4-s1">Adeyemi's view is most consistent with the:</p>
+<div class="step"><label for="pat-4-1"><span class="n">1</span> What type of question is this?</label><select id="pat-4-1" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-1-0" data-i="0" data-trap="forward = expected"><span class="L">A</span><span>pure expectations theory</span></button><button type="button" class="opt" id="opt-4-1-1" data-i="1" data-trap=""><span class="L">B</span><span>liquidity preference theory</span></button><button type="button" class="opt" id="opt-4-1-2" data-i="2" data-trap="wrong theory"><span class="L">C</span><span>segmented markets theory</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-1" hidden>Is the forward rate the same as what he expects? If not, what fills the gap?</p>
+<div class="slot" id="slot-4-1"></div>
+</article><article class="q" id="q-4-2" data-q="4-2" data-ans="0" data-pats="theory" data-short="local expectations theory">
+<h3>Question 4.2</h3>
+<p class="stem" data-hl data-hll="Question 4.2" id="hb-4-s2">The colleague's description best matches the:</p>
+<div class="step"><label for="pat-4-2"><span class="n">1</span> What type of question is this?</label><select id="pat-4-2" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-2-0" data-i="0" data-trap=""><span class="L">A</span><span>local expectations theory</span></button><button type="button" class="opt" id="opt-4-2-1" data-i="1" data-trap="all horizons vs short"><span class="L">B</span><span>unbiased expectations theory</span></button><button type="button" class="opt" id="opt-4-2-2" data-i="2" data-trap="wrong theory"><span class="L">C</span><span>preferred habitat theory</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-2" hidden>Short holding period versus every holding period.</p>
+<div class="slot" id="slot-4-2"></div>
+</article><article class="q" id="q-4-3" data-q="4-3" data-ans="1" data-pats="krd" data-short="−£40,000">
+<h3>Question 4.3</h3>
+<p class="stem" data-hl data-hll="Question 4.3" id="hb-4-s3">The 2-year rate rises 10bp, the 7-year rate falls 15bp and the 20-year rate rises 10bp. The change in the portfolio's value is closest to:</p>
+<div class="step"><label for="pat-4-3"><span class="n">1</span> What type of question is this?</label><select id="pat-4-3" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-3-0" data-i="0" data-trap="total for an uneven move"><span class="L">A</span><span>−£50,000</span></button><button type="button" class="opt" id="opt-4-3-1" data-i="1" data-trap=""><span class="L">B</span><span>−£40,000</span></button><button type="button" class="opt" id="opt-4-3-2" data-i="2" data-trap="sign flip"><span class="L">C</span><span>+£40,000</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-3" hidden>Each key rate duration times its own move. Watch the signs.</p>
+<div class="slot" id="slot-4-3"></div>
+</article><article class="q" id="q-4-4" data-q="4-4" data-ans="0" data-pats="barbell" data-short="The barbell">
+<h3>Question 4.4</h3>
+<p class="stem" data-hl data-hll="Question 4.4" id="hb-4-s4">If the curve flattens as expected, which portfolio is most likely to do better?</p>
+<div class="step"><label for="pat-4-4"><span class="n">1</span> What type of question is this?</label><select id="pat-4-4" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-4-0" data-i="0" data-trap=""><span class="L">A</span><span>The barbell</span></button><button type="button" class="opt" id="opt-4-4-1" data-i="1" data-trap="wrong direction"><span class="L">B</span><span>The bullet</span></button><button type="button" class="opt" id="opt-4-4-2" data-i="2" data-trap="duration is the whole story"><span class="L">C</span><span>Neither, because their durations match</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-4" hidden>Flattening: long yields fall relative to short yields. Where does each portfolio hold its risk?</p>
+<div class="slot" id="slot-4-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-4" data-set="4">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-4" data-set="4">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-4"><h3>Answer key: item set 4</h3><div class="exp" id="exp-4-1"><div id="hb-4-w1" class="hbw" data-hl data-hll="Question 4.1 working">
+<p class="key"><b>Question 4.1: B</b> · Pattern: <b class="t">Which term structure theory</b></p>
+<h4>Working</h4><ol><li>The forward is 3.10%, but Adeyemi expects only 2.75%.</li><li>The 0.35% gap is a premium for lending for longer. Investors need extra for tying money up: that's liquidity preference.</li><li>Under pure expectations, the forward would equal the expected rate, with no gap.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: forward = expected.</span> Pure expectations says there is no premium, but here the forward is 0.35% above his expected rate.</li><li><b class="r">C</b> <span class="trap">Trap: wrong theory.</span> Segmented markets says nothing about a premium for maturity: each maturity is its own market.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Forward above the expected rate because of a term premium: liquidity preference.</p>
+</div></div><div class="exp" id="exp-4-2"><div id="hb-4-w2" class="hbw" data-hl data-hll="Question 4.2 working">
+<p class="key"><b>Question 4.2: A</b> · Pattern: <b class="t">Which term structure theory</b></p>
+<h4>Working</h4><ol><li>Local expectations: risk neutrality holds only over short holding periods. Over one short period, every bond is expected to earn the risk-free rate.</li><li>Over longer horizons, it allows risk premiums. That's exactly the colleague's description.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: all horizons vs short.</span> Unbiased expectations applies over every horizon, with no premiums at all.</li><li><b class="r">C</b> <span class="trap">Trap: wrong theory.</span> Preferred habitat is about favourite maturities that investors leave only if paid enough.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Local expectations: risk-free return over short periods only. Unbiased (pure) expectations: over every period.</p>
+</div></div><div class="exp" id="exp-4-3"><div id="hb-4-w3" class="hbw" data-hl data-hll="Question 4.3 working">
+<p class="key"><b>Question 4.3: B</b> · Pattern: <b class="t">Key rate moves</b></p>
+<h4>Working</h4><ol><li>2-year: −1.2 × 0.10% = −0.12%</li><li>7-year: −2.6 × −0.15% = +0.39%</li><li>20-year: −3.7 × 0.10% = −0.37%</li><li>Total: −0.12% + 0.39% − 0.37% = −0.10%, and −0.10% × £40m = <b class="g">−£40,000</b></li><li>The ends rose and the middle fell: that's a change in curvature, not a parallel shift.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: total for an uneven move.</span> 7.5 × the average move (+1.7bp) only works for a parallel shift.</li><li><b class="r">C</b> <span class="trap">Trap: sign flip.</span> The rates that rose (2-year and 20-year) outweigh the 7-year gain.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Uneven move: each key rate duration × its own move, then add.</p>
+</div></div><div class="exp" id="exp-4-4"><div id="hb-4-w4" class="hbw" data-hl data-hll="Question 4.4 working">
+<p class="key"><b>Question 4.4: A</b> · Pattern: <b class="t">Barbell vs bullet</b></p>
+<h4>Working</h4><ol><li>A flattening means long yields fall relative to short yields.</li><li>The barbell holds a lot of 20-year bonds, so its risk sits at the long end, which gains.</li><li>Its 2-year bonds lose little if short yields rise, because their duration is short.</li><li>The bullet sits in the middle and misses most of the long-end gain. So the barbell does better: <b class="g">A</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: wrong direction.</span> A bullet wins if the curve steepens around it.</li><li><b class="r">C</b> <span class="trap">Trap: duration is the whole story.</span> Same duration, but very different key rate durations.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Flattening: barbell beats bullet. Steepening: bullet beats barbell.</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-5" data-set="5"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 5 · Hardest</p><h2>Orwell Macro Fund</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-5" data-set="5">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-5" aria-label="Case for item set 5"><div class="cin" id="cin-5">
+<p class="ck">The case · Orwell Macro Fund</p>
+<div class="vig"><p data-hl data-hll="Item set 5 case" id="hb-5-c0">Rhea Kapoor runs the Orwell Macro Fund. Her economist expects a recession: the central bank is likely to cut its policy rate sharply, while long-term inflation expectations stay steady.</p><p data-hl data-hll="Item set 5 case" id="hb-5-c1">Exhibit 5 shows durations and typical annual yield volatility for two government bonds.</p><p data-hl data-hll="Item set 5 case" id="hb-5-c2">Kapoor also compares a 10-year conventional gilt yielding <b>4.35%</b> with a 10-year inflation-linked gilt with a real yield of <b>1.55%</b>. Her inflation strategist expects UK inflation to average <b>3.40%</b> a year over the next ten years.</p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 5, Exhibit 5: Duration and yield volatility" id="hb-5-x0"><figcaption>Exhibit 5: Duration and yield volatility</figcaption><div class="scroll"><table><thead><tr><th>Bond</th><th>Duration</th><th>Annual yield volatility</th></tr></thead><tbody><tr><td>2-year</td><td>1.95</td><td>1.30%</td></tr><tr><td>10-year</td><td>8.2</td><td>0.75%</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-5"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-5">
+<article class="q" id="q-5-1" data-q="5-1" data-ans="1" data-pats="vol" data-short="The 10-year bond&#x27;s price is more volatile: abo…">
+<h3>Question 5.1</h3>
+<p class="stem" data-hl data-hll="Question 5.1" id="hb-5-s1">Based on Exhibit 5, which statement is most accurate?</p>
+<div class="step"><label for="pat-5-1"><span class="n">1</span> What type of question is this?</label><select id="pat-5-1" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-1-0" data-i="0" data-trap="yield vol for price vol"><span class="L">A</span><span>The 2-year bond's price is more volatile, because its yield moves more</span></button><button type="button" class="opt" id="opt-5-1-1" data-i="1" data-trap=""><span class="L">B</span><span>The 10-year bond's price is more volatile: about 6.2% against about 2.5%</span></button><button type="button" class="opt" id="opt-5-1-2" data-i="2" data-trap="no calculation"><span class="L">C</span><span>Their price volatility is about the same, because higher yield volatility offsets shorter duration</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-1" hidden>Price volatility ≈ duration × yield volatility.</p>
+<div class="slot" id="slot-5-1"></div>
+</article><article class="q" id="q-5-2" data-q="5-2" data-ans="0" data-pats="breakeven" data-short="The inflation-linked gilt">
+<h3>Question 5.2</h3>
+<p class="stem" data-hl data-hll="Question 5.2" id="hb-5-s2">Given the inflation strategist's forecast, which bond looks more attractive?</p>
+<div class="step"><label for="pat-5-2"><span class="n">1</span> What type of question is this?</label><select id="pat-5-2" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-2-0" data-i="0" data-trap=""><span class="L">A</span><span>The inflation-linked gilt</span></button><button type="button" class="opt" id="opt-5-2-1" data-i="1" data-trap="wrong direction"><span class="L">B</span><span>The conventional gilt</span></button><button type="button" class="opt" id="opt-5-2-2" data-i="2" data-trap="no-view answer"><span class="L">C</span><span>Neither: they should do the same</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-2" hidden>Work out the inflation rate the market has priced in, then compare.</p>
+<div class="slot" id="slot-5-2"></div>
+</article><article class="q" id="q-5-3" data-q="5-3" data-ans="2" data-pats="econ" data-short="bull steepening">
+<h3>Question 5.3</h3>
+<p class="stem" data-hl data-hll="Question 5.3" id="hb-5-s3">Based on the economist's forecast, the yield curve change Kapoor should most likely expect is:</p>
+<div class="step"><label for="pat-5-3"><span class="n">1</span> What type of question is this?</label><select id="pat-5-3" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-3-0" data-i="0" data-trap="wrong direction"><span class="L">A</span><span>bear steepening</span></button><button type="button" class="opt" id="opt-5-3-1" data-i="1" data-trap="wrong end"><span class="L">B</span><span>bull flattening</span></button><button type="button" class="opt" id="opt-5-3-2" data-i="2" data-trap=""><span class="L">C</span><span>bull steepening</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-3" hidden>Direction first, then which end moves more.</p>
+<div class="slot" id="slot-5-3"></div>
+</article><article class="q" id="q-5-4" data-q="5-4" data-ans="1" data-pats="econ krd" data-short="move duration toward the short end of the curve">
+<h3>Question 5.4</h3>
+<p class="stem" data-hl data-hll="Question 5.4" id="hb-5-s4">To position the fund for the economist's view, Kapoor should most likely:</p>
+<div class="step"><label for="pat-5-4"><span class="n">1</span> What type of question is this?</label><select id="pat-5-4" class="pat"><option value="">Choose a pattern</option><optgroup label="Rates and prices"><option value="rate">Price → rate</option><option value="price">Price a bond with spot rates</option><option value="fwd">Spot rates → forward rate</option><option value="par">Par rate vs spot rate</option><option value="boot">Bootstrap from par yields</option><option value="fprice">Forward price</option></optgroup><optgroup label="Returns and strategy"><option value="realised">Realised vs expected return</option><option value="roll">Roll-down (unchanged curve)</option><option value="view">View vs forward rates</option></optgroup><optgroup label="Swaps and spreads"><option value="swapspread">Swap spread or I-spread</option><option value="swapcurve">Why the swap curve</option><option value="swaprate">Swap rate from discount factors</option><option value="short">Short-term spreads (TED, Libor–OIS)</option></optgroup><optgroup label="Theories"><option value="theory">Which term structure theory</option></optgroup><optgroup label="Curve risk and views"><option value="krd">Key rate moves</option><option value="barbell">Barbell vs bullet</option><option value="vol">Price volatility</option><option value="econ">Economic view → curve</option><option value="breakeven">Breakeven inflation</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-4-0" data-i="0" data-trap="wrong end"><span class="L">A</span><span>move duration toward the long end of the curve</span></button><button type="button" class="opt" id="opt-5-4-1" data-i="1" data-trap=""><span class="L">B</span><span>move duration toward the short end of the curve</span></button><button type="button" class="opt" id="opt-5-4-2" data-i="2" data-trap="no-view answer"><span class="L">C</span><span>keep the portfolio's key rate durations matched to the benchmark</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-4" hidden>Where does the economist expect yields to fall most?</p>
+<div class="slot" id="slot-5-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-5" data-set="5">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-5" data-set="5">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-5"><h3>Answer key: item set 5</h3><div class="exp" id="exp-5-1"><div id="hb-5-w1" class="hbw" data-hl data-hll="Question 5.1 working">
+<p class="key"><b>Question 5.1: B</b> · Pattern: <b class="t">Price volatility</b></p>
+<h4>Working</h4><ol><li>Price volatility ≈ duration × yield volatility.</li><li>2-year: 1.95 × 1.30% ≈ <b>2.5%</b></li><li>10-year: 8.2 × 0.75% ≈ <b>6.2%</b></li><li>The 10-year yield moves less, but its duration is more than four times bigger, so its price moves far more.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: yield vol for price vol.</span> Bigger yield moves don't mean bigger price moves once duration is counted.</li><li><b class="r">C</b> <span class="trap">Trap: no calculation.</span> Do the multiplication: 2.5% against 6.2% isn't close.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Price volatility ≈ duration × yield volatility. The long end usually wins on price volatility.</p>
+</div></div><div class="exp" id="exp-5-2"><div id="hb-5-w2" class="hbw" data-hl data-hll="Question 5.2 working">
+<p class="key"><b>Question 5.2: A</b> · Pattern: <b class="t">Breakeven inflation</b></p>
+<h4>Working</h4><ol><li>Breakeven inflation = nominal yield − real yield = 4.35% − 1.55% = <b>2.80%</b>. That's the inflation the market has priced in.</li><li>The strategist expects 3.40%, above the breakeven.</li><li>The linked gilt pays its real yield plus actual inflation, roughly 1.55% + 3.40% ≈ 4.95%, against 4.35% on the conventional gilt.</li><li>So the inflation-linked gilt: <b class="g">A</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: wrong direction.</span> The conventional gilt wins only if inflation comes in below 2.80%.</li><li><b class="r">C</b> <span class="trap">Trap: no-view answer.</span> They match only if inflation averages exactly the 2.80% breakeven.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Expect inflation above breakeven: buy inflation-linked. Below: buy conventional.</p>
+</div></div><div class="exp" id="exp-5-3"><div id="hb-5-w3" class="hbw" data-hl data-hll="Question 5.3 working">
+<p class="key"><b>Question 5.3: C</b> · Pattern: <b class="t">Economic view → curve</b></p>
+<h4>Working</h4><ol><li>Sharp rate cuts push short yields down hard. Yields falling means prices rise: <b>bull</b>.</li><li>Long-term inflation expectations are steady, so the long end moves much less.</li><li>Short yields fall more than long yields, so the gap widens: <b>steepening</b>.</li><li>Bull steepening: <b class="g">C</b>. March 2020 was a real example, when the Fed cut rates to near zero.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: wrong direction.</span> Bear means yields rising. Cuts push them down.</li><li><b class="r">B</b> <span class="trap">Trap: wrong end.</span> Bull flattening needs long yields to fall more than short ones.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Central bank: the short end. Inflation and growth: the long end.</p>
+</div></div><div class="exp" id="exp-5-4"><div id="hb-5-w4" class="hbw" data-hl data-hll="Question 5.4 working">
+<p class="key"><b>Question 5.4: B</b> · Pattern: <b class="t">Economic view → curve or Key rate moves</b></p>
+<h4>Working</h4><ol><li>The biggest fall in yields is expected at the short end.</li><li>Key rate duration is what earns money when a yield falls. So put more of it where yields should fall most.</li><li>That means moving duration toward the short end, for example buying 2-year bonds and selling 10-year bonds: <b class="g">B</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: wrong end.</span> Long yields are expected to stay fairly steady.</li><li><b class="r">C</b> <span class="trap">Trap: no-view answer.</span> Matching the benchmark ignores the view entirely.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Put your key rate duration where you expect yields to fall most.</p>
+</div></div></div>
+</div>
+</div>
+</div></section>
+<section class="band results" id="results"><div class="w">
+<h2>Your results</h2>
+<div class="rgrid">
+<div><h3>Score by set</h3><div id="bysets"></div></div>
+<div><h3>Sure and wrong</h3><p class="m">Write these down. They are the mistakes you'll remember best once fixed.</p><ul id="surewrong"><li class="m">None yet.</li></ul></div>
+<div><h3>Traps that caught you</h3><ul id="traplist"><li class="m">None yet.</li></ul></div>
+</div>
+<div class="hls"><h3>Your highlights</h3><ul id="hllist"><li class="m">None yet.</li></ul></div>
+<div class="copy"><button type="button" id="copybtn">Copy my results for Claude</button><span id="copymsg" class="m"></span></div>
+<textarea id="copytext" rows="8" hidden aria-label="Your results as text"></textarea>
+</div></section>
+<div class="hltool" id="hltool" hidden><button type="button" id="hlbtn">Highlight</button></div>
+<button type="button" class="casefab" id="casefab" hidden aria-haspopup="dialog">Case</button>
+<div class="shade" id="shade" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+<div class="shhead"><p id="sheett">The case</p><button type="button" id="sheetx">Close</button></div>
+<div class="shbody" id="shbody"></div>
+</div>
+<script>
+const CFG = {"key": "fi1-itemsets-v1", "title": "Fixed Income 1 item sets", "mins": 12, "pname": {"rate": "Price → rate", "price": "Price a bond with spot rates", "fwd": "Spot rates → forward rate", "par": "Par rate vs spot rate", "boot": "Bootstrap from par yields", "fprice": "Forward price", "realised": "Realised vs expected return", "roll": "Roll-down (unchanged curve)", "view": "View vs forward rates", "swapspread": "Swap spread or I-spread", "swapcurve": "Why the swap curve", "swaprate": "Swap rate from discount factors", "short": "Short-term spreads (TED, Libor–OIS)", "theory": "Which term structure theory", "krd": "Key rate moves", "barbell": "Barbell vs bullet", "vol": "Price volatility", "econ": "Economic view → curve", "breakeven": "Breakeven inflation"}};
+{
+const KEY = CFG.key, L = 'ABC', PNAME = CFG.pname;
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+const cards = [...document.querySelectorAll('.q')];
+const homes = {};
+const el = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+const pname = p => PNAME[p] || p;
+
+function setControls(q, on) {
+  q.querySelectorAll('.opt,.cf').forEach(b => b.disabled = !on);
+  q.querySelector('.pat').disabled = !on;
+}
+function reveal(q, st, scroll) {
+  const id = q.dataset.q, ans = +q.dataset.ans, pats = q.dataset.pats.split(' ');
+  const ok = st.pick === ans, pok = pats.includes(st.pat);
+  q.classList.add('done');
+  setControls(q, false);
+  q.querySelector('.check').disabled = true;
+  q.querySelectorAll('.opt').forEach(b => {
+    const i = +b.dataset.i;
+    b.classList.toggle('is-ans', i === ans);
+    b.classList.toggle('is-wrong', i === st.pick && !ok);
+  });
+  const slot = document.getElementById('slot-' + id);
+  slot.textContent = '';
+  const v = el('div', 'verdict ' + (ok ? 'ok' : 'no'));
+  v.append(el('b', null, ok ? 'Correct.' : 'Not this time.'));
+  if (!ok) v.append(' The answer is ' + L[ans] + '.');
+  const pl = el('span', 'pl');
+  if (!st.pat) pl.textContent = 'You didn\u2019t name a pattern. It\u2019s: ' + pats.map(pname).join(' or ') + '.';
+  else if (pok) pl.textContent = 'Pattern: right (' + pname(st.pat) + ').';
+  else pl.textContent = 'Pattern: you said ' + pname(st.pat) + '. It\u2019s ' + pats.map(pname).join(' or ') + '.';
+  v.append(pl);
+  slot.append(v);
+  if (!ok && st.conf === 3) {
+    const trap = q.querySelector('.opt[data-i="' + st.pick + '"]').dataset.trap;
+    slot.append(el('p', 'sure', 'Sure and wrong. Write this one down' + (trap ? ': the trap was \u201c' + trap + '\u201d.' : '.')));
+  }
+  const ex = document.getElementById('exp-' + id);
+  if (ex) slot.append(ex);
+  if (scroll) v.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+function clearCard(q) {
+  const id = q.dataset.q;
+  delete state[id];
+  const ex = document.getElementById('exp-' + id);
+  if (ex && homes[id]) homes[id].append(ex);
+  document.getElementById('slot-' + id).textContent = '';
+  q.classList.remove('done');
+  q.querySelectorAll('.opt').forEach(b => b.classList.remove('sel', 'is-ans', 'is-wrong'));
+  q.querySelectorAll('.cf').forEach(b => b.classList.remove('sel'));
+  q.querySelector('.pat').value = '';
+  document.getElementById('nt-' + id).hidden = true;
+  setControls(q, true);
+  q.querySelector('.check').disabled = true;
+}
+
+cards.forEach(q => {
+  const id = q.dataset.q;
+  const ex = document.getElementById('exp-' + id);
+  if (ex) homes[id] = ex.parentNode;
+  const sel = q.querySelector('.pat'), check = q.querySelector('.check');
+  const st = () => state[id] || (state[id] = {});
+  const upd = () => { const s = state[id] || {}; check.disabled = !!s.done || s.pick == null || !s.conf; };
+  sel.addEventListener('change', () => { if (st().done) return; st().pat = sel.value; save(); });
+  q.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+    if (st().done) return; st().pick = +b.dataset.i;
+    q.querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', x === b)); save(); upd();
+  }));
+  q.querySelectorAll('.cf').forEach(b => b.addEventListener('click', () => {
+    if (st().done) return; st().conf = +b.dataset.c;
+    q.querySelectorAll('.cf').forEach(x => x.classList.toggle('sel', x === b)); save(); upd();
+  }));
+  q.querySelector('.nudge').addEventListener('click', () => { st().nudge = true; document.getElementById('nt-' + id).hidden = false; save(); });
+  check.addEventListener('click', () => {
+    const s = st(); if (s.pick == null || !s.conf) return;
+    if (sel.value) s.pat = sel.value;
+    s.done = true; save(); reveal(q, s, true); render();
+  });
+  const s = state[id];
+  if (s) {
+    if (s.pat) sel.value = s.pat;
+    if (s.pick != null) q.querySelector('.opt[data-i="' + s.pick + '"]').classList.add('sel');
+    if (s.conf) q.querySelector('.cf[data-c="' + s.conf + '"]').classList.add('sel');
+    if (s.nudge) document.getElementById('nt-' + id).hidden = false;
+    if (s.done) reveal(q, s, false);
+  }
+  upd();
+});
+
+document.querySelectorAll('.reset').forEach(b => b.addEventListener('click', () => {
+  cards.filter(q => q.dataset.q.split('-')[0] === b.dataset.set).forEach(clearCard);
+  save(); render();
+}));
+
+const timers = {};
+document.querySelectorAll('.tbtn').forEach(b => b.addEventListener('click', () => {
+  const n = b.dataset.set;
+  if (timers[n]) { clearInterval(timers[n].h); delete timers[n]; b.classList.remove('on'); b.textContent = 'Start ' + CFG.mins + '-minute timer'; return; }
+  const end = Date.now() + CFG.mins * 60 * 1000;
+  b.classList.add('on');
+  const tick = () => {
+    const left = Math.max(0, Math.round((end - Date.now()) / 1000));
+    if (left === 0) { clearInterval(timers[n].h); delete timers[n]; b.textContent = 'Time\u2019s up: that\u2019s exam pace. Tap to restart'; b.classList.remove('on'); return; }
+    b.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0') + ' left \u00b7 tap to stop';
+  };
+  timers[n] = { h: setInterval(tick, 1000) }; tick();
+}));
+
+function info(q) {
+  const id = q.dataset.q, s = state[id] || {}, ans = +q.dataset.ans, pats = q.dataset.pats.split(' ');
+  const trap = s.done && s.pick !== ans ? q.querySelector('.opt[data-i="' + s.pick + '"]').dataset.trap : '';
+  return { id, s, ans, pats, ok: s.done && s.pick === ans, pok: s.done && pats.includes(s.pat), trap, label: 'Q' + id.replace('-', '.') };
+}
+function render() {
+  const all = cards.map(info), done = all.filter(x => x.s.done);
+  document.getElementById('st-done').textContent = done.length + '/' + all.length;
+  document.getElementById('st-right').textContent = done.filter(x => x.ok).length;
+  document.getElementById('st-pat').textContent = done.filter(x => x.pok).length;
+  const sure = done.filter(x => !x.ok && x.s.conf === 3);
+  document.getElementById('st-sure').textContent = sure.length;
+  const by = document.getElementById('bysets'); by.textContent = '';
+  [...new Set(all.map(x => x.id.split('-')[0]))].forEach(n => {
+    const xs = all.filter(x => x.id.split('-')[0] === n), d = xs.filter(x => x.s.done), r = d.filter(x => x.ok).length;
+    const row = el('div', 'bar'); row.append(el('span', null, 'Item set ' + n));
+    const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (100 * r / xs.length) + '%'; tr.append(fl); row.append(tr);
+    row.append(el('span', null, r + '/' + xs.length)); by.append(row);
+  });
+  const sw = document.getElementById('surewrong'); sw.textContent = '';
+  if (!sure.length) sw.append(el('li', 'm', 'None yet.'));
+  sure.forEach(x => sw.append(el('li', null, x.label + ': picked ' + L[x.s.pick] + ', answer ' + L[x.ans] + (x.trap ? ' (trap: ' + x.trap + ')' : ''))));
+  const tally = {}; done.filter(x => !x.ok && x.trap).forEach(x => tally[x.trap] = (tally[x.trap] || 0) + 1);
+  const tl = document.getElementById('traplist'); tl.textContent = '';
+  const ts = Object.entries(tally).sort((a, b) => b[1] - a[1]);
+  if (!ts.length) tl.append(el('li', 'm', 'None yet.'));
+  ts.forEach(([t, c]) => tl.append(el('li', null, t + (c > 1 ? ' \u00d7' + c : ''))));
+  document.querySelectorAll('.sf').forEach(ol => {
+    const n = ol.id.split('-')[1], xs = all.filter(x => x.id.split('-')[0] === n && x.s.done);
+    ol.textContent = '';
+    if (!xs.length) { ol.append(el('li', 'm', 'Check an answer and it shows here, so later questions can build on it.')); return; }
+    xs.forEach(x => {
+      const q = document.getElementById('q-' + x.id), li = el('li', x.ok ? 'ok' : 'no');
+      li.append(el('b', null, x.label + ' \u00b7 ' + L[x.ans]), ' ' + q.dataset.short);
+      if (!x.ok) li.append(el('span', 'm', ' (you picked ' + L[x.s.pick] + ')'));
+      ol.append(li);
+    });
+  });
+  renderHL();
+}
+function summary() {
+  const all = cards.map(info), done = all.filter(x => x.s.done);
+  const conf = ['', 'guess', 'fairly sure', 'certain'];
+  const lines = [CFG.title + ': my results', 'Answered ' + done.length + '/' + all.length + ', correct ' + done.filter(x => x.ok).length + ', patterns named right ' + done.filter(x => x.pok).length + '.', ''];
+  all.forEach(x => {
+    if (!x.s.done) { lines.push(x.label + ': not answered'); return; }
+    lines.push(x.label + ': picked ' + L[x.s.pick] + (x.ok ? ' (right)' : ' (wrong, answer ' + L[x.ans] + (x.trap ? ', trap: ' + x.trap : '') + ')') + ', ' + conf[x.s.conf] +
+      ', pattern ' + (x.s.pat ? pname(x.s.pat) + (x.pok ? ' (right)' : ' (wrong, it\u2019s ' + x.pats.map(pname).join(' or ') + ')') : 'not named') + (x.s.nudge ? ', used the nudge' : ''));
+  });
+  const hs = hlItems();
+  if (hs.length) { lines.push('', 'My highlights:'); hs.forEach(h => lines.push('- ' + h.label + ': \u201c' + h.text + '\u201d')); }
+  return lines.join('\n');
+}
+document.getElementById('copybtn').addEventListener('click', () => {
+  const t = summary(), ta = document.getElementById('copytext'), msg = document.getElementById('copymsg');
+  ta.value = t;
+  const fallback = () => { ta.hidden = false; ta.focus(); ta.select(); msg.textContent = 'Copy the text below, then paste it into the chat.'; };
+  try {
+    navigator.clipboard.writeText(t).then(() => { msg.textContent = 'Copied. Paste it into the chat with Claude.'; ta.hidden = false; }, fallback);
+  } catch (e) { fallback(); }
+});
+
+/* ---------- highlighting ---------- */
+if (!state._hl || typeof state._hl !== 'object') state._hl = {};
+const HL = state._hl;
+const tool = document.getElementById('hltool'), hbtn = document.getElementById('hlbtn');
+const BAD = /^(TABLE|THEAD|TBODY|TR|OL|UL)$/;
+function texts(block) {
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), a = []; let n;
+  while ((n = w.nextNode())) if (!BAD.test(n.parentNode.nodeName)) a.push(n);
+  return a;
+}
+function offsetIn(block, node, off) {
+  const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off);
+  return r.toString().length;
+}
+function unwrap(block) {
+  block.querySelectorAll('mark.hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+  block.normalize();
+}
+function paint(block) {
+  unwrap(block);
+  const rs = HL[block.id]; if (!rs || !rs.length) return;
+  rs.forEach(([s, e]) => {
+    let pos = 0;
+    texts(block).forEach(n => {
+      const len = n.length, a = Math.max(s, pos) - pos, b = Math.min(e, pos + len) - pos; pos += len;
+      if (a >= b || !n.data.slice(a, b).trim()) return;
+      let mid = n; if (a > 0) mid = n.splitText(a); if (b - a < mid.length) mid.splitText(b - a);
+      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.insertBefore(m, mid); m.append(mid);
+    });
+  });
+}
+function addRange(id, s, e) {
+  const rs = (HL[id] || []).concat([[s, e]]).sort((x, y) => x[0] - y[0]), out = [];
+  rs.forEach(r => { const last = out[out.length - 1]; if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else out.push([r[0], r[1]]); });
+  HL[id] = out;
+}
+let pend = null, hideT = 0;
+function hideTool() { tool.hidden = true; pend = null; }
+function place(rect) {
+  tool.hidden = false;
+  const w = tool.offsetWidth || 130, h = tool.offsetHeight || 46;
+  let x = rect.left + rect.width / 2 - w / 2, y = rect.bottom + 10;
+  if (y + h > innerHeight - 8) y = rect.top - h - 10;
+  x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(8, Math.min(innerHeight - h - 8, y));
+  tool.style.left = x + 'px'; tool.style.top = y + 'px';
+}
+function blockOf(node) { const e = node.nodeType === 1 ? node : node.parentNode; return e && e.closest ? e.closest('[data-hl]') : null; }
+function onSel() {
+  const sel = getSelection();
+  if (!sel || !sel.rangeCount || sel.isCollapsed) { if (pend && pend.add) { clearTimeout(hideT); hideT = setTimeout(hideTool, 450); } return; }
+  const r = sel.getRangeAt(0), b = blockOf(r.startContainer);
+  if (!b || b !== blockOf(r.endContainer) || !b.id) { hideTool(); return; }
+  let s = offsetIn(b, r.startContainer, r.startOffset), e = offsetIn(b, r.endContainer, r.endOffset);
+  const txt = b.textContent;
+  while (s < e && /\s/.test(txt[s])) s++;
+  while (e > s && /\s/.test(txt[e - 1])) e--;
+  if (e - s < 1) { hideTool(); return; }
+  clearTimeout(hideT);
+  pend = { add: true, block: b, s, e };
+  hbtn.textContent = 'Highlight';
+  place(r.getBoundingClientRect());
+}
+let selT = 0;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSel, 140); });
+tool.addEventListener('pointerdown', ev => { ev.preventDefault(); clearTimeout(hideT); });
+tool.addEventListener('mousedown', ev => ev.preventDefault());
+hbtn.addEventListener('click', () => {
+  if (!pend) return;
+  const b = pend.block;
+  if (pend.add) addRange(b.id, pend.s, pend.e);
+  else HL[b.id] = (HL[b.id] || []).filter(r => !(r[0] <= pend.at && pend.at < r[1]));
+  if (HL[b.id] && !HL[b.id].length) delete HL[b.id];
+  paint(b); save();
+  try { getSelection().removeAllRanges(); } catch (e) {}
+  hideTool(); renderHL();
+});
+document.addEventListener('click', ev => {
+  const m = ev.target.closest && ev.target.closest('mark.hl');
+  if (!m) { if (pend && !pend.add && !tool.contains(ev.target)) hideTool(); return; }
+  const sel = getSelection(); if (sel && !sel.isCollapsed) return;
+  const b = blockOf(m); if (!b) return;
+  pend = { add: false, block: b, mark: m, at: offsetIn(b, m.firstChild || m, 0) };
+  hbtn.textContent = 'Remove highlight';
+  place(m.getBoundingClientRect());
+});
+addEventListener('scroll', () => {
+  if (tool.hidden || !pend) return;
+  if (pend.add) { onSel(); return; }
+  const r = pend.mark && pend.mark.isConnected ? pend.mark.getBoundingClientRect() : null;
+  if (!r || r.bottom < 0 || r.top > innerHeight) hideTool(); else place(r);
+}, { passive: true });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !tool.hidden) hideTool(); });
+function hlItems() {
+  const out = [];
+  document.querySelectorAll('[data-hl]').forEach(b => (HL[b.id] || []).forEach(([s, e]) => {
+    let pos = 0, t = '', last = null;
+    texts(b).forEach(n => {
+      const L = n.length, a0 = Math.max(s, pos) - pos, b0 = Math.min(e, pos + L) - pos; pos += L;
+      const seg = n.data.slice(a0, b0);
+      if (a0 >= b0 || !seg.trim()) return;
+      const box = n.parentNode.closest('td,th,li,p,h4,figcaption,div');
+      t += (last && box !== last ? ' \u00b7 ' : '') + seg; last = box;
+    });
+    t = t.replace(/\s+/g, ' ').trim(); if (t.length > 160) t = t.slice(0, 157) + '\u2026';
+    out.push({ label: b.dataset.hll || b.id, text: t, id: b.id });
+  }));
+  return out;
+}
+function renderHL() {
+  const ul = document.getElementById('hllist'); if (!ul) return;
+  ul.textContent = '';
+  const hs = hlItems();
+  if (!hs.length) { ul.append(el('li', 'm', 'None yet. Select any words in a case, exhibit, question or working, then tap Highlight.')); return; }
+  hs.forEach(h => { const li = el('li'); li.append(el('b', null, h.label + ': '), el('mark', 'hl', h.text)); ul.append(li); });
+}
+document.querySelectorAll('[data-hl]').forEach(b => { if (HL[b.id]) paint(b); });
+Object.keys(HL).forEach(id => { if (!document.getElementById(id)) delete HL[id]; });
+document.querySelectorAll('.hlreset').forEach(btn => btn.addEventListener('click', () => {
+  const pre = 'hb-' + btn.dataset.set + '-';
+  Object.keys(HL).filter(id => id.startsWith(pre)).forEach(id => { delete HL[id]; const b = document.getElementById(id); if (b) paint(b); });
+  save(); renderHL();
+}));
+
+/* ---------- case sheet on narrow screens ---------- */
+const wideMQ = matchMedia('(min-width: 1080px)');
+const fab = document.getElementById('casefab'), sheet = document.getElementById('sheet'), shade = document.getElementById('shade');
+const shbody = document.getElementById('shbody'), sheett = document.getElementById('sheett'), sheetx = document.getElementById('sheetx');
+let curSet = null, openSet = null;
+const visQ = new Set(), visC = new Set();
+function updFab() {
+  if (wideMQ.matches || openSet) { fab.hidden = true; return; }
+  const ns = [...visQ].sort((a, b) => a - b);
+  curSet = ns.length ? ns[0] : null;
+  fab.hidden = !curSet || visC.has(curSet);
+  if (curSet) fab.textContent = 'Case \u00b7 set ' + curSet;
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      const n = +en.target.id.split('-')[1], bag = en.target.classList.contains('qcol') ? visQ : visC;
+      if (en.isIntersecting) bag.add(n); else bag.delete(n);
+    });
+    updFab();
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  document.querySelectorAll('.qcol,.ccol').forEach(x => io.observe(x));
+}
+function openSheet(n) {
+  const cin = document.getElementById('cin-' + n), col = document.getElementById('ccol-' + n);
+  col.style.minHeight = col.offsetHeight + 'px';
+  shbody.append(cin); openSet = n;
+  sheett.textContent = document.querySelector('#set-' + n + ' h2').textContent;
+  sheet.hidden = false; shade.hidden = false; fab.hidden = true;
+  document.body.classList.add('noscroll');
+  shbody.scrollTop = 0; sheetx.focus();
+}
+function closeSheet() {
+  if (!openSet) return;
+  const n = openSet, col = document.getElementById('ccol-' + n);
+  col.append(document.getElementById('cin-' + n)); col.style.minHeight = '';
+  openSet = null; sheet.hidden = true; shade.hidden = true;
+  document.body.classList.remove('noscroll');
+  hideTool(); updFab(); if (!fab.hidden) fab.focus();
+}
+fab.addEventListener('click', () => { if (curSet) openSheet(curSet); });
+sheetx.addEventListener('click', closeSheet);
+shade.addEventListener('click', closeSheet);
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && openSet) closeSheet(); });
+const onMQ = () => { if (wideMQ.matches) closeSheet(); updFab(); };
+if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
+
+render();
+}
+
+</script>
+</body>
+</html>

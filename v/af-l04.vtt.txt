@@ -1,0 +1,247 @@
+WEBVTT
+
+00:00.120 --> 00:04.279
+A tree is only useful if it prices the benchmark bonds correctly.
+
+00:04.279 --> 00:09.525
+Calibrating means choosing the tree's rates so that every benchmark par bond comes
+
+00:09.525 --> 00:11.125
+out at exactly a hundred.
+
+00:11.125 --> 00:14.772
+The benchmarks are usually government bonds, just issued,
+
+00:14.772 --> 00:16.691
+whose prices everyone can see.
+
+00:17.311 --> 00:18.025
+Why bother?
+
+00:18.025 --> 00:20.035
+Because, as in the first video,
+
+00:20.035 --> 00:23.732
+a tree that misprices the benchmarks could be arbitraged.
+
+00:23.732 --> 00:26.066
+A calibrated tree is arbitrage-free.
+
+00:26.686 --> 00:30.643
+It's like setting a kitchen scale with a known one kilo weight before you weigh
+
+00:30.643 --> 00:31.345
+anything else.
+
+00:32.715 --> 00:33.940
+Here are the steps.
+
+00:33.940 --> 00:37.164
+Year zero is easy: it's today's one-year par rate.
+
+00:37.164 --> 00:38.647
+For Nadia, two percent.
+
+00:39.267 --> 00:41.436
+For year one, guess the lower rate.
+
+00:41.436 --> 00:44.411
+The higher one is that times e to the two sigma.
+
+00:44.411 --> 00:46.891
+Value the two-year par bond in the tree.
+
+00:46.891 --> 00:51.540
+If it comes out above a hundred, the rates are too low, so raise the guess.
+
+00:51.540 --> 00:53.151
+Below a hundred, lower it.
+
+00:53.151 --> 00:55.383
+Repeat until it's exactly a hundred.
+
+00:56.003 --> 00:58.089
+For year two, keep year one fixed.
+
+00:58.089 --> 01:01.711
+Guess the lowest year-two rate, multiply up for the others,
+
+01:01.711 --> 01:05.393
+and adjust until the three-year par bond is worth a hundred.
+
+01:06.013 --> 01:08.231
+Then keep going, one year at a time.
+
+01:08.231 --> 01:10.695
+In practice, software does the guessing.
+
+01:10.695 --> 01:13.466
+On the exam, you'll be asked to check a tree,
+
+01:13.466 --> 01:15.869
+or to find one rate from its neighbour.
+
+01:17.239 --> 01:19.971
+Here's what the guessing looks like for year one.
+
+01:19.971 --> 01:24.266
+The two-year par bond pays two point five, then a hundred and two point five.
+
+01:24.886 --> 01:27.839
+Guess two point four percent for the lower rate.
+
+01:27.839 --> 01:31.038
+The higher rate is three point two three nine seven.
+
+01:31.038 --> 01:33.930
+The bond comes out at a hundred point one nine.
+
+01:33.930 --> 01:36.083
+Too high, so the rates are too low.
+
+01:36.083 --> 01:37.067
+Raise the guess.
+
+01:37.687 --> 01:38.860
+Try two point six.
+
+01:38.860 --> 01:41.207
+Now it's ninety-nine point nine six.
+
+01:41.207 --> 01:43.228
+Too low, so come down a little.
+
+01:43.848 --> 01:47.409
+At two point five six seven eight, it's exactly a hundred.
+
+01:47.409 --> 01:48.883
+That's Nadia's year one.
+
+01:49.503 --> 01:54.076
+The rule to remember: a value above a hundred means the rates are too low,
+
+01:54.076 --> 01:56.486
+because lower rates mean higher prices.
+
+01:56.486 --> 01:57.907
+So you raise the guess.
+
+01:59.277 --> 02:02.893
+Here's how to check the calibration, the way the exam asks it.
+
+02:02.893 --> 02:04.875
+The two-year par bond in the tree.
+
+02:05.495 --> 02:10.121
+At year one, the bond has one payment left: a hundred and two point five,
+
+02:10.121 --> 02:11.198
+due a year later.
+
+02:11.198 --> 02:16.457
+At the upper node, discount it at three point four six six two percent: ninety-nine
+
+02:16.457 --> 02:17.788
+point oh six six two.
+
+02:18.408 --> 02:23.237
+At the lower node, at two point five six seven eight: ninety-nine point nine three
+
+02:23.237 --> 02:23.885
+three nine.
+
+02:24.505 --> 02:26.030
+Now step back to today.
+
+02:26.030 --> 02:30.738
+Average the two values, add the two point five coupon paid at year one,
+
+02:30.738 --> 02:32.793
+and divide by one point oh two.
+
+02:33.413 --> 02:34.525
+Exactly a hundred.
+
+02:34.525 --> 02:39.219
+The tree prices the two-year benchmark correctly, so year one is calibrated.
+
+02:39.219 --> 02:43.789
+The three-year par bond comes out at a hundred too, which checks year two.
+
+02:45.159 --> 02:46.529
+What does volatility do?
+
+02:46.529 --> 02:48.756
+Here's Nadia's tree at fifteen percent.
+
+02:49.376 --> 02:52.161
+And here it is at twenty percent, recalibrated.
+
+02:52.161 --> 02:55.952
+It's wider: the top rates are higher and the bottom rates lower.
+
+02:56.572 --> 03:00.133
+But both trees still price every benchmark at a hundred,
+
+03:00.133 --> 03:02.548
+because that's what calibrating means.
+
+03:02.548 --> 03:07.698
+So an option-free bond is worth exactly the same in both: a hundred and two point
+
+03:07.698 --> 03:10.050
+eight five for the four percent bond.
+
+03:10.050 --> 03:13.610
+Volatility only matters once a bond has an option in it.
+
+03:14.980 --> 03:15.666
+Your turn.
+
+03:15.666 --> 03:21.216
+A tree has one percent today, and two point six five two four and one point seven
+
+03:21.216 --> 03:23.751
+seven seven nine percent at year one.
+
+03:23.751 --> 03:28.204
+Is it calibrated to a two-year par rate of one point six percent?
+
+03:41.344 --> 03:46.314
+At year one, a hundred and one point six divided by each rate: ninety-eight point
+
+03:46.314 --> 03:50.241
+nine seven four eight, and ninety-nine point eight two five two.
+
+03:50.861 --> 03:55.699
+Average them, add the one point six coupon, divide by one point oh one.
+
+03:55.699 --> 03:58.629
+Exactly a hundred, so yes, it's calibrated.
+
+03:59.999 --> 04:00.599
+To recap.
+
+04:00.599 --> 04:06.069
+Calibrating means picking the rates so every benchmark par bond is worth exactly a
+
+04:06.069 --> 04:06.602
+hundred.
+
+04:06.602 --> 04:08.937
+That makes the tree arbitrage-free.
+
+04:09.557 --> 04:11.073
+You do it one year at a time.
+
+04:11.693 --> 04:16.144
+If the bond comes out above a hundred, the rates are too low, so raise the guess.
+
+04:16.764 --> 04:19.497
+And raising the volatility widens the tree,
+
+04:19.497 --> 04:22.483
+but an option-free bond's value doesn't change.
+
+04:22.483 --> 04:24.262
+Next up, backward induction.

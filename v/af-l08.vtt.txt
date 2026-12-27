@@ -1,0 +1,169 @@
+WEBVTT
+
+00:00.120 --> 00:04.246
+Monte Carlo is pathwise valuation, with the paths picked at random,
+
+00:04.246 --> 00:06.648
+because there are far too many to list.
+
+00:07.268 --> 00:10.545
+The computer draws thousands of rate paths at random,
+
+00:10.545 --> 00:13.945
+values the security on each one, and takes the average.
+
+00:14.565 --> 00:18.710
+It's like a football analyst simulating the season ten thousand times,
+
+00:18.710 --> 00:21.610
+to see how often a team finishes in the top four.
+
+00:22.980 --> 00:24.575
+Here's what it looks like.
+
+00:24.575 --> 00:28.868
+Each line is one simulated path of short-term rates over thirty years.
+
+00:29.488 --> 00:34.420
+Step one, simulate a path: month by month, the computer draws a random move,
+
+00:34.420 --> 00:36.237
+using an assumed volatility.
+
+00:36.857 --> 00:39.759
+Step two, work out the cash flows on that path.
+
+00:39.759 --> 00:41.672
+This is where the path matters.
+
+00:41.672 --> 00:45.006
+On a path where rates fall, more homeowners refinance,
+
+00:45.006 --> 00:47.166
+so more principal comes back early.
+
+00:47.786 --> 00:51.120
+Step three, discount those cash flows using that path's rates.
+
+00:51.740 --> 00:54.828
+Step four, repeat thousands of times, and average.
+
+00:54.828 --> 00:58.100
+That average is the estimate of the security's value.
+
+00:59.470 --> 01:01.219
+Two adjustments keep it sensible.
+
+01:01.839 --> 01:03.859
+The first is a drift adjustment.
+
+01:03.859 --> 01:08.782
+Left alone, random paths won't price the benchmark government bonds correctly.
+
+01:08.782 --> 01:12.443
+So the model nudges the simulated rates until, on average,
+
+01:12.443 --> 01:15.410
+the benchmarks come out at their market prices.
+
+01:15.410 --> 01:18.629
+It's the Monte Carlo version of calibrating a tree,
+
+01:18.629 --> 01:21.532
+and it's what makes the result arbitrage-free.
+
+01:22.152 --> 01:24.614
+The second is upper and lower bounds.
+
+01:24.614 --> 01:29.670
+Random paths can wander to silly levels, like twenty percent, or below zero.
+
+01:29.670 --> 01:33.994
+Bounds pull rates that drift too far back towards a normal level.
+
+01:33.994 --> 01:35.990
+That builds in mean reversion.
+
+01:37.360 --> 01:38.673
+The exam likes this one.
+
+01:38.673 --> 01:40.422
+What does running more paths do?
+
+01:41.042 --> 01:42.402
+It fixes random error.
+
+01:42.402 --> 01:47.532
+Run the model twice with ten thousand paths and you'll get much closer answers than
+
+01:47.532 --> 01:48.459
+with a hundred.
+
+01:48.459 --> 01:50.190
+The estimate is more stable.
+
+01:50.810 --> 01:53.362
+But it doesn't fix the model's assumptions.
+
+01:53.362 --> 01:55.617
+If the volatility assumption is wrong,
+
+01:55.617 --> 01:59.237
+ten thousand paths just give you a very precise wrong answer.
+
+01:59.857 --> 02:04.769
+So watch for the trap: more paths bring the estimate closer to the true value.
+
+02:04.769 --> 02:05.777
+Not necessarily.
+
+02:05.777 --> 02:09.556
+More paths means a more stable estimate, not a better model.
+
+02:10.926 --> 02:11.556
+Your turn.
+
+02:11.556 --> 02:15.966
+An analyst raises the number of paths from a thousand to ten thousand.
+
+02:15.966 --> 02:19.243
+What does that improve, and what doesn't it improve?
+
+02:19.243 --> 02:24.472
+And why do mortgage-backed securities need Monte Carlo rather than a binomial tree?
+
+02:35.612 --> 02:39.337
+More paths reduce random error, so the estimate is more stable.
+
+02:39.337 --> 02:41.525
+But they don't fix wrong assumptions.
+
+02:42.145 --> 02:45.676
+And mortgage-backed securities have path-dependent cash flows,
+
+02:45.676 --> 02:48.581
+because prepayments depend on the history of rates,
+
+02:48.581 --> 02:51.372
+and there are far too many monthly paths to list.
+
+02:52.742 --> 02:53.342
+To recap.
+
+02:53.342 --> 02:58.005
+Monte Carlo draws random rate paths, works out the cash flows on each,
+
+02:58.005 --> 02:59.870
+discounts them and averages.
+
+03:00.490 --> 03:02.954
+A drift adjustment keeps it arbitrage-free.
+
+03:03.574 --> 03:05.295
+Bounds build in mean reversion.
+
+03:05.915 --> 03:09.743
+And more paths give a more stable estimate, not a better model.
+
+03:09.743 --> 03:11.627
+Next up, term structure models.

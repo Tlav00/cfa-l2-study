@@ -1,0 +1,1102 @@
+WEBVTT
+
+00:00.120 --> 00:03.814
+Arbitrage-Free Valuation, LOS 1: exam cases.
+
+00:04.434 --> 00:09.700
+The LOS: explain what is meant by arbitrage-free valuation of a fixed-income
+
+00:09.700 --> 00:10.462
+instrument.
+
+00:11.082 --> 00:16.423
+In plain words: a bond’s right value is the price that leaves nobody a sure profit.
+
+00:16.423 --> 00:18.676
+A coupon bond is a bundle of zeros,
+
+00:18.676 --> 00:23.825
+so it must cost what the zeros cost; anything that pays more in every state must
+
+00:23.825 --> 00:24.468
+cost more.
+
+00:24.468 --> 00:27.493
+If the price is off, there is a riskless trade.
+
+00:28.113 --> 00:32.797
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+00:32.797 --> 00:37.546
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+00:37.546 --> 00:42.425
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+00:44.395 --> 00:45.574
+Value additivity.
+
+00:45.574 --> 00:50.357
+A coupon bond is a bundle of zero-coupon bonds, one for each payment.
+
+00:50.977 --> 00:52.088
+Arbitrage profit.
+
+00:52.088 --> 00:54.246
+Cheap: buy the bond and strip it.
+
+00:54.246 --> 00:57.058
+Dear: buy the zeros, reconstitute and sell.
+
+00:58.228 --> 01:02.467
+An arbitrage is a sure profit with none of your own money at risk.
+
+01:02.467 --> 01:03.944
+Markets remove it fast.
+
+01:03.944 --> 01:07.284
+To remember it: No risk, no money down, sure profit.
+
+01:07.904 --> 01:12.845
+Value additivity, the law of one price: the same cash flows must cost the same.
+
+01:12.845 --> 01:16.536
+To remember it: A meal deal can’t cost more than the parts.
+
+01:17.156 --> 01:22.344
+Dominance: if one security pays more than another in every state, it must cost more.
+
+01:22.344 --> 01:25.493
+To remember it: More in every state, more in price.
+
+01:26.113 --> 01:29.156
+Bond cheap: buy it, strip it and sell the zeros.
+
+01:29.156 --> 01:32.960
+Bond dear: buy the zeros, reconstitute the bond and sell it.
+
+01:32.960 --> 01:36.446
+To remember it: Buy the cheap side, sell the dear side.
+
+01:37.616 --> 01:41.468
+An arbitrage-free model prices the benchmark bonds exactly.
+
+01:41.468 --> 01:44.928
+A model that misprices them can itself be arbitraged.
+
+01:44.928 --> 01:47.996
+To remember it: Get the benchmarks right first.
+
+01:49.166 --> 01:53.903
+When it says “the arbitrage-free value of the bond”: Each cash flow times its zero
+
+01:53.903 --> 01:54.250
+price.
+
+01:54.870 --> 01:59.336
+When it says “the bond trades below that value”: Buy it, strip it, sell the zeros.
+
+01:59.956 --> 02:04.439
+When it says “the bond trades above that value”: Buy the zeros, reconstitute,
+
+02:04.439 --> 02:05.254
+sell the bond.
+
+02:05.874 --> 02:09.943
+When it says “pays more in every state but costs less”: Dominance: buy it,
+
+02:09.943 --> 02:10.767
+sell the other.
+
+02:11.387 --> 02:15.995
+When it says “is the model arbitrage-free?”: Does it price the benchmarks exactly?
+
+02:17.165 --> 02:23.305
+Term Structure (FI1 LOS 1): a zero price per 1 of face is a discount factor,
+
+02:23.305 --> 02:26.052
+1 ÷ (1 + S t ) to the power of t .
+
+02:26.672 --> 02:31.821
+LOS 2: the same value comes from spot rates or from a chain of forward rates.
+
+02:32.441 --> 02:37.783
+LOS 4: calibrating a binomial tree is how a model is made arbitrage-free.
+
+02:38.404 --> 02:42.068
+Credit (FI2 LOS 5): the value with no default, VND,
+
+02:42.068 --> 02:46.163
+is exactly this arbitrage-free value, before credit risk.
+
+02:47.333 --> 02:49.296
+Case 1: Coldharbour Capital.
+
+02:49.296 --> 02:53.293
+Questions 1 to 4, twelve points, 10 minutes at exam pace.
+
+02:53.913 --> 02:56.880
+Read the four questions first, so you know what to hunt for.
+
+02:57.500 --> 03:01.126
+Then read the case once, marking the numbers each question needs.
+
+03:01.746 --> 03:03.648
+Budget 3 minutes a question.
+
+03:03.648 --> 03:08.336
+A long calculation can take 4; a concept question should take 1 or 2.
+
+03:08.956 --> 03:10.277
+Stuck after 4 minutes?
+
+03:10.277 --> 03:12.320
+Pick your best answer and move on.
+
+03:12.320 --> 03:14.662
+There is no penalty for a wrong answer.
+
+03:15.832 --> 03:17.149
+Coldharbour Capital.
+
+03:17.149 --> 03:22.283
+Three zero prices, a coupon bond priced off them, a colleague with a shortcut,
+
+03:22.283 --> 03:24.191
+and a riskless trade to find.
+
+03:24.811 --> 03:26.162
+Read the whole case now.
+
+03:26.162 --> 03:28.863
+Pause the video if you need longer on this page.
+
+03:31.533 --> 03:32.933
+And the four questions.
+
+03:32.933 --> 03:36.340
+Do them now, at exam pace: about 10 minutes for the set.
+
+03:37.510 --> 03:41.117
+Here is the whole case and all four questions on one screen.
+
+03:41.117 --> 03:43.821
+Pause the video now and do them at exam pace.
+
+03:43.821 --> 03:47.848
+Write down your answers, and how sure you are, before you carry on.
+
+03:52.468 --> 03:52.740
+Done?
+
+03:52.740 --> 03:56.332
+Let's go through it together, the way you'd tackle it in the exam.
+
+03:57.802 --> 03:59.467
+Let's read the case together.
+
+03:59.467 --> 04:03.086
+As we go, I'll mark what matters, and which question it is for.
+
+04:04.106 --> 04:06.275
+Paragraph 1: three zero prices.
+
+04:06.275 --> 04:08.163
+These are discount factors.
+
+04:09.083 --> 04:13.422
+Paragraph 2: a 3-year 3.5% bond at 101.10.
+
+04:13.422 --> 04:16.107
+Compare it with its zeros.
+
+04:17.027 --> 04:19.700
+Paragraph 3: a shortcut from a colleague.
+
+04:19.700 --> 04:20.743
+Probably a trap.
+
+04:21.663 --> 04:22.520
+Paragraph 5.
+
+04:22.520 --> 04:26.021
+Mark: at least as much as another in every state.
+
+04:26.021 --> 04:27.665
+That is for Question 4.
+
+04:28.585 --> 04:29.395
+Paragraph 6.
+
+04:29.395 --> 04:32.501
+Mark: agree on where interest rates are going.
+
+04:32.501 --> 04:34.054
+That is for Question 4.
+
+04:34.974 --> 04:36.631
+That is everything we need.
+
+04:36.631 --> 04:38.226
+Now, question by question.
+
+04:39.796 --> 04:41.167
+Question 1.
+
+04:41.167 --> 04:49.767
+The arbitrage-free value of the 3-year bond is closest to: A, 101.10.
+
+04:49.767 --> 04:51.014
+B, 101.37.
+
+04:51.014 --> 04:52.260
+C, 101.68.
+
+04:52.880 --> 04:54.449
+So what is it really asking?
+
+04:54.449 --> 04:57.194
+Price each cash flow with its own zero, then add.
+
+04:57.814 --> 04:58.822
+Where do we look?
+
+04:58.822 --> 04:59.949
+Paragraphs 1 and 2.
+
+05:00.569 --> 05:02.037
+So, the numbers we need.
+
+05:02.657 --> 05:11.135
+Zero prices: 0.9756, 0.9479, 0.9174, from paragraph 1.
+
+05:11.755 --> 05:16.032
+Bond: 3 years, 3.50% coupon, from paragraph 2.
+
+05:17.202 --> 05:19.141
+The formula.
+
+05:19.141 --> 05:27.702
+Value = 3.5 × 0.9756 + 3.5 × 0.9479 + 103.5 × 0.9174.
+
+05:27.702 --> 05:33.356
+And our numbers are right under it.
+
+05:33.976 --> 05:34.838
+Your turn first.
+
+05:34.838 --> 05:38.933
+Have a go with these numbers, then press play and we will check it together.
+
+05:42.053 --> 05:43.516
+Right, here's how I'd work it.
+
+05:44.336 --> 05:48.171
+First, three point four one, plus three point three two,
+
+05:48.171 --> 05:50.430
+plus ninety-four point nine five.
+
+05:50.430 --> 05:52.827
+In AOS mode it is one line of keys.
+
+05:53.447 --> 05:56.113
+Then, = 101.68
+
+05:57.283 --> 05:58.517
+Which one would you pick?
+
+05:58.517 --> 06:00.145
+Let us check each option in turn.
+
+06:01.965 --> 06:07.929
+A is incorrect because 101.10 is the market price, not the arbitrage-free value.
+
+06:08.549 --> 06:14.691
+B is incorrect because 101.37 is the colleague’s shortcut: it discounts the early
+
+06:14.691 --> 06:17.649
+coupons as if they were paid in year 3.
+
+06:18.269 --> 06:24.609
+C is correct because the bond is a bundle of three zeros, worth 101.68 in total.
+
+06:25.229 --> 06:26.499
+So the answer is C.
+
+06:27.119 --> 06:30.121
+Remember it: A coupon bond is a bundle of zeros.
+
+06:30.741 --> 06:32.050
+Time: about a minute.
+
+06:33.820 --> 06:34.541
+Question 2.
+
+06:34.541 --> 06:38.609
+To exploit the bond’s price, Peverell should: A, buy the bond,
+
+06:38.609 --> 06:40.839
+strip it and sell the three zeros.
+
+06:40.839 --> 06:44.644
+B, buy the three zeros, reconstitute the bond and sell it.
+
+06:44.644 --> 06:48.777
+C, do nothing, because the gap reflects the bond’s credit risk.
+
+06:49.397 --> 06:51.080
+So what is it really asking?
+
+06:51.080 --> 06:53.724
+Is the bond cheap or dear against its zeros?
+
+06:54.344 --> 06:55.341
+Where do we look?
+
+06:55.341 --> 06:57.923
+Paragraph 2, and your value from Question 1.
+
+06:58.543 --> 07:00.011
+So, the numbers we need.
+
+07:00.631 --> 07:04.345
+Market price: 101.10, from paragraph 2.
+
+07:04.965 --> 07:08.390
+Value: 101.68, from Question 1.
+
+07:09.560 --> 07:10.128
+The rule.
+
+07:10.128 --> 07:11.454
+Cheap: buy and strip.
+
+07:11.454 --> 07:13.791
+Dear: buy the zeros and reconstitute.
+
+07:13.791 --> 07:16.001
+And our numbers are right under it.
+
+07:16.621 --> 07:17.483
+Your turn first.
+
+07:17.483 --> 07:21.578
+Have a go with these numbers, then press play and we will check it together.
+
+07:24.698 --> 07:26.162
+Right, here's how I'd work it.
+
+07:26.982 --> 07:33.467
+First, market 101.10 against value 101.68: the bond is cheap.
+
+07:34.087 --> 07:38.562
+Then, Buy the bond, strip it into its three payments, and sell them as zeros.
+
+07:39.732 --> 07:40.966
+Which one would you pick?
+
+07:40.966 --> 07:42.595
+Let us check each option in turn.
+
+07:44.415 --> 07:48.202
+A is correct because the bond costs less than its three zeros sell for,
+
+07:48.202 --> 07:50.336
+so stripping it locks in the difference.
+
+07:50.956 --> 07:56.023
+B is incorrect because reconstituting is the trade for a bond that is too dear.
+
+07:56.643 --> 08:01.497
+C is incorrect because both the bond and the zeros are government securities,
+
+08:01.497 --> 08:03.388
+so the gap is not credit risk.
+
+08:04.008 --> 08:05.267
+So the answer is A.
+
+08:05.887 --> 08:08.808
+Remember it: Buy the cheap side, sell the dear side.
+
+08:09.428 --> 08:10.806
+Time: 20 seconds.
+
+08:12.576 --> 08:13.771
+Question 3.
+
+08:13.771 --> 08:20.829
+The riskless profit per 100 of face value is closest to: A, 0.31.
+
+08:20.829 --> 08:21.698
+B, 0.58.
+
+08:21.698 --> 08:22.566
+C, 1.10.
+
+08:23.186 --> 08:24.912
+So what is it really asking?
+
+08:24.912 --> 08:26.022
+Value minus price.
+
+08:26.642 --> 08:27.683
+Where do we look?
+
+08:27.683 --> 08:28.786
+Questions 1 and 2.
+
+08:29.406 --> 08:30.875
+So, the numbers we need.
+
+08:31.495 --> 08:37.987
+Value and price: 101.68 and 101.10, from Questions 1 and 2.
+
+08:39.157 --> 08:40.000
+The formula.
+
+08:40.000 --> 08:43.159
+Profit = arbitrage-free value − market price.
+
+08:43.159 --> 08:45.617
+And our numbers are right under it.
+
+08:46.237 --> 08:47.099
+Your turn first.
+
+08:47.099 --> 08:51.193
+Have a go with these numbers, then press play and we will check it together.
+
+08:54.313 --> 08:55.777
+Right, here's how I'd work it.
+
+08:56.597 --> 09:05.998
+101.68 − 101.10 = 0.58 per 100, with the cash flows matched exactly.
+
+09:07.168 --> 09:08.402
+Which one would you pick?
+
+09:08.402 --> 09:10.030
+Let us check each option in turn.
+
+09:11.850 --> 09:17.178
+A is incorrect because 0.31 is the gap between the right value and the colleague’s
+
+09:17.178 --> 09:18.672
+shortcut, not a profit.
+
+09:19.292 --> 09:27.087
+B is correct because the zeros sell for 101.68 and the bond costs 101.10,
+
+09:27.087 --> 09:29.436
+a sure profit of 0.58.
+
+09:30.056 --> 09:35.904
+C is incorrect because 1.10 compares the price with 100 rather than with the value
+
+09:35.904 --> 09:36.831
+of the zeros.
+
+09:37.451 --> 09:38.755
+So the answer is B.
+
+09:39.375 --> 09:42.338
+Remember it: No risk, no money down, sure profit.
+
+09:42.958 --> 09:44.407
+Time: 15 seconds.
+
+09:46.177 --> 09:46.957
+Question 4.
+
+09:46.957 --> 09:49.935
+Which of Peverell’s statements is correct?
+
+09:49.935 --> 09:51.353
+A, Statement 1 only.
+
+09:51.353 --> 09:52.771
+B, Statement 2 only.
+
+09:52.771 --> 09:54.118
+C, Both statements.
+
+09:54.738 --> 09:56.497
+So what is it really asking?
+
+09:56.497 --> 09:58.634
+Is Statement 1 the dominance rule?
+
+09:58.634 --> 10:01.524
+Does arbitrage-free valuation need a forecast?
+
+10:02.144 --> 10:03.289
+Where do we look?
+
+10:03.289 --> 10:04.569
+Paragraphs 5 and 6.
+
+10:05.189 --> 10:06.794
+So, what we need from the case.
+
+10:07.414 --> 10:11.510
+Statements: dominance; agreeing on rates, from paragraphs 5 and 6.
+
+10:12.680 --> 10:13.185
+The rule.
+
+10:13.185 --> 10:15.151
+More in every state, more in price.
+
+10:15.151 --> 10:17.116
+And our numbers are right under it.
+
+10:17.736 --> 10:18.598
+Your turn first.
+
+10:18.598 --> 10:22.693
+Have a go with these numbers, then press play and we will check it together.
+
+10:25.813 --> 10:27.276
+Right, here's how I'd work it.
+
+10:28.096 --> 10:31.187
+First, Statement 1: that is the dominance principle.
+
+10:31.187 --> 10:31.663
+Correct.
+
+10:32.283 --> 10:37.010
+Then, Statement 2: arbitrage-free values come from market prices today,
+
+10:37.010 --> 10:39.141
+not from agreeing on a forecast.
+
+10:39.141 --> 10:39.807
+Incorrect.
+
+10:40.977 --> 10:42.210
+Which one would you pick?
+
+10:42.210 --> 10:43.839
+Let us check each option in turn.
+
+10:45.659 --> 10:49.316
+A is correct because Statement 1 is the dominance principle,
+
+10:49.316 --> 10:53.887
+while arbitrage-free values come from today’s prices, not shared forecasts.
+
+10:54.507 --> 10:59.745
+B is incorrect because Statement 2 is wrong: no view on future rates is needed,
+
+10:59.745 --> 11:01.071
+only today’s prices.
+
+11:01.691 --> 11:04.226
+C is incorrect because Statement 2 is wrong.
+
+11:04.846 --> 11:06.105
+So the answer is A.
+
+11:06.725 --> 11:09.454
+Remember it: More in every state, more in price.
+
+11:10.074 --> 11:11.452
+Time: 20 seconds.
+
+11:12.072 --> 11:12.853
+Still unsure?
+
+11:12.853 --> 11:16.640
+Rewatch the Arbitrage-free lesson on what arbitrage-free means.
+
+11:18.410 --> 11:19.196
+That's case 1.
+
+11:19.196 --> 11:21.050
+Check your answers against these.
+
+11:21.670 --> 11:23.199
+Here is what this case trained.
+
+11:25.369 --> 11:27.537
+Case 2: Thistlebank Securities.
+
+11:27.537 --> 11:31.523
+Questions 5 to 8, twelve points, 10 minutes at exam pace.
+
+11:32.143 --> 11:35.956
+Same routine: questions first, then the case, 3 minutes a question.
+
+11:37.126 --> 11:38.550
+Thistlebank Securities.
+
+11:38.550 --> 11:42.884
+A bond that is too dear, two notes where one pays more and costs less,
+
+11:42.884 --> 11:45.360
+and a model that gets a benchmark wrong.
+
+11:45.980 --> 11:47.331
+Read the whole case now.
+
+11:47.331 --> 11:50.032
+Pause the video if you need longer on this page.
+
+11:52.702 --> 11:54.102
+And the four questions.
+
+11:54.102 --> 11:57.509
+Do them now, at exam pace: about 10 minutes for the set.
+
+11:58.679 --> 12:02.285
+Here is the whole case and all four questions on one screen.
+
+12:02.285 --> 12:04.990
+Pause the video now and do them at exam pace.
+
+12:04.990 --> 12:09.017
+Write down your answers, and how sure you are, before you carry on.
+
+12:13.637 --> 12:13.909
+Done?
+
+12:13.909 --> 12:17.500
+Let's go through it together, the way you'd tackle it in the exam.
+
+12:18.970 --> 12:20.636
+Let's read the case together.
+
+12:20.636 --> 12:24.255
+As we go, I'll mark what matters, and which question it is for.
+
+12:25.275 --> 12:30.059
+Paragraph 1: two zeros and a 2-year bond at 103.30.
+
+12:30.979 --> 12:33.666
+Paragraph 2: two notes from the same issuer.
+
+12:33.666 --> 12:35.743
+Which pays more, which costs more?
+
+12:36.663 --> 12:39.527
+Paragraph 3: the model misprices a benchmark.
+
+12:40.447 --> 12:42.103
+That is everything we need.
+
+12:42.103 --> 12:43.698
+Now, question by question.
+
+12:45.268 --> 12:46.635
+Question 5.
+
+12:46.635 --> 12:55.203
+The arbitrage-free value of the 2-year bond is closest to: A, 102.17.
+
+12:55.203 --> 12:56.445
+B, 102.28.
+
+12:56.445 --> 12:57.687
+C, 103.30.
+
+12:58.307 --> 13:00.012
+So what is it really asking?
+
+13:00.012 --> 13:02.203
+Each cash flow times its zero price.
+
+13:02.823 --> 13:03.909
+Where do we look?
+
+13:03.909 --> 13:04.676
+Paragraph 1.
+
+13:05.296 --> 13:06.764
+So, the numbers we need.
+
+13:07.384 --> 13:12.759
+Zero prices: 97.40 and 94.60, from paragraph 1.
+
+13:13.379 --> 13:15.996
+Coupon: 4%, from paragraph 1.
+
+13:17.166 --> 13:18.613
+The formula.
+
+13:18.613 --> 13:22.713
+Value = 4 × 0.9740 + 104 × 0.9460.
+
+13:22.713 --> 13:26.934
+And our numbers are right under it.
+
+13:27.554 --> 13:28.416
+Your turn first.
+
+13:28.416 --> 13:32.511
+Have a go with these numbers, then press play and we will check it together.
+
+13:35.631 --> 13:37.094
+Right, here's how I'd work it.
+
+13:37.914 --> 13:43.651
+3.896 + 98.384 = 102.28
+
+13:44.821 --> 13:46.055
+Which one would you pick?
+
+13:46.055 --> 13:47.684
+Let us check each option in turn.
+
+13:49.504 --> 13:56.449
+A is incorrect because 102.17 discounts the first coupon at the 2-year zero price.
+
+13:57.069 --> 14:02.635
+B is correct because the bond is worth what its two zeros cost: 102.28.
+
+14:03.255 --> 14:07.632
+C is incorrect because 103.30 is the market price.
+
+14:08.252 --> 14:09.556
+So the answer is B.
+
+14:10.176 --> 14:13.177
+Remember it: A coupon bond is a bundle of zeros.
+
+14:13.797 --> 14:15.156
+Time: 30 seconds.
+
+14:16.926 --> 14:17.799
+Question 6.
+
+14:17.799 --> 14:24.224
+To exploit the 2-year bond’s price, Ferrier should: A, buy the bond and strip it,
+
+14:24.224 --> 14:25.890
+earning 1.02 per 100.
+
+14:25.890 --> 14:29.936
+B, buy the bond and strip it, earning 1.13 per 100.
+
+14:29.936 --> 14:35.805
+C, buy the zeros, reconstitute the bond and sell it, earning 1.02 per 100.
+
+14:36.426 --> 14:37.965
+So what is it really asking?
+
+14:37.965 --> 14:38.734
+Cheap or dear?
+
+14:38.734 --> 14:40.438
+Then which trade, and how much?
+
+14:41.058 --> 14:42.169
+Where do we look?
+
+14:42.169 --> 14:43.934
+Paragraph 1 and Question 5.
+
+14:44.554 --> 14:46.022
+So, the numbers we need.
+
+14:46.642 --> 14:50.421
+Market price: 103.30, from paragraph 1.
+
+14:51.041 --> 14:54.595
+Value: 102.28, from Question 5.
+
+14:55.765 --> 14:56.631
+The formula.
+
+14:56.631 --> 14:59.733
+Dear: buy the zeros, reconstitute and sell.
+
+14:59.733 --> 15:01.392
+Profit = price − value.
+
+15:01.392 --> 15:03.917
+And our numbers are right under it.
+
+15:04.537 --> 15:05.399
+Your turn first.
+
+15:05.399 --> 15:09.494
+Have a go with these numbers, then press play and we will check it together.
+
+15:12.614 --> 15:14.077
+Right, here's how I'd work it.
+
+15:14.897 --> 15:21.063
+First, price 103.30 against value 102.28: the bond is dear.
+
+15:21.683 --> 15:28.774
+Then, buy 4 of the 1-year zero and 104 of the 2-year zero per 100,
+
+15:28.774 --> 15:35.220
+put them together and sell the bond: 103.30 − 102.28 = 1.02.
+
+15:36.390 --> 15:37.624
+Which one would you pick?
+
+15:37.624 --> 15:39.252
+Let us check each option in turn.
+
+15:41.072 --> 15:46.241
+A is incorrect because stripping is the trade for a cheap bond; here buying the
+
+15:46.241 --> 15:47.615
+bond would lose 1.02.
+
+15:48.235 --> 15:53.385
+B is incorrect because stripping is the wrong way round,
+
+15:53.385 --> 15:57.064
+and 1.13 uses the wrong value of 102.17.
+
+15:57.684 --> 16:05.804
+C is correct because the zeros cost 102.28 and the reconstituted bond sells for
+
+16:05.804 --> 16:08.271
+103.30, a riskless 1.02.
+
+16:08.891 --> 16:10.161
+So the answer is C.
+
+16:10.781 --> 16:13.702
+Remember it: Buy the cheap side, sell the dear side.
+
+16:14.322 --> 16:15.681
+Time: 30 seconds.
+
+16:17.451 --> 16:18.286
+Question 7.
+
+16:18.286 --> 16:24.434
+Given the prices of Notes X and Y, Ferrier should: A, buy Note X and sell Note Y.
+
+16:24.434 --> 16:26.711
+B, buy Note Y and sell Note X.
+
+16:26.711 --> 16:31.492
+C, make no trade, because both notes come from the same issuer.
+
+16:32.112 --> 16:33.672
+So what is it really asking?
+
+16:33.672 --> 16:36.066
+Which note pays more, and which costs more?
+
+16:36.686 --> 16:37.726
+Where do we look?
+
+16:37.726 --> 16:38.460
+Paragraph 2.
+
+16:39.080 --> 16:40.548
+So, the numbers we need.
+
+16:41.168 --> 16:46.194
+Note X: pays 105, costs 101.80, from paragraph 2.
+
+16:46.814 --> 16:51.979
+Note Y: pays 104, costs 102.10, from paragraph 2.
+
+16:53.149 --> 16:53.655
+The rule.
+
+16:53.655 --> 16:55.620
+More in every state must cost more.
+
+16:55.620 --> 16:57.586
+And our numbers are right under it.
+
+16:58.206 --> 16:59.068
+Your turn first.
+
+16:59.068 --> 17:03.163
+Have a go with these numbers, then press play and we will check it together.
+
+17:06.283 --> 17:07.746
+Right, here's how I'd work it.
+
+17:08.566 --> 17:16.388
+First, note X pays more in every state, 105 against 104, yet costs less,
+
+17:16.388 --> 17:18.778
+101.80 against 102.10.
+
+17:19.398 --> 17:23.991
+Then, Buy X and sell Y: receive 0.30 today and 1 more in a year,
+
+17:23.991 --> 17:25.713
+with no risk from rates.
+
+17:26.883 --> 17:28.117
+Which one would you pick?
+
+17:28.117 --> 17:29.745
+Let us check each option in turn.
+
+17:31.565 --> 17:36.872
+A is correct because Note X dominates Note Y: it pays more in every state and costs
+
+17:36.872 --> 17:37.191
+less.
+
+17:37.811 --> 17:42.608
+B is incorrect because that buys the dominated note and sells the better one.
+
+17:43.228 --> 17:47.444
+C is incorrect because the same issuer makes the comparison cleaner,
+
+17:47.444 --> 17:50.482
+not invalid: the credit risk is the same on both.
+
+17:51.102 --> 17:52.361
+So the answer is A.
+
+17:52.981 --> 17:55.710
+Remember it: More in every state, more in price.
+
+17:56.330 --> 17:57.707
+Time: 20 seconds.
+
+17:59.477 --> 18:00.259
+Question 8.
+
+18:00.259 --> 18:04.592
+The firm’s new model is best described as: A, arbitrage-free,
+
+18:04.592 --> 18:07.717
+because it values the 2-year bond correctly.
+
+18:07.717 --> 18:12.335
+B, arbitrage-free, as long as its volatility assumption is right.
+
+18:12.335 --> 18:16.952
+C, not arbitrage-free, because it misprices the 3-year benchmark.
+
+18:17.572 --> 18:19.245
+So what is it really asking?
+
+18:19.245 --> 18:21.515
+Does it price every benchmark exactly?
+
+18:22.135 --> 18:23.209
+Where do we look?
+
+18:23.209 --> 18:23.968
+Paragraph 3.
+
+18:24.588 --> 18:26.056
+So, the numbers we need.
+
+18:26.676 --> 18:32.483
+Model on the 3-year par bond: 99.70 against 100, from paragraph 3.
+
+18:33.653 --> 18:34.221
+The rule.
+
+18:34.221 --> 18:37.248
+Arbitrage-free model: benchmarks priced exactly.
+
+18:37.248 --> 18:39.455
+And our numbers are right under it.
+
+18:40.075 --> 18:40.937
+Your turn first.
+
+18:40.937 --> 18:45.031
+Have a go with these numbers, then press play and we will check it together.
+
+18:48.152 --> 18:49.615
+Right, here's how I'd work it.
+
+18:50.435 --> 18:55.895
+First, the 3-year par bond trades at 100, but the model says 99.70.
+
+18:56.515 --> 19:01.709
+Then, A model that misprices a benchmark could be traded against for a sure profit.
+
+19:01.709 --> 19:02.898
+Not arbitrage-free.
+
+19:04.068 --> 19:05.301
+Which one would you pick?
+
+19:05.301 --> 19:06.930
+Let us check each option in turn.
+
+19:08.750 --> 19:13.581
+A is incorrect because getting one bond right is not enough; every benchmark must
+
+19:13.581 --> 19:14.654
+be priced exactly.
+
+19:15.274 --> 19:20.827
+B is incorrect because volatility cannot rescue it: an arbitrage-free model prices
+
+19:20.827 --> 19:23.604
+the benchmarks exactly at any volatility.
+
+19:24.224 --> 19:30.716
+C is correct because a model that values a benchmark par bond at 99.70 instead of
+
+19:30.716 --> 19:33.040
+100 can itself be arbitraged.
+
+19:33.660 --> 19:34.930
+So the answer is C.
+
+19:35.550 --> 19:37.884
+Remember it: Get the benchmarks right first.
+
+19:38.504 --> 19:39.882
+Time: 20 seconds.
+
+19:40.502 --> 19:41.283
+Still unsure?
+
+19:41.283 --> 19:45.070
+Rewatch the Arbitrage-free lesson on what arbitrage-free means.
+
+19:46.840 --> 19:47.626
+That's case 2.
+
+19:47.626 --> 19:49.480
+Check your answers against these.
+
+19:50.100 --> 19:51.630
+Here is what this case trained.
+
+19:53.799 --> 19:56.958
+A coupon bond is a bundle of zeros.
+
+19:56.958 --> 19:59.936
+Value = Σ cash flow × zero price.
+
+20:00.556 --> 20:03.074
+Buy the cheap side, sell the dear side.
+
+20:03.074 --> 20:03.914
+Cheap: strip.
+
+20:03.914 --> 20:05.141
+Dear: reconstitute.
+
+20:05.761 --> 20:07.939
+More in every state, more in price.
+
+20:07.939 --> 20:09.059
+That is dominance.
+
+20:09.679 --> 20:11.508
+Get the benchmarks right first.
+
+20:11.508 --> 20:14.222
+A model that misprices them can be arbitraged.
+
+20:14.842 --> 20:17.936
+Next: LOS 2, valuing an option-free bond.

@@ -1,0 +1,1111 @@
+WEBVTT
+
+00:00.120 --> 00:03.729
+Arbitrage-Free Valuation, LOS 6: exam cases.
+
+00:04.349 --> 00:09.935
+The LOS: compare pricing using the zero-coupon yield curve with pricing using an
+
+00:09.935 --> 00:12.169
+arbitrage-free binomial lattice.
+
+00:12.789 --> 00:15.377
+In plain words: for an option-free bond,
+
+00:15.377 --> 00:19.583
+the zero curve and a calibrated tree give exactly the same value,
+
+00:19.583 --> 00:21.136
+whatever the volatility.
+
+00:21.136 --> 00:25.665
+The tree earns its keep only when cash flows depend on where rates go,
+
+00:25.665 --> 00:27.930
+as with callable and putable bonds.
+
+00:28.550 --> 00:33.234
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+00:33.234 --> 00:37.983
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+00:37.983 --> 00:42.862
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+00:44.832 --> 00:45.653
+Zero curve.
+
+00:45.653 --> 00:47.296
+One rate per maturity.
+
+00:47.296 --> 00:48.864
+No volatility needed.
+
+00:49.484 --> 00:49.786
+Tree.
+
+00:49.786 --> 00:53.955
+A spread of possible one-year rates for each year, set by volatility.
+
+00:55.125 --> 01:00.572
+For an option-free bond, a calibrated tree and the zero curve give exactly the same
+
+01:00.572 --> 01:00.966
+value.
+
+01:00.966 --> 01:03.591
+To remember it: Same curve, same answer.
+
+01:04.211 --> 01:08.776
+So volatility does not change an option-free bond’s value: a wider,
+
+01:08.776 --> 01:11.705
+recalibrated tree still prices it the same.
+
+01:11.705 --> 01:14.362
+To remember it: Wider tree, same price.
+
+01:14.982 --> 01:19.865
+Use a tree when cash flows depend on rates: callable bonds, putable bonds,
+
+01:19.865 --> 01:21.646
+capped or floored floaters.
+
+01:21.646 --> 01:24.945
+To remember it: Cash flows that react need a tree.
+
+01:25.565 --> 01:29.245
+A tree that is not calibrated misprices the benchmarks,
+
+01:29.245 --> 01:31.787
+so it misprices option-free bonds too.
+
+01:31.787 --> 01:34.865
+To remember it: Calibrate first, value second.
+
+01:36.035 --> 01:40.331
+When it says “the value using spot rates”: Each cash flow at its own spot rate.
+
+01:40.951 --> 01:45.030
+When it says “the value using the tree”: Backward induction: the same answer.
+
+01:45.650 --> 01:49.894
+When it says “if volatility rises”: No change for an option-free bond.
+
+01:50.514 --> 01:54.896
+When it says “which bond needs the tree”: The one whose cash flows depend on rates.
+
+01:55.516 --> 02:00.876
+When it says “the tree prices the par bond at 99.79”: Not calibrated.
+
+02:02.046 --> 02:07.661
+LOS 2: the zero-curve value is the arbitrage-free value of the bundle of zeros.
+
+02:08.281 --> 02:12.553
+LOS 4 and 5: calibrate, then value by backward induction.
+
+02:13.173 --> 02:18.197
+Level I: a callable bond is called when rates fall; a putable bond is put when
+
+02:18.197 --> 02:18.905
+rates rise.
+
+02:18.905 --> 02:21.482
+The next module values them in the tree.
+
+02:22.102 --> 02:25.881
+Credit (FI2 LOS 5): the CVA uses the same tree idea,
+
+02:25.881 --> 02:28.207
+with default added at each node.
+
+02:29.377 --> 02:31.036
+Case 1: Lanyon Capital.
+
+02:31.036 --> 02:35.148
+Questions 1 to 4, twelve points, 10 minutes at exam pace.
+
+02:35.768 --> 02:38.735
+Read the four questions first, so you know what to hunt for.
+
+02:39.355 --> 02:42.981
+Then read the case once, marking the numbers each question needs.
+
+02:43.601 --> 02:45.504
+Budget 3 minutes a question.
+
+02:45.504 --> 02:50.192
+A long calculation can take 4; a concept question should take 1 or 2.
+
+02:50.812 --> 02:52.133
+Stuck after 4 minutes?
+
+02:52.133 --> 02:54.175
+Pick your best answer and move on.
+
+02:54.175 --> 02:56.518
+There is no penalty for a wrong answer.
+
+02:57.688 --> 02:58.669
+Lanyon Capital.
+
+02:58.669 --> 03:01.875
+One bond valued two ways, a change of volatility,
+
+03:01.875 --> 03:05.016
+and the question of when you really need a tree.
+
+03:05.636 --> 03:06.987
+Read the whole case now.
+
+03:06.987 --> 03:09.688
+Pause the video if you need longer on this page.
+
+03:12.358 --> 03:13.758
+And the four questions.
+
+03:13.758 --> 03:17.165
+Do them now, at exam pace: about 10 minutes for the set.
+
+03:18.335 --> 03:21.942
+Here is the whole case and all four questions on one screen.
+
+03:21.942 --> 03:24.646
+Pause the video now and do them at exam pace.
+
+03:24.646 --> 03:28.673
+Write down your answers, and how sure you are, before you carry on.
+
+03:33.293 --> 03:33.565
+Done?
+
+03:33.565 --> 03:37.156
+Let's go through it together, the way you'd tackle it in the exam.
+
+03:38.626 --> 03:40.292
+Let's read the case together.
+
+03:40.292 --> 03:43.911
+As we go, I'll mark what matters, and which question it is for.
+
+03:44.931 --> 03:48.521
+Paragraph 1: the par curve and the spot rates, given directly.
+
+03:49.441 --> 03:52.341
+Exhibit 1: the calibrated tree for the same curve.
+
+03:53.261 --> 03:55.367
+Paragraph 3: a higher volatility.
+
+03:55.367 --> 03:57.920
+For an option-free bond, does it matter?
+
+03:58.840 --> 03:59.700
+Paragraph 5.
+
+03:59.700 --> 04:02.999
+Mark: its cash flows depend on where rates go.
+
+04:02.999 --> 04:04.648
+That is for Question 4.
+
+04:05.568 --> 04:06.438
+Paragraph 6.
+
+04:06.438 --> 04:08.323
+Mark: more accurate value.
+
+04:08.323 --> 04:09.990
+That is for Question 4.
+
+04:10.910 --> 04:12.567
+That is everything we need.
+
+04:12.567 --> 04:14.162
+Now, question by question.
+
+04:15.732 --> 04:17.197
+Question 1.
+
+04:17.197 --> 04:27.057
+Using the spot rates, the value of the 1.75% bond is closest to: A, 95.89.
+
+04:27.057 --> 04:28.256
+B, 95.91.
+
+04:28.256 --> 04:29.455
+C, 96.58.
+
+04:30.075 --> 04:31.688
+So what is it really asking?
+
+04:31.688 --> 04:33.762
+Each cash flow at its own spot rate.
+
+04:34.382 --> 04:35.468
+Where do we look?
+
+04:35.468 --> 04:36.235
+Paragraph 1.
+
+04:36.855 --> 04:38.323
+So, the numbers we need.
+
+04:38.943 --> 04:43.899
+Bond: 3 years, 1.75% coupon, from paragraph 1.
+
+04:44.519 --> 04:51.266
+Spot rates: 2.20%, 2.8085%, 3.2195%, from paragraph 1.
+
+04:52.436 --> 04:54.331
+The formula.
+
+04:54.331 --> 05:06.011
+Value = 1.75 ÷ 1.022 + 1.75 ÷ 1.028085 squared + 101.75 ÷ 1.032195 cubed .
+
+05:06.011 --> 05:11.536
+And our numbers are right under it.
+
+05:12.156 --> 05:13.018
+Your turn first.
+
+05:13.018 --> 05:17.112
+Have a go with these numbers, then press play and we will check it together.
+
+05:20.232 --> 05:21.696
+Right, here's how I'd work it.
+
+05:22.516 --> 05:29.446
+First, 1.7123 + 1.6557 + 92.5228
+
+05:30.066 --> 05:32.304
+Then, = 95.89
+
+05:33.474 --> 05:34.707
+Which one would you pick?
+
+05:34.707 --> 05:36.336
+Let us check each option in turn.
+
+05:38.156 --> 05:44.208
+A is correct because discounting each cash flow at its own spot rate gives 95.89.
+
+05:44.828 --> 05:50.650
+B is incorrect because 95.91 discounts everything at the 3-year par rate.
+
+05:51.270 --> 05:57.309
+C is incorrect because 96.58 is the bond’s value at the top year-2 node of the
+
+05:57.309 --> 05:58.547
+tree, not today.
+
+05:59.167 --> 06:00.426
+So the answer is A.
+
+06:01.046 --> 06:03.594
+Remember it: Each cash flow gets its own rate.
+
+06:04.214 --> 06:05.523
+Time: about a minute.
+
+06:07.293 --> 06:08.534
+Question 2.
+
+06:08.534 --> 06:16.998
+Using the tree in Exhibit 1, the value of the bond is closest to: A, 95.23.
+
+06:16.998 --> 06:18.014
+B, 95.89.
+
+06:18.014 --> 06:19.030
+C, 96.25.
+
+06:19.650 --> 06:21.293
+So what is it really asking?
+
+06:21.293 --> 06:23.642
+Backward induction from year 2 to today.
+
+06:24.262 --> 06:25.321
+Where do we look?
+
+06:25.321 --> 06:26.940
+Exhibit 1 and paragraph 1.
+
+06:27.560 --> 06:29.029
+So, the numbers we need.
+
+06:29.649 --> 06:32.897
+Tree: σ = 15%, from Exhibit 1.
+
+06:33.517 --> 06:36.648
+Coupon: 1.75, from paragraph 1.
+
+06:37.818 --> 06:39.203
+The formula.
+
+06:39.203 --> 06:43.823
+V = [(V H + V L ) ÷ 2 + 1.75] ÷ (1 + r).
+
+06:43.823 --> 06:47.864
+And our numbers are right under it.
+
+06:48.484 --> 06:49.346
+Your turn first.
+
+06:49.346 --> 06:53.441
+Have a go with these numbers, then press play and we will check it together.
+
+06:56.561 --> 06:58.025
+Right, here's how I'd work it.
+
+06:58.845 --> 07:09.517
+First, Year 2: 101.75 ÷ (1 + r): 96.5787, 97.8678, 98.8453
+
+07:10.137 --> 07:14.639
+Then, Year 1: 95.2282 and 97.2726
+
+07:15.259 --> 07:28.236
+And finally, Today: [(95.2282 + 97.2726) ÷ 2 + 1.75] ÷ 1.022 = 95.89
+
+07:29.406 --> 07:30.640
+Which one would you pick?
+
+07:30.640 --> 07:32.268
+Let us check each option in turn.
+
+07:34.088 --> 07:39.175
+A is incorrect because 95.23 is the value at the upper year-1 node.
+
+07:39.795 --> 07:45.772
+B is correct because the tree gives 95.89, exactly the value from the spot rates.
+
+07:46.392 --> 07:52.993
+C is incorrect because 96.25 averages the year-1 values but stops before adding the
+
+07:52.993 --> 07:54.823
+coupon and discounting.
+
+07:55.443 --> 07:56.747
+So the answer is B.
+
+07:57.367 --> 07:59.472
+Remember it: Same curve, same answer.
+
+08:00.092 --> 08:01.517
+Time: about 2 minutes.
+
+08:02.137 --> 08:02.915
+Still unsure?
+
+08:02.915 --> 08:06.270
+Rewatch the Arbitrage-free lesson on backward induction.
+
+08:08.040 --> 08:08.816
+Question 3.
+
+08:08.816 --> 08:12.694
+If the tree were recalibrated with a volatility of 25%,
+
+08:12.694 --> 08:17.982
+the bond’s value would most likely be: A, lower, because the tree is wider.
+
+08:17.982 --> 08:21.013
+B, higher, because the low rates are lower.
+
+08:21.013 --> 08:25.385
+C, unchanged, because both trees price the benchmarks exactly.
+
+08:26.005 --> 08:27.605
+So what is it really asking?
+
+08:27.605 --> 08:31.434
+Can a calibrated tree disagree with the curve it was calibrated to?
+
+08:32.054 --> 08:33.128
+Where do we look?
+
+08:33.128 --> 08:33.886
+Paragraph 3.
+
+08:34.506 --> 08:35.975
+So, the numbers we need.
+
+08:36.595 --> 08:40.062
+New volatility: 25%, from paragraph 3.
+
+08:41.232 --> 08:42.044
+The formula.
+
+08:42.044 --> 08:45.494
+Calibrated tree = zero curve, for fixed cash flows.
+
+08:45.494 --> 08:47.862
+And our numbers are right under it.
+
+08:48.482 --> 08:49.344
+Your turn first.
+
+08:49.344 --> 08:53.439
+Have a go with these numbers, then press play and we will check it together.
+
+08:56.559 --> 08:58.022
+Right, here's how I'd work it.
+
+08:58.842 --> 09:06.159
+First, at 25%, the year-1 rates spread to 4.2668% and 2.5879%.
+
+09:06.779 --> 09:12.820
+Then, but every benchmark is still priced at 100, so the bond is still 95.89.
+
+09:13.990 --> 09:15.223
+Which one would you pick?
+
+09:15.223 --> 09:16.852
+Let us check each option in turn.
+
+09:18.672 --> 09:23.150
+A is incorrect because the wider tree also has lower rates at the bottom,
+
+09:23.150 --> 09:26.278
+and calibration keeps the overall pricing the same.
+
+09:26.898 --> 09:31.671
+B is incorrect for the same reason: the higher top rates offset the lower bottom
+
+09:31.671 --> 09:32.506
+rates exactly.
+
+09:33.126 --> 09:38.021
+C is correct because a recalibrated tree still matches the curve,
+
+09:38.021 --> 09:40.882
+so an option-free bond stays at 95.89.
+
+09:41.502 --> 09:42.772
+So the answer is C.
+
+09:43.392 --> 09:45.525
+Remember it: Wider tree, same price.
+
+09:46.145 --> 09:47.523
+Time: 20 seconds.
+
+09:49.293 --> 09:50.075
+Question 4.
+
+09:50.075 --> 09:53.129
+Which of Pentreath’s statements is correct?
+
+09:53.129 --> 09:54.549
+A, Statement 1 only.
+
+09:54.549 --> 09:55.970
+B, Statement 2 only.
+
+09:55.970 --> 09:57.319
+C, Both statements.
+
+09:57.939 --> 09:59.613
+So what is it really asking?
+
+09:59.613 --> 10:01.048
+Which bonds need a tree?
+
+10:01.048 --> 10:03.858
+Is the tree more accurate for fixed cash flows?
+
+10:04.478 --> 10:05.623
+Where do we look?
+
+10:05.623 --> 10:06.903
+Paragraphs 5 and 6.
+
+10:07.522 --> 10:09.127
+So, what we need from the case.
+
+10:09.747 --> 10:14.575
+Statements: callable needs a tree; tree more accurate, from paragraphs 5 and 6.
+
+10:15.745 --> 10:16.274
+The rule.
+
+10:16.274 --> 10:18.272
+Cash flows that react need a tree.
+
+10:18.272 --> 10:20.329
+And our numbers are right under it.
+
+10:20.949 --> 10:21.811
+Your turn first.
+
+10:21.811 --> 10:25.905
+Have a go with these numbers, then press play and we will check it together.
+
+10:29.025 --> 10:30.489
+Right, here's how I'd work it.
+
+10:31.309 --> 10:35.290
+First, Statement 1: a callable bond is called when rates fall,
+
+10:35.290 --> 10:37.473
+so its cash flows depend on rates.
+
+10:37.473 --> 10:37.986
+Correct.
+
+10:38.606 --> 10:43.140
+Then, Statement 2: for fixed cash flows the two methods agree exactly.
+
+10:43.140 --> 10:44.759
+Neither is more accurate.
+
+10:44.759 --> 10:45.406
+Incorrect.
+
+10:46.576 --> 10:47.810
+Which one would you pick?
+
+10:47.810 --> 10:49.438
+Let us check each option in turn.
+
+10:51.258 --> 10:55.865
+A is correct because only cash flows that depend on rates need a tree; for this
+
+10:55.865 --> 10:57.439
+bond the two methods agree.
+
+10:58.059 --> 11:02.673
+B is incorrect because Statement 2 is wrong: the tree and the spot rates give
+
+11:02.673 --> 11:04.351
+exactly the same value here.
+
+11:04.971 --> 11:07.506
+C is incorrect because Statement 2 is wrong.
+
+11:08.126 --> 11:09.385
+So the answer is A.
+
+11:10.005 --> 11:12.654
+Remember it: Cash flows that react need a tree.
+
+11:13.274 --> 11:14.651
+Time: 20 seconds.
+
+11:15.271 --> 11:16.147
+Still unsure?
+
+11:16.147 --> 11:19.919
+Rewatch the Arbitrage-free lesson on zero curve vs tree.
+
+11:21.689 --> 11:22.475
+That's case 1.
+
+11:22.475 --> 11:24.329
+Check your answers against these.
+
+11:24.949 --> 11:26.479
+Here is what this case trained.
+
+11:28.649 --> 11:30.530
+Case 2: Ockendon Partners.
+
+11:30.530 --> 11:34.655
+Questions 5 to 8, twelve points, 10 minutes at exam pace.
+
+11:35.275 --> 11:39.088
+Same routine: questions first, then the case, 3 minutes a question.
+
+11:40.258 --> 11:41.377
+Ockendon Partners.
+
+11:41.377 --> 11:44.174
+A colleague’s tree that fails its first test,
+
+11:44.174 --> 11:47.282
+three instruments to sort into zero curve or tree,
+
+11:47.282 --> 11:49.830
+and two statements comparing the methods.
+
+11:50.450 --> 11:51.801
+Read the whole case now.
+
+11:51.801 --> 11:54.502
+Pause the video if you need longer on this page.
+
+11:57.172 --> 11:58.572
+And the four questions.
+
+11:58.572 --> 12:01.979
+Do them now, at exam pace: about 10 minutes for the set.
+
+12:03.149 --> 12:06.755
+Here is the whole case and all four questions on one screen.
+
+12:06.755 --> 12:09.460
+Pause the video now and do them at exam pace.
+
+12:09.460 --> 12:13.487
+Write down your answers, and how sure you are, before you carry on.
+
+12:18.107 --> 12:18.379
+Done?
+
+12:18.379 --> 12:21.970
+Let's go through it together, the way you'd tackle it in the exam.
+
+12:23.440 --> 12:25.106
+Let's read the case together.
+
+12:25.106 --> 12:28.725
+As we go, I'll mark what matters, and which question it is for.
+
+12:29.745 --> 12:31.647
+Paragraph 1: a colleague’s tree.
+
+12:31.647 --> 12:33.548
+We should test it on a par bond.
+
+12:34.468 --> 12:36.339
+Paragraph 2: three instruments.
+
+12:36.339 --> 12:38.933
+Which have cash flows that depend on rates?
+
+12:39.853 --> 12:40.715
+Paragraph 4.
+
+12:40.715 --> 12:43.734
+Mark: one discount rate for each maturity.
+
+12:43.734 --> 12:45.386
+That is for Question 8.
+
+12:46.306 --> 12:47.168
+Paragraph 5.
+
+12:47.168 --> 12:49.035
+Mark: give the same value.
+
+12:49.035 --> 12:50.686
+That is for Question 8.
+
+12:51.606 --> 12:53.262
+That is everything we need.
+
+12:53.262 --> 12:54.857
+Now, question by question.
+
+12:56.427 --> 12:57.514
+Question 5.
+
+12:57.514 --> 13:05.615
+In the colleague’s tree, the value of the 2-year par bond is closest to: A, 99.79.
+
+13:05.615 --> 13:06.602
+B, 100.00.
+
+13:06.602 --> 13:07.590
+C, 100.21.
+
+13:08.210 --> 13:10.194
+So what is it really asking?
+
+13:10.194 --> 13:13.312
+Value the 2.80% 2-year par bond in his tree.
+
+13:13.932 --> 13:15.017
+Where do we look?
+
+13:15.017 --> 13:15.784
+Paragraph 1.
+
+13:16.404 --> 13:17.873
+So, the numbers we need.
+
+13:18.493 --> 13:22.075
+2-year par rate: 2.80%, from paragraph 1.
+
+13:22.695 --> 13:29.071
+His rates: 2.20%; 4.1846% and 3.1000%, from paragraph 1.
+
+13:30.241 --> 13:32.166
+The formula.
+
+13:32.166 --> 13:41.631
+V = [(102.8 ÷ 1.041846 + 102.8 ÷ 1.031) ÷ 2 + 2.8] ÷ 1.022.
+
+13:41.631 --> 13:47.246
+And our numbers are right under it.
+
+13:47.866 --> 13:48.728
+Your turn first.
+
+13:48.728 --> 13:52.823
+Have a go with these numbers, then press play and we will check it together.
+
+13:55.943 --> 13:57.407
+Right, here's how I'd work it.
+
+13:58.227 --> 14:11.844
+First, 102.8 ÷ 1.041846 = 98.6710; 102.8 ÷ 1.031 = 99.7090
+
+14:12.464 --> 14:23.940
+Then, [(98.6710 + 99.7090) ÷ 2 + 2.8] ÷ 1.022 = 99.79
+
+14:25.110 --> 14:26.343
+Which one would you pick?
+
+14:26.343 --> 14:27.972
+Let us check each option in turn.
+
+14:29.792 --> 14:35.542
+A is correct because his tree values the par bond at 99.79, not 100.
+
+14:36.162 --> 14:41.256
+B is incorrect because 100 is what a calibrated tree would give, and his does not.
+
+14:41.876 --> 14:47.069
+C is incorrect because 100.21 would need rates lower than his, not higher.
+
+14:47.689 --> 14:48.948
+So the answer is A.
+
+14:49.568 --> 14:52.132
+Remember it: Calibrate first, value second.
+
+14:52.752 --> 14:54.061
+Time: about a minute.
+
+14:55.831 --> 14:56.587
+Question 6.
+
+14:56.587 --> 15:00.500
+The colleague’s tree is best described as: A, calibrated,
+
+15:00.500 --> 15:03.041
+because it uses the right volatility.
+
+15:03.041 --> 15:08.465
+B, not calibrated: its rates are too high, so it undervalues option-free bonds.
+
+15:08.465 --> 15:13.751
+C, not calibrated: its rates are too low, so it overvalues option-free bonds.
+
+15:14.371 --> 15:16.052
+So what is it really asking?
+
+15:16.052 --> 15:18.453
+Below 100 means which way for the rates?
+
+15:19.073 --> 15:20.182
+Where do we look?
+
+15:20.182 --> 15:20.900
+Question 5.
+
+15:21.520 --> 15:22.989
+So, the numbers we need.
+
+15:23.609 --> 15:27.740
+Par bond value: 99.79, from Question 5.
+
+15:28.910 --> 15:29.445
+The rule.
+
+15:29.445 --> 15:30.753
+Price low, rates high.
+
+15:30.753 --> 15:32.834
+And our numbers are right under it.
+
+15:33.454 --> 15:34.316
+Your turn first.
+
+15:34.316 --> 15:38.411
+Have a go with these numbers, then press play and we will check it together.
+
+15:41.531 --> 15:42.994
+Right, here's how I'd work it.
+
+15:43.814 --> 15:50.343
+First, the par bond comes out at 99.79, below 100: his year-1 rates are too high.
+
+15:50.963 --> 15:55.712
+So his tree will undervalue option-free bonds and disagree with the zero curve.
+
+15:56.882 --> 15:58.115
+Which one would you pick?
+
+15:58.115 --> 15:59.744
+Let us check each option in turn.
+
+16:01.564 --> 16:06.669
+A is incorrect because the right volatility is not enough: the rates must also be
+
+16:06.669 --> 16:08.875
+set so the benchmarks price at 100.
+
+16:09.495 --> 16:15.284
+B is correct because a par bond priced at 99.79 means the rates are too high,
+
+16:15.284 --> 16:18.366
+so the tree undervalues fixed cash flows.
+
+16:18.986 --> 16:23.859
+C is incorrect because rates that were too low would push the par bond above 100.
+
+16:24.479 --> 16:25.783
+So the answer is B.
+
+16:26.403 --> 16:28.470
+Remember it: Price high, rates low.
+
+16:29.090 --> 16:30.468
+Time: 20 seconds.
+
+16:31.088 --> 16:31.862
+Still unsure?
+
+16:31.862 --> 16:35.316
+Rewatch the Arbitrage-free lesson on calibrating the tree.
+
+16:37.086 --> 16:37.860
+Question 7.
+
+16:37.860 --> 16:42.504
+Which instrument needs a binomial tree rather than the zero curve?
+
+16:42.504 --> 16:43.911
+A, The step-up note.
+
+16:43.911 --> 16:45.600
+B, The zero-coupon bond.
+
+16:45.600 --> 16:48.696
+C, The bond the holder can sell back at par.
+
+16:49.316 --> 16:50.887
+So what is it really asking?
+
+16:50.887 --> 16:53.244
+Whose cash flows depend on where rates go?
+
+16:53.864 --> 16:54.904
+Where do we look?
+
+16:54.904 --> 16:55.638
+Paragraph 2.
+
+16:56.258 --> 16:57.863
+So, what we need from the case.
+
+16:58.483 --> 17:01.801
+Instruments: step-up, zero, putable, from paragraph 2.
+
+17:02.971 --> 17:03.500
+The rule.
+
+17:03.500 --> 17:05.498
+Cash flows that react need a tree.
+
+17:05.498 --> 17:07.554
+And our numbers are right under it.
+
+17:08.174 --> 17:09.036
+Your turn first.
+
+17:09.036 --> 17:13.131
+Have a go with these numbers, then press play and we will check it together.
+
+17:16.251 --> 17:17.715
+Right, here's how I'd work it.
+
+17:18.535 --> 17:22.991
+First, the step-up and the zero have cash flows fixed today: the zero curve is
+
+17:22.991 --> 17:23.391
+enough.
+
+17:24.011 --> 17:27.727
+Then, the putable bond is sold back if rates rise far enough,
+
+17:27.727 --> 17:30.955
+so its cash flows depend on rates: it needs the tree.
+
+17:32.125 --> 17:33.359
+Which one would you pick?
+
+17:33.359 --> 17:34.987
+Let us check each option in turn.
+
+17:36.807 --> 17:40.591
+A is incorrect because the step-up coupons are fixed in advance,
+
+17:40.591 --> 17:42.306
+so spot rates value it fully.
+
+17:42.925 --> 17:46.236
+B is incorrect because a zero has one fixed cash flow.
+
+17:46.856 --> 17:51.315
+C is correct because whether the holder sells the bond back depends on rates at
+
+17:51.315 --> 17:54.080
+year 2, so the tree is needed to check each node.
+
+17:54.700 --> 17:55.970
+So the answer is C.
+
+17:56.590 --> 17:59.238
+Remember it: Cash flows that react need a tree.
+
+17:59.858 --> 18:01.236
+Time: 20 seconds.
+
+18:03.006 --> 18:03.804
+Question 8.
+
+18:03.804 --> 18:06.776
+Which of Tansley’s statements is correct?
+
+18:06.776 --> 18:08.226
+A, Statement 1 only.
+
+18:08.226 --> 18:09.676
+B, Statement 2 only.
+
+18:09.676 --> 18:11.054
+C, Both statements.
+
+18:11.674 --> 18:13.281
+So what is it really asking?
+
+18:13.281 --> 18:15.175
+How does each method treat rates?
+
+18:15.175 --> 18:17.184
+Do they agree for fixed cash flows?
+
+18:17.804 --> 18:18.907
+Where do we look?
+
+18:18.907 --> 18:20.141
+Paragraphs 4 and 5.
+
+18:20.761 --> 18:22.366
+So, what we need from the case.
+
+18:22.986 --> 18:27.834
+Statements: one rate per maturity; step-up agrees, from paragraphs 4 and 5.
+
+18:29.004 --> 18:29.583
+The rule.
+
+18:29.583 --> 18:31.772
+Zero curve: one rate per maturity.
+
+18:31.772 --> 18:33.896
+Tree: a spread of one-year rates.
+
+18:33.896 --> 18:36.149
+And our numbers are right under it.
+
+18:36.769 --> 18:37.631
+Your turn first.
+
+18:37.631 --> 18:41.726
+Have a go with these numbers, then press play and we will check it together.
+
+18:44.846 --> 18:46.309
+Right, here's how I'd work it.
+
+18:47.129 --> 18:52.377
+First, Statement 1: the zero curve has one rate per maturity; the tree has several
+
+18:52.377 --> 18:53.913
+one-year rates per year.
+
+18:53.913 --> 18:54.425
+Correct.
+
+18:55.045 --> 18:58.489
+Then, Statement 2: the step-up’s cash flows are fixed,
+
+18:58.489 --> 19:01.295
+so a calibrated tree matches the zero curve.
+
+19:01.295 --> 19:01.806
+Correct.
+
+19:02.976 --> 19:04.209
+Which one would you pick?
+
+19:04.209 --> 19:05.838
+Let us check each option in turn.
+
+19:07.658 --> 19:10.640
+A is incorrect because Statement 2 is also correct.
+
+19:11.260 --> 19:14.344
+B is incorrect because Statement 1 is also correct.
+
+19:14.964 --> 19:19.859
+C is correct because the methods differ in how they model rates but agree exactly
+
+19:19.859 --> 19:21.128
+for fixed cash flows.
+
+19:21.748 --> 19:23.018
+So the answer is C.
+
+19:23.638 --> 19:25.743
+Remember it: Same curve, same answer.
+
+19:26.363 --> 19:27.741
+Time: 20 seconds.
+
+19:28.361 --> 19:29.237
+Still unsure?
+
+19:29.237 --> 19:33.008
+Rewatch the Arbitrage-free lesson on zero curve vs tree.
+
+19:34.778 --> 19:35.565
+That's case 2.
+
+19:35.565 --> 19:37.419
+Check your answers against these.
+
+19:38.039 --> 19:39.568
+Here is what this case trained.
+
+19:41.738 --> 19:43.268
+Same curve, same answer.
+
+19:43.268 --> 19:47.604
+For an option-free bond, the zero curve and a calibrated tree agree.
+
+19:48.224 --> 19:49.811
+Wider tree, same price.
+
+19:49.811 --> 19:53.261
+Volatility only matters once a bond has an option.
+
+19:53.881 --> 19:55.977
+Cash flows that react need a tree.
+
+19:55.977 --> 19:58.320
+Callable, putable, capped and floored.
+
+19:58.940 --> 20:01.003
+Calibrate first, value second.
+
+20:01.003 --> 20:03.890
+An uncalibrated tree misprices everything.
+
+20:04.510 --> 20:07.397
+Next: LOS 7, pathwise valuation.

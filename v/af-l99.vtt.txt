@@ -1,0 +1,316 @@
+WEBVTT
+
+00:00.120 --> 00:05.071
+This video is all about the calculator, for the Arbitrage-Free Valuation reading.
+
+00:05.071 --> 00:06.416
+Here's a B A two Plus.
+
+00:06.416 --> 00:11.000
+We'll press every key you need, in order, so you can follow along on yours.
+
+00:11.620 --> 00:12.419
+Five things.
+
+00:12.419 --> 00:15.882
+A O S or chain mode, for valuing a bond in one line.
+
+00:15.882 --> 00:17.614
+The next rate up the tree.
+
+00:17.614 --> 00:19.612
+The volatility from two rates.
+
+00:19.612 --> 00:21.143
+A whole tree in memory.
+
+00:21.143 --> 00:23.208
+And one path, then the average.
+
+00:24.578 --> 00:26.234
+The keys for this module.
+
+00:26.234 --> 00:29.480
+e to the x is the gold second function above L N.
+
+00:29.480 --> 00:31.004
+Press second, then L N.
+
+00:31.004 --> 00:33.456
+That's for the next rate up the tree.
+
+00:34.076 --> 00:38.504
+L N on its own is the natural log, for the volatility from two rates.
+
+00:39.124 --> 00:41.551
+Store and recall, to keep node values.
+
+00:41.551 --> 00:44.616
+Brackets, for averaging two nodes and for paths.
+
+00:45.236 --> 00:48.445
+And the square root and y to the x keys, for spot rates.
+
+00:49.815 --> 00:52.270
+Now the setting that catches people out.
+
+00:52.270 --> 00:55.338
+Your calculator works in chain mode or A O S mode,
+
+00:55.338 --> 00:58.099
+and the same keys can give different answers.
+
+00:58.719 --> 01:00.765
+Take Nadia's four percent bond,
+
+01:00.765 --> 01:05.185
+valued with the spot rates in one line: four over one point oh two,
+
+01:05.185 --> 01:08.616
+plus four over one point oh five oh seven five four,
+
+01:08.616 --> 01:13.235
+plus a hundred and four over one point oh nine three three seven five.
+
+01:13.855 --> 01:18.175
+In chain mode, the factory setting, the calculator works left to right,
+
+01:18.175 --> 01:19.392
+like a till receipt.
+
+01:19.392 --> 01:22.130
+It divides the whole running total each time.
+
+01:22.130 --> 01:25.416
+So it gives a hundred and two point oh one three four.
+
+01:25.416 --> 01:25.781
+Wrong.
+
+01:26.401 --> 01:30.204
+In A O S mode, it divides first and adds after, like Excel.
+
+01:30.204 --> 01:34.136
+A hundred and two point eight four six seven, which is right.
+
+01:34.756 --> 01:36.553
+So here A O S gets it right.
+
+01:36.553 --> 01:38.414
+Neither mode is always right.
+
+01:38.414 --> 01:39.697
+Brackets always are.
+
+01:41.067 --> 01:43.679
+So how do you know which mode you're in?
+
+01:43.679 --> 01:45.050
+Press second, format.
+
+01:45.050 --> 01:47.400
+The screen shows the decimal places.
+
+01:47.400 --> 01:51.513
+Then press down four times, and the screen says A O S or C H N.
+
+01:52.133 --> 01:53.965
+To swap it, press second, set.
+
+01:53.965 --> 01:55.674
+Then second, quit, to leave.
+
+01:56.294 --> 02:00.052
+And the fix that works in either mode: brackets round each term.
+
+02:00.052 --> 02:03.516
+A hundred and two point eight four six seven in both modes.
+
+02:04.136 --> 02:08.825
+My suggestion: keep A O S, which works like Excel and like maths on paper,
+
+02:08.825 --> 02:12.120
+and put brackets round anything you want done first.
+
+02:13.490 --> 02:15.033
+The next rate up the tree.
+
+02:15.033 --> 02:19.424
+Nadia's volatility is fifteen percent, so two sigma is nought point three.
+
+02:20.044 --> 02:24.906
+Two point five six seven eight, times, point three, second, e to the x.
+
+02:24.906 --> 02:30.589
+e to the x turns the point three into one point three four nine nine straight away.
+
+02:30.589 --> 02:33.466
+Then equals: three point four six six two.
+
+02:34.086 --> 02:38.434
+For e to the two sigma on its own: point three, second, e to the x.
+
+02:39.054 --> 02:43.786
+Two steps up uses e to the four sigma: two point nine four five four,
+
+02:43.786 --> 02:46.804
+times point six, second, e to the x, equals.
+
+02:46.804 --> 02:52.427
+Five point three six six nine, the top of year two, give or take the last decimal.
+
+02:53.047 --> 02:57.515
+Because e to the x works on the screen straight away, this is safe in both modes.
+
+02:58.885 --> 03:02.170
+Going backwards, from two rates to the volatility.
+
+03:02.170 --> 03:06.899
+Three point four six six two, divided by two point five six seven eight,
+
+03:06.899 --> 03:09.789
+equals gives one point three four nine nine.
+
+03:10.409 --> 03:11.967
+L N: nought point three.
+
+03:11.967 --> 03:16.057
+Divided by two, equals: nought point one five, fifteen percent.
+
+03:16.677 --> 03:20.198
+If the rates are two steps apart, divide by four instead.
+
+03:20.198 --> 03:21.063
+Fifteen again.
+
+03:21.683 --> 03:25.026
+Press equals before L N, so the log is of the ratio,
+
+03:25.026 --> 03:27.147
+not of the last number you typed.
+
+03:28.517 --> 03:30.218
+Now a whole tree in memory.
+
+03:30.218 --> 03:31.857
+Nadia's four percent bond.
+
+03:31.857 --> 03:36.584
+Number the memories the way the tree reads: top to bottom, last year first.
+
+03:37.204 --> 03:42.195
+Year two: a hundred and four, divided by one point oh five three six six eight,
+
+03:42.195 --> 03:45.101
+equals, ninety-eight point seven oh two eight.
+
+03:45.101 --> 03:46.112
+Store it in one.
+
+03:46.112 --> 03:50.345
+Do the middle and bottom the same way, into memories two and three.
+
+03:50.965 --> 03:56.384
+Year one, upper node: open bracket, recall one, plus, recall two, close bracket,
+
+03:56.384 --> 03:58.688
+divided by two, plus four, equals.
+
+03:58.688 --> 04:01.804
+Divide by one point oh three four six six two,
+
+04:01.804 --> 04:04.717
+equals: ninety-nine point nine oh oh three.
+
+04:04.717 --> 04:05.868
+Store it in four.
+
+04:06.488 --> 04:11.236
+The lower node, from memories two and three: a hundred and one point nine oh seven.
+
+04:11.236 --> 04:12.208
+Store it in five.
+
+04:12.829 --> 04:17.525
+And today, from four and five: a hundred and two point eight four six seven.
+
+04:17.525 --> 04:20.986
+You never retype a node value, so you never mistype one.
+
+04:22.356 --> 04:23.642
+Pathwise valuation.
+
+04:23.642 --> 04:28.923
+Path one, up then up: four over one point oh two, plus four over, in brackets,
+
+04:28.923 --> 04:32.918
+one point oh two times one point oh three four six six two,
+
+04:32.918 --> 04:37.589
+plus a hundred and four over all three rates multiplied, in brackets.
+
+04:37.589 --> 04:41.177
+Equals: a hundred and one point two three seven four.
+
+04:41.798 --> 04:46.128
+Store it in one, then do the other three paths into memories two, three and four.
+
+04:46.748 --> 04:49.593
+Then recall all four, add them up in brackets,
+
+04:49.593 --> 04:53.613
+and divide by four: a hundred and two point eight four six seven.
+
+04:54.983 --> 04:56.752
+Your turn, on your calculator.
+
+04:56.752 --> 04:59.169
+A node's rate is three point two percent.
+
+04:59.169 --> 05:03.472
+The next two values are ninety-nine point four and a hundred point eight,
+
+05:03.472 --> 05:05.535
+and the coupon is three and a half.
+
+05:05.535 --> 05:06.832
+What's the value here?
+
+05:06.832 --> 05:11.607
+And what's the volatility if two neighbouring rates are four point four and three
+
+05:11.607 --> 05:12.904
+point two six percent?
+
+05:24.044 --> 05:28.526
+Bracket the two values, divide by two, add three point five, equals,
+
+05:28.526 --> 05:33.798
+divide by one point oh three two, equals: a hundred point three eight seven six.
+
+05:34.418 --> 05:38.413
+And four point four over three point two six, equals, L N,
+
+05:38.413 --> 05:41.031
+divided by two: nought point one five.
+
+05:41.031 --> 05:42.134
+Fifteen percent.
+
+05:43.504 --> 05:44.046
+To recap.
+
+05:44.046 --> 05:47.240
+Keep A O S, and bracket anything you want done first.
+
+05:47.860 --> 05:51.895
+The next rate up is the rate times two sigma, second, e to the x.
+
+05:52.515 --> 05:56.129
+The volatility is the ratio, L N, divided by two.
+
+05:56.749 --> 06:01.788
+And for trees, store the values top to bottom, last year first, then recall them.
+
+06:01.788 --> 06:04.650
+Next up, every formula and must-remember fact.

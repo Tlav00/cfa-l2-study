@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arbitrage-Free Valuation item sets</title>
+<meta name="claude:search" content="Interactive CFA Level II practice page for The Arbitrage-Free Valuation Framework. Five item sets covering value at the spot curve, arbitrage trades, forward rates, value additivity, binomial tree rates, calibration, backward induction, zero curve vs tree, path counts, one-path and pathwise valuation, Monte Carlo drift adjustments, term structure models (CIR, Vasicek, Ho-Lee) and volatility from tree rates. Name the pattern, answer, rate your confidence, then see the working, the traps and a rule to keep. Highlighting included.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--muted:light-dark(#596067,#9eabad);--rule:light-dark(#dde1e3,#26363c);--panel:light-dark(#f2f5f5,#132228);--teal:light-dark(#0b5d63,#72c9ce);--head:light-dark(#0b5d63,#0c3a3f);--green:light-dark(#1b7442,#66d398);--red:light-dark(#b3261e,#ff9188);--gbg:light-dark(#e7f3eb,#123026);--rbg:light-dark(#fbeceb,#3a1d1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:920px;margin-left:auto;margin-right:auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.1;margin:0 0 12px}
+h1{font-size:clamp(34px,6vw,50px)}h2{font-size:clamp(26px,4vw,34px)}h3{font-size:20px}
+h4{font-size:15px;margin:16px 0 6px}
+p{margin:0 0 12px}
+q{font-style:italic}
+.m{color:var(--muted)}.t{color:var(--teal)}.g{color:var(--green)}.r{color:var(--red)}
+.scroll{overflow-x:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.top{background:var(--head);color:#fff}
+.top .sub{opacity:.85;font-size:15px}
+.top .lede{font-size:17px;max-width:62ch;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:12px;margin-top:24px}
+.stats>div{border-top:1px solid rgba(255,255,255,.35);padding-top:10px;display:flex;flex-direction:column}
+.big{font-family:"Libre Caslon Text",Georgia,serif;font-size:40px;line-height:1.05}
+.how{border-bottom:1px solid var(--rule)}
+.flow{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;counter-reset:f}
+.flow li{counter-increment:f;background:var(--panel);border-radius:12px;padding:14px 16px}
+.flow li::before{content:counter(f);display:block;font-family:"Libre Caslon Text",Georgia,serif;font-size:28px;color:var(--teal);line-height:1}
+.setnav{display:flex;gap:8px;padding-bottom:4px}
+.setnav a{flex:none;color:var(--ink);text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:9px 14px;font-size:15px}
+.setnav a:hover{border-color:var(--teal);color:var(--teal)}
+.set{border-bottom:1px solid var(--rule)}
+.sethead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:16px}
+.lvl{color:var(--teal);font-weight:600;margin:0 0 4px}
+.tbtn{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:10px 16px;min-height:44px}
+.tbtn.on{border-color:var(--teal);color:var(--teal);font-variant-numeric:tabular-nums}
+.case{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start;margin-bottom:8px}
+@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr)}}
+.vig p{max-width:66ch}
+.ex{margin:0 0 16px;background:var(--panel);border-radius:12px;padding:14px 16px}
+.ex figcaption{font-weight:600;margin-bottom:6px}
+table{border-collapse:collapse;width:100%}
+th{font-size:13px;font-weight:500;color:var(--muted);text-align:left;padding:4px 8px 6px 0;border-bottom:1px solid var(--rule)}
+td{padding:7px 8px 7px 0;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}
+th:not(:first-child),td:not(:first-child){text-align:right}
+tr:last-child td{border-bottom:0}
+.q{border-top:1px solid var(--rule);padding-block:26px}
+.q h3{font-size:15px;font-family:Inter,"Segoe UI",system-ui,sans-serif;font-weight:600;color:var(--teal);margin-bottom:6px}
+.stem{font-size:18px;max-width:66ch}
+.step{margin:16px 0}
+.step label,.lab{display:block;font-weight:600;margin-bottom:8px}
+.n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--panel);color:var(--teal);font-size:13px;margin-right:6px}
+.pat{font:inherit;font-size:16px;min-height:44px;width:100%;max-width:440px;padding:8px 10px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink)}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;min-height:48px;padding:11px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--bg)}
+.opt .L{font-weight:600;color:var(--teal);flex:none;width:18px}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.sel{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.opt.is-ans{border-color:var(--green);background:var(--gbg);box-shadow:none}
+.opt.is-wrong{border-color:var(--red);background:var(--rbg);box-shadow:none}
+.opt:disabled{cursor:default}
+.cfs{display:flex;flex-wrap:wrap;gap:8px}
+.cf{display:flex;flex-direction:column;align-items:center;min-width:92px;min-height:48px;padding:8px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);font-weight:600}
+.cf small{font-weight:400;color:var(--muted);font-size:13px}
+.cf.sel{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.cf:disabled{cursor:default}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.check{background:var(--teal);color:var(--bg);border:0;border-radius:10px;padding:12px 22px;min-height:48px;font-weight:600}
+.check:disabled{opacity:.4;cursor:default}
+.nudge{background:none;border:0;color:var(--teal);text-decoration:underline;min-height:44px;padding:0 6px}
+.nudgetext{background:var(--panel);border-radius:10px;padding:10px 14px;margin-top:10px}
+.verdict{font-size:18px;margin:18px 0 10px}
+.verdict.ok b{color:var(--green)}.verdict.no b{color:var(--red)}
+.verdict .pl{display:block;font-size:15px;color:var(--muted);margin-top:4px}
+.sure{border:1px solid var(--red);border-radius:10px;padding:10px 14px;margin:10px 0}
+.exp{background:var(--panel);border-radius:12px;padding:14px 18px;margin:10px 0}
+.exp ol,.exp ul{padding-left:22px;margin:0}
+.exp li{margin:4px 0}
+.traps{list-style:none;padding-left:0!important}
+.trap{color:var(--red);font-weight:600}
+.rule{margin:14px 0 0;border-top:1px solid var(--rule);padding-top:10px}
+.key{margin-bottom:4px}
+.setfoot{padding-top:10px}
+.reset{background:none;border:1px solid var(--rule);border-radius:999px;padding:10px 16px;min-height:44px;color:var(--muted)}
+.akey{margin-top:24px}
+.js .akey{display:none}
+.results .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:24px;margin-bottom:20px}
+.results ul{padding-left:20px;margin:0}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 44px;align-items:center;gap:8px;margin:6px 0;font-size:15px}
+.bar .tr{display:block;height:10px;background:var(--panel);border-radius:5px;overflow:hidden}
+.bar .fl{display:block;height:100%;background:var(--teal)}
+.copy{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#copybtn{background:var(--teal);color:var(--bg);border:0;border-radius:10px;padding:12px 20px;min-height:48px;font-weight:600}
+#copytext[hidden]{display:none}#copytext{display:block;width:100%;margin-top:12px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:10px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.wide{max-width:1240px;margin-left:auto;margin-right:auto}
+.ck{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.ccol{margin-bottom:8px}
+.cin .vig p{max-width:66ch}
+.sofar{border-top:1px solid var(--rule);padding-top:12px;margin-top:4px}
+.sofar h3{font-size:17px;margin-bottom:8px}
+.sf{list-style:none;padding:0;margin:0;font-size:15px}
+.sf li{padding:5px 0;border-bottom:1px solid var(--rule)}
+.sf li:last-child{border-bottom:0}
+.sf li b{margin-right:6px}
+.sf li.ok b{color:var(--green)}.sf li.no b{color:var(--red)}
+@media(min-width:1080px){
+.sgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:start}
+.ccol{position:sticky;top:12px;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;background:var(--panel);border-radius:14px;padding:18px 20px;margin-bottom:0}
+.ccol .ex{background:var(--bg)}
+.ccol .vig p{font-size:15.5px}
+.qcol>.q:first-child{border-top:0;padding-top:4px}
+}
+mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hltool{position:fixed;z-index:70;left:0;top:0}
+.hltool[hidden]{display:none}
+.hltool button{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:600;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap}
+.tip{display:flex;gap:12px;align-items:flex-start;background:var(--panel);border-radius:12px;padding:12px 14px;max-width:72ch}
+.tip .sw{flex:none;width:18px;height:18px;border-radius:4px;background:light-dark(#ffe27a,#6a5412);margin-top:3px}
+.hlreset{margin-left:8px}
+.setfoot{display:flex;flex-wrap:wrap;gap:8px}.setfoot .hlreset{margin-left:0}
+.hls{margin-bottom:20px}.hls ul{padding-left:20px}.hls li{margin:6px 0}
+.casefab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:var(--teal);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:600;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.casefab[hidden]{display:none}
+@media(min-width:1080px){.casefab{display:none!important}}
+.shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4)}
+.shade[hidden],.sheet[hidden]{display:none}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.shhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--rule)}
+.shhead p{margin:0;font-family:"Libre Caslon Text",Georgia,serif;font-size:20px}
+#sheetx{background:none;border:1px solid var(--rule);border-radius:999px;padding:8px 16px;min-height:44px}
+.shbody{overflow:auto;overscroll-behavior:contain;padding:14px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+body.noscroll{overflow:hidden}
+
+.calc{background:var(--panel);border-radius:10px;padding:10px 12px;margin:10px 0;line-height:2}
+.calc kbd{display:inline-block;font:600 13px/1 Inter,system-ui,sans-serif;border:1px solid var(--ink);border-radius:5px;padding:4px 6px;margin:0 1px;background:var(--bg);white-space:nowrap}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="top band"><div class="w">
+<p class="sub">CFA Level II · Fixed Income: The Arbitrage-Free Valuation Framework</p>
+<h1>Arbitrage-Free Valuation item sets</h1>
+<p class="lede">Five cases, four questions each, getting harder as you go. Later questions build on earlier answers, like the exam. Every number is new: nothing from the guide or the videos.</p>
+<div class="stats" aria-live="polite">
+<div><span class="big" id="st-done">0/20</span><span>answered</span></div>
+<div><span class="big" id="st-right">0</span><span>correct</span></div>
+<div><span class="big" id="st-pat">0</span><span>patterns named right</span></div>
+<div><span class="big" id="st-sure">0</span><span>sure and wrong</span></div>
+</div>
+</div></header>
+<section class="band how"><div class="w">
+<h2>How each question works</h2>
+<ol class="flow">
+<li><b>Name the pattern.</b> Spotting the type of question is half the battle in the exam.</li>
+<li><b>Pick A, B or C.</b> Answer before you see anything: recalling it yourself is what makes it stick.</li>
+<li><b>Say how sure you are.</b> If you were certain and wrong, that's the one to write down.</li>
+<li><b>Check.</b> See the working, the trap behind each wrong answer, and a rule to keep.</li>
+</ol>
+<p class="tip"><span class="sw" aria-hidden="true"></span><span><b>Highlight as you read.</b> Select any words in a case, exhibit, question or working, then tap <b>Highlight</b>. Tap a highlight to remove it. Your highlights are listed in the results.</span></p>
+<p class="m">The case stays beside the questions on a wide screen, with your answers so far under it. On a phone, tap <b>Case</b> at the bottom of the screen. Exam pace is about 3 minutes a question, so 12 minutes a set. Everything stays in this browser.</p>
+<nav class="scroll setnav"><a href="#set-1" data-navset="1">1. Thornfield Advisers</a><a href="#set-2" data-navset="2">2. Kessington Bank</a><a href="#set-3" data-navset="3">3. Fenmoor Insurance</a><a href="#set-4" data-navset="4">4. Pendle Investments</a><a href="#set-5" data-navset="5">5. Corrigan Capital</a><a href="#results">Results</a></nav>
+</div></section>
+
+<section class="set band" id="set-1" data-set="1" data-los="a1 a2" data-mod="afv"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 1 · Warm-up</p><h2>Thornfield Advisers</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-1" data-set="1">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-1" aria-label="Case for item set 1"><div class="cin" id="cin-1">
+<p class="ck">The case · Thornfield Advisers</p>
+<div class="vig"><p data-hl data-hll="Item set 1 case" id="hb-1-c0">Maya Lindqvist, an analyst at Thornfield Advisers, uses the government spot rates in Exhibit 1. Government bonds pay annual coupons and have a face value of 100.</p><p data-hl data-hll="Item set 1 case" id="hb-1-c1">She looks at a 3-year government bond with a <b>3.25%</b> coupon, which trades at <b>102.30</b>.</p><p data-hl data-hll="Item set 1 case" id="hb-1-c2">Lindqvist tells a colleague: <q>The bond must be worth exactly what its three cash flows are worth as separate zero-coupon bonds.</q></p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 1, Exhibit 1: Government spot rates" id="hb-1-x0"><figcaption>Exhibit 1: Government spot rates</figcaption><div class="scroll"><table><thead><tr><th>Maturity</th><th>Spot rate</th></tr></thead><tbody><tr><td>1 year</td><td>1.60%</td></tr><tr><td>2 years</td><td>2.10%</td></tr><tr><td>3 years</td><td>2.55%</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-1"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-1">
+<article class="q" id="q-1-1" data-q="1-1" data-ans="1" data-pats="vspot" data-los="a2" data-short="Value 102.05">
+<h3>Question 1.1</h3>
+<p class="stem" data-hl data-hll="Question 1.1" id="hb-1-s1">The arbitrage-free value of the 3-year bond is closest to:</p>
+<div class="step"><label for="pat-1-1"><span class="n">1</span> What type of question is this?</label><select id="pat-1-1" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-1-0" data-i="0" data-trap="one rate for all"><span class="L">A</span><span>102.00</span></button><button type="button" class="opt" id="opt-1-1-1" data-i="1" data-trap=""><span class="L">B</span><span>102.05</span></button><button type="button" class="opt" id="opt-1-1-2" data-i="2" data-trap="price as value"><span class="L">C</span><span>102.30</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-1" hidden>Discount each cash flow at the spot rate for its own year.</p>
+<div class="slot" id="slot-1-1"></div>
+</article><article class="q" id="q-1-2" data-q="1-2" data-ans="1" data-pats="varb" data-los="a1" data-short="Sell bond, buy strips: 0.25">
+<h3>Question 1.2</h3>
+<p class="stem" data-hl data-hll="Question 1.2" id="hb-1-s2">Using your answer to the previous question, the arbitrage trade, and the profit per 100 of par, is to:</p>
+<div class="step"><label for="pat-1-2"><span class="n">1</span> What type of question is this?</label><select id="pat-1-2" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-2-0" data-i="0" data-trap="wrong direction"><span class="L">A</span><span>buy the bond and sell the strips, earning about 0.25</span></button><button type="button" class="opt" id="opt-1-2-1" data-i="1" data-trap=""><span class="L">B</span><span>sell the bond and buy the strips, earning about 0.25</span></button><button type="button" class="opt" id="opt-1-2-2" data-i="2" data-trap="yield-based value"><span class="L">C</span><span>sell the bond and buy the strips, earning about 0.30</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-2" hidden>Which is dear: the bond at 102.30, or its cash flows?</p>
+<div class="slot" id="slot-1-2"></div>
+</article><article class="q" id="q-1-3" data-q="1-3" data-ans="0" data-pats="vfwd" data-los="a2" data-short="f(2,1) = 3.46%">
+<h3>Question 1.3</h3>
+<p class="stem" data-hl data-hll="Question 1.3" id="hb-1-s3">The 1-year forward rate two years from now is closest to:</p>
+<div class="step"><label for="pat-1-3"><span class="n">1</span> What type of question is this?</label><select id="pat-1-3" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-3-0" data-i="0" data-trap=""><span class="L">A</span><span>3.46%</span></button><button type="button" class="opt" id="opt-1-3-1" data-i="1" data-trap="wrong forward"><span class="L">B</span><span>2.60%</span></button><button type="button" class="opt" id="opt-1-3-2" data-i="2" data-trap="average"><span class="L">C</span><span>2.33%</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-3" hidden>Three years at 2.55% = two years at 2.10%, then one year at the forward.</p>
+<div class="slot" id="slot-1-3"></div>
+</article><article class="q" id="q-1-4" data-q="1-4" data-ans="2" data-pats="vlaw" data-los="a1" data-short="Value additivity">
+<h3>Question 1.4</h3>
+<p class="stem" data-hl data-hll="Question 1.4" id="hb-1-s4">Lindqvist's statement relies most directly on the principle of:</p>
+<div class="step"><label for="pat-1-4"><span class="n">1</span> What type of question is this?</label><select id="pat-1-4" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-4-0" data-i="0" data-trap="dominance"><span class="L">A</span><span>dominance</span></button><button type="button" class="opt" id="opt-1-4-1" data-i="1" data-trap="a theory of the curve"><span class="L">B</span><span>the pure expectations theory</span></button><button type="button" class="opt" id="opt-1-4-2" data-i="2" data-trap=""><span class="L">C</span><span>value additivity</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-4" hidden>She says the whole is worth the sum of its parts.</p>
+<div class="slot" id="slot-1-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-1" data-set="1">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-1" data-set="1">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-1"><h3>Answer key: item set 1</h3><div class="exp" id="exp-1-1"><div id="hb-1-w1" class="hbw" data-hl data-hll="Question 1.1 working">
+<p class="key"><b>Question 1.1: B</b> · Pattern: <b class="t">Value at the spot curve</b></p>
+<h4>Working</h4><ol><li>3.25 ÷ 1.016 = 3.1988; 3.25 ÷ 1.021² = 3.1177; 103.25 ÷ 1.0255³ = 95.7377.</li><li>Total = <b class="g">102.05</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> 3.25 <kbd>÷</kbd> 1.016 <kbd>+</kbd> 3.25 <kbd>÷</kbd> 1.021 <kbd>x²</kbd> <kbd>+</kbd> 103.25 <kbd>÷</kbd> 1.0255 <kbd>y^x</kbd> 3 <kbd>=</kbd> → 102.0542</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: one rate for all.</span> Discounts every cash flow at 2.55%, the 3-year spot rate. Earlier cash flows need their own, lower spot rates.</li><li><b class="r">C</b> <span class="trap">Trap: price as value.</span> The price is what the market charges, not what the cash flows are worth.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Arbitrage-free value = each cash flow discounted at its own spot rate.</p>
+</div></div><div class="exp" id="exp-1-2"><div id="hb-1-w2" class="hbw" data-hl data-hll="Question 1.2 working">
+<p class="key"><b>Question 1.2: B</b> · Pattern: <b class="t">Arbitrage check and trade</b></p>
+<h4>Working</h4><ol><li>The bond trades at 102.30, above its value of 102.05: it is dear.</li><li>Sell the bond, buy the three strips for 102.05, and keep <b class="g">0.25</b> today with no risk.</li></ol><p class="calc"><b>On the BA II Plus:</b> 102.30 <kbd>−</kbd> 102.0542 <kbd>=</kbd> → 0.2458</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: wrong direction.</span> You buy the cheap side and sell the dear side. Here the bond is dear.</li><li><b class="r">C</b> <span class="trap">Trap: yield-based value.</span> Uses the one-rate value from the previous trap.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Price above value: sell the bond, buy the strips. Below: the reverse.</p>
+</div></div><div class="exp" id="exp-1-3"><div id="hb-1-w3" class="hbw" data-hl data-hll="Question 1.3 working">
+<p class="key"><b>Question 1.3: A</b> · Pattern: <b class="t">Forward from spot rates</b></p>
+<h4>Working</h4><ol><li>1 + f = 1.0255³ ÷ 1.021² = 1.03456.</li><li>f = <b class="g">3.46%</b>, above the 3-year spot rate, as it must be on a rising curve.</li></ol><p class="calc"><b>On the BA II Plus:</b> 1.0255 <kbd>y^x</kbd> 3 <kbd>÷</kbd> 1.021 <kbd>x²</kbd> <kbd>=</kbd> <kbd>−</kbd> 1 <kbd>=</kbd> → 0.03456</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: wrong forward.</span> That is the rate one year from now, from the 1- and 2-year spot rates.</li><li><b class="r">C</b> <span class="trap">Trap: average.</span> Averages two spot rates. Forwards come from the growth factors.</li></ul>
+<p class="rule"><b>Rule to keep:</b> (1 + Sₙ)ⁿ = (1 + Sₙ₋₁)ⁿ⁻¹ × (1 + f).</p>
+</div></div><div class="exp" id="exp-1-4"><div id="hb-1-w4" class="hbw" data-hl data-hll="Question 1.4 working">
+<p class="key"><b>Question 1.4: C</b> · Pattern: <b class="t">Law of one price, additivity, dominance</b></p>
+<h4>Working</h4><ol><li>A coupon bond is a bundle of zero-coupon bonds.</li><li>The whole must be worth the sum of its parts, or you could strip or rebuild it for a profit: <b class="g">value additivity</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: dominance.</span> Dominance is about one asset paying more in every outcome.</li><li><b class="r">B</b> <span class="trap">Trap: a theory of the curve.</span> Expectations theory explains the shape of the curve, not why a bond equals its strips.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Whole = sum of the parts is value additivity. Better in every state is dominance.</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-2" data-set="2" data-los="a3 a4 a6" data-mod="afv"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 2 · Core</p><h2>Kessington Bank</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-2" data-set="2">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-2" aria-label="Case for item set 2"><div class="cin" id="cin-2">
+<p class="ck">The case · Kessington Bank</p>
+<div class="vig"><p data-hl data-hll="Item set 2 case" id="hb-2-c0">Tom Barraclough, at Kessington Bank, is building a binomial interest rate tree for government bonds. He assumes interest rate volatility of <b>14%</b> and calibrates the tree to the par rates in Exhibit 1.</p><p data-hl data-hll="Item set 2 case" id="hb-2-c1">Exhibit 2 shows his tree with two rates missing.</p><p data-hl data-hll="Item set 2 case" id="hb-2-c2">On his first attempt at the year-2 rates, the tree valued the 3-year par bond at <b>100.18</b>. Barraclough then said:</p><p data-hl data-hll="Item set 2 case" id="hb-2-c3"><b>Statement 1:</b> <q>My year-2 rates were too low.</q>  <b>Statement 2:</b> <q>To fix it, I should raise the volatility.</q></p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 2, Exhibit 1: Government par rates" id="hb-2-x0"><figcaption>Exhibit 1: Government par rates</figcaption><div class="scroll"><table><thead><tr><th>Maturity</th><th>Par rate</th></tr></thead><tbody><tr><td>1 year</td><td>1.40%</td></tr><tr><td>2 years</td><td>1.95%</td></tr><tr><td>3 years</td><td>2.45%</td></tr></tbody></table></div></figure><figure class="ex" data-hl data-hll="Item set 2, Exhibit 2: Calibrated tree (one-year rates)" id="hb-2-x1"><figcaption>Exhibit 2: Calibrated tree (one-year rates)</figcaption><div class="scroll"><table><thead><tr><th>Year 0</th><th>Year 1</th><th>Year 2</th></tr></thead><tbody><tr><td></td><td></td><td>4.5469%</td></tr><tr><td></td><td>?</td><td></td></tr><tr><td>1.4000%</td><td></td><td>?</td></tr><tr><td></td><td>2.1652%</td><td></td></tr><tr><td></td><td></td><td>2.5972%</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-2"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-2">
+<article class="q" id="q-2-1" data-q="2-1" data-ans="2" data-pats="vadj" data-los="a3" data-short="Upper year-1 = 2.86%">
+<h3>Question 2.1</h3>
+<p class="stem" data-hl data-hll="Question 2.1" id="hb-2-s1">The missing year-1 rate is closest to:</p>
+<div class="step"><label for="pat-2-1"><span class="n">1</span> What type of question is this?</label><select id="pat-2-1" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-1-0" data-i="0" data-trap="e^σ"><span class="L">A</span><span>2.49%</span></button><button type="button" class="opt" id="opt-2-1-1" data-i="1" data-trap="1 + 2σ"><span class="L">B</span><span>2.77%</span></button><button type="button" class="opt" id="opt-2-1-2" data-i="2" data-trap=""><span class="L">C</span><span>2.86%</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-1" hidden>How far apart are neighbouring rates in a lognormal tree?</p>
+<div class="slot" id="slot-2-1"></div>
+</article><article class="q" id="q-2-2" data-q="2-2" data-ans="0" data-pats="vadj" data-los="a3" data-short="Middle year-2 = 3.44%">
+<h3>Question 2.2</h3>
+<p class="stem" data-hl data-hll="Question 2.2" id="hb-2-s2">The missing year-2 rate is closest to:</p>
+<div class="step"><label for="pat-2-2"><span class="n">1</span> What type of question is this?</label><select id="pat-2-2" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-2-0" data-i="0" data-trap=""><span class="L">A</span><span>3.44%</span></button><button type="button" class="opt" id="opt-2-2-1" data-i="1" data-trap="average"><span class="L">B</span><span>3.57%</span></button><button type="button" class="opt" id="opt-2-2-2" data-i="2" data-trap="e^σ"><span class="L">C</span><span>2.99%</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-2" hidden>Start from the lowest year-2 rate and step up once.</p>
+<div class="slot" id="slot-2-2"></div>
+</article><article class="q" id="q-2-3" data-q="2-3" data-ans="0" data-pats="vcal" data-los="a4" data-short="Statement 1 only">
+<h3>Question 2.3</h3>
+<p class="stem" data-hl data-hll="Question 2.3" id="hb-2-s3">Which of Barraclough's statements is correct?</p>
+<div class="step"><label for="pat-2-3"><span class="n">1</span> What type of question is this?</label><select id="pat-2-3" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-3-0" data-i="0" data-trap=""><span class="L">A</span><span>Statement 1 only</span></button><button type="button" class="opt" id="opt-2-3-1" data-i="1" data-trap="change σ"><span class="L">B</span><span>Statement 2 only</span></button><button type="button" class="opt" id="opt-2-3-2" data-i="2" data-trap="both"><span class="L">C</span><span>Both statements</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-3" hidden>If the value is too high, were the cash flows discounted too much or too little? And is σ something you solve for?</p>
+<div class="slot" id="slot-2-3"></div>
+</article><article class="q" id="q-2-4" data-q="2-4" data-ans="1" data-pats="vzero" data-los="a6 a4" data-short="Stays the same">
+<h3>Question 2.4</h3>
+<p class="stem" data-hl data-hll="Question 2.4" id="hb-2-s4">If Barraclough used 20% volatility and recalibrated, the value of a 3-year, 3% government bond would most likely:</p>
+<div class="step"><label for="pat-2-4"><span class="n">1</span> What type of question is this?</label><select id="pat-2-4" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-4-0" data-i="0" data-trap="wider tree"><span class="L">A</span><span>rise, because the tree is wider</span></button><button type="button" class="opt" id="opt-2-4-1" data-i="1" data-trap=""><span class="L">B</span><span>stay the same</span></button><button type="button" class="opt" id="opt-2-4-2" data-i="2" data-trap="top rates"><span class="L">C</span><span>fall, because the top rates are higher</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-4" hidden>What does a calibrated tree always match, whatever σ is?</p>
+<div class="slot" id="slot-2-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-2" data-set="2">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-2" data-set="2">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-2"><h3>Answer key: item set 2</h3><div class="exp" id="exp-2-1"><div id="hb-2-w1" class="hbw" data-hl data-hll="Question 2.1 working">
+<p class="key"><b>Question 2.1: C</b> · Pattern: <b class="t">Adjacent rates: e^(2σ)</b></p>
+<h4>Working</h4><ol><li>Neighbours sit e<sup>2σ</sup> apart: e<sup>0.28</sup> = 1.3231.</li><li>2.1652% × 1.3231 = <b class="g">2.86%</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> 2.1652 <kbd>×</kbd> .28 <kbd>2ND</kbd> <kbd>eˣ</kbd> <kbd>=</kbd> → 2.8648</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: e^σ.</span> Uses e^0.14. Adjacent nodes are two standard deviations apart.</li><li><b class="r">B</b> <span class="trap">Trap: 1 + 2σ.</span> A straight 28% step. The tree is lognormal, so use e^(2σ).</li></ul>
+<p class="rule"><b>Rule to keep:</b> Upper = lower × e^(2σ).</p>
+</div></div><div class="exp" id="exp-2-2"><div id="hb-2-w2" class="hbw" data-hl data-hll="Question 2.2 working">
+<p class="key"><b>Question 2.2: A</b> · Pattern: <b class="t">Adjacent rates: e^(2σ)</b></p>
+<h4>Working</h4><ol><li>Middle = lowest × e<sup>2σ</sup> = 2.5972% × 1.3231 = <b class="g">3.44%</b>.</li><li>Check: × 1.3231 again gives 4.5469%, the top rate.</li></ol><p class="calc"><b>On the BA II Plus:</b> 2.5972 <kbd>×</kbd> .28 <kbd>2ND</kbd> <kbd>eˣ</kbd> <kbd>=</kbd> → 3.4365</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: average.</span> The simple average of the top and bottom. In a lognormal tree the middle is the geometric step, so it sits below the average.</li><li><b class="r">C</b> <span class="trap">Trap: e^σ.</span> Half the step.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Each step up the same year multiplies by e^(2σ).</p>
+</div></div><div class="exp" id="exp-2-3"><div id="hb-2-w3" class="hbw" data-hl data-hll="Question 2.3 working">
+<p class="key"><b>Question 2.3: A</b> · Pattern: <b class="t">Calibrating the tree</b></p>
+<h4>Working</h4><ol><li>A value above 100 means the cash flows were discounted too little: the year-2 rates were too low. Statement 1 is correct.</li><li>σ is an input. Calibration keeps σ fixed and moves the rates until the par bond prices at 100. Statement 2 is wrong: <b class="g">Statement 1 only</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: change σ.</span> Volatility is chosen first; the rates are what you solve for.</li><li><b class="r">C</b> <span class="trap">Trap: both.</span> Only the rates move during calibration.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Value too high: raise the rates. σ stays fixed while calibrating.</p>
+</div></div><div class="exp" id="exp-2-4"><div id="hb-2-w4" class="hbw" data-hl data-hll="Question 2.4 working">
+<p class="key"><b>Question 2.4: B</b> · Pattern: <b class="t">Zero curve vs tree</b></p>
+<h4>Working</h4><ol><li>At 20%, the year-1 rates become 3.0129% and 2.0196%: wider apart.</li><li>But any calibrated tree reprices the par bonds, so it matches the spot curve. An option-free bond is worth 101.5827 on both trees: <b class="g">it stays the same</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: wider tree.</span> Higher and lower rates offset once the tree is calibrated.</li><li><b class="r">C</b> <span class="trap">Trap: top rates.</span> The lower rates fall too.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Option-free bonds: σ changes the tree, not the value.</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-3" data-set="3" data-los="a5 a6" data-mod="afv"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 3 · Core calculation</p><h2>Fenmoor Insurance</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-3" data-set="3">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-3" aria-label="Case for item set 3"><div class="cin" id="cin-3">
+<p class="ck">The case · Fenmoor Insurance</p>
+<div class="vig"><p data-hl data-hll="Item set 3 case" id="hb-3-c0">Leon Hartley, at Fenmoor Insurance, values a 3-year government bond with a <b>4.25%</b> annual coupon.</p><p data-hl data-hll="Item set 3 case" id="hb-3-c1">He uses the binomial tree in Exhibit 1, which is calibrated to government par rates of <b>2.20%</b>, <b>2.80%</b> and <b>3.30%</b> for 1, 2 and 3 years, with volatility of 16%.</p><p data-hl data-hll="Item set 3 case" id="hb-3-c2">Hartley's manager asks whether the answer would change if he discounted the bond's cash flows at spot rates bootstrapped from the same par rates instead.</p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 3, Exhibit 1: Calibrated tree (one-year rates)" id="hb-3-x0"><figcaption>Exhibit 1: Calibrated tree (one-year rates)</figcaption><div class="scroll"><table><thead><tr><th>Year 0</th><th>Year 1</th><th>Year 2</th></tr></thead><tbody><tr><td></td><td></td><td>5.87%</td></tr><tr><td></td><td>3.97%</td><td></td></tr><tr><td>2.20%</td><td></td><td>4.26%</td></tr><tr><td></td><td>2.88%</td><td></td></tr><tr><td></td><td></td><td>3.10%</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-3"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-3">
+<article class="q" id="q-3-1" data-q="3-1" data-ans="1" data-pats="vnode" data-los="a5" data-short="Top year-2 node 98.47">
+<h3>Question 3.1</h3>
+<p class="stem" data-hl data-hll="Question 3.1" id="hb-3-s1">The value of the bond at the top year-2 node is closest to:</p>
+<div class="step"><label for="pat-3-1"><span class="n">1</span> What type of question is this?</label><select id="pat-3-1" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-1-0" data-i="0" data-trap="coupon left out"><span class="L">A</span><span>94.46</span></button><button type="button" class="opt" id="opt-3-1-1" data-i="1" data-trap=""><span class="L">B</span><span>98.47</span></button><button type="button" class="opt" id="opt-3-1-2" data-i="2" data-trap="wrong node"><span class="L">C</span><span>99.99</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-1" hidden>What does the bond pay one year after year 2?</p>
+<div class="slot" id="slot-3-1"></div>
+</article><article class="q" id="q-3-2" data-q="3-2" data-ans="0" data-pats="vnode" data-los="a5" data-short="Upper year-1 node 99.53">
+<h3>Question 3.2</h3>
+<p class="stem" data-hl data-hll="Question 3.2" id="hb-3-s2">The value of the bond at the upper year-1 node is closest to:</p>
+<div class="step"><label for="pat-3-2"><span class="n">1</span> What type of question is this?</label><select id="pat-3-2" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-2-0" data-i="0" data-trap=""><span class="L">A</span><span>99.53</span></button><button type="button" class="opt" id="opt-3-2-1" data-i="1" data-trap="coupon left out"><span class="L">B</span><span>95.44</span></button><button type="button" class="opt" id="opt-3-2-2" data-i="2" data-trap="wrong rate"><span class="L">C</span><span>100.58</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-2" hidden>Which two year-2 nodes can you reach from here, and which rate do you discount at?</p>
+<div class="slot" id="slot-3-2"></div>
+</article><article class="q" id="q-3-3" data-q="3-3" data-ans="1" data-pats="vback" data-los="a5" data-short="Value 102.69">
+<h3>Question 3.3</h3>
+<p class="stem" data-hl data-hll="Question 3.3" id="hb-3-s3">The value of the bond today is closest to:</p>
+<div class="step"><label for="pat-3-3"><span class="n">1</span> What type of question is this?</label><select id="pat-3-3" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-3-0" data-i="0" data-trap="no discounting"><span class="L">A</span><span>104.95</span></button><button type="button" class="opt" id="opt-3-3-1" data-i="1" data-trap=""><span class="L">B</span><span>102.69</span></button><button type="button" class="opt" id="opt-3-3-2" data-i="2" data-trap="coupon left out"><span class="L">C</span><span>98.53</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-3" hidden>One more step: average the year-1 nodes, add the coupon, discount at today's rate.</p>
+<div class="slot" id="slot-3-3"></div>
+</article><article class="q" id="q-3-4" data-q="3-4" data-ans="0" data-pats="vzero" data-los="a6" data-short="The same">
+<h3>Question 3.4</h3>
+<p class="stem" data-hl data-hll="Question 3.4" id="hb-3-s4">Valuing the bond at spot rates bootstrapped from the same par rates would give a value that is:</p>
+<div class="step"><label for="pat-3-4"><span class="n">1</span> What type of question is this?</label><select id="pat-3-4" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-4-0" data-i="0" data-trap=""><span class="L">A</span><span>the same, because the tree is calibrated to the same curve</span></button><button type="button" class="opt" id="opt-3-4-1" data-i="1" data-trap="volatility adds value"><span class="L">B</span><span>higher, because spot rates ignore volatility</span></button><button type="button" class="opt" id="opt-3-4-2" data-i="2" data-trap="high rates"><span class="L">C</span><span>lower, because the tree contains rates above the spot rates</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-4" hidden>What did calibration force the tree to match?</p>
+<div class="slot" id="slot-3-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-3" data-set="3">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-3" data-set="3">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-3"><h3>Answer key: item set 3</h3><div class="exp" id="exp-3-1"><div id="hb-3-w1" class="hbw" data-hl data-hll="Question 3.1 working">
+<p class="key"><b>Question 3.1: B</b> · Pattern: <b class="t">One node</b></p>
+<h4>Working</h4><ol><li>At year 3 the bond pays 100 + 4.25 = 104.25 whatever happens.</li><li>Discount one year at the node's rate: 104.25 ÷ 1.0587 = <b class="g">98.47</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> 104.25 <kbd>÷</kbd> 1.0587 <kbd>=</kbd> → 98.4698</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: coupon left out.</span> Discounts only the 100. The final coupon is paid too.</li><li><b class="r">C</b> <span class="trap">Trap: wrong node.</span> Uses the middle rate, 4.26%.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Last year: (100 + coupon) ÷ (1 + node rate).</p>
+</div></div><div class="exp" id="exp-3-2"><div id="hb-3-w2" class="hbw" data-hl data-hll="Question 3.2 working">
+<p class="key"><b>Question 3.2: A</b> · Pattern: <b class="t">One node</b></p>
+<h4>Working</h4><ol><li>From the upper year-1 node you reach the top (98.4698) and middle (99.9904) year-2 nodes.</li><li>Average + coupon: 99.2301 + 4.25 = 103.4801.</li><li>÷ 1.0397 = <b class="g">99.53</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> <kbd>(</kbd> 98.4698 <kbd>+</kbd> 99.9904 <kbd>)</kbd> <kbd>÷</kbd> 2 <kbd>+</kbd> 4.25 <kbd>=</kbd> <kbd>÷</kbd> 1.0397 <kbd>=</kbd> → 99.5288</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: coupon left out.</span> The year-2 coupon is paid in both branches.</li><li><b class="r">C</b> <span class="trap">Trap: wrong rate.</span> Discounts at 2.88%, the lower node's rate.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Node = ½ × (V_up + C + V_down + C) ÷ (1 + this node's rate).</p>
+</div></div><div class="exp" id="exp-3-3"><div id="hb-3-w3" class="hbw" data-hl data-hll="Question 3.3 working">
+<p class="key"><b>Question 3.3: B</b> · Pattern: <b class="t">Backward induction, whole bond</b></p>
+<h4>Working</h4><ol><li>Lower year-1 node: ½ × (99.9904 + 4.25 + 101.1154 + 4.25) ÷ 1.0288 = 101.8691.</li><li>Today: ½ × (99.5288 + 4.25 + 101.8691 + 4.25) ÷ 1.022 = <b class="g">102.69</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> <kbd>(</kbd> 99.5288 <kbd>+</kbd> 101.8691 <kbd>)</kbd> <kbd>÷</kbd> 2 <kbd>+</kbd> 4.25 <kbd>=</kbd> <kbd>÷</kbd> 1.022 <kbd>=</kbd> → 102.6898</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: no discounting.</span> Stops before dividing by 1.022.</li><li><b class="r">C</b> <span class="trap">Trap: coupon left out.</span> Leaves out the year-1 coupon.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Work back one year at a time until you reach today.</p>
+</div></div><div class="exp" id="exp-3-4"><div id="hb-3-w4" class="hbw" data-hl data-hll="Question 3.4 working">
+<p class="key"><b>Question 3.4: A</b> · Pattern: <b class="t">Zero curve vs tree</b></p>
+<h4>Working</h4><ol><li>Spot rates: 2.20%, 2.8085%, 3.3235%. They value the bond at 102.6896.</li><li>The calibrated tree reprices the par bonds, so for an option-free bond it gives the same answer (Exhibit 1 is rounded, so 102.69 here): <b class="g">the same</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: volatility adds value.</span> Volatility only matters when cash flows change with rates, as with options.</li><li><b class="r">C</b> <span class="trap">Trap: high rates.</span> The tree also has rates below the spot rates, and they offset.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Option-free bond: zero curve = calibrated tree.</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-4" data-set="4" data-los="a7 a8" data-mod="afv"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 4 · Intermediate</p><h2>Pendle Investments</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-4" data-set="4">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-4" aria-label="Case for item set 4"><div class="cin" id="cin-4">
+<p class="ck">The case · Pendle Investments</p>
+<div class="vig"><p data-hl data-hll="Item set 4 case" id="hb-4-c0">Imran Siddiqui, at Pendle Investments, values a 3-year government bond with a <b>2.75%</b> annual coupon path by path, using the tree in Exhibit 1. He will later value a 9-year bond the same way.</p><p data-hl data-hll="Item set 4 case" id="hb-4-c1">Pendle also values mortgage-backed securities with a Monte Carlo model. The model values a benchmark government bond at <b>98.90</b>, but its market price is <b>99.40</b>. Siddiqui says:</p><p data-hl data-hll="Item set 4 case" id="hb-4-c2"><b>Statement 1:</b> <q>We should add a drift adjustment to the simulated rates until the model prices the benchmark at 99.40.</q></p><p data-hl data-hll="Item set 4 case" id="hb-4-c3"><b>Statement 2:</b> <q>Running 30,000 paths instead of 3,000 will close the gap.</q></p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 4, Exhibit 1: Binomial tree (one-year rates)" id="hb-4-x0"><figcaption>Exhibit 1: Binomial tree (one-year rates)</figcaption><div class="scroll"><table><thead><tr><th>Year 0</th><th>Year 1</th><th>Year 2</th></tr></thead><tbody><tr><td></td><td></td><td>4.60%</td></tr><tr><td></td><td>3.10%</td><td></td></tr><tr><td>1.80%</td><td></td><td>3.41%</td></tr><tr><td></td><td>2.30%</td><td></td></tr><tr><td></td><td></td><td>2.53%</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-4"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-4">
+<article class="q" id="q-4-1" data-q="4-1" data-ans="1" data-pats="vcount" data-los="a7" data-short="256 paths">
+<h3>Question 4.1</h3>
+<p class="stem" data-hl data-hll="Question 4.1" id="hb-4-s1">The number of interest rate paths Siddiqui will need for the 9-year bond is:</p>
+<div class="step"><label for="pat-4-1"><span class="n">1</span> What type of question is this?</label><select id="pat-4-1" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-1-0" data-i="0" data-trap="nodes"><span class="L">A</span><span>45</span></button><button type="button" class="opt" id="opt-4-1-1" data-i="1" data-trap=""><span class="L">B</span><span>256</span></button><button type="button" class="opt" id="opt-4-1-2" data-i="2" data-trap="2^N"><span class="L">C</span><span>512</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-1" hidden>At which years does a 9-year bond need a one-year rate?</p>
+<div class="slot" id="slot-4-1"></div>
+</article><article class="q" id="q-4-2" data-q="4-2" data-ans="2" data-pats="vpath" data-los="a7" data-short="Up-down 99.99">
+<h3>Question 4.2</h3>
+<p class="stem" data-hl data-hll="Question 4.2" id="hb-4-s2">The value of the 3-year bond along the path where rates rise, then fall (up, then down) is closest to:</p>
+<div class="step"><label for="pat-4-2"><span class="n">1</span> What type of question is this?</label><select id="pat-4-2" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-2-0" data-i="0" data-trap="down, then up"><span class="L">A</span><span>100.75</span></button><button type="button" class="opt" id="opt-4-2-1" data-i="1" data-trap="up, up"><span class="L">B</span><span>98.91</span></button><button type="button" class="opt" id="opt-4-2-2" data-i="2" data-trap=""><span class="L">C</span><span>99.99</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-2" hidden>Which year-1 rate and which year-2 rate does this path use?</p>
+<div class="slot" id="slot-4-2"></div>
+</article><article class="q" id="q-4-3" data-q="4-3" data-ans="0" data-pats="vpw" data-los="a7" data-short="Pathwise 100.31">
+<h3>Question 4.3</h3>
+<p class="stem" data-hl data-hll="Question 4.3" id="hb-4-s3">The value of the 3-year bond using pathwise valuation is closest to:</p>
+<div class="step"><label for="pat-4-3"><span class="n">1</span> What type of question is this?</label><select id="pat-4-3" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-3-0" data-i="0" data-trap=""><span class="L">A</span><span>100.31</span></button><button type="button" class="opt" id="opt-4-3-1" data-i="1" data-trap="one path"><span class="L">B</span><span>99.99</span></button><button type="button" class="opt" id="opt-4-3-2" data-i="2" data-trap="one path"><span class="L">C</span><span>101.57</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-3" hidden>How many paths, and how are they combined?</p>
+<div class="slot" id="slot-4-3"></div>
+</article><article class="q" id="q-4-4" data-q="4-4" data-ans="0" data-pats="vmc" data-los="a8" data-short="Statement 1 only">
+<h3>Question 4.4</h3>
+<p class="stem" data-hl data-hll="Question 4.4" id="hb-4-s4">Which of Siddiqui's statements about the Monte Carlo model is correct?</p>
+<div class="step"><label for="pat-4-4"><span class="n">1</span> What type of question is this?</label><select id="pat-4-4" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-4-0" data-i="0" data-trap=""><span class="L">A</span><span>Statement 1 only</span></button><button type="button" class="opt" id="opt-4-4-1" data-i="1" data-trap="more paths"><span class="L">B</span><span>Statement 2 only</span></button><button type="button" class="opt" id="opt-4-4-2" data-i="2" data-trap="both"><span class="L">C</span><span>Both statements</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-4" hidden>Does running more paths fix a model that is set up wrongly?</p>
+<div class="slot" id="slot-4-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-4" data-set="4">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-4" data-set="4">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-4"><h3>Answer key: item set 4</h3><div class="exp" id="exp-4-1"><div id="hb-4-w1" class="hbw" data-hl data-hll="Question 4.1 working">
+<p class="key"><b>Question 4.1: B</b> · Pattern: <b class="t">Counting paths</b></p>
+<h4>Working</h4><ol><li>A 9-year bond needs rates at years 0 to 8: eight up-or-down choices.</li><li>2⁸ = <b class="g">256</b> paths.</li></ol><p class="calc"><b>On the BA II Plus:</b> 2 <kbd>y^x</kbd> 8 <kbd>=</kbd> → 256</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: nodes.</span> 1 + 2 + … + 9 = 45 counts nodes, not paths.</li><li><b class="r">C</b> <span class="trap">Trap: 2^N.</span> No rate is needed for the final cash flow, so it is 2^(N − 1).</li></ul>
+<p class="rule"><b>Rule to keep:</b> Paths = 2^(N − 1). Nodes = 1 + 2 + … + N.</p>
+</div></div><div class="exp" id="exp-4-2"><div id="hb-4-w2" class="hbw" data-hl data-hll="Question 4.2 working">
+<p class="key"><b>Question 4.2: C</b> · Pattern: <b class="t">Value along one path</b></p>
+<h4>Working</h4><ol><li>Up, then down: 1.80% → 3.10% → 3.41%.</li><li>2.75 ÷ 1.018 + 2.75 ÷ (1.018 × 1.031) + 102.75 ÷ (1.018 × 1.031 × 1.0341) = <b class="g">99.99</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> 2.75 <kbd>÷</kbd> 1.018 <kbd>+</kbd> 2.75 <kbd>÷</kbd> <kbd>(</kbd> 1.018 <kbd>×</kbd> 1.031 <kbd>)</kbd> <kbd>+</kbd> 102.75 <kbd>÷</kbd> <kbd>(</kbd> 1.018 <kbd>×</kbd> 1.031 <kbd>×</kbd> 1.0341 <kbd>)</kbd> <kbd>=</kbd> → 99.9916</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: down, then up.</span> Uses 2.30% in year 1. The two middle paths pass through different year-1 rates.</li><li><b class="r">B</b> <span class="trap">Trap: up, up.</span> Uses the top year-2 rate.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Along a path, discount by the product of the rates so far.</p>
+</div></div><div class="exp" id="exp-4-3"><div id="hb-4-w3" class="hbw" data-hl data-hll="Question 4.3 working">
+<p class="key"><b>Question 4.3: A</b> · Pattern: <b class="t">Pathwise value</b></p>
+<h4>Working</h4><ol><li>Four paths: up-up 98.9146, up-down 99.9916, down-up 100.7525, down-down 101.5713.</li><li>Each is equally likely, so average them: <b class="g">100.31</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> each path <kbd>STO</kbd> 1 to 4; <kbd>(</kbd> <kbd>RCL</kbd> 1 <kbd>+</kbd> <kbd>RCL</kbd> 2 <kbd>+</kbd> <kbd>RCL</kbd> 3 <kbd>+</kbd> <kbd>RCL</kbd> 4 <kbd>)</kbd> <kbd>÷</kbd> 4 <kbd>=</kbd> → 100.3075</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: one path.</span> Carries the previous answer: one path only.</li><li><b class="r">C</b> <span class="trap">Trap: one path.</span> Down-down alone, the lowest rates.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Pathwise value = average of every path's value.</p>
+</div></div><div class="exp" id="exp-4-4"><div id="hb-4-w4" class="hbw" data-hl data-hll="Question 4.4 working">
+<p class="key"><b>Question 4.4: A</b> · Pattern: <b class="t">Monte Carlo</b></p>
+<h4>Working</h4><ol><li>Random paths will not match today's curve by chance. A drift adjustment is added until the benchmark prices correctly. Statement 1 is right.</li><li>More paths cut sampling error (the value becomes more precise), but the model would still be off the market. Statement 2 is wrong: <b class="g">Statement 1 only</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: more paths.</span> More paths make the value more precise, not more accurate.</li><li><b class="r">C</b> <span class="trap">Trap: both.</span> Only the drift adjustment fixes the calibration.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Monte Carlo: calibrate with a drift adjustment. More paths = more precise, not more accurate.</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-5" data-set="5" data-los="a3 a9" data-mod="afv"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 5 · Harder</p><h2>Corrigan Capital</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-5" data-set="5">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-5" aria-label="Case for item set 5"><div class="cin" id="cin-5">
+<p class="ck">The case · Corrigan Capital</p>
+<div class="vig"><p data-hl data-hll="Item set 5 case" id="hb-5-c0">Helena Voss, at Corrigan Capital, is choosing a term structure model to value callable bonds. Exhibit 1 sets out three candidate models for the short rate r.</p><p data-hl data-hll="Item set 5 case" id="hb-5-c1">Voss says: <b>Statement 1:</b> <q>Model Y is preferred for valuing options because it fits today's yield curve exactly.</q>  <b>Statement 2:</b> <q>In Model X, volatility rises as rates rise.</q></p><p data-hl data-hll="Item set 5 case" id="hb-5-c2">Separately, a binomial tree built by a colleague has a top year-2 rate of <b>4.98%</b> and a bottom year-2 rate of <b>2.61%</b>.</p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 5, Exhibit 1: Candidate models" id="hb-5-x0"><figcaption>Exhibit 1: Candidate models</figcaption><div class="scroll"><table><thead><tr><th>Model</th><th>Change in the short rate</th></tr></thead><tbody><tr><td>X</td><td>dr = a(b − r)dt + σ√r dz</td></tr><tr><td>Y</td><td>dr = a(b − r)dt + σ dz</td></tr><tr><td>Z</td><td>dr = θₜ dt + σ dz, with θₜ set to fit today's curve</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-5"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-5">
+<article class="q" id="q-5-1" data-q="5-1" data-ans="0" data-pats="vmodel veq" data-los="a9" data-short="Ho-Lee, arbitrage-free">
+<h3>Question 5.1</h3>
+<p class="stem" data-hl data-hll="Question 5.1" id="hb-5-s1">Model Z is best described as the:</p>
+<div class="step"><label for="pat-5-1"><span class="n">1</span> What type of question is this?</label><select id="pat-5-1" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-1-0" data-i="0" data-trap=""><span class="L">A</span><span>Ho-Lee model, an arbitrage-free model</span></button><button type="button" class="opt" id="opt-5-1-1" data-i="1" data-trap="Vasicek"><span class="L">B</span><span>Vasicek model, an equilibrium model</span></button><button type="button" class="opt" id="opt-5-1-2" data-i="2" data-trap="CIR"><span class="L">C</span><span>Cox-Ingersoll-Ross model, an equilibrium model</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-1" hidden>Is there a mean-reversion term? Is the drift fitted to the market?</p>
+<div class="slot" id="slot-5-1"></div>
+</article><article class="q" id="q-5-2" data-q="5-2" data-ans="2" data-pats="vmodel" data-los="a9" data-short="Y and Z">
+<h3>Question 5.2</h3>
+<p class="stem" data-hl data-hll="Question 5.2" id="hb-5-s2">Which of the models can produce negative interest rates?</p>
+<div class="step"><label for="pat-5-2"><span class="n">1</span> What type of question is this?</label><select id="pat-5-2" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-2-0" data-i="0" data-trap="backwards"><span class="L">A</span><span>Model X only</span></button><button type="button" class="opt" id="opt-5-2-1" data-i="1" data-trap="Vasicek only"><span class="L">B</span><span>Model Y only</span></button><button type="button" class="opt" id="opt-5-2-2" data-i="2" data-trap=""><span class="L">C</span><span>Models Y and Z</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-2" hidden>Which volatility term shrinks as r falls towards zero?</p>
+<div class="slot" id="slot-5-2"></div>
+</article><article class="q" id="q-5-3" data-q="5-3" data-ans="1" data-pats="veq vmodel" data-los="a9" data-short="Statement 2 only">
+<h3>Question 5.3</h3>
+<p class="stem" data-hl data-hll="Question 5.3" id="hb-5-s3">Which of Voss's statements is correct?</p>
+<div class="step"><label for="pat-5-3"><span class="n">1</span> What type of question is this?</label><select id="pat-5-3" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-3-0" data-i="0" data-trap="equilibrium fits"><span class="L">A</span><span>Statement 1 only</span></button><button type="button" class="opt" id="opt-5-3-1" data-i="1" data-trap=""><span class="L">B</span><span>Statement 2 only</span></button><button type="button" class="opt" id="opt-5-3-2" data-i="2" data-trap="both"><span class="L">C</span><span>Both statements</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-3" hidden>Which kind of model is built to fit today's curve: equilibrium or arbitrage-free?</p>
+<div class="slot" id="slot-5-3"></div>
+</article><article class="q" id="q-5-4" data-q="5-4" data-ans="1" data-pats="vsig" data-los="a3" data-short="σ = 16.15%">
+<h3>Question 5.4</h3>
+<p class="stem" data-hl data-hll="Question 5.4" id="hb-5-s4">The volatility assumed in the colleague's tree is closest to:</p>
+<div class="step"><label for="pat-5-4"><span class="n">1</span> What type of question is this?</label><select id="pat-5-4" class="pat"><option value="">Choose a pattern</option><optgroup label="Arbitrage-free pricing"><option value="varb">Arbitrage check and trade</option><option value="vlaw">Law of one price, additivity, dominance</option><option value="vboot">Bootstrapping spot rates</option><option value="vspot">Value at the spot curve</option><option value="vfwd">Forward from spot rates</option></optgroup><optgroup label="The binomial tree"><option value="vadj">Adjacent rates: e^(2σ)</option><option value="vsig">σ from two rates</option><option value="vtree">Tree features</option><option value="vcal">Calibrating the tree</option></optgroup><optgroup label="Valuing with the tree"><option value="vnode">One node</option><option value="vback">Backward induction, whole bond</option><option value="vzero">Zero curve vs tree</option></optgroup><optgroup label="Paths and simulation"><option value="vcount">Counting paths</option><option value="vpath">Value along one path</option><option value="vpw">Pathwise value</option><option value="vmc">Monte Carlo</option></optgroup><optgroup label="Term structure models"><option value="vmodel">Model features</option><option value="veq">Equilibrium vs arbitrage-free</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-4-0" data-i="0" data-trap="one step"><span class="L">A</span><span>32.30%</span></button><button type="button" class="opt" id="opt-5-4-1" data-i="1" data-trap=""><span class="L">B</span><span>16.15%</span></button><button type="button" class="opt" id="opt-5-4-2" data-i="2" data-trap="no division"><span class="L">C</span><span>64.61%</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-4" hidden>How many steps apart are the top and bottom year-2 rates?</p>
+<div class="slot" id="slot-5-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-5" data-set="5">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-5" data-set="5">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-5"><h3>Answer key: item set 5</h3><div class="exp" id="exp-5-1"><div id="hb-5-w1" class="hbw" data-hl data-hll="Question 5.1 working">
+<p class="key"><b>Question 5.1: A</b> · Pattern: <b class="t">Model features or Equilibrium vs arbitrage-free</b></p>
+<h4>Working</h4><ol><li>Model Z has no a(b − r) term, so no mean reversion, and its drift θₜ is chosen to match today's curve.</li><li>That is the <b class="g">Ho-Lee</b> model, an arbitrage-free model.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: Vasicek.</span> Vasicek is Model Y: mean reversion with constant σ.</li><li><b class="r">C</b> <span class="trap">Trap: CIR.</span> CIR is Model X: the σ√r term.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Fitted drift, no mean reversion: Ho-Lee. a(b − r): an equilibrium model.</p>
+</div></div><div class="exp" id="exp-5-2"><div id="hb-5-w2" class="hbw" data-hl data-hll="Question 5.2 working">
+<p class="key"><b>Question 5.2: C</b> · Pattern: <b class="t">Model features</b></p>
+<h4>Working</h4><ol><li>In Model X (CIR), volatility is σ√r. As r falls to zero, so does the volatility, so rates stay positive.</li><li>Models Y (Vasicek) and Z (Ho-Lee) have constant σ, so a big enough fall takes r below zero: <b class="g">Models Y and Z</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: backwards.</span> CIR is the one that cannot go negative.</li><li><b class="r">B</b> <span class="trap">Trap: Vasicek only.</span> Ho-Lee also has constant σ and no floor.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Constant σ (Vasicek, Ho-Lee): rates can go negative. σ√r (CIR): they can't.</p>
+</div></div><div class="exp" id="exp-5-3"><div id="hb-5-w3" class="hbw" data-hl data-hll="Question 5.3 working">
+<p class="key"><b>Question 5.3: B</b> · Pattern: <b class="t">Equilibrium vs arbitrage-free or Model features</b></p>
+<h4>Working</h4><ol><li>Model Y (Vasicek) is an equilibrium model. It describes rates with a few parameters and need not fit today's curve. Statement 1 is wrong.</li><li>Model X (CIR) has volatility σ√r, which rises with the level of rates. Statement 2 is right: <b class="g">Statement 2 only</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: equilibrium fits.</span> Fitting today's curve is what arbitrage-free models do.</li><li><b class="r">C</b> <span class="trap">Trap: both.</span> Statement 1 describes an arbitrage-free model, not Model Y.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Equilibrium models explain; arbitrage-free models fit. Options need a model that fits.</p>
+</div></div><div class="exp" id="exp-5-4"><div id="hb-5-w4" class="hbw" data-hl data-hll="Question 5.4 working">
+<p class="key"><b>Question 5.4: B</b> · Pattern: <b class="t">σ from two rates</b></p>
+<h4>Working</h4><ol><li>Year 2 has three rates. Top to bottom is two steps of e<sup>2σ</sup>: e<sup>4σ</sup>.</li><li>σ = ln(4.98 ÷ 2.61) ÷ 4 = 0.6461 ÷ 4 = <b class="g">16.15%</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> 4.98 <kbd>÷</kbd> 2.61 <kbd>=</kbd> <kbd>LN</kbd> <kbd>÷</kbd> 4 <kbd>=</kbd> → 0.1615</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: one step.</span> Divides by 2, as if the rates were neighbours.</li><li><b class="r">C</b> <span class="trap">Trap: no division.</span> The log of the ratio is 4σ, not σ.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Neighbours: ÷ 2. Top to bottom of year 2: ÷ 4.</p>
+</div></div></div>
+</div>
+</div>
+</div></section>
+<section class="band results" id="results"><div class="w">
+<h2>Your results</h2>
+<div class="rgrid">
+<div><h3>Score by set</h3><div id="bysets"></div></div>
+<div><h3>Sure and wrong</h3><p class="m">Write these down. They are the mistakes you'll remember best once fixed.</p><ul id="surewrong"><li class="m">None yet.</li></ul></div>
+<div><h3>Traps that caught you</h3><ul id="traplist"><li class="m">None yet.</li></ul></div>
+</div>
+<div class="hls"><h3>Your highlights</h3><ul id="hllist"><li class="m">None yet.</li></ul></div>
+<div class="copy"><button type="button" id="copybtn">Copy my results for Claude</button><span id="copymsg" class="m"></span></div>
+<textarea id="copytext" rows="8" hidden aria-label="Your results as text"></textarea>
+</div></section>
+<div class="hltool" id="hltool" hidden><button type="button" id="hlbtn">Highlight</button></div>
+<button type="button" class="casefab" id="casefab" hidden aria-haspopup="dialog">Case</button>
+<div class="shade" id="shade" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+<div class="shhead"><p id="sheett">The case</p><button type="button" id="sheetx">Close</button></div>
+<div class="shbody" id="shbody"></div>
+</div>
+<script>
+const CFG = {"key": "afv-itemsets-v1", "title": "Arbitrage-Free Valuation item sets", "mins": 12, "pname": {"varb": "Arbitrage check and trade", "vlaw": "Law of one price, additivity, dominance", "vboot": "Bootstrapping spot rates", "vspot": "Value at the spot curve", "vfwd": "Forward from spot rates", "vadj": "Adjacent rates: e^(2σ)", "vsig": "σ from two rates", "vtree": "Tree features", "vcal": "Calibrating the tree", "vnode": "One node", "vback": "Backward induction, whole bond", "vzero": "Zero curve vs tree", "vcount": "Counting paths", "vpath": "Value along one path", "vpw": "Pathwise value", "vmc": "Monte Carlo", "vmodel": "Model features", "veq": "Equilibrium vs arbitrage-free"}, "qbank": null};
+{
+const KEY = CFG.key, L = 'ABC', PNAME = CFG.pname, QB = CFG.qbank || null;
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+const cards = [...document.querySelectorAll('.q')];
+const homes = {};
+const el = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+const pname = p => PNAME[p] || p;
+const examMode = () => !!QB && (!!QB.exam_only || state._mode === 'exam');
+const setOf = q => q.dataset.q.split('-')[0];
+const optText = (q, i) => { const b = q.querySelector('.opt[data-i="' + i + '"]'); const t = b ? b.lastElementChild.textContent : ''; return t.length > 46 ? t.slice(0, 44).trim() + '\u2026' : t; };
+function lockView(q, st) {
+  const id = q.dataset.q;
+  q.classList.add('locked');
+  const slot = document.getElementById('slot-' + id); slot.textContent = '';
+  const v = el('div', 'verdict lk'); v.append(el('b', null, 'Saved: ' + L[st.pick] + '.'), ' You can change it until you submit the set. Answers show after you submit.');
+  slot.append(v);
+}
+
+function setControls(q, on) {
+  q.querySelectorAll('.opt,.cf').forEach(b => b.disabled = !on);
+  q.querySelector('.pat').disabled = !on;
+}
+function reveal(q, st, scroll) {
+  const id = q.dataset.q, ans = +q.dataset.ans, pats = q.dataset.pats.split(' ');
+  const ok = st.pick === ans, pok = pats.includes(st.pat);
+  q.classList.add('done'); q.classList.remove('locked');
+  setControls(q, false);
+  q.querySelector('.check').disabled = true;
+  q.querySelectorAll('.opt').forEach(b => {
+    const i = +b.dataset.i;
+    b.classList.toggle('is-ans', i === ans);
+    b.classList.toggle('is-wrong', i === st.pick && !ok);
+  });
+  const slot = document.getElementById('slot-' + id);
+  slot.textContent = '';
+  const v = el('div', 'verdict ' + (ok ? 'ok' : 'no'));
+  v.append(el('b', null, ok ? 'Correct.' : st.pick == null ? 'Not answered.' : 'Not this time.'));
+  if (!ok) v.append(' The answer is ' + L[ans] + '.');
+  const pl = el('span', 'pl');
+  if (!st.pat) pl.textContent = 'You didn\u2019t name a pattern. It\u2019s: ' + pats.map(pname).join(' or ') + '.';
+  else if (pok) pl.textContent = 'Pattern: right (' + pname(st.pat) + ').';
+  else pl.textContent = 'Pattern: you said ' + pname(st.pat) + '. It\u2019s ' + pats.map(pname).join(' or ') + '.';
+  v.append(pl);
+  slot.append(v);
+  if (!ok && st.conf === 3) {
+    const trap = q.querySelector('.opt[data-i="' + st.pick + '"]').dataset.trap;
+    slot.append(el('p', 'sure', 'Sure and wrong. Write this one down' + (trap ? ': the trap was \u201c' + trap + '\u201d.' : '.')));
+  }
+  const ex = document.getElementById('exp-' + id);
+  if (ex) slot.append(ex);
+  if (scroll) v.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+function clearCard(q) {
+  const id = q.dataset.q;
+  delete state[id];
+  const ex = document.getElementById('exp-' + id);
+  if (ex && homes[id]) homes[id].append(ex);
+  document.getElementById('slot-' + id).textContent = '';
+  q.classList.remove('done', 'locked');
+  q.querySelectorAll('.opt').forEach(b => b.classList.remove('sel', 'is-ans', 'is-wrong'));
+  q.querySelectorAll('.cf').forEach(b => b.classList.remove('sel'));
+  q.querySelector('.pat').value = '';
+  document.getElementById('nt-' + id).hidden = true;
+  setControls(q, true);
+  q.querySelector('.check').disabled = true;
+}
+
+cards.forEach(q => {
+  const id = q.dataset.q;
+  const ex = document.getElementById('exp-' + id);
+  if (ex) homes[id] = ex.parentNode;
+  const sel = q.querySelector('.pat'), check = q.querySelector('.check');
+  const st = () => state[id] || (state[id] = {});
+  const upd = () => { const s = state[id] || {}; check.disabled = !!s.done || !!s.locked || s.pick == null || !s.conf; };
+  sel.addEventListener('change', () => { if (st().done || (st().locked && !examMode())) return; st().pat = sel.value; save(); });
+  q.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+    if (st().done || (st().locked && !examMode())) return; st().pick = +b.dataset.i;
+    q.querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', x === b));
+    if (examMode()) { st().locked = true; lockView(q, st()); render(); }
+    save(); upd();
+  }));
+  q.querySelectorAll('.cf').forEach(b => b.addEventListener('click', () => {
+    if (st().done || (st().locked && !examMode())) return; st().conf = +b.dataset.c;
+    q.querySelectorAll('.cf').forEach(x => x.classList.toggle('sel', x === b)); save(); upd();
+  }));
+  q.querySelector('.nudge').addEventListener('click', () => { st().nudge = true; document.getElementById('nt-' + id).hidden = false; save(); });
+  check.addEventListener('click', () => {
+    const s = st(); if (s.pick == null || !s.conf) return;
+    if (sel.value) s.pat = sel.value;
+    if (examMode()) { s.locked = true; save(); lockView(q, s); render(); return; }
+    s.done = true; save(); reveal(q, s, true); render();
+  });
+  const s = state[id];
+  if (s) {
+    if (s.pat) sel.value = s.pat;
+    if (s.pick != null) q.querySelector('.opt[data-i="' + s.pick + '"]').classList.add('sel');
+    if (s.conf) q.querySelector('.cf[data-c="' + s.conf + '"]').classList.add('sel');
+    if (s.nudge) document.getElementById('nt-' + id).hidden = false;
+    if (s.done) reveal(q, s, false); else if (s.locked) lockView(q, s);
+  }
+  upd();
+});
+
+document.querySelectorAll('.reset').forEach(b => b.addEventListener('click', () => {
+  cards.filter(q => q.dataset.q.split('-')[0] === b.dataset.set).forEach(clearCard);
+  save(); render();
+}));
+
+const timers = {};
+document.querySelectorAll('.tbtn').forEach(b => b.addEventListener('click', () => {
+  const n = b.dataset.set;
+  if (timers[n]) { clearInterval(timers[n].h); delete timers[n]; b.classList.remove('on'); b.textContent = 'Start ' + CFG.mins + '-minute timer'; return; }
+  const end = Date.now() + CFG.mins * 60 * 1000;
+  b.classList.add('on');
+  const tick = () => {
+    const left = Math.max(0, Math.round((end - Date.now()) / 1000));
+    if (left === 0) { clearInterval(timers[n].h); delete timers[n]; b.textContent = 'Time\u2019s up: that\u2019s exam pace. Tap to restart'; b.classList.remove('on'); return; }
+    b.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0') + ' left \u00b7 tap to stop';
+  };
+  timers[n] = { h: setInterval(tick, 1000) }; tick();
+}));
+
+function info(q) {
+  const id = q.dataset.q, s = state[id] || {}, ans = +q.dataset.ans, pats = q.dataset.pats.split(' ');
+  const trap = s.done && s.pick != null && s.pick !== ans ? q.querySelector('.opt[data-i="' + s.pick + '"]').dataset.trap : '';
+  const los = (q.dataset.los || '').split(' ').filter(Boolean);
+  return { id, s, ans, pats, los, ok: s.done && s.pick === ans, pok: s.done && pats.includes(s.pat), trap, label: 'Q' + id.replace('-', '.') };
+}
+function render() {
+  const all = cards.map(info), done = all.filter(x => x.s.done);
+  document.getElementById('st-done').textContent = done.length + '/' + all.length;
+  document.getElementById('st-right').textContent = done.filter(x => x.ok).length;
+  document.getElementById('st-pat').textContent = done.filter(x => x.pok).length;
+  const sure = done.filter(x => !x.ok && x.s.conf === 3);
+  document.getElementById('st-sure').textContent = sure.length;
+  const by = document.getElementById('bysets'); by.textContent = '';
+  [...new Set(all.map(x => x.id.split('-')[0]))].forEach(n => {
+    const xs = all.filter(x => x.id.split('-')[0] === n), d = xs.filter(x => x.s.done), r = d.filter(x => x.ok).length;
+    const row = el('div', 'bar'); row.append(el('span', null, 'Item set ' + n));
+    const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (100 * r / xs.length) + '%'; tr.append(fl); row.append(tr);
+    row.append(el('span', null, r + '/' + xs.length)); by.append(row);
+  });
+  const sw = document.getElementById('surewrong'); sw.textContent = '';
+  if (!sure.length) sw.append(el('li', 'm', 'None yet.'));
+  sure.forEach(x => sw.append(el('li', null, x.label + ': picked ' + L[x.s.pick] + ', answer ' + L[x.ans] + (x.trap ? ' (trap: ' + x.trap + ')' : ''))));
+  const tally = {}; done.filter(x => !x.ok && x.trap).forEach(x => tally[x.trap] = (tally[x.trap] || 0) + 1);
+  const tl = document.getElementById('traplist'); tl.textContent = '';
+  const ts = Object.entries(tally).sort((a, b) => b[1] - a[1]);
+  if (!ts.length) tl.append(el('li', 'm', 'None yet.'));
+  ts.forEach(([t, c]) => tl.append(el('li', null, t + (c > 1 ? ' \u00d7' + c : ''))));
+  document.querySelectorAll('.sf').forEach(ol => {
+    const n = ol.id.split('-')[1], xs = all.filter(x => x.id.split('-')[0] === n && (x.s.done || x.s.locked));
+    ol.textContent = '';
+    if (!xs.length) { ol.append(el('li', 'm', 'Check an answer and it shows here, so later questions can build on it.')); return; }
+    xs.forEach(x => {
+      const q = document.getElementById('q-' + x.id);
+      if (!x.s.done) { const li = el('li', 'lk'); li.append(el('b', null, x.label + ' \u00b7 you picked ' + L[x.s.pick]), ' ' + optText(q, x.s.pick)); ol.append(li); return; }
+      const li = el('li', x.ok ? 'ok' : 'no');
+      li.append(el('b', null, x.label + ' \u00b7 ' + L[x.ans]), ' ' + q.dataset.short);
+      if (!x.ok) li.append(el('span', 'm', x.s.pick == null ? ' (left blank)' : ' (you picked ' + L[x.s.pick] + ')'));
+      ol.append(li);
+    });
+  });
+  if (QB) {
+    const bl = document.getElementById('bylos'); bl.textContent = '';
+    losRows(all).forEach(r => {
+      const row = el('div', 'bar'); row.append(el('span', null, r.name));
+      const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (r.done ? 100 * r.right / r.done : 0) + '%'; tr.append(fl); row.append(tr);
+      row.append(el('span', null, r.done ? r.right + '/' + r.done : '\u2013')); bl.append(row);
+    });
+    document.querySelectorAll('.submit').forEach(b => {
+      const xs = cards.filter(q => setOf(q) === b.dataset.set).map(q => state[q.dataset.q] || {});
+      b.disabled = xs.every(s => s.done) || !xs.some(s => s.locked);
+      b.hidden = !examMode() && !xs.some(s => s.locked && !s.done);
+    });
+  }
+  renderHL();
+}
+function losRows(all) {
+  return Object.entries(QB.los).map(([k, name]) => {
+    const xs = all.filter(x => x.los.includes(k)), d = xs.filter(x => x.s.done);
+    return { k, name, total: xs.length, done: d.length, right: d.filter(x => x.ok).length };
+  }).filter(r => r.total);
+}
+if (QB) {
+  document.querySelectorAll('.submit').forEach(b => b.addEventListener('click', () => {
+    const qs = cards.filter(q => setOf(q) === b.dataset.set);
+    qs.forEach(q => { const id = q.dataset.q, s = state[id] || (state[id] = {}); if (s.done) return; if (!s.locked) { delete s.pick; } s.done = true; reveal(q, s, false); });
+    save(); render();
+    document.getElementById('set-' + b.dataset.set).scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }));
+  const modeBtns = [...document.querySelectorAll('.mode')];
+  const applyMode = (r = true) => {
+    const ex = examMode();
+    document.body.classList.toggle('exam', ex);
+    modeBtns.forEach(b => { const on = b.dataset.mode === (ex ? 'exam' : 'practice'); b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
+    document.querySelectorAll('.check').forEach(c => c.textContent = ex ? 'Lock in answer' : 'Check answer');
+    if (r) render();
+  };
+  modeBtns.forEach(b => b.addEventListener('click', () => { state._mode = b.dataset.mode; save(); applyMode(); }));
+  if (!state._f || typeof state._f !== 'object') state._f = { los: '', mod: '' };
+  const F = state._f;
+  const applyF = () => {
+    document.querySelectorAll('.chip').forEach(c => c.classList.toggle('on', (F[c.dataset.f] || '') === c.dataset.v));
+    let shown = 0;
+    document.querySelectorAll('.set').forEach(sec => {
+      const okL = !F.los || sec.dataset.los.split(' ').includes(F.los), okM = !F.mod || sec.dataset.mod === F.mod;
+      sec.hidden = !(okL && okM); if (!sec.hidden) shown++;
+      const a = document.querySelector('[data-navset="' + sec.dataset.set + '"]'); if (a) a.hidden = sec.hidden;
+    });
+    const m = document.getElementById('fmsg');
+    if (m) m.textContent = (F.los || F.mod) ? 'Showing ' + shown + ' of ' + document.querySelectorAll('.set').length + ' sets.' : '';
+  };
+  document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => { F[c.dataset.f] = c.dataset.v; save(); applyF(); }));
+  applyF(); applyMode(false);
+}
+function summary() {
+  const all = cards.map(info), done = all.filter(x => x.s.done);
+  const conf = ['', 'guess', 'fairly sure', 'certain'];
+  const lines = [CFG.title + ': my results' + (QB ? ' (' + (examMode() ? 'exam' : 'practice') + ' mode)' : ''), 'Answered ' + done.length + '/' + all.length + ', correct ' + done.filter(x => x.ok).length + ', patterns named right ' + done.filter(x => x.pok).length + '.', ''];
+  if (QB) { losRows(all).forEach(r => lines.push(r.name + ': ' + (r.done ? r.right + '/' + r.done + ' right' : 'not tried yet') + ' (' + r.total + ' questions)')); lines.push(''); }
+  all.forEach(x => {
+    if (!x.s.done) { lines.push(x.label + ': not answered'); return; }
+    if (x.s.pick == null) { lines.push(x.label + ': left blank (answer ' + L[x.ans] + ')'); return; }
+    lines.push(x.label + ': picked ' + L[x.s.pick] + (x.ok ? ' (right)' : ' (wrong, answer ' + L[x.ans] + (x.trap ? ', trap: ' + x.trap : '') + ')') + ', ' + conf[x.s.conf] +
+      ', pattern ' + (x.s.pat ? pname(x.s.pat) + (x.pok ? ' (right)' : ' (wrong, it\u2019s ' + x.pats.map(pname).join(' or ') + ')') : 'not named') + (x.s.nudge ? ', used the nudge' : ''));
+  });
+  const hs = hlItems();
+  if (hs.length) { lines.push('', 'My highlights:'); hs.forEach(h => lines.push('- ' + h.label + ': \u201c' + h.text + '\u201d')); }
+  return lines.join('\n');
+}
+document.getElementById('copybtn').addEventListener('click', () => {
+  const t = summary(), ta = document.getElementById('copytext'), msg = document.getElementById('copymsg');
+  ta.value = t;
+  const fallback = () => { ta.hidden = false; ta.focus(); ta.select(); msg.textContent = 'Copy the text below, then paste it into the chat.'; };
+  try {
+    navigator.clipboard.writeText(t).then(() => { msg.textContent = 'Copied. Paste it into the chat with Claude.'; ta.hidden = false; }, fallback);
+  } catch (e) { fallback(); }
+});
+
+/* ---------- highlighting ---------- */
+if (!state._hl || typeof state._hl !== 'object') state._hl = {};
+const HL = state._hl;
+const tool = document.getElementById('hltool'), hbtn = document.getElementById('hlbtn');
+const BAD = /^(TABLE|THEAD|TBODY|TR|OL|UL)$/;
+function texts(block) {
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), a = []; let n;
+  while ((n = w.nextNode())) if (!BAD.test(n.parentNode.nodeName)) a.push(n);
+  return a;
+}
+function offsetIn(block, node, off) {
+  const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off);
+  return r.toString().length;
+}
+function unwrap(block) {
+  block.querySelectorAll('mark.hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+  block.normalize();
+}
+function paint(block) {
+  unwrap(block);
+  const rs = HL[block.id]; if (!rs || !rs.length) return;
+  rs.forEach(([s, e]) => {
+    let pos = 0;
+    texts(block).forEach(n => {
+      const len = n.length, a = Math.max(s, pos) - pos, b = Math.min(e, pos + len) - pos; pos += len;
+      if (a >= b || !n.data.slice(a, b).trim()) return;
+      let mid = n; if (a > 0) mid = n.splitText(a); if (b - a < mid.length) mid.splitText(b - a);
+      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.insertBefore(m, mid); m.append(mid);
+    });
+  });
+}
+function addRange(id, s, e) {
+  const rs = (HL[id] || []).concat([[s, e]]).sort((x, y) => x[0] - y[0]), out = [];
+  rs.forEach(r => { const last = out[out.length - 1]; if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else out.push([r[0], r[1]]); });
+  HL[id] = out;
+}
+let pend = null, hideT = 0;
+function hideTool() { tool.hidden = true; pend = null; }
+function place(rect) {
+  tool.hidden = false;
+  const w = tool.offsetWidth || 130, h = tool.offsetHeight || 46;
+  let x = rect.left + rect.width / 2 - w / 2, y = rect.bottom + 10;
+  if (y + h > innerHeight - 8) y = rect.top - h - 10;
+  x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(8, Math.min(innerHeight - h - 8, y));
+  tool.style.left = x + 'px'; tool.style.top = y + 'px';
+}
+function blockOf(node) { const e = node.nodeType === 1 ? node : node.parentNode; return e && e.closest ? e.closest('[data-hl]') : null; }
+function onSel() {
+  const sel = getSelection();
+  if (!sel || !sel.rangeCount || sel.isCollapsed) { if (pend && pend.add) { clearTimeout(hideT); hideT = setTimeout(hideTool, 450); } return; }
+  const r = sel.getRangeAt(0), b = blockOf(r.startContainer);
+  if (!b || b !== blockOf(r.endContainer) || !b.id) { hideTool(); return; }
+  let s = offsetIn(b, r.startContainer, r.startOffset), e = offsetIn(b, r.endContainer, r.endOffset);
+  const txt = b.textContent;
+  while (s < e && /\s/.test(txt[s])) s++;
+  while (e > s && /\s/.test(txt[e - 1])) e--;
+  if (e - s < 1) { hideTool(); return; }
+  clearTimeout(hideT);
+  pend = { add: true, block: b, s, e };
+  hbtn.textContent = 'Highlight';
+  place(r.getBoundingClientRect());
+}
+let selT = 0;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSel, 140); });
+tool.addEventListener('pointerdown', ev => { ev.preventDefault(); clearTimeout(hideT); });
+tool.addEventListener('mousedown', ev => ev.preventDefault());
+hbtn.addEventListener('click', () => {
+  if (!pend) return;
+  const b = pend.block;
+  if (pend.add) addRange(b.id, pend.s, pend.e);
+  else HL[b.id] = (HL[b.id] || []).filter(r => !(r[0] <= pend.at && pend.at < r[1]));
+  if (HL[b.id] && !HL[b.id].length) delete HL[b.id];
+  paint(b); save();
+  try { getSelection().removeAllRanges(); } catch (e) {}
+  hideTool(); renderHL();
+});
+document.addEventListener('click', ev => {
+  const m = ev.target.closest && ev.target.closest('mark.hl');
+  if (!m) { if (pend && !pend.add && !tool.contains(ev.target)) hideTool(); return; }
+  const sel = getSelection(); if (sel && !sel.isCollapsed) return;
+  const b = blockOf(m); if (!b) return;
+  pend = { add: false, block: b, mark: m, at: offsetIn(b, m.firstChild || m, 0) };
+  hbtn.textContent = 'Remove highlight';
+  place(m.getBoundingClientRect());
+});
+addEventListener('scroll', () => {
+  if (tool.hidden || !pend) return;
+  if (pend.add) { onSel(); return; }
+  const r = pend.mark && pend.mark.isConnected ? pend.mark.getBoundingClientRect() : null;
+  if (!r || r.bottom < 0 || r.top > innerHeight) hideTool(); else place(r);
+}, { passive: true });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !tool.hidden) hideTool(); });
+function hlItems() {
+  const out = [];
+  document.querySelectorAll('[data-hl]').forEach(b => (HL[b.id] || []).forEach(([s, e]) => {
+    let pos = 0, t = '', last = null;
+    texts(b).forEach(n => {
+      const L = n.length, a0 = Math.max(s, pos) - pos, b0 = Math.min(e, pos + L) - pos; pos += L;
+      const seg = n.data.slice(a0, b0);
+      if (a0 >= b0 || !seg.trim()) return;
+      const box = n.parentNode.closest('td,th,li,p,h4,figcaption,div');
+      t += (last && box !== last ? ' \u00b7 ' : '') + seg; last = box;
+    });
+    t = t.replace(/\s+/g, ' ').trim(); if (t.length > 160) t = t.slice(0, 157) + '\u2026';
+    out.push({ label: b.dataset.hll || b.id, text: t, id: b.id });
+  }));
+  return out;
+}
+function renderHL() {
+  const ul = document.getElementById('hllist'); if (!ul) return;
+  ul.textContent = '';
+  const hs = hlItems();
+  if (!hs.length) { ul.append(el('li', 'm', 'None yet. Select any words in a case, exhibit, question or working, then tap Highlight.')); return; }
+  hs.forEach(h => { const li = el('li'); li.append(el('b', null, h.label + ': '), el('mark', 'hl', h.text)); ul.append(li); });
+}
+document.querySelectorAll('[data-hl]').forEach(b => { if (HL[b.id]) paint(b); });
+Object.keys(HL).forEach(id => { if (!document.getElementById(id)) delete HL[id]; });
+document.querySelectorAll('.hlreset').forEach(btn => btn.addEventListener('click', () => {
+  const pre = 'hb-' + btn.dataset.set + '-';
+  Object.keys(HL).filter(id => id.startsWith(pre)).forEach(id => { delete HL[id]; const b = document.getElementById(id); if (b) paint(b); });
+  save(); renderHL();
+}));
+
+/* ---------- case sheet on narrow screens ---------- */
+const wideMQ = matchMedia('(min-width: 1080px)');
+const fab = document.getElementById('casefab'), sheet = document.getElementById('sheet'), shade = document.getElementById('shade');
+const shbody = document.getElementById('shbody'), sheett = document.getElementById('sheett'), sheetx = document.getElementById('sheetx');
+let curSet = null, openSet = null;
+const visQ = new Set(), visC = new Set();
+function updFab() {
+  if (wideMQ.matches || openSet) { fab.hidden = true; return; }
+  const ns = [...visQ].sort((a, b) => a - b);
+  curSet = ns.length ? ns[0] : null;
+  fab.hidden = !curSet || visC.has(curSet);
+  if (curSet) fab.textContent = 'Case \u00b7 set ' + curSet;
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      const n = +en.target.id.split('-')[1], bag = en.target.classList.contains('qcol') ? visQ : visC;
+      if (en.isIntersecting) bag.add(n); else bag.delete(n);
+    });
+    updFab();
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  document.querySelectorAll('.qcol,.ccol').forEach(x => io.observe(x));
+}
+function openSheet(n) {
+  const cin = document.getElementById('cin-' + n), col = document.getElementById('ccol-' + n);
+  col.style.minHeight = col.offsetHeight + 'px';
+  shbody.append(cin); openSet = n;
+  sheett.textContent = document.querySelector('#set-' + n + ' h2').textContent;
+  sheet.hidden = false; shade.hidden = false; fab.hidden = true;
+  document.body.classList.add('noscroll');
+  shbody.scrollTop = 0; sheetx.focus();
+}
+function closeSheet() {
+  if (!openSet) return;
+  const n = openSet, col = document.getElementById('ccol-' + n);
+  col.append(document.getElementById('cin-' + n)); col.style.minHeight = '';
+  openSet = null; sheet.hidden = true; shade.hidden = true;
+  document.body.classList.remove('noscroll');
+  hideTool(); updFab(); if (!fab.hidden) fab.focus();
+}
+fab.addEventListener('click', () => { if (curSet) openSheet(curSet); });
+sheetx.addEventListener('click', closeSheet);
+shade.addEventListener('click', closeSheet);
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && openSet) closeSheet(); });
+const onMQ = () => { if (wideMQ.matches) closeSheet(); updFab(); };
+if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
+
+render();
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+WEBVTT
+
+00:00.120 --> 00:04.294
+In the last video, each future year had one rate: the forward rate.
+
+00:04.294 --> 00:06.973
+But nobody actually knows next year's rate.
+
+00:06.973 --> 00:09.590
+A binomial interest rate tree admits that,
+
+00:09.590 --> 00:12.206
+and maps out a few possible rates instead.
+
+00:12.826 --> 00:15.781
+Today there's just one rate: today's one-year rate.
+
+00:15.781 --> 00:16.766
+That's year zero.
+
+00:17.386 --> 00:19.743
+Each year, the rate can move up or down.
+
+00:19.743 --> 00:23.572
+So year one has two possible rates, a higher one and a lower one.
+
+00:24.192 --> 00:28.169
+Going up then down lands in the same place as going down then up.
+
+00:28.169 --> 00:32.575
+So year two has three possible rates, not four, and year three has four.
+
+00:33.195 --> 00:35.363
+Each move has a fifty percent chance.
+
+00:35.363 --> 00:38.058
+And every rate on the tree is a one-year rate,
+
+00:38.058 --> 00:40.285
+for the year that starts at that date.
+
+00:41.655 --> 00:46.585
+Here's Nadia's tree for the government curve, with a volatility of fifteen percent.
+
+00:46.585 --> 00:48.248
+Today's rate is two percent.
+
+00:48.868 --> 00:53.141
+In year one, the rate is either three point four six six two percent,
+
+00:53.141 --> 00:57.229
+if it goes up, or two point five six seven eight, if it goes down.
+
+00:57.849 --> 01:02.438
+In year two there are three possibilities: five point three six six eight,
+
+01:02.438 --> 01:06.593
+three point nine seven five nine, or two point nine four five four.
+
+01:07.213 --> 01:11.118
+Read it left to right: each rate branches to the two to its right.
+
+01:11.118 --> 01:16.029
+So the three point four six six two node is the one-year rate from year one to year
+
+01:16.029 --> 01:17.626
+two, if rates have gone up.
+
+01:18.996 --> 01:20.789
+How far apart are the rates?
+
+01:20.789 --> 01:23.605
+The exam's tree assumes rates are lognormal.
+
+01:23.605 --> 01:27.638
+In plain English, rates move by a percentage of where they are,
+
+01:27.638 --> 01:29.047
+not by a fixed amount.
+
+01:29.667 --> 01:30.984
+That gives one rule.
+
+01:30.984 --> 01:35.131
+Each rate is the rate below it, times e to the power two sigma,
+
+01:35.131 --> 01:37.106
+where sigma is the volatility.
+
+01:37.726 --> 01:39.604
+With fifteen percent volatility,
+
+01:39.604 --> 01:43.242
+e to the nought point three is one point three four nine nine.
+
+01:43.862 --> 01:49.237
+So in year one, two point five six seven eight times one point three four nine nine
+
+01:49.237 --> 01:51.310
+is three point four six six two.
+
+01:51.930 --> 01:56.793
+In year two, the same multiplier, twice: three point nine seven five nine,
+
+01:56.793 --> 01:59.159
+then five point three six six eight.
+
+01:59.159 --> 02:02.314
+The top is the bottom times e to the four sigma.
+
+02:02.934 --> 02:08.394
+On the calculator: two point five six seven eight, times, point three, second,
+
+02:08.394 --> 02:09.723
+e to the x, equals.
+
+02:09.723 --> 02:12.593
+e to the x is the second function of L N.
+
+02:13.963 --> 02:16.939
+Lognormal rates give you two things the exam likes.
+
+02:17.559 --> 02:19.912
+First, rates can never go below zero,
+
+02:19.912 --> 02:24.109
+because each rate is another rate multiplied by a positive number.
+
+02:24.729 --> 02:27.326
+Second, higher rates move more in points.
+
+02:27.326 --> 02:30.558
+A ten percent move on five percent is half a point.
+
+02:30.558 --> 02:33.282
+On two percent, it's only nought point two.
+
+02:33.902 --> 02:34.970
+And why two sigma?
+
+02:34.970 --> 02:39.896
+Because two neighbouring rates differ by one extra up move and one fewer down move.
+
+02:39.896 --> 02:41.973
+That's two steps of sigma, not one.
+
+02:42.593 --> 02:45.741
+The classic slip is multiplying by e to the sigma.
+
+02:45.741 --> 02:48.637
+It's always e to the two sigma for neighbours,
+
+02:48.637 --> 02:51.408
+and e to the four sigma for rates two apart.
+
+02:52.778 --> 02:56.632
+The exam can also run it backwards: given two neighbouring rates,
+
+02:56.632 --> 02:58.826
+what volatility does the tree assume?
+
+02:59.446 --> 03:03.051
+Divide the higher by the lower, take the natural log, and halve it.
+
+03:03.671 --> 03:09.159
+Nadia's year one: three point four six six two over two point five six seven eight,
+
+03:09.159 --> 03:11.408
+is one point three four nine nine.
+
+03:11.408 --> 03:13.391
+Its log is nought point three.
+
+03:13.391 --> 03:15.110
+Halve it: fifteen percent.
+
+03:15.730 --> 03:20.234
+If the two rates are two steps apart, like the top and bottom of year two,
+
+03:20.234 --> 03:21.634
+divide by four instead.
+
+03:22.254 --> 03:25.837
+Keys: divide, equals, L N, divide by two, equals.
+
+03:27.207 --> 03:28.371
+Where do the rates sit?
+
+03:28.371 --> 03:31.912
+They spread out around the one-year forward rates from the last video.
+
+03:32.532 --> 03:35.808
+The year-one forward is three point oh one five one percent,
+
+03:35.808 --> 03:38.483
+and the two year-one rates sit either side of it.
+
+03:39.103 --> 03:42.916
+In year two, the middle rate, three point nine seven five nine,
+
+03:42.916 --> 03:47.273
+is close to the four point oh five six two forward, but not equal to it.
+
+03:47.273 --> 03:50.238
+Don't assume the middle rate is the forward rate.
+
+03:50.858 --> 03:53.826
+And the volatility sets how wide the spread is.
+
+03:53.826 --> 03:58.562
+Higher sigma, wider tree: the top rates go up and the bottom rates go down.
+
+03:59.932 --> 04:00.531
+Your turn.
+
+04:00.531 --> 04:05.144
+The lower year-one rate is two point eight percent, and sigma is ten percent.
+
+04:05.144 --> 04:06.462
+What's the higher one?
+
+04:06.462 --> 04:11.135
+And, separately, the lowest year-two rate is two point two percent with twenty
+
+04:11.135 --> 04:12.273
+percent volatility.
+
+04:12.273 --> 04:13.651
+What are the other two?
+
+04:26.791 --> 04:29.831
+Two point eight times e to the nought point two,
+
+04:29.831 --> 04:32.110
+which is one point two two one four.
+
+04:32.110 --> 04:34.580
+Three point four one nine nine percent.
+
+04:35.200 --> 04:39.994
+And two point two times e to the nought point four is three point two eight two.
+
+04:39.994 --> 04:44.009
+Times e to the nought point eight is four point eight nine six two.
+
+04:45.379 --> 04:45.925
+To recap.
+
+04:45.925 --> 04:48.474
+The tree maps out possible one-year rates,
+
+04:48.474 --> 04:52.358
+with two branches at each step and a fifty-fifty chance of each.
+
+04:52.978 --> 04:55.434
+Neighbouring rates differ by e to the two sigma.
+
+04:56.054 --> 04:59.619
+And going backwards, sigma is the log of their ratio, halved.
+
+05:00.239 --> 05:02.786
+The rates spread around the forward rates.
+
+05:02.786 --> 05:07.516
+Next up, calibrating the tree, so it prices the benchmark bonds exactly right.

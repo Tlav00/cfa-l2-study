@@ -1,0 +1,74 @@
+CFA Level II study site: how to add new material (read this first, Claude)
+==========================================================================
+
+This artifact is Tolu's private CFA Level II study site. It works on his phone and desktop.
+index.html is the shell, app.js draws every view, and content.json says what appears where.
+It lives in the GitHub repo Tlav00/cfa-l2-study and GitHub Pages serves it from the main
+branch at https://tlav00.github.io/cfa-l2-study/. To add material: attach the repo, add or
+change the files, commit, and push to main. Pages updates a minute or two later.
+(There is also an older copy as a Claude artifact; only keep that in step if he asks.)
+
+What lives where
+  content.json         The 10 topics, the 51 modules in his tracker's order (with their LOS),
+                       and the materials of every module that has been built.
+  v/<id>.mp4           Small web copies of the videos (each under 31 MiB; see "Videos").
+  v/<id>.vtt           Subtitles for a video (WebVTT). Optional.
+  qb/<key>.html        QBanks in the official Level II item-set layout.
+  practice/<id>.html   Item-set pages, drills, end-of-chapter question pages.
+  fb/<code>.json       Formula bank cards for one module (format below).
+  about/               This file, and fbank.py.txt (turns a formula notebook into fb JSON).
+
+His progress lives in his browser (and he can move it between devices with a progress code
+on the Tracker page), never in files. Never remove or rename an existing video id, page key
+or module id, or his saved progress stops matching.
+
+Adding a module that has been built
+ 1. Find it in content.json "modules" by name (each has id, topic, name, nlos, week, los).
+ 2. Add these fields to that module:
+      "short": "Name to show",
+      "videos": [ {"id": "...", "cat": "lesson|eoc|practice|exam", "title": "...",
+                   "dur": seconds, "ready": true, "cc": true/false,
+                   "ch": [ {"t": seconds, "title": "chapter title"} ] } ],
+      "practice": [ {"id": "...", "kind": "qbank|itemsets|eoc|drill", "title": "...",
+                     "file": "qb/....html or practice/....html", "key": "its localStorage key"} ],
+      "links": [ {"title": "Study guide", "url": "https://claude.ai/artifact/..."} ],
+      "formulas": "fb/<code>.json"
+    Video ids: <code>-l01 (lesson for LOS 1), <code>-l99 (calculator video), <code>-e0 (the
+    every-formula video), <code>-e<words> (other end-of-chapter videos), <code>-p1 (practice 1),
+    <code>-x01 (LOS 1 exam cases), <code>-xm (end-of-topic exam). Titles: "LOS 1: ...",
+    "Practice 1: ...", and for cat "exam" "LOS 1: ..." or "End-of-topic exam".
+    Order inside each cat is the order the site shows them in.
+ 3. A new mixed or midpoint QBank goes in the top-level "mixed" list instead.
+ 4. Set "updated" to today's date. Commit the files and content.json together, then push.
+
+Videos
+  ffmpeg -i in.mp4 -map 0:v:0 -map 0:a:0 -vf fps=5 -c:v libx264 -preset medium -tune stillimage
+         -crf 34 -g 600 -pix_fmt yuv420p -c:a aac -b:a 32k -ar 24000 -ac 1 -movflags +faststart out.mp4
+  Use fps=10 and -crf 33 for lessons, end-of-chapter and practice videos (they move more).
+  Keep each file under 31 MiB (raise -crf if not). Subtitles: ffmpeg -i in.mp4 -map 0:s:0 -f webvtt
+  out.vtt. Chapters: ffprobe -show_chapters -of json in.mp4, then write them into "ch".
+  GitHub blocks files over 100 MB and Pages sites over 1 GB, so keep videos small. Check the
+  repo's size before adding a large batch.
+
+QBanks and other practice pages
+  A QBank must report each submitted attempt to the site, so its score is saved and shows up
+  in his history, weak spots and tracker export. On submit, the page calls:
+    if (window.parent !== window) window.parent.postMessage({ kind: 'cfa-result', key: CFG.key,
+      title, c: correct, n: total, sets: [{ name, c, n }], qs: [{ n, tag, ok }], summary },
+      location.origin);
+  Pages that keep their state in localStorage under one key get synced between his devices
+  automatically: put that key in the page's "key" field in content.json.
+
+Formula bank JSON
+  {"module": "<code>", "sections": [ {"title": "...", "cards": [ {"n": 1, "title": "...",
+   "los": "LOS 1", "kind": "formula|rule", "body": [blocks]} ]} ]}
+  blocks: {"m": "display LaTeX"}, {"p": [runs]}, {"li": [[runs], ...]}, {"ol": [[runs], ...]},
+          {"tb": {"h": [[runs], ...], "r": [[[runs], ...], ...]}}
+  runs:   ["t", text], ["b", bold], ["i", italic], ["m", inline LaTeX], ["c", code],
+          ["sub", text], ["sup", text]. Calculator keys written like [2ND] are drawn as keys.
+  about/fbank.py.txt builds this from a formula notebook in Markdown, using pandoc.
+
+His rules
+  He updates his Excel tracker himself: the site only reads the copy he imports. Don't add
+  anything that edits it. Keep his preferences for videos and QBanks (exam layout, results
+  only after submitting, BA II Plus keys, case on screen, natural narration).

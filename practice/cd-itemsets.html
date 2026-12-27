@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit Default Swaps item sets</title>
+<meta name="claude:search" content="Interactive CFA Level II practice page for Credit Default Swaps. Five item sets covering long and short credit, contract terms, index CDS, counterparty risk, credit events, cheapest-to-deliver and settlement, hazard rates and two-leg pricing, upfront and price, changes in value, curve trades, basis trades, index arbitrage, LBOs and succession events. Name the pattern, answer, rate your confidence, then see the working, the traps and a rule to keep. Highlighting included.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--muted:light-dark(#596067,#9eabad);--rule:light-dark(#dde1e3,#26363c);--panel:light-dark(#f2f5f5,#132228);--teal:light-dark(#0b5d63,#72c9ce);--head:light-dark(#0b5d63,#0c3a3f);--green:light-dark(#1b7442,#66d398);--red:light-dark(#b3261e,#ff9188);--gbg:light-dark(#e7f3eb,#123026);--rbg:light-dark(#fbeceb,#3a1d1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:920px;margin-left:auto;margin-right:auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.1;margin:0 0 12px}
+h1{font-size:clamp(34px,6vw,50px)}h2{font-size:clamp(26px,4vw,34px)}h3{font-size:20px}
+h4{font-size:15px;margin:16px 0 6px}
+p{margin:0 0 12px}
+q{font-style:italic}
+.m{color:var(--muted)}.t{color:var(--teal)}.g{color:var(--green)}.r{color:var(--red)}
+.scroll{overflow-x:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.top{background:var(--head);color:#fff}
+.top .sub{opacity:.85;font-size:15px}
+.top .lede{font-size:17px;max-width:62ch;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:12px;margin-top:24px}
+.stats>div{border-top:1px solid rgba(255,255,255,.35);padding-top:10px;display:flex;flex-direction:column}
+.big{font-family:"Libre Caslon Text",Georgia,serif;font-size:40px;line-height:1.05}
+.how{border-bottom:1px solid var(--rule)}
+.flow{list-style:none;padding:0;margin:0 0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px;counter-reset:f}
+.flow li{counter-increment:f;background:var(--panel);border-radius:12px;padding:14px 16px}
+.flow li::before{content:counter(f);display:block;font-family:"Libre Caslon Text",Georgia,serif;font-size:28px;color:var(--teal);line-height:1}
+.setnav{display:flex;gap:8px;padding-bottom:4px}
+.setnav a{flex:none;color:var(--ink);text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:9px 14px;font-size:15px}
+.setnav a:hover{border-color:var(--teal);color:var(--teal)}
+.set{border-bottom:1px solid var(--rule)}
+.sethead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:16px}
+.lvl{color:var(--teal);font-weight:600;margin:0 0 4px}
+.tbtn{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:10px 16px;min-height:44px}
+.tbtn.on{border-color:var(--teal);color:var(--teal);font-variant-numeric:tabular-nums}
+.case{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start;margin-bottom:8px}
+@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr)}}
+.vig p{max-width:66ch}
+.ex{margin:0 0 16px;background:var(--panel);border-radius:12px;padding:14px 16px}
+.ex figcaption{font-weight:600;margin-bottom:6px}
+table{border-collapse:collapse;width:100%}
+th{font-size:13px;font-weight:500;color:var(--muted);text-align:left;padding:4px 8px 6px 0;border-bottom:1px solid var(--rule)}
+td{padding:7px 8px 7px 0;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}
+th:not(:first-child),td:not(:first-child){text-align:right}
+tr:last-child td{border-bottom:0}
+.q{border-top:1px solid var(--rule);padding-block:26px}
+.q h3{font-size:15px;font-family:Inter,"Segoe UI",system-ui,sans-serif;font-weight:600;color:var(--teal);margin-bottom:6px}
+.stem{font-size:18px;max-width:66ch}
+.step{margin:16px 0}
+.step label,.lab{display:block;font-weight:600;margin-bottom:8px}
+.n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--panel);color:var(--teal);font-size:13px;margin-right:6px}
+.pat{font:inherit;font-size:16px;min-height:44px;width:100%;max-width:440px;padding:8px 10px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink)}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;min-height:48px;padding:11px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--bg)}
+.opt .L{font-weight:600;color:var(--teal);flex:none;width:18px}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.sel{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.opt.is-ans{border-color:var(--green);background:var(--gbg);box-shadow:none}
+.opt.is-wrong{border-color:var(--red);background:var(--rbg);box-shadow:none}
+.opt:disabled{cursor:default}
+.cfs{display:flex;flex-wrap:wrap;gap:8px}
+.cf{display:flex;flex-direction:column;align-items:center;min-width:92px;min-height:48px;padding:8px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);font-weight:600}
+.cf small{font-weight:400;color:var(--muted);font-size:13px}
+.cf.sel{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.cf:disabled{cursor:default}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.check{background:var(--teal);color:var(--bg);border:0;border-radius:10px;padding:12px 22px;min-height:48px;font-weight:600}
+.check:disabled{opacity:.4;cursor:default}
+.nudge{background:none;border:0;color:var(--teal);text-decoration:underline;min-height:44px;padding:0 6px}
+.nudgetext{background:var(--panel);border-radius:10px;padding:10px 14px;margin-top:10px}
+.verdict{font-size:18px;margin:18px 0 10px}
+.verdict.ok b{color:var(--green)}.verdict.no b{color:var(--red)}
+.verdict .pl{display:block;font-size:15px;color:var(--muted);margin-top:4px}
+.sure{border:1px solid var(--red);border-radius:10px;padding:10px 14px;margin:10px 0}
+.exp{background:var(--panel);border-radius:12px;padding:14px 18px;margin:10px 0}
+.exp ol,.exp ul{padding-left:22px;margin:0}
+.exp li{margin:4px 0}
+.traps{list-style:none;padding-left:0!important}
+.trap{color:var(--red);font-weight:600}
+.rule{margin:14px 0 0;border-top:1px solid var(--rule);padding-top:10px}
+.key{margin-bottom:4px}
+.setfoot{padding-top:10px}
+.reset{background:none;border:1px solid var(--rule);border-radius:999px;padding:10px 16px;min-height:44px;color:var(--muted)}
+.akey{margin-top:24px}
+.js .akey{display:none}
+.results .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:24px;margin-bottom:20px}
+.results ul{padding-left:20px;margin:0}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 44px;align-items:center;gap:8px;margin:6px 0;font-size:15px}
+.bar .tr{display:block;height:10px;background:var(--panel);border-radius:5px;overflow:hidden}
+.bar .fl{display:block;height:100%;background:var(--teal)}
+.copy{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#copybtn{background:var(--teal);color:var(--bg);border:0;border-radius:10px;padding:12px 20px;min-height:48px;font-weight:600}
+#copytext[hidden]{display:none}#copytext{display:block;width:100%;margin-top:12px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:10px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.wide{max-width:1240px;margin-left:auto;margin-right:auto}
+.ck{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.ccol{margin-bottom:8px}
+.cin .vig p{max-width:66ch}
+.sofar{border-top:1px solid var(--rule);padding-top:12px;margin-top:4px}
+.sofar h3{font-size:17px;margin-bottom:8px}
+.sf{list-style:none;padding:0;margin:0;font-size:15px}
+.sf li{padding:5px 0;border-bottom:1px solid var(--rule)}
+.sf li:last-child{border-bottom:0}
+.sf li b{margin-right:6px}
+.sf li.ok b{color:var(--green)}.sf li.no b{color:var(--red)}
+@media(min-width:1080px){
+.sgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:start}
+.ccol{position:sticky;top:12px;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;background:var(--panel);border-radius:14px;padding:18px 20px;margin-bottom:0}
+.ccol .ex{background:var(--bg)}
+.ccol .vig p{font-size:15.5px}
+.qcol>.q:first-child{border-top:0;padding-top:4px}
+}
+mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hltool{position:fixed;z-index:70;left:0;top:0}
+.hltool[hidden]{display:none}
+.hltool button{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:600;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap}
+.tip{display:flex;gap:12px;align-items:flex-start;background:var(--panel);border-radius:12px;padding:12px 14px;max-width:72ch}
+.tip .sw{flex:none;width:18px;height:18px;border-radius:4px;background:light-dark(#ffe27a,#6a5412);margin-top:3px}
+.hlreset{margin-left:8px}
+.setfoot{display:flex;flex-wrap:wrap;gap:8px}.setfoot .hlreset{margin-left:0}
+.hls{margin-bottom:20px}.hls ul{padding-left:20px}.hls li{margin:6px 0}
+.casefab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:var(--teal);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:600;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.casefab[hidden]{display:none}
+@media(min-width:1080px){.casefab{display:none!important}}
+.shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4)}
+.shade[hidden],.sheet[hidden]{display:none}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.shhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--rule)}
+.shhead p{margin:0;font-family:"Libre Caslon Text",Georgia,serif;font-size:20px}
+#sheetx{background:none;border:1px solid var(--rule);border-radius:999px;padding:8px 16px;min-height:44px}
+.shbody{overflow:auto;overscroll-behavior:contain;padding:14px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+body.noscroll{overflow:hidden}
+
+.calc{background:var(--panel);border-radius:10px;padding:10px 12px;margin:10px 0;line-height:2}
+.calc kbd{display:inline-block;font:600 13px/1 Inter,system-ui,sans-serif;border:1px solid var(--ink);border-radius:5px;padding:4px 6px;margin:0 1px;background:var(--bg);white-space:nowrap}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="top band"><div class="w">
+<p class="sub">CFA Level II · Fixed Income: Credit Default Swaps</p>
+<h1>Credit Default Swaps item sets</h1>
+<p class="lede">Five cases, four questions each, getting harder as you go. Later questions build on earlier answers, like the exam. Every number is new: nothing from the guide or the videos.</p>
+<div class="stats" aria-live="polite">
+<div><span class="big" id="st-done">0/20</span><span>answered</span></div>
+<div><span class="big" id="st-right">0</span><span>correct</span></div>
+<div><span class="big" id="st-pat">0</span><span>patterns named right</span></div>
+<div><span class="big" id="st-sure">0</span><span>sure and wrong</span></div>
+</div>
+</div></header>
+<section class="band how"><div class="w">
+<h2>How each question works</h2>
+<ol class="flow">
+<li><b>Name the pattern.</b> Spotting the type of question is half the battle in the exam.</li>
+<li><b>Pick A, B or C.</b> Answer before you see anything: recalling it yourself is what makes it stick.</li>
+<li><b>Say how sure you are.</b> If you were certain and wrong, that's the one to write down.</li>
+<li><b>Check.</b> See the working, the trap behind each wrong answer, and a rule to keep.</li>
+</ol>
+<p class="tip"><span class="sw" aria-hidden="true"></span><span><b>Highlight as you read.</b> Select any words in a case, exhibit, question or working, then tap <b>Highlight</b>. Tap a highlight to remove it. Your highlights are listed in the results.</span></p>
+<p class="m">The case stays beside the questions on a wide screen, with your answers so far under it. On a phone, tap <b>Case</b> at the bottom of the screen. Exam pace is about 3 minutes a question, so 12 minutes a set. Everything stays in this browser.</p>
+<nav class="scroll setnav"><a href="#set-1" data-navset="1">1. Ashworth Mutual</a><a href="#set-2" data-navset="2">2. Orchard Credit Fund</a><a href="#set-3" data-navset="3">3. Linden Partners</a><a href="#set-4" data-navset="4">4. Gresham Macro</a><a href="#set-5" data-navset="5">5. Redcliffe Arbitrage</a><a href="#results">Results</a></nav>
+</div></section>
+
+<section class="set band" id="set-1" data-set="1" data-los="d1" data-mod="cds"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 1 · Warm-up</p><h2>Ashworth Mutual</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-1" data-set="1">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-1" aria-label="Case for item set 1"><div class="cin" id="cin-1">
+<p class="ck">The case · Ashworth Mutual</p>
+<div class="vig"><p data-hl data-hll="Item set 1 case" id="hb-1-c0">Callum Reid manages a bond fund at Ashworth Mutual. The fund holds <b>$20 million</b> of 7-year senior unsecured bonds issued by Penhallow Retail, which is rated <b>BBB</b>.</p><p data-hl data-hll="Item set 1 case" id="hb-1-c1">Reid buys a 5-year CDS on Penhallow from Dalston Bank, with a notional of $20 million. The reference obligation is Penhallow's senior unsecured bond. Penhallow also has a senior secured term loan and some subordinated notes outstanding.</p><p data-hl data-hll="Item set 1 case" id="hb-1-c2">Reid's colleague says: <q>Because the CDS is with Dalston Bank, if Penhallow defaults we are fully protected, whatever happens to Dalston.</q></p></div>
+<div class="exs"></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-1"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-1">
+<article class="q" id="q-1-1" data-q="1-1" data-ans="1" data-pats="longshort" data-los="d1" data-short="Long the CDS, short credit">
+<h3>Question 1.1</h3>
+<p class="stem" data-hl data-hll="Question 1.1" id="hb-1-s1">Reid's CDS position is best described as:</p>
+<div class="step"><label for="pat-1-1"><span class="n">1</span> What type of question is this?</label><select id="pat-1-1" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-1-0" data-i="0" data-trap="long the CDS = long credit"><span class="L">A</span><span>long the CDS and long Penhallow's credit risk</span></button><button type="button" class="opt" id="opt-1-1-1" data-i="1" data-trap=""><span class="L">B</span><span>long the CDS and short Penhallow's credit risk</span></button><button type="button" class="opt" id="opt-1-1-2" data-i="2" data-trap="short the CDS"><span class="L">C</span><span>short the CDS and short Penhallow's credit risk</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-1" hidden>Reid bought protection. Does he gain or lose if Penhallow's credit gets worse?</p>
+<div class="slot" id="slot-1-1"></div>
+</article><article class="q" id="q-1-2" data-q="1-2" data-ans="0" data-pats="terms" data-los="d1" data-short="1% a year, quarterly">
+<h3>Question 1.2</h3>
+<p class="stem" data-hl data-hll="Question 1.2" id="hb-1-s2">The standard coupon on Reid's CDS is most likely:</p>
+<div class="step"><label for="pat-1-2"><span class="n">1</span> What type of question is this?</label><select id="pat-1-2" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-2-0" data-i="0" data-trap=""><span class="L">A</span><span>1% a year, paid quarterly</span></button><button type="button" class="opt" id="opt-1-2-1" data-i="1" data-trap="high-yield coupon"><span class="L">B</span><span>5% a year, paid quarterly</span></button><button type="button" class="opt" id="opt-1-2-2" data-i="2" data-trap="coupon = spread"><span class="L">C</span><span>equal to Penhallow's credit spread, paid annually</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-2" hidden>Is a BBB company investment grade or high yield?</p>
+<div class="slot" id="slot-1-2"></div>
+</article><article class="q" id="q-1-3" data-q="1-3" data-ans="2" data-pats="terms" data-los="d1" data-short="Subordinated notes not covered">
+<h3>Question 1.3</h3>
+<p class="stem" data-hl data-hll="Question 1.3" id="hb-1-s3">Which of Penhallow's other debts is least likely to be covered by Reid's CDS?</p>
+<div class="step"><label for="pat-1-3"><span class="n">1</span> What type of question is this?</label><select id="pat-1-3" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-3-0" data-i="0" data-trap="secured is excluded"><span class="L">A</span><span>The senior secured term loan</span></button><button type="button" class="opt" id="opt-1-3-1" data-i="1" data-trap="only the named bond"><span class="L">B</span><span>Another senior unsecured bond</span></button><button type="button" class="opt" id="opt-1-3-2" data-i="2" data-trap=""><span class="L">C</span><span>The subordinated notes</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-3" hidden>The CDS covers debt of the same or higher seniority than the reference obligation.</p>
+<div class="slot" id="slot-1-3"></div>
+</article><article class="q" id="q-1-4" data-q="1-4" data-ans="1" data-pats="cpty" data-los="d1" data-short="Counterparty risk on Dalston">
+<h3>Question 1.4</h3>
+<p class="stem" data-hl data-hll="Question 1.4" id="hb-1-s4">The colleague's statement is:</p>
+<div class="step"><label for="pat-1-4"><span class="n">1</span> What type of question is this?</label><select id="pat-1-4" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-1-4-0" data-i="0" data-trap="contract with the borrower"><span class="L">A</span><span>correct, because the CDS is a contract with Penhallow</span></button><button type="button" class="opt" id="opt-1-4-1" data-i="1" data-trap=""><span class="L">B</span><span>incorrect, because Ashworth bears the risk that Dalston cannot pay</span></button><button type="button" class="opt" id="opt-1-4-2" data-i="2" data-trap="wrong coverage"><span class="L">C</span><span>incorrect, because the CDS covers only the subordinated notes</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-1-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-1-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-1-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-1-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-1-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-1-4" hidden>Who has to pay Ashworth if Penhallow defaults?</p>
+<div class="slot" id="slot-1-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-1" data-set="1">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-1" data-set="1">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-1"><h3>Answer key: item set 1</h3><div class="exp" id="exp-1-1"><div id="hb-1-w1" class="hbw" data-hl data-hll="Question 1.1 working">
+<p class="key"><b>Question 1.1: B</b> · Pattern: <b class="t">Long or short credit</b></p>
+<h4>Working</h4><ol><li>Buying protection is called being long the CDS.</li><li>The buyer gains if Penhallow's credit worsens, so the buyer is <b>short</b> credit risk: <b class="g">B</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: long the CDS = long credit.</span> The bonds are long Penhallow's credit; the CDS is the short that hedges them.</li><li><b class="r">C</b> <span class="trap">Trap: short the CDS.</span> Selling protection is short the CDS. Reid bought.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Buyer: long the CDS, short credit. Seller: short the CDS, long credit.</p>
+</div></div><div class="exp" id="exp-1-2"><div id="hb-1-w2" class="hbw" data-hl data-hll="Question 1.2 working">
+<p class="key"><b>Question 1.2: A</b> · Pattern: <b class="t">Contract terms and coverage</b></p>
+<h4>Working</h4><ol><li>BBB is investment grade, so the standard coupon is <b>1%</b> a year. High-yield names pay 5%.</li><li>Coupons are paid quarterly. Any gap to the fair spread is settled upfront: <b class="g">A</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: high-yield coupon.</span> 5% is for high-yield names.</li><li><b class="r">C</b> <span class="trap">Trap: coupon = spread.</span> The coupon is standardised; the gap to the spread is the upfront payment.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Standard coupons: 1% investment grade, 5% high yield, paid quarterly.</p>
+</div></div><div class="exp" id="exp-1-3"><div id="hb-1-w3" class="hbw" data-hl data-hll="Question 1.3 working">
+<p class="key"><b>Question 1.3: C</b> · Pattern: <b class="t">Contract terms and coverage</b></p>
+<h4>Working</h4><ol><li>The reference obligation is senior unsecured.</li><li>A CDS covers debt of the same or higher seniority: the secured loan (higher) and other senior unsecured bonds (same).</li><li>Subordinated notes rank lower, so they are not covered: <b class="g">C</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: secured is excluded.</span> Secured debt ranks higher, so it is covered.</li><li><b class="r">B</b> <span class="trap">Trap: only the named bond.</span> Any debt of the same seniority is covered, not only the named bond.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Covers equal or senior, never junior.</p>
+</div></div><div class="exp" id="exp-1-4"><div id="hb-1-w4" class="hbw" data-hl data-hll="Question 1.4 working">
+<p class="key"><b>Question 1.4: B</b> · Pattern: <b class="t">Counterparty risk and naked CDS</b></p>
+<h4>Working</h4><ol><li>The contract is with Dalston Bank, not Penhallow. If Penhallow defaults, Dalston has to pay.</li><li>If Dalston can't pay, the protection fails. That's counterparty risk, and the buyer bears it: <b class="g">B</b>. Think of AIG in 2008.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: contract with the borrower.</span> The borrower is not a party to the CDS.</li><li><b class="r">C</b> <span class="trap">Trap: wrong coverage.</span> It covers senior unsecured and senior debt, not the subordinated notes.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Protection is only as good as the seller: the buyer bears counterparty risk.</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-2" data-set="2" data-los="d1 d2" data-mod="cds"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 2 · Core calculation</p><h2>Orchard Credit Fund</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-2" data-set="2">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-2" aria-label="Case for item set 2"><div class="cin" id="cin-2">
+<p class="ck">The case · Orchard Credit Fund</p>
+<div class="vig"><p data-hl data-hll="Item set 2 case" id="hb-2-c0">Mei Lin runs Orchard Credit Fund. The fund bought <b>$12 million</b> of 5-year protection on Brockley Homes, which has just filed for bankruptcy. The CDS is cash settled, and the auction price matches Brockley's cheapest-to-deliver bond.</p><p data-hl data-hll="Item set 2 case" id="hb-2-c1">The fund has also <b>sold</b> $60 million of protection on a <b>125-name</b> investment-grade index with a 1% coupon. Brockley is one of the names in the index.</p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 2, Exhibit 1: Brockley Homes senior unsecured bonds after the filing" id="hb-2-x0"><figcaption>Exhibit 1: Brockley Homes senior unsecured bonds after the filing</figcaption><div class="scroll"><table><thead><tr><th>Bond</th><th>Price</th></tr></thead><tbody><tr><td>3.5% 2029</td><td>47.0</td></tr><tr><td>4.0% 2031</td><td>44.5</td></tr><tr><td>5.25% 2034</td><td>51.0</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-2"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-2">
+<article class="q" id="q-2-1" data-q="2-1" data-ans="2" data-pats="ctd" data-los="d2" data-short="Payout ratio 55.5%">
+<h3>Question 2.1</h3>
+<p class="stem" data-hl data-hll="Question 2.1" id="hb-2-s1">The payout ratio on Orchard's single-name Brockley CDS is closest to:</p>
+<div class="step"><label for="pat-2-1"><span class="n">1</span> What type of question is this?</label><select id="pat-2-1" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-1-0" data-i="0" data-trap="dearest bond"><span class="L">A</span><span>49.0%</span></button><button type="button" class="opt" id="opt-2-1-1" data-i="1" data-trap="wrong bond"><span class="L">B</span><span>53.0%</span></button><button type="button" class="opt" id="opt-2-1-2" data-i="2" data-trap=""><span class="L">C</span><span>55.5%</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-1" hidden>Which bond would a protection buyer deliver?</p>
+<div class="slot" id="slot-2-1"></div>
+</article><article class="q" id="q-2-2" data-q="2-2" data-ans="0" data-pats="settle" data-los="d2" data-short="Receives $6.66m">
+<h3>Question 2.2</h3>
+<p class="stem" data-hl data-hll="Question 2.2" id="hb-2-s2">Using your answer to the previous question, the payout Orchard receives on its Brockley CDS is closest to:</p>
+<div class="step"><label for="pat-2-2"><span class="n">1</span> What type of question is this?</label><select id="pat-2-2" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-2-0" data-i="0" data-trap=""><span class="L">A</span><span>$6.66 million</span></button><button type="button" class="opt" id="opt-2-2-1" data-i="1" data-trap="recovered, not lost"><span class="L">B</span><span>$5.34 million</span></button><button type="button" class="opt" id="opt-2-2-2" data-i="2" data-trap="whole notional"><span class="L">C</span><span>$12.00 million</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-2" hidden>Payout = payout ratio × notional.</p>
+<div class="slot" id="slot-2-2"></div>
+</article><article class="q" id="q-2-3" data-q="2-3" data-ans="0" data-pats="index" data-los="d1 d2" data-short="Pays $266,400 on the index">
+<h3>Question 2.3</h3>
+<p class="stem" data-hl data-hll="Question 2.3" id="hb-2-s3">On the index position, Brockley's default means Orchard:</p>
+<div class="step"><label for="pat-2-3"><span class="n">1</span> What type of question is this?</label><select id="pat-2-3" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-3-0" data-i="0" data-trap=""><span class="L">A</span><span>pays $266,400</span></button><button type="button" class="opt" id="opt-2-3-1" data-i="1" data-trap="wrong side"><span class="L">B</span><span>receives $266,400</span></button><button type="button" class="opt" id="opt-2-3-2" data-i="2" data-trap="whole notional"><span class="L">C</span><span>pays $33.3 million</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-3" hidden>Orchard sold protection. And how much of the index is Brockley?</p>
+<div class="slot" id="slot-2-3"></div>
+</article><article class="q" id="q-2-4" data-q="2-4" data-ans="1" data-pats="index" data-los="d1" data-short="Coupon income $595,200">
+<h3>Question 2.4</h3>
+<p class="stem" data-hl data-hll="Question 2.4" id="hb-2-s4">After Brockley's default, Orchard's yearly coupon income on the index position is closest to:</p>
+<div class="step"><label for="pat-2-4"><span class="n">1</span> What type of question is this?</label><select id="pat-2-4" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-2-4-0" data-i="0" data-trap="notional unchanged"><span class="L">A</span><span>$600,000</span></button><button type="button" class="opt" id="opt-2-4-1" data-i="1" data-trap=""><span class="L">B</span><span>$595,200</span></button><button type="button" class="opt" id="opt-2-4-2" data-i="2" data-trap="name&#x27;s share"><span class="L">C</span><span>$480,000</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-2-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-2-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-2-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-2-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-2-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-2-4" hidden>The index carries on, but with a smaller notional.</p>
+<div class="slot" id="slot-2-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-2" data-set="2">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-2" data-set="2">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-2"><h3>Answer key: item set 2</h3><div class="exp" id="exp-2-1"><div id="hb-2-w1" class="hbw" data-hl data-hll="Question 2.1 working">
+<p class="key"><b>Question 2.1: C</b> · Pattern: <b class="t">Cheapest-to-deliver</b></p>
+<h4>Working</h4><ol><li>The cheapest-to-deliver is the 4.0% 2031 bond at 44.5, so recovery = 44.5%.</li><li>Payout ratio = 1 − 44.5% = <b class="g">55.5%</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> 1 <kbd>−</kbd> .445 <kbd>=</kbd> → 0.555</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: dearest bond.</span> Uses the bond at 51.0.</li><li><b class="r">B</b> <span class="trap">Trap: wrong bond.</span> Uses the bond at 47.0.</li></ul>
+<p class="rule"><b>Rule to keep:</b> The cheapest-to-deliver sets recovery. Payout ratio = 1 − recovery.</p>
+</div></div><div class="exp" id="exp-2-2"><div id="hb-2-w2" class="hbw" data-hl data-hll="Question 2.2 working">
+<p class="key"><b>Question 2.2: A</b> · Pattern: <b class="t">Settlement and payout</b></p>
+<h4>Working</h4><ol><li>Payout = 55.5% × $12m = <b class="g">$6.66 million</b>, paid by the seller to Orchard.</li></ol><p class="calc"><b>On the BA II Plus:</b> .555 <kbd>×</kbd> 12 <kbd>=</kbd> → 6.66</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: recovered, not lost.</span> 44.5% × $12m is what the bonds are worth, not the loss.</li><li><b class="r">C</b> <span class="trap">Trap: whole notional.</span> Cash settlement pays the loss, not the full notional.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Cash payout = (1 − recovery) × notional.</p>
+</div></div><div class="exp" id="exp-2-3"><div id="hb-2-w3" class="hbw" data-hl data-hll="Question 2.3 working">
+<p class="key"><b>Question 2.3: A</b> · Pattern: <b class="t">Index CDS</b></p>
+<h4>Working</h4><ol><li>Brockley's share of the index: $60m ÷ 125 = $480,000.</li><li>Payout = $480,000 × 55.5% = $266,400.</li><li>Orchard <b>sold</b> protection, so it pays: <b class="g">A</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> 60000000 <kbd>÷</kbd> 125 <kbd>×</kbd> .555 <kbd>=</kbd> → 266,400</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: wrong side.</span> Orchard is the seller on the index, so it pays.</li><li><b class="r">C</b> <span class="trap">Trap: whole notional.</span> $60m × 55.5% treats every name as defaulted.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Index default: seller pays (notional ÷ names) × (1 − recovery).</p>
+</div></div><div class="exp" id="exp-2-4"><div id="hb-2-w4" class="hbw" data-hl data-hll="Question 2.4 working">
+<p class="key"><b>Question 2.4: B</b> · Pattern: <b class="t">Index CDS</b></p>
+<h4>Working</h4><ol><li>The index carries on with 124 names: notional = $60m × 124 ÷ 125 = $59.52m.</li><li>Coupon income = 1% × $59.52m = <b class="g">$595,200</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: notional unchanged.</span> The defaulted name drops out, so the notional falls.</li><li><b class="r">C</b> <span class="trap">Trap: name&#x27;s share.</span> $480,000 is Brockley's share of the notional, not a coupon.</li></ul>
+<p class="rule"><b>Rule to keep:</b> After a default the index carries on: same coupon rate, smaller notional.</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-3" data-set="3" data-los="d3" data-mod="cds"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 3 · Intermediate</p><h2>Linden Partners</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-3" data-set="3">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-3" aria-label="Case for item set 3"><div class="cin" id="cin-3">
+<p class="ck">The case · Linden Partners</p>
+<div class="vig"><p data-hl data-hll="Item set 3 case" id="hb-3-c0">Owen Patel at Linden Partners is pricing a <b>2-year</b> CDS on Quarry Logistics. The notional is 100 and the standard coupon is <b>1%</b>, paid at each year end if Quarry has not defaulted.</p><p data-hl data-hll="Item set 3 case" id="hb-3-c1">Patel assumes a hazard rate of <b>3.5%</b>, a recovery rate of <b>40%</b> and a flat risk-free rate of <b>3%</b>. Defaults can only happen at a year end. He has started the table in Exhibit 1.</p></div>
+<div class="exs"><figure class="ex" data-hl data-hll="Item set 3, Exhibit 1: Quarry Logistics 2-year CDS, part built" id="hb-3-x0"><figcaption>Exhibit 1: Quarry Logistics 2-year CDS, part built</figcaption><div class="scroll"><table><thead><tr><th>Year</th><th>PD in year</th><th>Expected payout</th><th>Alive at year end</th><th>Discount factor</th></tr></thead><tbody><tr><td>1</td><td>3.50%</td><td>2.1000</td><td>0.9650</td><td>0.9709</td></tr><tr><td>2</td><td></td><td></td><td>0.9312</td><td>0.9426</td></tr></tbody></table></div></figure></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-3"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-3">
+<article class="q" id="q-3-1" data-q="3-1" data-ans="0" data-pats="hazard" data-los="d3" data-short="PD year 2 = 3.38%">
+<h3>Question 3.1</h3>
+<p class="stem" data-hl data-hll="Question 3.1" id="hb-3-s1">The probability that Quarry defaults in year 2 is closest to:</p>
+<div class="step"><label for="pat-3-1"><span class="n">1</span> What type of question is this?</label><select id="pat-3-1" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-1-0" data-i="0" data-trap=""><span class="L">A</span><span>3.38%</span></button><button type="button" class="opt" id="opt-3-1-1" data-i="1" data-trap="hazard as PD"><span class="L">B</span><span>3.50%</span></button><button type="button" class="opt" id="opt-3-1-2" data-i="2" data-trap="cumulative"><span class="L">C</span><span>6.88%</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-1" hidden>Quarry has to survive year 1 first.</p>
+<div class="slot" id="slot-3-1"></div>
+</article><article class="q" id="q-3-2" data-q="3-2" data-ans="1" data-pats="legs" data-los="d3" data-short="Protection leg 3.95">
+<h3>Question 3.2</h3>
+<p class="stem" data-hl data-hll="Question 3.2" id="hb-3-s2">Using your answer to the previous question, the present value of the protection leg is closest to:</p>
+<div class="step"><label for="pat-3-2"><span class="n">1</span> What type of question is this?</label><select id="pat-3-2" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-2-0" data-i="0" data-trap="forgot to discount"><span class="L">A</span><span>4.13</span></button><button type="button" class="opt" id="opt-3-2-1" data-i="1" data-trap=""><span class="L">B</span><span>3.95</span></button><button type="button" class="opt" id="opt-3-2-2" data-i="2" data-trap="recovered, not lost"><span class="L">C</span><span>2.63</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-2" hidden>Each expected payout is PD × 60, then discount it.</p>
+<div class="slot" id="slot-3-2"></div>
+</article><article class="q" id="q-3-3" data-q="3-3" data-ans="0" data-pats="legs" data-los="d3" data-short="Upfront 2.13, buyer pays">
+<h3>Question 3.3</h3>
+<p class="stem" data-hl data-hll="Question 3.3" id="hb-3-s3">Using your answer to the previous question, the upfront payment per 100 of notional is closest to:</p>
+<div class="step"><label for="pat-3-3"><span class="n">1</span> What type of question is this?</label><select id="pat-3-3" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-3-0" data-i="0" data-trap=""><span class="L">A</span><span>2.13, paid by the protection buyer</span></button><button type="button" class="opt" id="opt-3-3-1" data-i="1" data-trap="direction"><span class="L">B</span><span>2.13, paid by the protection seller</span></button><button type="button" class="opt" id="opt-3-3-2" data-i="2" data-trap="protection leg only"><span class="L">C</span><span>3.95, paid by the protection buyer</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-3" hidden>Upfront = protection leg − premium leg. The premium leg is 1 × alive × DF, summed.</p>
+<div class="slot" id="slot-3-3"></div>
+</article><article class="q" id="q-3-4" data-q="3-4" data-ans="2" data-pats="legs approx" data-los="d3" data-short="Implied spread 2.18%">
+<h3>Question 3.4</h3>
+<p class="stem" data-hl data-hll="Question 3.4" id="hb-3-s4">The credit spread implied by Patel's numbers is closest to:</p>
+<div class="step"><label for="pat-3-4"><span class="n">1</span> What type of question is this?</label><select id="pat-3-4" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-3-4-0" data-i="0" data-trap="the shortcut"><span class="L">A</span><span>2.10%</span></button><button type="button" class="opt" id="opt-3-4-1" data-i="1" data-trap="a leg value as a spread"><span class="L">B</span><span>3.95%</span></button><button type="button" class="opt" id="opt-3-4-2" data-i="2" data-trap=""><span class="L">C</span><span>2.18%</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-3-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-3-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-3-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-3-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-3-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-3-4" hidden>The spread is the coupon that would make both legs equal.</p>
+<div class="slot" id="slot-3-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-3" data-set="3">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-3" data-set="3">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-3"><h3>Answer key: item set 3</h3><div class="exp" id="exp-3-1"><div id="hb-3-w1" class="hbw" data-hl data-hll="Question 3.1 working">
+<p class="key"><b>Question 3.1: A</b> · Pattern: <b class="t">Hazard rate → PD or survival</b></p>
+<h4>Working</h4><ol><li>Default in year 2 = hazard × chance of surviving year 1 = 3.5% × 0.965 = <b class="g">3.38%</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> .035 <kbd>×</kbd> .965 <kbd>=</kbd> → 0.0338</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: hazard as PD.</span> The hazard rate assumes Quarry reached year 2.</li><li><b class="r">C</b> <span class="trap">Trap: cumulative.</span> 1 − 0.965² is default in either year.</li></ul>
+<p class="rule"><b>Rule to keep:</b> PD in year t = h × (1 − h)^(t−1).</p>
+</div></div><div class="exp" id="exp-3-2"><div id="hb-3-w2" class="hbw" data-hl data-hll="Question 3.2 working">
+<p class="key"><b>Question 3.2: B</b> · Pattern: <b class="t">Two legs and upfront</b></p>
+<h4>Working</h4><ol><li>Year 2 expected payout = 3.3775% × 60 = 2.0265.</li><li>PV = 2.1000 × 0.9709 + 2.0265 × 0.9426 = 2.0388 + 1.9102 = <b class="g">3.95</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> Year 2 payout = 3.3775% × 60 = 2.0265. <kbd>CF</kbd> <kbd>2ND</kbd> <kbd>CLR WORK</kbd> 0 <kbd>ENTER</kbd> <kbd>↓</kbd> 2.1 <kbd>ENTER</kbd> <kbd>↓</kbd> <kbd>↓</kbd> 2.0265 <kbd>ENTER</kbd> <kbd>NPV</kbd> 3 <kbd>ENTER</kbd> <kbd>↓</kbd> <kbd>CPT</kbd> → 3.9490</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: forgot to discount.</span> 2.1000 + 2.0265 = 4.13.</li><li><b class="r">C</b> <span class="trap">Trap: recovered, not lost.</span> Uses 40% instead of 60% LGD.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Protection leg = Σ PD × LGD × notional × discount factor.</p>
+</div></div><div class="exp" id="exp-3-3"><div id="hb-3-w3" class="hbw" data-hl data-hll="Question 3.3 working">
+<p class="key"><b>Question 3.3: A</b> · Pattern: <b class="t">Two legs and upfront</b></p>
+<h4>Working</h4><ol><li>Premium leg = 0.9650 × 0.9709 + 0.9312 × 0.9426 = 0.9369 + 0.8778 = 1.8147.</li><li>Upfront = 3.9490 − 1.8147 = <b class="g">2.13</b>.</li><li>Positive: the buyer pays.</li></ol><p class="calc"><b>On the BA II Plus:</b> Premium leg: <kbd>CF</kbd> … .965, .9312 … <kbd>NPV</kbd> 3 → 1.8147. Then 3.9490 <kbd>−</kbd> 1.8147 <kbd>=</kbd> → 2.1343</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: direction.</span> Positive means the protection leg is worth more, so the buyer pays.</li><li><b class="r">C</b> <span class="trap">Trap: protection leg only.</span> Forgot to take off the value of the coupons.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Upfront = PV protection − PV premium. Positive: buyer pays.</p>
+</div></div><div class="exp" id="exp-3-4"><div id="hb-3-w4" class="hbw" data-hl data-hll="Question 3.4 working">
+<p class="key"><b>Question 3.4: C</b> · Pattern: <b class="t">Two legs and upfront or Spread shortcut</b></p>
+<h4>Working</h4><ol><li>A 1% coupon is worth 1.8147, so the spread = 3.9490 ÷ 1.8147 × 1% = <b class="g">2.18%</b>.</li><li>Sense check: hazard × LGD = 3.5% × 60% = 2.10%. Close, but not the exact answer.</li></ol><p class="calc"><b>On the BA II Plus:</b> 3.9490 <kbd>÷</kbd> 1.8147 <kbd>=</kbd> → 2.1762</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: the shortcut.</span> 2.10% is hazard × LGD, an approximation.</li><li><b class="r">B</b> <span class="trap">Trap: a leg value as a spread.</span> 3.95 is the protection leg per 100.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Spread = PV protection ÷ PV of a 1% premium leg (the duration).</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-4" data-set="4" data-los="d3 d4" data-mod="cds"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 4 · Harder</p><h2>Gresham Macro</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-4" data-set="4">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-4" aria-label="Case for item set 4"><div class="cin" id="cin-4">
+<p class="ck">The case · Gresham Macro</p>
+<div class="vig"><p data-hl data-hll="Item set 4 case" id="hb-4-c0">Nina Brandt, a portfolio manager at Gresham Macro, buys <b>$15 million</b> of 5-year protection on Tarvin Leisure, a <b>high-yield</b> company. At the time of the trade, Tarvin's credit spread is <b>7.10%</b> and the CDS's effective spread duration is <b>3.9</b>.</p><p data-hl data-hll="Item set 4 case" id="hb-4-c1">Three months later, Tarvin's spread is <b>8.30%</b> and the duration is <b>3.7</b>.</p><p data-hl data-hll="Item set 4 case" id="hb-4-c2">Brandt also expects the credit curve of Ellsworth Power to steepen. She buys $10 million of 10-year protection on Ellsworth (duration <b>7.6</b>) and sells $10 million of 3-year protection (duration <b>2.7</b>). Over the next month, Ellsworth's 10-year spread rises <b>25bp</b> and its 3-year spread rises <b>40bp</b>.</p></div>
+<div class="exs"></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-4"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-4">
+<article class="q" id="q-4-1" data-q="4-1" data-ans="1" data-pats="shortcut" data-los="d3" data-short="Upfront 8.19%, Gresham pays">
+<h3>Question 4.1</h3>
+<p class="stem" data-hl data-hll="Question 4.1" id="hb-4-s1">At the time of the trade, the upfront payment on the Tarvin CDS is closest to:</p>
+<div class="step"><label for="pat-4-1"><span class="n">1</span> What type of question is this?</label><select id="pat-4-1" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-1-0" data-i="0" data-trap="direction"><span class="L">A</span><span>8.19% of notional, paid to Gresham</span></button><button type="button" class="opt" id="opt-4-1-1" data-i="1" data-trap=""><span class="L">B</span><span>8.19% of notional, paid by Gresham</span></button><button type="button" class="opt" id="opt-4-1-2" data-i="2" data-trap="investment-grade coupon"><span class="L">C</span><span>23.79% of notional, paid by Gresham</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-1" hidden>Which standard coupon does a high-yield CDS pay?</p>
+<div class="slot" id="slot-4-1"></div>
+</article><article class="q" id="q-4-2" data-q="4-2" data-ans="2" data-pats="shortcut" data-los="d3" data-short="Price 91.81">
+<h3>Question 4.2</h3>
+<p class="stem" data-hl data-hll="Question 4.2" id="hb-4-s2">The price of the Tarvin CDS per 100 of notional at the time of the trade is closest to:</p>
+<div class="step"><label for="pat-4-2"><span class="n">1</span> What type of question is this?</label><select id="pat-4-2" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-2-0" data-i="0" data-trap="added the upfront"><span class="L">A</span><span>108.19</span></button><button type="button" class="opt" id="opt-4-2-1" data-i="1" data-trap="100 − spread"><span class="L">B</span><span>92.90</span></button><button type="button" class="opt" id="opt-4-2-2" data-i="2" data-trap=""><span class="L">C</span><span>91.81</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-2" hidden>Price = 100 − upfront.</p>
+<div class="slot" id="slot-4-2"></div>
+</article><article class="q" id="q-4-3" data-q="4-3" data-ans="0" data-pats="value" data-los="d3" data-short="Tarvin: gain $666,000">
+<h3>Question 4.3</h3>
+<p class="stem" data-hl data-hll="Question 4.3" id="hb-4-s3">Three months later, the change in value of Gresham's Tarvin position is closest to:</p>
+<div class="step"><label for="pat-4-3"><span class="n">1</span> What type of question is this?</label><select id="pat-4-3" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-3-0" data-i="0" data-trap=""><span class="L">A</span><span>a gain of $666,000</span></button><button type="button" class="opt" id="opt-4-3-1" data-i="1" data-trap="direction"><span class="L">B</span><span>a loss of $666,000</span></button><button type="button" class="opt" id="opt-4-3-2" data-i="2" data-trap="old duration"><span class="L">C</span><span>a gain of $702,000</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-3" hidden>Which duration applies: at the trade, or now?</p>
+<div class="slot" id="slot-4-3"></div>
+</article><article class="q" id="q-4-4" data-q="4-4" data-ans="2" data-pats="curve" data-los="d4" data-short="Curve trade +$82,000">
+<h3>Question 4.4</h3>
+<p class="stem" data-hl data-hll="Question 4.4" id="hb-4-s4">Over the month, Brandt's Ellsworth curve trade most likely:</p>
+<div class="step"><label for="pat-4-4"><span class="n">1</span> What type of question is this?</label><select id="pat-4-4" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-4-4-0" data-i="0" data-trap="ignored duration"><span class="L">A</span><span>lost about $15,000, because the 3-year spread rose more than the 10-year</span></button><button type="button" class="opt" id="opt-4-4-1" data-i="1" data-trap="added the legs"><span class="L">B</span><span>gained about $298,000, because both spreads rose</span></button><button type="button" class="opt" id="opt-4-4-2" data-i="2" data-trap=""><span class="L">C</span><span>gained about $82,000, despite the 3-year spread rising more than the 10-year</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-4-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-4-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-4-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-4-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-4-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-4-4" hidden>Work out each leg with its own duration. Which leg was bought?</p>
+<div class="slot" id="slot-4-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-4" data-set="4">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-4" data-set="4">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-4"><h3>Answer key: item set 4</h3><div class="exp" id="exp-4-1"><div id="hb-4-w1" class="hbw" data-hl data-hll="Question 4.1 working">
+<p class="key"><b>Question 4.1: B</b> · Pattern: <b class="t">Upfront shortcut and price</b></p>
+<h4>Working</h4><ol><li>High yield, so the coupon is 5%.</li><li>Upfront = (7.10% − 5%) × 3.9 = <b class="g">8.19%</b>.</li><li>Spread above coupon: the buyer pays, and Gresham is the buyer.</li></ol><p class="calc"><b>On the BA II Plus:</b> <kbd>(</kbd> 7.10 <kbd>−</kbd> 5 <kbd>)</kbd> <kbd>×</kbd> 3.9 <kbd>=</kbd> → 8.19</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: direction.</span> The buyer pays when the spread is above the coupon.</li><li><b class="r">C</b> <span class="trap">Trap: investment-grade coupon.</span> Uses 1% instead of 5%.</li></ul>
+<p class="rule"><b>Rule to keep:</b> High yield: 5% coupon. Upfront = (spread − coupon) × duration.</p>
+</div></div><div class="exp" id="exp-4-2"><div id="hb-4-w2" class="hbw" data-hl data-hll="Question 4.2 working">
+<p class="key"><b>Question 4.2: C</b> · Pattern: <b class="t">Upfront shortcut and price</b></p>
+<h4>Working</h4><ol><li>Price = 100 − 8.19 = <b class="g">91.81</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: added the upfront.</span> Above 100 would mean the seller pays.</li><li><b class="r">B</b> <span class="trap">Trap: 100 − spread.</span> Takes off the spread, not the upfront.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Price per 100 = 100 − upfront (%).</p>
+</div></div><div class="exp" id="exp-4-3"><div id="hb-4-w3" class="hbw" data-hl data-hll="Question 4.3 working">
+<p class="key"><b>Question 4.3: A</b> · Pattern: <b class="t">Change in value</b></p>
+<h4>Working</h4><ol><li>Δspread = 8.30% − 7.10% = +1.20%.</li><li>Gain = 1.20% × 3.7 × $15m = <b class="g">$666,000</b>. Wider spread: the buyer gains.</li></ol><p class="calc"><b>On the BA II Plus:</b> <kbd>(</kbd> 8.30 <kbd>−</kbd> 7.10 <kbd>)</kbd> <kbd>×</kbd> 3.7 <kbd>×</kbd> 15000000 <kbd>÷</kbd> 100 <kbd>=</kbd> → 666,000</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: direction.</span> The buyer gains when spreads widen.</li><li><b class="r">C</b> <span class="trap">Trap: old duration.</span> Uses 3.9, the duration at the trade.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Change in value = Δspread × current duration × notional.</p>
+</div></div><div class="exp" id="exp-4-4"><div id="hb-4-w4" class="hbw" data-hl data-hll="Question 4.4 working">
+<p class="key"><b>Question 4.4: C</b> · Pattern: <b class="t">Curve trade</b></p>
+<h4>Working</h4><ol><li>10-year, bought: +0.25% × 7.6 × $10m = +$190,000.</li><li>3-year, sold: −0.40% × 2.7 × $10m = −$108,000.</li><li>Net = <b class="g">+$82,000</b>. The longer duration on the 10-year leg outweighs the bigger move at the short end.</li></ol><p class="calc"><b>On the BA II Plus:</b> .25 <kbd>×</kbd> 7.6 <kbd>×</kbd> 10000000 <kbd>÷</kbd> 100 <kbd>=</kbd> → 190,000 <kbd>STO</kbd> 1; .40 <kbd>×</kbd> 2.7 <kbd>×</kbd> 10000000 <kbd>÷</kbd> 100 <kbd>=</kbd> → 108,000; <kbd>RCL</kbd> 1 <kbd>−</kbd> 108000 <kbd>=</kbd> → 82,000</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: ignored duration.</span> Counting basis points alone. Each leg's value moves with its own duration.</li><li><b class="r">B</b> <span class="trap">Trap: added the legs.</span> The sold leg loses when its spread rises.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Sign each leg, and multiply by its own duration. Equal notionals are also a bet on the level.</p>
+</div></div></div>
+</div>
+</div>
+</div></section><section class="set band" id="set-5" data-set="5" data-los="d2 d5" data-mod="cds"><div class="wide">
+<div class="sethead"><div><p class="lvl">Item set 5 · Hardest</p><h2>Redcliffe Arbitrage</h2></div>
+<div class="timer"><button type="button" class="tbtn" id="timer-5" data-set="5">Start 12-minute timer</button></div></div>
+<div class="sgrid">
+<aside class="ccol" id="ccol-5" aria-label="Case for item set 5"><div class="cin" id="cin-5">
+<p class="ck">The case · Redcliffe Arbitrage</p>
+<div class="vig"><p data-hl data-hll="Item set 5 case" id="hb-5-c0">Sophie Marsh at Redcliffe Arbitrage is reviewing three trade ideas.</p><p data-hl data-hll="Item set 5 case" id="hb-5-c1"><b>Idea 1:</b> Fenwick Chemicals' 5-year senior bond yields <b>6.45%</b>, the market reference rate (MRR) is <b>3.85%</b>, and Fenwick's 5-year CDS spread is <b>3.20%</b>.</p><p data-hl data-hll="Item set 5 case" id="hb-5-c2"><b>Idea 2:</b> a 125-name investment-grade index CDS trades at <b>118bp</b>, while the average spread of the 125 names is <b>109bp</b>.</p><p data-hl data-hll="Item set 5 case" id="hb-5-c3"><b>Idea 3:</b> press reports say Halcombe Foods may be taken over in a leveraged buyout financed mainly with new debt.</p><p data-hl data-hll="Item set 5 case" id="hb-5-c4">Marsh also notes that Fenwick is in talks to merge with Glenrose Chemicals. After the merger, Fenwick's bonds would become obligations of Glenrose.</p></div>
+<div class="exs"></div>
+<div class="sofar"><h3>Your answers so far</h3><ol class="sf" id="sofar-5"><li class="m">Check an answer and it shows here, so later questions can build on it.</li></ol></div>
+</div></aside>
+<div class="qcol" id="qcol-5">
+<article class="q" id="q-5-1" data-q="5-1" data-ans="1" data-pats="basis" data-los="d5" data-short="Short bond + sell protection, 60bp">
+<h3>Question 5.1</h3>
+<p class="stem" data-hl data-hll="Question 5.1" id="hb-5-s1">For Idea 1, the most appropriate trade, and its approximate yearly earnings, is to:</p>
+<div class="step"><label for="pat-5-1"><span class="n">1</span> What type of question is this?</label><select id="pat-5-1" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-1-0" data-i="0" data-trap="wrong side"><span class="L">A</span><span>buy the bond and buy protection, earning about 60bp</span></button><button type="button" class="opt" id="opt-5-1-1" data-i="1" data-trap=""><span class="L">B</span><span>short the bond and sell protection, earning about 60bp</span></button><button type="button" class="opt" id="opt-5-1-2" data-i="2" data-trap="two long positions"><span class="L">C</span><span>buy the bond and sell protection, earning about 580bp</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-1-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-1-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-1-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-1" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-1">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-1" hidden>Compare the bond spread (yield − MRR) with the CDS spread.</p>
+<div class="slot" id="slot-5-1"></div>
+</article><article class="q" id="q-5-2" data-q="5-2" data-ans="2" data-pats="arb" data-los="d5" data-short="Sell index, buy names">
+<h3>Question 5.2</h3>
+<p class="stem" data-hl data-hll="Question 5.2" id="hb-5-s2">For Idea 2, the trade that best exploits the gap is to:</p>
+<div class="step"><label for="pat-5-2"><span class="n">1</span> What type of question is this?</label><select id="pat-5-2" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-2-0" data-i="0" data-trap="backwards"><span class="L">A</span><span>buy protection on the index and sell protection on the names</span></button><button type="button" class="opt" id="opt-5-2-1" data-i="1" data-trap="no offset"><span class="L">B</span><span>buy protection on both the index and the names</span></button><button type="button" class="opt" id="opt-5-2-2" data-i="2" data-trap=""><span class="L">C</span><span>sell protection on the index and buy protection on the names</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-2-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-2-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-2-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-2" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-2">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-2" hidden>Which is dear: the index at 118bp or the names at 109bp?</p>
+<div class="slot" id="slot-5-2"></div>
+</article><article class="q" id="q-5-3" data-q="5-3" data-ans="0" data-pats="lbo" data-los="d5" data-short="LBO: shares + protection">
+<h3>Question 5.3</h3>
+<p class="stem" data-hl data-hll="Question 5.3" id="hb-5-s3">For Idea 3, the combination most likely to profit if the buyout happens is:</p>
+<div class="step"><label for="pat-5-3"><span class="n">1</span> What type of question is this?</label><select id="pat-5-3" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-3-0" data-i="0" data-trap=""><span class="L">A</span><span>buy Halcombe shares and buy protection on Halcombe</span></button><button type="button" class="opt" id="opt-5-3-1" data-i="1" data-trap="sold protection"><span class="L">B</span><span>buy Halcombe shares and sell protection on Halcombe</span></button><button type="button" class="opt" id="opt-5-3-2" data-i="2" data-trap="shorted the shares"><span class="L">C</span><span>short Halcombe shares and buy protection on Halcombe</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-3-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-3-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-3-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-3" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-3">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-3" hidden>What happens to the share price, and to the credit spread, in a debt-funded buyout?</p>
+<div class="slot" id="slot-5-3"></div>
+</article><article class="q" id="q-5-4" data-q="5-4" data-ans="1" data-pats="dc" data-los="d2" data-short="Succession event">
+<h3>Question 5.4</h3>
+<p class="stem" data-hl data-hll="Question 5.4" id="hb-5-s4">For CDS referencing Fenwick, the planned merger with Glenrose is best described as:</p>
+<div class="step"><label for="pat-5-4"><span class="n">1</span> What type of question is this?</label><select id="pat-5-4" class="pat"><option value="">Choose a pattern</option><optgroup label="CDS basics"><option value="longshort">Long or short credit</option><option value="terms">Contract terms and coverage</option><option value="index">Index CDS</option><option value="cpty">Counterparty risk and naked CDS</option></optgroup><optgroup label="Events and settlement"><option value="event">Credit events</option><option value="dc">Determinations Committee and succession</option><option value="settle">Settlement and payout</option><option value="ctd">Cheapest-to-deliver</option></optgroup><optgroup label="Pricing"><option value="hazard">Hazard rate → PD or survival</option><option value="legs">Two legs and upfront</option><option value="shortcut">Upfront shortcut and price</option><option value="approx">Spread shortcut</option><option value="drivers">What moves the spread</option><option value="value">Change in value</option><option value="offset">Locking in a gain</option></optgroup><optgroup label="Uses"><option value="hedge">Hedge or add exposure</option><option value="ls">Long/short trade</option><option value="curve">Curve trade</option></optgroup><optgroup label="Valuation gaps"><option value="basis">Basis trade</option><option value="lbo">LBO trade</option><option value="arb">Index or synthetic CDO arbitrage</option></optgroup></select></div>
+<div class="step"><div class="lab"><span class="n">2</span> Your answer</div><div class="opts"><button type="button" class="opt" id="opt-5-4-0" data-i="0" data-trap="ratings decide"><span class="L">A</span><span>a credit event, confirmed by the rating agencies</span></button><button type="button" class="opt" id="opt-5-4-1" data-i="1" data-trap=""><span class="L">B</span><span>a succession event, decided by the Determinations Committee</span></button><button type="button" class="opt" id="opt-5-4-2" data-i="2" data-trap="restructuring"><span class="L">C</span><span>a restructuring, which triggers standard North American CDS</span></button></div></div>
+<div class="step"><div class="lab"><span class="n">3</span> How sure are you?</div><div class="cfs"><button type="button" class="cf" id="cf-5-4-1" data-c="1">1<small>guess</small></button><button type="button" class="cf" id="cf-5-4-2" data-c="2">2<small>fairly sure</small></button><button type="button" class="cf" id="cf-5-4-3" data-c="3">3<small>certain</small></button></div></div>
+<div class="acts"><button type="button" class="check" id="check-5-4" disabled>Check answer</button><button type="button" class="nudge" id="nudge-5-4">Need a nudge?</button></div>
+<p class="nudgetext" id="nt-5-4" hidden>Has anyone failed to pay?</p>
+<div class="slot" id="slot-5-4"></div>
+</article>
+<div class="setfoot"><button type="button" class="reset" id="reset-5" data-set="5">Clear my answers for this set</button><button type="button" class="reset hlreset" id="hlreset-5" data-set="5">Clear my highlights for this set</button></div>
+<div class="akey" id="akey-5"><h3>Answer key: item set 5</h3><div class="exp" id="exp-5-1"><div id="hb-5-w1" class="hbw" data-hl data-hll="Question 5.1 working">
+<p class="key"><b>Question 5.1: B</b> · Pattern: <b class="t">Basis trade</b></p>
+<h4>Working</h4><ol><li>Bond spread = 6.45% − 3.85% = 2.60%.</li><li>That is <b>below</b> the CDS spread of 3.20%, so the bond is expensive relative to the CDS.</li><li>Short the bond and sell protection, earning about 3.20% − 2.60% = <b class="g">60bp</b>.</li></ol><p class="calc"><b>On the BA II Plus:</b> 6.45 <kbd>−</kbd> 3.85 <kbd>−</kbd> 3.20 <kbd>=</kbd> → −0.60</p>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: wrong side.</span> Buy the bond and buy protection when the bond spread is the higher one.</li><li><b class="r">C</b> <span class="trap">Trap: two long positions.</span> Adds 2.60% and 3.20%: not a hedge.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Bond spread below CDS: short the bond, sell protection.</p>
+</div></div><div class="exp" id="exp-5-2"><div id="hb-5-w2" class="hbw" data-hl data-hll="Question 5.2 working">
+<p class="key"><b>Question 5.2: C</b> · Pattern: <b class="t">Index or synthetic CDO arbitrage</b></p>
+<h4>Working</h4><ol><li>The index (118bp) costs more than its names (109bp): index protection is expensive.</li><li>Sell the expensive one, buy the cheap one: <b class="g">sell index protection, buy protection on the names</b>, collecting about 9bp.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: backwards.</span> That would buy the expensive protection.</li><li><b class="r">B</b> <span class="trap">Trap: no offset.</span> Buying both is just a bet that spreads widen.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Index dearer than its names: sell the index, buy the names. Cheaper: the reverse.</p>
+</div></div><div class="exp" id="exp-5-3"><div id="hb-5-w3" class="hbw" data-hl data-hll="Question 5.3 working">
+<p class="key"><b>Question 5.3: A</b> · Pattern: <b class="t">LBO trade</b></p>
+<h4>Working</h4><ol><li>Shareholders get a takeover premium: the shares rise.</li><li>The new debt raises default risk: the CDS spread widens, which helps the protection buyer.</li><li>Buy the shares and buy protection: <b class="g">A</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">B</b> <span class="trap">Trap: sold protection.</span> Loses as the spread widens.</li><li><b class="r">C</b> <span class="trap">Trap: shorted the shares.</span> Loses on the takeover premium.</li></ul>
+<p class="rule"><b>Rule to keep:</b> LBO: shares up, credit down. Buy shares, buy protection.</p>
+</div></div><div class="exp" id="exp-5-4"><div id="hb-5-w4" class="hbw" data-hl data-hll="Question 5.4 working">
+<p class="key"><b>Question 5.4: B</b> · Pattern: <b class="t">Determinations Committee and succession</b></p>
+<h4>Working</h4><ol><li>Nobody has defaulted, so it is not a credit event.</li><li>The merger changes who owes Fenwick's bonds: a <b>succession event</b>. The Determinations Committee decides which entity the CDS now covers: <b class="g">B</b>.</li></ol>
+<h4>Why not the others</h4><ul class="traps"><li><b class="r">A</b> <span class="trap">Trap: ratings decide.</span> Rating agencies never declare CDS credit events.</li><li><b class="r">C</b> <span class="trap">Trap: restructuring.</span> Nothing has been forced on bondholders, and standard North American CDS usually exclude restructuring anyway.</li></ul>
+<p class="rule"><b>Rule to keep:</b> Change in who owes the debt = succession event. The Determinations Committee decides.</p>
+</div></div></div>
+</div>
+</div>
+</div></section>
+<section class="band results" id="results"><div class="w">
+<h2>Your results</h2>
+<div class="rgrid">
+<div><h3>Score by set</h3><div id="bysets"></div></div>
+<div><h3>Sure and wrong</h3><p class="m">Write these down. They are the mistakes you'll remember best once fixed.</p><ul id="surewrong"><li class="m">None yet.</li></ul></div>
+<div><h3>Traps that caught you</h3><ul id="traplist"><li class="m">None yet.</li></ul></div>
+</div>
+<div class="hls"><h3>Your highlights</h3><ul id="hllist"><li class="m">None yet.</li></ul></div>
+<div class="copy"><button type="button" id="copybtn">Copy my results for Claude</button><span id="copymsg" class="m"></span></div>
+<textarea id="copytext" rows="8" hidden aria-label="Your results as text"></textarea>
+</div></section>
+<div class="hltool" id="hltool" hidden><button type="button" id="hlbtn">Highlight</button></div>
+<button type="button" class="casefab" id="casefab" hidden aria-haspopup="dialog">Case</button>
+<div class="shade" id="shade" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+<div class="shhead"><p id="sheett">The case</p><button type="button" id="sheetx">Close</button></div>
+<div class="shbody" id="shbody"></div>
+</div>
+<script>
+const CFG = {"key": "cds-itemsets-v1", "title": "Credit Default Swaps item sets", "mins": 12, "pname": {"longshort": "Long or short credit", "terms": "Contract terms and coverage", "index": "Index CDS", "cpty": "Counterparty risk and naked CDS", "event": "Credit events", "dc": "Determinations Committee and succession", "settle": "Settlement and payout", "ctd": "Cheapest-to-deliver", "hazard": "Hazard rate → PD or survival", "legs": "Two legs and upfront", "shortcut": "Upfront shortcut and price", "approx": "Spread shortcut", "drivers": "What moves the spread", "value": "Change in value", "offset": "Locking in a gain", "hedge": "Hedge or add exposure", "ls": "Long/short trade", "curve": "Curve trade", "basis": "Basis trade", "lbo": "LBO trade", "arb": "Index or synthetic CDO arbitrage"}, "qbank": null};
+{
+const KEY = CFG.key, L = 'ABC', PNAME = CFG.pname, QB = CFG.qbank || null;
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+const cards = [...document.querySelectorAll('.q')];
+const homes = {};
+const el = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+const pname = p => PNAME[p] || p;
+const examMode = () => !!QB && (!!QB.exam_only || state._mode === 'exam');
+const setOf = q => q.dataset.q.split('-')[0];
+const optText = (q, i) => { const b = q.querySelector('.opt[data-i="' + i + '"]'); const t = b ? b.lastElementChild.textContent : ''; return t.length > 46 ? t.slice(0, 44).trim() + '\u2026' : t; };
+function lockView(q, st) {
+  const id = q.dataset.q;
+  q.classList.add('locked');
+  const slot = document.getElementById('slot-' + id); slot.textContent = '';
+  const v = el('div', 'verdict lk'); v.append(el('b', null, 'Saved: ' + L[st.pick] + '.'), ' You can change it until you submit the set. Answers show after you submit.');
+  slot.append(v);
+}
+
+function setControls(q, on) {
+  q.querySelectorAll('.opt,.cf').forEach(b => b.disabled = !on);
+  q.querySelector('.pat').disabled = !on;
+}
+function reveal(q, st, scroll) {
+  const id = q.dataset.q, ans = +q.dataset.ans, pats = q.dataset.pats.split(' ');
+  const ok = st.pick === ans, pok = pats.includes(st.pat);
+  q.classList.add('done'); q.classList.remove('locked');
+  setControls(q, false);
+  q.querySelector('.check').disabled = true;
+  q.querySelectorAll('.opt').forEach(b => {
+    const i = +b.dataset.i;
+    b.classList.toggle('is-ans', i === ans);
+    b.classList.toggle('is-wrong', i === st.pick && !ok);
+  });
+  const slot = document.getElementById('slot-' + id);
+  slot.textContent = '';
+  const v = el('div', 'verdict ' + (ok ? 'ok' : 'no'));
+  v.append(el('b', null, ok ? 'Correct.' : st.pick == null ? 'Not answered.' : 'Not this time.'));
+  if (!ok) v.append(' The answer is ' + L[ans] + '.');
+  const pl = el('span', 'pl');
+  if (!st.pat) pl.textContent = 'You didn\u2019t name a pattern. It\u2019s: ' + pats.map(pname).join(' or ') + '.';
+  else if (pok) pl.textContent = 'Pattern: right (' + pname(st.pat) + ').';
+  else pl.textContent = 'Pattern: you said ' + pname(st.pat) + '. It\u2019s ' + pats.map(pname).join(' or ') + '.';
+  v.append(pl);
+  slot.append(v);
+  if (!ok && st.conf === 3) {
+    const trap = q.querySelector('.opt[data-i="' + st.pick + '"]').dataset.trap;
+    slot.append(el('p', 'sure', 'Sure and wrong. Write this one down' + (trap ? ': the trap was \u201c' + trap + '\u201d.' : '.')));
+  }
+  const ex = document.getElementById('exp-' + id);
+  if (ex) slot.append(ex);
+  if (scroll) v.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+function clearCard(q) {
+  const id = q.dataset.q;
+  delete state[id];
+  const ex = document.getElementById('exp-' + id);
+  if (ex && homes[id]) homes[id].append(ex);
+  document.getElementById('slot-' + id).textContent = '';
+  q.classList.remove('done', 'locked');
+  q.querySelectorAll('.opt').forEach(b => b.classList.remove('sel', 'is-ans', 'is-wrong'));
+  q.querySelectorAll('.cf').forEach(b => b.classList.remove('sel'));
+  q.querySelector('.pat').value = '';
+  document.getElementById('nt-' + id).hidden = true;
+  setControls(q, true);
+  q.querySelector('.check').disabled = true;
+}
+
+cards.forEach(q => {
+  const id = q.dataset.q;
+  const ex = document.getElementById('exp-' + id);
+  if (ex) homes[id] = ex.parentNode;
+  const sel = q.querySelector('.pat'), check = q.querySelector('.check');
+  const st = () => state[id] || (state[id] = {});
+  const upd = () => { const s = state[id] || {}; check.disabled = !!s.done || !!s.locked || s.pick == null || !s.conf; };
+  sel.addEventListener('change', () => { if (st().done || (st().locked && !examMode())) return; st().pat = sel.value; save(); });
+  q.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+    if (st().done || (st().locked && !examMode())) return; st().pick = +b.dataset.i;
+    q.querySelectorAll('.opt').forEach(x => x.classList.toggle('sel', x === b));
+    if (examMode()) { st().locked = true; lockView(q, st()); render(); }
+    save(); upd();
+  }));
+  q.querySelectorAll('.cf').forEach(b => b.addEventListener('click', () => {
+    if (st().done || (st().locked && !examMode())) return; st().conf = +b.dataset.c;
+    q.querySelectorAll('.cf').forEach(x => x.classList.toggle('sel', x === b)); save(); upd();
+  }));
+  q.querySelector('.nudge').addEventListener('click', () => { st().nudge = true; document.getElementById('nt-' + id).hidden = false; save(); });
+  check.addEventListener('click', () => {
+    const s = st(); if (s.pick == null || !s.conf) return;
+    if (sel.value) s.pat = sel.value;
+    if (examMode()) { s.locked = true; save(); lockView(q, s); render(); return; }
+    s.done = true; save(); reveal(q, s, true); render();
+  });
+  const s = state[id];
+  if (s) {
+    if (s.pat) sel.value = s.pat;
+    if (s.pick != null) q.querySelector('.opt[data-i="' + s.pick + '"]').classList.add('sel');
+    if (s.conf) q.querySelector('.cf[data-c="' + s.conf + '"]').classList.add('sel');
+    if (s.nudge) document.getElementById('nt-' + id).hidden = false;
+    if (s.done) reveal(q, s, false); else if (s.locked) lockView(q, s);
+  }
+  upd();
+});
+
+document.querySelectorAll('.reset').forEach(b => b.addEventListener('click', () => {
+  cards.filter(q => q.dataset.q.split('-')[0] === b.dataset.set).forEach(clearCard);
+  save(); render();
+}));
+
+const timers = {};
+document.querySelectorAll('.tbtn').forEach(b => b.addEventListener('click', () => {
+  const n = b.dataset.set;
+  if (timers[n]) { clearInterval(timers[n].h); delete timers[n]; b.classList.remove('on'); b.textContent = 'Start ' + CFG.mins + '-minute timer'; return; }
+  const end = Date.now() + CFG.mins * 60 * 1000;
+  b.classList.add('on');
+  const tick = () => {
+    const left = Math.max(0, Math.round((end - Date.now()) / 1000));
+    if (left === 0) { clearInterval(timers[n].h); delete timers[n]; b.textContent = 'Time\u2019s up: that\u2019s exam pace. Tap to restart'; b.classList.remove('on'); return; }
+    b.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0') + ' left \u00b7 tap to stop';
+  };
+  timers[n] = { h: setInterval(tick, 1000) }; tick();
+}));
+
+function info(q) {
+  const id = q.dataset.q, s = state[id] || {}, ans = +q.dataset.ans, pats = q.dataset.pats.split(' ');
+  const trap = s.done && s.pick != null && s.pick !== ans ? q.querySelector('.opt[data-i="' + s.pick + '"]').dataset.trap : '';
+  const los = (q.dataset.los || '').split(' ').filter(Boolean);
+  return { id, s, ans, pats, los, ok: s.done && s.pick === ans, pok: s.done && pats.includes(s.pat), trap, label: 'Q' + id.replace('-', '.') };
+}
+function render() {
+  const all = cards.map(info), done = all.filter(x => x.s.done);
+  document.getElementById('st-done').textContent = done.length + '/' + all.length;
+  document.getElementById('st-right').textContent = done.filter(x => x.ok).length;
+  document.getElementById('st-pat').textContent = done.filter(x => x.pok).length;
+  const sure = done.filter(x => !x.ok && x.s.conf === 3);
+  document.getElementById('st-sure').textContent = sure.length;
+  const by = document.getElementById('bysets'); by.textContent = '';
+  [...new Set(all.map(x => x.id.split('-')[0]))].forEach(n => {
+    const xs = all.filter(x => x.id.split('-')[0] === n), d = xs.filter(x => x.s.done), r = d.filter(x => x.ok).length;
+    const row = el('div', 'bar'); row.append(el('span', null, 'Item set ' + n));
+    const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (100 * r / xs.length) + '%'; tr.append(fl); row.append(tr);
+    row.append(el('span', null, r + '/' + xs.length)); by.append(row);
+  });
+  const sw = document.getElementById('surewrong'); sw.textContent = '';
+  if (!sure.length) sw.append(el('li', 'm', 'None yet.'));
+  sure.forEach(x => sw.append(el('li', null, x.label + ': picked ' + L[x.s.pick] + ', answer ' + L[x.ans] + (x.trap ? ' (trap: ' + x.trap + ')' : ''))));
+  const tally = {}; done.filter(x => !x.ok && x.trap).forEach(x => tally[x.trap] = (tally[x.trap] || 0) + 1);
+  const tl = document.getElementById('traplist'); tl.textContent = '';
+  const ts = Object.entries(tally).sort((a, b) => b[1] - a[1]);
+  if (!ts.length) tl.append(el('li', 'm', 'None yet.'));
+  ts.forEach(([t, c]) => tl.append(el('li', null, t + (c > 1 ? ' \u00d7' + c : ''))));
+  document.querySelectorAll('.sf').forEach(ol => {
+    const n = ol.id.split('-')[1], xs = all.filter(x => x.id.split('-')[0] === n && (x.s.done || x.s.locked));
+    ol.textContent = '';
+    if (!xs.length) { ol.append(el('li', 'm', 'Check an answer and it shows here, so later questions can build on it.')); return; }
+    xs.forEach(x => {
+      const q = document.getElementById('q-' + x.id);
+      if (!x.s.done) { const li = el('li', 'lk'); li.append(el('b', null, x.label + ' \u00b7 you picked ' + L[x.s.pick]), ' ' + optText(q, x.s.pick)); ol.append(li); return; }
+      const li = el('li', x.ok ? 'ok' : 'no');
+      li.append(el('b', null, x.label + ' \u00b7 ' + L[x.ans]), ' ' + q.dataset.short);
+      if (!x.ok) li.append(el('span', 'm', x.s.pick == null ? ' (left blank)' : ' (you picked ' + L[x.s.pick] + ')'));
+      ol.append(li);
+    });
+  });
+  if (QB) {
+    const bl = document.getElementById('bylos'); bl.textContent = '';
+    losRows(all).forEach(r => {
+      const row = el('div', 'bar'); row.append(el('span', null, r.name));
+      const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (r.done ? 100 * r.right / r.done : 0) + '%'; tr.append(fl); row.append(tr);
+      row.append(el('span', null, r.done ? r.right + '/' + r.done : '\u2013')); bl.append(row);
+    });
+    document.querySelectorAll('.submit').forEach(b => {
+      const xs = cards.filter(q => setOf(q) === b.dataset.set).map(q => state[q.dataset.q] || {});
+      b.disabled = xs.every(s => s.done) || !xs.some(s => s.locked);
+      b.hidden = !examMode() && !xs.some(s => s.locked && !s.done);
+    });
+  }
+  renderHL();
+}
+function losRows(all) {
+  return Object.entries(QB.los).map(([k, name]) => {
+    const xs = all.filter(x => x.los.includes(k)), d = xs.filter(x => x.s.done);
+    return { k, name, total: xs.length, done: d.length, right: d.filter(x => x.ok).length };
+  }).filter(r => r.total);
+}
+if (QB) {
+  document.querySelectorAll('.submit').forEach(b => b.addEventListener('click', () => {
+    const qs = cards.filter(q => setOf(q) === b.dataset.set);
+    qs.forEach(q => { const id = q.dataset.q, s = state[id] || (state[id] = {}); if (s.done) return; if (!s.locked) { delete s.pick; } s.done = true; reveal(q, s, false); });
+    save(); render();
+    document.getElementById('set-' + b.dataset.set).scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }));
+  const modeBtns = [...document.querySelectorAll('.mode')];
+  const applyMode = (r = true) => {
+    const ex = examMode();
+    document.body.classList.toggle('exam', ex);
+    modeBtns.forEach(b => { const on = b.dataset.mode === (ex ? 'exam' : 'practice'); b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
+    document.querySelectorAll('.check').forEach(c => c.textContent = ex ? 'Lock in answer' : 'Check answer');
+    if (r) render();
+  };
+  modeBtns.forEach(b => b.addEventListener('click', () => { state._mode = b.dataset.mode; save(); applyMode(); }));
+  if (!state._f || typeof state._f !== 'object') state._f = { los: '', mod: '' };
+  const F = state._f;
+  const applyF = () => {
+    document.querySelectorAll('.chip').forEach(c => c.classList.toggle('on', (F[c.dataset.f] || '') === c.dataset.v));
+    let shown = 0;
+    document.querySelectorAll('.set').forEach(sec => {
+      const okL = !F.los || sec.dataset.los.split(' ').includes(F.los), okM = !F.mod || sec.dataset.mod === F.mod;
+      sec.hidden = !(okL && okM); if (!sec.hidden) shown++;
+      const a = document.querySelector('[data-navset="' + sec.dataset.set + '"]'); if (a) a.hidden = sec.hidden;
+    });
+    const m = document.getElementById('fmsg');
+    if (m) m.textContent = (F.los || F.mod) ? 'Showing ' + shown + ' of ' + document.querySelectorAll('.set').length + ' sets.' : '';
+  };
+  document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => { F[c.dataset.f] = c.dataset.v; save(); applyF(); }));
+  applyF(); applyMode(false);
+}
+function summary() {
+  const all = cards.map(info), done = all.filter(x => x.s.done);
+  const conf = ['', 'guess', 'fairly sure', 'certain'];
+  const lines = [CFG.title + ': my results' + (QB ? ' (' + (examMode() ? 'exam' : 'practice') + ' mode)' : ''), 'Answered ' + done.length + '/' + all.length + ', correct ' + done.filter(x => x.ok).length + ', patterns named right ' + done.filter(x => x.pok).length + '.', ''];
+  if (QB) { losRows(all).forEach(r => lines.push(r.name + ': ' + (r.done ? r.right + '/' + r.done + ' right' : 'not tried yet') + ' (' + r.total + ' questions)')); lines.push(''); }
+  all.forEach(x => {
+    if (!x.s.done) { lines.push(x.label + ': not answered'); return; }
+    if (x.s.pick == null) { lines.push(x.label + ': left blank (answer ' + L[x.ans] + ')'); return; }
+    lines.push(x.label + ': picked ' + L[x.s.pick] + (x.ok ? ' (right)' : ' (wrong, answer ' + L[x.ans] + (x.trap ? ', trap: ' + x.trap : '') + ')') + ', ' + conf[x.s.conf] +
+      ', pattern ' + (x.s.pat ? pname(x.s.pat) + (x.pok ? ' (right)' : ' (wrong, it\u2019s ' + x.pats.map(pname).join(' or ') + ')') : 'not named') + (x.s.nudge ? ', used the nudge' : ''));
+  });
+  const hs = hlItems();
+  if (hs.length) { lines.push('', 'My highlights:'); hs.forEach(h => lines.push('- ' + h.label + ': \u201c' + h.text + '\u201d')); }
+  return lines.join('\n');
+}
+document.getElementById('copybtn').addEventListener('click', () => {
+  const t = summary(), ta = document.getElementById('copytext'), msg = document.getElementById('copymsg');
+  ta.value = t;
+  const fallback = () => { ta.hidden = false; ta.focus(); ta.select(); msg.textContent = 'Copy the text below, then paste it into the chat.'; };
+  try {
+    navigator.clipboard.writeText(t).then(() => { msg.textContent = 'Copied. Paste it into the chat with Claude.'; ta.hidden = false; }, fallback);
+  } catch (e) { fallback(); }
+});
+
+/* ---------- highlighting ---------- */
+if (!state._hl || typeof state._hl !== 'object') state._hl = {};
+const HL = state._hl;
+const tool = document.getElementById('hltool'), hbtn = document.getElementById('hlbtn');
+const BAD = /^(TABLE|THEAD|TBODY|TR|OL|UL)$/;
+function texts(block) {
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), a = []; let n;
+  while ((n = w.nextNode())) if (!BAD.test(n.parentNode.nodeName)) a.push(n);
+  return a;
+}
+function offsetIn(block, node, off) {
+  const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off);
+  return r.toString().length;
+}
+function unwrap(block) {
+  block.querySelectorAll('mark.hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+  block.normalize();
+}
+function paint(block) {
+  unwrap(block);
+  const rs = HL[block.id]; if (!rs || !rs.length) return;
+  rs.forEach(([s, e]) => {
+    let pos = 0;
+    texts(block).forEach(n => {
+      const len = n.length, a = Math.max(s, pos) - pos, b = Math.min(e, pos + len) - pos; pos += len;
+      if (a >= b || !n.data.slice(a, b).trim()) return;
+      let mid = n; if (a > 0) mid = n.splitText(a); if (b - a < mid.length) mid.splitText(b - a);
+      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.insertBefore(m, mid); m.append(mid);
+    });
+  });
+}
+function addRange(id, s, e) {
+  const rs = (HL[id] || []).concat([[s, e]]).sort((x, y) => x[0] - y[0]), out = [];
+  rs.forEach(r => { const last = out[out.length - 1]; if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else out.push([r[0], r[1]]); });
+  HL[id] = out;
+}
+let pend = null, hideT = 0;
+function hideTool() { tool.hidden = true; pend = null; }
+function place(rect) {
+  tool.hidden = false;
+  const w = tool.offsetWidth || 130, h = tool.offsetHeight || 46;
+  let x = rect.left + rect.width / 2 - w / 2, y = rect.bottom + 10;
+  if (y + h > innerHeight - 8) y = rect.top - h - 10;
+  x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(8, Math.min(innerHeight - h - 8, y));
+  tool.style.left = x + 'px'; tool.style.top = y + 'px';
+}
+function blockOf(node) { const e = node.nodeType === 1 ? node : node.parentNode; return e && e.closest ? e.closest('[data-hl]') : null; }
+function onSel() {
+  const sel = getSelection();
+  if (!sel || !sel.rangeCount || sel.isCollapsed) { if (pend && pend.add) { clearTimeout(hideT); hideT = setTimeout(hideTool, 450); } return; }
+  const r = sel.getRangeAt(0), b = blockOf(r.startContainer);
+  if (!b || b !== blockOf(r.endContainer) || !b.id) { hideTool(); return; }
+  let s = offsetIn(b, r.startContainer, r.startOffset), e = offsetIn(b, r.endContainer, r.endOffset);
+  const txt = b.textContent;
+  while (s < e && /\s/.test(txt[s])) s++;
+  while (e > s && /\s/.test(txt[e - 1])) e--;
+  if (e - s < 1) { hideTool(); return; }
+  clearTimeout(hideT);
+  pend = { add: true, block: b, s, e };
+  hbtn.textContent = 'Highlight';
+  place(r.getBoundingClientRect());
+}
+let selT = 0;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSel, 140); });
+tool.addEventListener('pointerdown', ev => { ev.preventDefault(); clearTimeout(hideT); });
+tool.addEventListener('mousedown', ev => ev.preventDefault());
+hbtn.addEventListener('click', () => {
+  if (!pend) return;
+  const b = pend.block;
+  if (pend.add) addRange(b.id, pend.s, pend.e);
+  else HL[b.id] = (HL[b.id] || []).filter(r => !(r[0] <= pend.at && pend.at < r[1]));
+  if (HL[b.id] && !HL[b.id].length) delete HL[b.id];
+  paint(b); save();
+  try { getSelection().removeAllRanges(); } catch (e) {}
+  hideTool(); renderHL();
+});
+document.addEventListener('click', ev => {
+  const m = ev.target.closest && ev.target.closest('mark.hl');
+  if (!m) { if (pend && !pend.add && !tool.contains(ev.target)) hideTool(); return; }
+  const sel = getSelection(); if (sel && !sel.isCollapsed) return;
+  const b = blockOf(m); if (!b) return;
+  pend = { add: false, block: b, mark: m, at: offsetIn(b, m.firstChild || m, 0) };
+  hbtn.textContent = 'Remove highlight';
+  place(m.getBoundingClientRect());
+});
+addEventListener('scroll', () => {
+  if (tool.hidden || !pend) return;
+  if (pend.add) { onSel(); return; }
+  const r = pend.mark && pend.mark.isConnected ? pend.mark.getBoundingClientRect() : null;
+  if (!r || r.bottom < 0 || r.top > innerHeight) hideTool(); else place(r);
+}, { passive: true });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !tool.hidden) hideTool(); });
+function hlItems() {
+  const out = [];
+  document.querySelectorAll('[data-hl]').forEach(b => (HL[b.id] || []).forEach(([s, e]) => {
+    let pos = 0, t = '', last = null;
+    texts(b).forEach(n => {
+      const L = n.length, a0 = Math.max(s, pos) - pos, b0 = Math.min(e, pos + L) - pos; pos += L;
+      const seg = n.data.slice(a0, b0);
+      if (a0 >= b0 || !seg.trim()) return;
+      const box = n.parentNode.closest('td,th,li,p,h4,figcaption,div');
+      t += (last && box !== last ? ' \u00b7 ' : '') + seg; last = box;
+    });
+    t = t.replace(/\s+/g, ' ').trim(); if (t.length > 160) t = t.slice(0, 157) + '\u2026';
+    out.push({ label: b.dataset.hll || b.id, text: t, id: b.id });
+  }));
+  return out;
+}
+function renderHL() {
+  const ul = document.getElementById('hllist'); if (!ul) return;
+  ul.textContent = '';
+  const hs = hlItems();
+  if (!hs.length) { ul.append(el('li', 'm', 'None yet. Select any words in a case, exhibit, question or working, then tap Highlight.')); return; }
+  hs.forEach(h => { const li = el('li'); li.append(el('b', null, h.label + ': '), el('mark', 'hl', h.text)); ul.append(li); });
+}
+document.querySelectorAll('[data-hl]').forEach(b => { if (HL[b.id]) paint(b); });
+Object.keys(HL).forEach(id => { if (!document.getElementById(id)) delete HL[id]; });
+document.querySelectorAll('.hlreset').forEach(btn => btn.addEventListener('click', () => {
+  const pre = 'hb-' + btn.dataset.set + '-';
+  Object.keys(HL).filter(id => id.startsWith(pre)).forEach(id => { delete HL[id]; const b = document.getElementById(id); if (b) paint(b); });
+  save(); renderHL();
+}));
+
+/* ---------- case sheet on narrow screens ---------- */
+const wideMQ = matchMedia('(min-width: 1080px)');
+const fab = document.getElementById('casefab'), sheet = document.getElementById('sheet'), shade = document.getElementById('shade');
+const shbody = document.getElementById('shbody'), sheett = document.getElementById('sheett'), sheetx = document.getElementById('sheetx');
+let curSet = null, openSet = null;
+const visQ = new Set(), visC = new Set();
+function updFab() {
+  if (wideMQ.matches || openSet) { fab.hidden = true; return; }
+  const ns = [...visQ].sort((a, b) => a - b);
+  curSet = ns.length ? ns[0] : null;
+  fab.hidden = !curSet || visC.has(curSet);
+  if (curSet) fab.textContent = 'Case \u00b7 set ' + curSet;
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      const n = +en.target.id.split('-')[1], bag = en.target.classList.contains('qcol') ? visQ : visC;
+      if (en.isIntersecting) bag.add(n); else bag.delete(n);
+    });
+    updFab();
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  document.querySelectorAll('.qcol,.ccol').forEach(x => io.observe(x));
+}
+function openSheet(n) {
+  const cin = document.getElementById('cin-' + n), col = document.getElementById('ccol-' + n);
+  col.style.minHeight = col.offsetHeight + 'px';
+  shbody.append(cin); openSet = n;
+  sheett.textContent = document.querySelector('#set-' + n + ' h2').textContent;
+  sheet.hidden = false; shade.hidden = false; fab.hidden = true;
+  document.body.classList.add('noscroll');
+  shbody.scrollTop = 0; sheetx.focus();
+}
+function closeSheet() {
+  if (!openSet) return;
+  const n = openSet, col = document.getElementById('ccol-' + n);
+  col.append(document.getElementById('cin-' + n)); col.style.minHeight = '';
+  openSet = null; sheet.hidden = true; shade.hidden = true;
+  document.body.classList.remove('noscroll');
+  hideTool(); updFab(); if (!fab.hidden) fab.focus();
+}
+fab.addEventListener('click', () => { if (curSet) openSheet(curSet); });
+sheetx.addEventListener('click', closeSheet);
+shade.addEventListener('click', closeSheet);
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && openSet) closeSheet(); });
+const onMQ = () => { if (wideMQ.matches) closeSheet(); updFab(); };
+if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
+
+render();
+}
+
+</script>
+</body>
+</html>

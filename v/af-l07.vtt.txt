@@ -1,0 +1,199 @@
+WEBVTT
+
+00:00.120 --> 00:04.817
+Pathwise valuation gets the same answer as backward induction, a different way.
+
+00:05.437 --> 00:07.706
+Instead of walking back through the nodes,
+
+00:07.706 --> 00:11.001
+you list every route rates could take from today to maturity,
+
+00:11.001 --> 00:13.811
+value the bond along each one, and take the average.
+
+00:14.431 --> 00:18.219
+Think of each path as one possible story of what rates do.
+
+00:18.219 --> 00:19.721
+Same tree, same answer.
+
+00:21.091 --> 00:25.360
+A path is one route through the tree, choosing up or down at each step.
+
+00:25.360 --> 00:30.410
+Nadia's tree has rates at years zero, one and two, so there are two choices to make.
+
+00:31.030 --> 00:31.916
+Up, then up.
+
+00:32.536 --> 00:33.574
+Up, then down.
+
+00:34.194 --> 00:35.081
+Down, then up.
+
+00:35.701 --> 00:37.061
+And down, then down.
+
+00:37.061 --> 00:37.808
+Four paths.
+
+00:38.428 --> 00:42.235
+Up-down and down-up end at the same node, but they're different paths,
+
+00:42.235 --> 00:45.008
+because the year-one rate on the way was different.
+
+00:45.628 --> 00:51.102
+The rule: a bond with N annual cash flows has two to the power N minus one paths.
+
+00:51.102 --> 00:52.318
+Three years, four.
+
+00:52.318 --> 00:53.534
+Four years, eight.
+
+00:53.534 --> 00:54.886
+Five years, sixteen.
+
+00:56.256 --> 01:00.705
+Along each path, you discount each cash flow by every rate it passes through on
+
+01:00.705 --> 01:01.269
+that path.
+
+01:01.889 --> 01:06.326
+Path one, up then up, uses two percent, three point four six six two,
+
+01:06.326 --> 01:08.577
+and five point three six six eight.
+
+01:08.577 --> 01:13.143
+The bond's worth a hundred and one point two three seven four along it.
+
+01:13.763 --> 01:17.609
+Path two, up then down: a hundred and two point four eight eight five.
+
+01:18.229 --> 01:22.268
+Path three, down then up: a hundred and three point three five one nine.
+
+01:22.888 --> 01:27.334
+Path four, down then down, with the lowest rates and so the highest value: a
+
+01:27.334 --> 01:29.850
+hundred and four point three oh eight nine.
+
+01:30.470 --> 01:31.551
+Average the four.
+
+01:31.551 --> 01:34.413
+A hundred and two point eight four six seven.
+
+01:34.413 --> 01:38.420
+The same as backward induction, and the same as the spot rates.
+
+01:38.420 --> 01:40.010
+Three methods, one value.
+
+01:41.380 --> 01:44.833
+On the calculator, path one is one line in A O S mode.
+
+01:44.833 --> 01:47.327
+The brackets round each product matter.
+
+01:47.947 --> 01:51.918
+Store it in memory one, then do the other three paths into memories two,
+
+01:51.918 --> 01:52.745
+three and four.
+
+01:53.365 --> 01:56.501
+Then recall all four, add them, and divide by four.
+
+01:57.120 --> 02:02.238
+Leave out the brackets and four divided by one point oh two times one point oh
+
+02:02.238 --> 02:07.420
+three four six six two multiplies by the second rate instead of dividing by it.
+
+02:08.790 --> 02:10.150
+So why bother with paths?
+
+02:10.150 --> 02:13.141
+Because some cash flows depend on the route rates took.
+
+02:13.761 --> 02:16.591
+Mortgage-backed securities are the classic case.
+
+02:16.591 --> 02:21.483
+Homeowners who already refinanced when rates fell aren't around to refinance again.
+
+02:21.483 --> 02:26.434
+So the cash flows depend on the whole history of rates, not just where they are now.
+
+02:26.434 --> 02:30.795
+Backward induction only knows which node you're at, not how you got there.
+
+02:31.415 --> 02:34.308
+The catch is that the number of paths explodes.
+
+02:34.308 --> 02:38.124
+A ten-year bond with annual steps has five hundred and twelve.
+
+02:38.124 --> 02:42.556
+A thirty-year mortgage pool with monthly steps has far too many to list.
+
+02:42.556 --> 02:45.818
+That's where Monte Carlo comes in, in the next video.
+
+02:47.188 --> 02:47.794
+Your turn.
+
+02:47.794 --> 02:51.246
+How many paths are there for a four-year annual-pay bond?
+
+02:51.246 --> 02:54.455
+And one path has rates of one, two and three percent.
+
+02:54.455 --> 02:57.725
+What's a three-year three percent bond worth along it?
+
+03:10.865 --> 03:15.533
+Four years means rates at years zero to three, so three choices: two cubed,
+
+03:15.533 --> 03:16.280
+eight paths.
+
+03:16.900 --> 03:19.963
+And along that path: three over one point oh one,
+
+03:19.963 --> 03:23.463
+plus three over one point oh one times one point oh two,
+
+03:23.463 --> 03:25.963
+plus a hundred and three over all three.
+
+03:25.963 --> 03:28.088
+A hundred and two point nine five.
+
+03:29.458 --> 03:30.049
+To recap.
+
+03:30.049 --> 03:34.512
+A path is one route from today to maturity, up or down at each step.
+
+03:35.132 --> 03:37.136
+There are two to the N minus one of them.
+
+03:37.756 --> 03:40.208
+Value the bond along each, and average.
+
+03:40.208 --> 03:42.346
+Same answer as backward induction.
+
+03:42.966 --> 03:45.860
+You need it when cash flows depend on the route.
+
+03:45.860 --> 03:47.126
+Next up, Monte Carlo.

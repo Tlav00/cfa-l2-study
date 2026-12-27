@@ -1,0 +1,139 @@
+WEBVTT
+
+00:00.120 --> 00:05.312
+For an option-free bond, the spot rates and a calibrated tree give exactly the same
+
+00:05.312 --> 00:05.688
+value.
+
+00:06.308 --> 00:10.457
+Nadia got a hundred and two point eight four six seven from the spot rates.
+
+00:11.077 --> 00:14.021
+And exactly the same from backward induction in the tree.
+
+00:14.641 --> 00:19.354
+That's because the tree was calibrated to the same par curve the spot rates came
+
+00:19.354 --> 00:19.648
+from.
+
+00:19.648 --> 00:23.595
+For a bond whose cash flows are fixed, it can't disagree with them.
+
+00:24.965 --> 00:29.000
+It follows that volatility doesn't change an option-free bond's value.
+
+00:29.620 --> 00:34.880
+A wider tree, with a higher sigma, still prices every benchmark bond at a hundred.
+
+00:34.880 --> 00:36.804
+That's what calibrating means.
+
+00:37.424 --> 00:41.711
+And an option-free bond is just a bundle of the same kind of cash flows.
+
+00:41.711 --> 00:43.557
+So its value can't move either.
+
+00:44.177 --> 00:49.413
+Fifteen percent or twenty percent volatility: Nadia's bond is a hundred and two
+
+00:49.413 --> 00:51.070
+point eight five in both.
+
+00:51.070 --> 00:55.379
+Volatility only starts to matter once a bond has an option in it.
+
+00:56.749 --> 00:58.654
+So why bother with a tree at all?
+
+00:58.654 --> 01:02.234
+Because spot rates need you to know the cash flows in advance,
+
+01:02.234 --> 01:05.236
+and some bonds' cash flows depend on where rates go.
+
+01:05.856 --> 01:09.646
+A callable bond gets repaid early if rates fall far enough.
+
+01:10.266 --> 01:13.886
+A putable bond gets handed back if rates rise far enough.
+
+01:14.506 --> 01:18.972
+And a floater with a cap or a floor pays a coupon that depends on the rate at the
+
+01:18.972 --> 01:19.247
+time.
+
+01:19.867 --> 01:24.369
+In a tree, you can check at each node whether the call or the put would be used,
+
+01:24.369 --> 01:26.114
+and change the cash flow there.
+
+01:26.114 --> 01:28.140
+One set of spot rates can't do that.
+
+01:28.140 --> 01:30.166
+That's the whole of the next module.
+
+01:31.536 --> 01:32.399
+Side by side.
+
+01:32.399 --> 01:35.186
+The zero curve uses one rate per maturity.
+
+01:35.186 --> 01:39.432
+The tree uses a spread of possible one-year rates for each year.
+
+01:40.052 --> 01:42.325
+The zero curve needs no volatility.
+
+01:42.325 --> 01:43.233
+The tree does.
+
+01:43.853 --> 01:47.381
+For an option-free bond, both give the same, correct value.
+
+01:48.001 --> 01:51.441
+But only the tree can value cash flows that depend on rates.
+
+01:52.811 --> 01:53.432
+Your turn.
+
+01:53.432 --> 01:58.400
+A colleague says a binomial tree gives a higher value than the spot rates for an
+
+01:58.400 --> 02:01.754
+option-free bond, because it allows for rates to move.
+
+02:01.754 --> 02:02.499
+Is he right?
+
+02:11.639 --> 02:11.834
+No.
+
+02:11.834 --> 02:17.222
+A calibrated tree and the spot rates give exactly the same value for an option-free
+
+02:17.222 --> 02:19.170
+bond, whatever the volatility.
+
+02:20.540 --> 02:21.133
+To recap.
+
+02:21.133 --> 02:26.135
+For an option-free bond, the spot rates and a calibrated tree agree exactly.
+
+02:26.755 --> 02:29.126
+So volatility doesn't change its value.
+
+02:29.746 --> 02:33.077
+The tree earns its keep when cash flows depend on rates.
+
+02:33.697 --> 02:37.492
+Because in a tree, you can change the cash flow at each node.
+
+02:37.492 --> 02:39.234
+Next up, pathwise valuation.

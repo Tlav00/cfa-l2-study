@@ -1,0 +1,244 @@
+WEBVTT
+
+00:00.120 --> 00:02.857
+In this video, valuing an option-free bond.
+
+00:02.857 --> 00:07.505
+That's a plain bond with no call and no put, so its cash flows are fixed,
+
+00:07.505 --> 00:08.651
+whatever rates do.
+
+00:09.271 --> 00:11.231
+There are two ways to value one.
+
+00:11.231 --> 00:14.722
+Method one: discount each cash flow at its own spot rate.
+
+00:15.342 --> 00:18.262
+Method two: chain together the one-year forward rates.
+
+00:18.882 --> 00:20.687
+They always give the same answer.
+
+00:20.687 --> 00:22.875
+By the end of this video you'll see why.
+
+00:24.245 --> 00:29.538
+Method one is this formula: each cash flow divided by one plus its own spot rate,
+
+00:29.538 --> 00:31.629
+raised to the power of its year.
+
+00:32.249 --> 00:37.147
+Nadia from Halsey Capital starts with the government par curve: two percent for one
+
+00:37.147 --> 00:41.043
+year, two and a half for two years, three percent for three years.
+
+00:41.043 --> 00:44.820
+She bootstraps the spot rates the way you did in Term Structure.
+
+00:45.440 --> 00:49.300
+The one-year spot rate is just the one-year par rate: two percent.
+
+00:49.920 --> 00:53.041
+For the two-year, the par bond pays two point five,
+
+00:53.041 --> 00:56.713
+then a hundred and two point five, and it's worth a hundred.
+
+00:56.713 --> 00:59.161
+So two point five over one point oh two,
+
+00:59.161 --> 01:04.056
+plus a hundred and two point five over one plus S two squared, equals a hundred.
+
+01:04.676 --> 01:09.652
+Take the first payment's value, two point four five one, away from a hundred,
+
+01:09.652 --> 01:10.363
+and divide.
+
+01:10.363 --> 01:14.434
+One plus S two squared is one point oh five oh seven five four.
+
+01:15.054 --> 01:17.119
+Square root it, and take away one.
+
+01:17.119 --> 01:19.851
+S two is two point five oh six three percent.
+
+01:19.851 --> 01:24.406
+On the calculator, that's one line with brackets, then the square root key.
+
+01:25.776 --> 01:29.716
+The three-year par bond pays three, three, and a hundred and three.
+
+01:29.716 --> 01:33.185
+The first two payments use the spot rates you already have.
+
+01:33.805 --> 01:39.042
+Three over one point oh two, plus three over one point oh five oh seven five four.
+
+01:39.042 --> 01:41.534
+That's five point seven nine six three.
+
+01:42.154 --> 01:47.275
+So one plus S three cubed is a hundred and three over ninety-four point two oh
+
+01:47.275 --> 01:48.063
+three seven.
+
+01:48.063 --> 01:50.755
+One point oh nine three three seven five.
+
+01:51.375 --> 01:56.444
+Take the cube root: on the calculator, y to the x, three, one over x, equals.
+
+01:56.444 --> 01:59.472
+S three is three point oh two oh four percent.
+
+02:00.092 --> 02:03.717
+So the spot rates are two percent, two point five oh six three,
+
+02:03.717 --> 02:05.500
+and three point oh two oh four.
+
+02:06.870 --> 02:10.102
+Now value Nadia's three-year four percent bond.
+
+02:10.102 --> 02:12.440
+Four, divided by one point oh two.
+
+02:13.060 --> 02:16.556
+Four, divided by one point oh five oh seven five four.
+
+02:17.176 --> 02:21.703
+And a hundred and four, divided by one point oh nine three three seven five.
+
+02:22.323 --> 02:25.962
+Add them up: a hundred and two point eight four six seven.
+
+02:25.962 --> 02:28.911
+In A O S mode, it's one line on the calculator.
+
+02:29.531 --> 02:35.136
+It's the same hundred and two point eight five as the three zeros in the last video.
+
+02:35.136 --> 02:40.408
+One over one point oh five oh seven five four is just the price of the two-year
+
+02:40.408 --> 02:40.742
+zero.
+
+02:42.112 --> 02:44.431
+Method two uses one-year forward rates.
+
+02:44.431 --> 02:46.928
+You get them straight from the spot rates,
+
+02:46.928 --> 02:49.603
+in the notation you know from Term Structure.
+
+02:50.223 --> 02:52.421
+Year one is just S one, two percent.
+
+02:53.041 --> 02:56.961
+Year two is one plus S two squared, over one plus S one.
+
+02:56.961 --> 03:02.212
+One point oh three oh one five one, so three point oh one five one percent.
+
+03:02.832 --> 03:07.492
+And year three is one plus S three cubed, over one plus S two squared.
+
+03:07.492 --> 03:09.822
+Four point oh five six two percent.
+
+03:10.442 --> 03:14.324
+Now discount each cash flow through every year it has to travel.
+
+03:14.324 --> 03:17.538
+The second coupon goes through year one and year two.
+
+03:17.538 --> 03:20.086
+The last cash flow goes through all three.
+
+03:20.706 --> 03:24.024
+Same answer: a hundred and two point eight four six seven.
+
+03:24.644 --> 03:24.903
+Why?
+
+03:24.903 --> 03:30.140
+Because one point oh two times one point oh three oh one five one is one point oh
+
+03:30.140 --> 03:34.213
+five oh seven five four, which is one plus S two squared again.
+
+03:34.213 --> 03:37.834
+Chaining the forward rates just rebuilds the spot rates.
+
+03:37.834 --> 03:40.614
+They're two ways of writing the same curve.
+
+03:41.984 --> 03:46.116
+Keep method two in mind, because it's exactly what a binomial tree is.
+
+03:46.736 --> 03:50.512
+Method two uses one rate for each future year: the forward rate.
+
+03:51.132 --> 03:55.929
+A tree does the same, except each future year has a few possible rates instead of
+
+03:55.929 --> 03:57.765
+one, spread around the forward.
+
+03:57.765 --> 03:59.364
+That's the next two videos.
+
+04:00.734 --> 04:01.330
+Your turn.
+
+04:01.330 --> 04:04.961
+Spot rates are one and a half percent, two point two percent,
+
+04:04.961 --> 04:06.627
+and two point eight percent.
+
+04:06.627 --> 04:09.722
+What's a three-year three percent annual bond worth?
+
+04:20.862 --> 04:25.915
+Three over one point oh one five, plus three over one point oh two two squared,
+
+04:25.915 --> 04:29.689
+plus a hundred and three over one point oh two eight cubed.
+
+04:29.689 --> 04:31.288
+A hundred point six four.
+
+04:32.658 --> 04:33.229
+To recap.
+
+04:33.229 --> 04:35.830
+An option-free bond has fixed cash flows,
+
+04:35.830 --> 04:39.509
+so you can value it with spot rates or with forward rates.
+
+04:40.129 --> 04:44.924
+With spot rates, each cash flow gets its own rate, raised to the power of its year.
+
+04:45.544 --> 04:48.480
+With forward rates, you discount through each year in turn.
+
+04:49.100 --> 04:53.942
+Both give the same answer, because chaining the forward rates rebuilds the spot
+
+04:53.942 --> 04:54.310
+rates.
+
+04:54.310 --> 04:56.823
+Next up, the binomial interest rate tree.

@@ -1,0 +1,397 @@
+WEBVTT
+
+00:00.120 --> 00:04.986
+This is end-of-chapter item set A: four exam-style questions on one case.
+
+00:04.986 --> 00:08.852
+Each one is asked first, exactly as the exam would ask it,
+
+00:08.852 --> 00:11.452
+so try it before you watch the working.
+
+00:12.072 --> 00:13.158
+Here's the case.
+
+00:13.158 --> 00:16.350
+Ruth Adeyemi, an analyst at Larchmont Advisors,
+
+00:16.350 --> 00:20.424
+values government bonds using a binomial interest rate tree,
+
+00:20.424 --> 00:22.529
+with twelve percent volatility.
+
+00:23.149 --> 00:27.678
+She calibrates it to the government par curve in Exhibit one: one point eight
+
+00:27.678 --> 00:32.561
+percent for one year, two point three for two years, and two point seven for three.
+
+00:33.181 --> 00:35.303
+Exhibit two is the calibrated tree,
+
+00:35.303 --> 00:38.940
+with one rate not filled in yet: the middle one in year two.
+
+00:39.560 --> 00:44.611
+She uses it to value Bond G, a three-year government bond with a three and a half
+
+00:44.611 --> 00:45.982
+percent annual coupon.
+
+00:46.602 --> 00:49.911
+And her colleague Sam Ortega makes two statements.
+
+00:49.911 --> 00:54.278
+One: if they raised volatility to twenty percent and recalibrated,
+
+00:54.278 --> 00:56.726
+the highest year-two rate would rise.
+
+00:56.726 --> 00:59.174
+Two: Bond G would then be worth more.
+
+00:59.794 --> 01:03.840
+The case stays on the left, and your answers build up along the bottom.
+
+01:03.840 --> 01:06.861
+Name the pattern, solve it, and say how sure you are.
+
+01:08.231 --> 01:09.118
+Question one.
+
+01:09.118 --> 01:13.076
+The missing year-two rate in Exhibit two is closest to: A,
+
+01:13.076 --> 01:15.601
+three point oh nine nine two percent.
+
+01:15.601 --> 01:18.467
+B, three point four oh eight four percent.
+
+01:18.467 --> 01:21.675
+Or C, three point four nine four three percent.
+
+01:22.295 --> 01:24.370
+First, what type of question is this?
+
+01:24.370 --> 01:25.324
+Name the pattern.
+
+01:30.464 --> 01:33.802
+Now solve it, and say how sure you are: one, two or three.
+
+01:47.592 --> 01:49.902
+This is the neighbouring rates pattern.
+
+01:49.902 --> 01:53.159
+Each rate is the one below it times e to the two sigma.
+
+01:53.779 --> 01:54.320
+Step one.
+
+01:54.320 --> 01:57.146
+The missing rate is the middle one in year two,
+
+01:57.146 --> 02:01.654
+one step above the bottom rate of two point seven four eight seven percent.
+
+02:02.274 --> 02:02.873
+Step two.
+
+02:02.873 --> 02:07.068
+Sigma is twelve percent, so two sigma is nought point two four.
+
+02:07.068 --> 02:11.196
+e to the nought point two four is one point two seven one two.
+
+02:11.196 --> 02:16.589
+Times two point seven four eight seven: three point four nine four three percent.
+
+02:17.209 --> 02:18.911
+Step three, a quick check.
+
+02:18.911 --> 02:24.148
+Three point four nine four three times one point two seven one two is four point
+
+02:24.148 --> 02:26.766
+four four two one: exactly the top rate.
+
+02:26.766 --> 02:28.009
+So the answer is C.
+
+02:28.009 --> 02:30.759
+Store it, because question three needs it.
+
+02:31.379 --> 02:34.747
+A used e to the sigma instead of e to the two sigma.
+
+02:34.747 --> 02:39.734
+B multiplied by one point two four instead of e to the nought point two four.
+
+02:40.354 --> 02:41.591
+That goes on your list.
+
+02:42.961 --> 02:43.858
+Question two.
+
+02:43.858 --> 02:49.034
+To check the calibration, Adeyemi values the two-year par bond in the tree.
+
+02:49.034 --> 02:52.968
+Its value at the upper node at year one is closest to: A,
+
+02:52.968 --> 02:54.900
+ninety-nine point one seven.
+
+02:54.900 --> 02:57.178
+B, ninety-nine point eight three.
+
+02:57.178 --> 02:58.282
+Or C, a hundred.
+
+02:58.902 --> 03:00.404
+What type of question is it?
+
+03:05.544 --> 03:06.314
+Now solve it.
+
+03:06.314 --> 03:07.319
+How sure are you?
+
+03:19.109 --> 03:20.838
+This is a value at one node.
+
+03:20.838 --> 03:23.862
+When only one payment is left, it's that payment,
+
+03:23.862 --> 03:26.085
+divided by one plus the node's rate.
+
+03:26.705 --> 03:27.274
+Step one.
+
+03:27.274 --> 03:31.448
+The two-year par bond has a coupon equal to the two-year par rate,
+
+03:31.448 --> 03:32.966
+two point three percent.
+
+03:32.966 --> 03:36.951
+So it pays two point three, then a hundred and two point three.
+
+03:37.571 --> 03:38.133
+Step two.
+
+03:38.133 --> 03:42.566
+At year one, only one payment is left: the hundred and two point three,
+
+03:42.566 --> 03:43.378
+a year later.
+
+03:43.998 --> 03:44.729
+Step three.
+
+03:44.729 --> 03:49.585
+Divide by one plus the upper rate, three point one five one four percent.
+
+03:49.585 --> 03:51.447
+Ninety-nine point one seven.
+
+03:51.447 --> 03:52.512
+The answer is A.
+
+03:52.512 --> 03:55.904
+The lower node gives ninety-nine point eight three,
+
+03:55.904 --> 04:00.427
+and today comes out at exactly a hundred, so the tree is calibrated.
+
+04:01.047 --> 04:03.520
+B is the lower node, not the upper one.
+
+04:03.520 --> 04:08.023
+C assumes the bond is at par at every node, but it's only at par today.
+
+04:08.643 --> 04:09.394
+On the list.
+
+04:10.764 --> 04:11.812
+Question three.
+
+04:11.812 --> 04:16.217
+Using the completed tree, the value of Bond G is closest to: A,
+
+04:16.217 --> 04:18.524
+a hundred and two point two nine.
+
+04:18.524 --> 04:21.181
+B, a hundred and two point four seven.
+
+04:21.181 --> 04:23.908
+Or C, a hundred and two point six five.
+
+04:24.528 --> 04:26.030
+What type of question is it?
+
+04:31.170 --> 04:31.939
+Now solve it.
+
+04:31.939 --> 04:32.945
+How sure are you?
+
+04:54.735 --> 04:58.357
+This is backward induction, using the middle rate from question one.
+
+04:58.977 --> 04:59.969
+Year two first.
+
+04:59.969 --> 05:03.407
+Only the final hundred and three point five is left.
+
+05:03.407 --> 05:07.508
+Divide by each year-two rate: ninety-nine point oh nine eight,
+
+05:07.508 --> 05:12.335
+a hundred point oh oh five five, and a hundred point seven three one two.
+
+05:12.955 --> 05:13.534
+Year one.
+
+05:13.534 --> 05:18.746
+The upper node: average ninety-nine point oh nine eight and a hundred point oh oh
+
+05:18.746 --> 05:21.512
+five five, add the three point five coupon,
+
+05:21.512 --> 05:24.536
+divide by one point oh three one five one four.
+
+05:24.536 --> 05:26.917
+Ninety-nine point nine oh three four.
+
+05:26.917 --> 05:31.807
+The lower node, the same way: a hundred and one point three five five seven.
+
+05:32.427 --> 05:35.659
+And today: average those two, add three point five,
+
+05:35.659 --> 05:37.751
+divide by one point oh one eight.
+
+05:37.751 --> 05:40.603
+A hundred and two point two eight eight four.
+
+05:40.603 --> 05:41.617
+The answer is A.
+
+05:42.987 --> 05:47.051
+On the calculator, store the year-two values in memories one to three,
+
+05:47.051 --> 05:51.813
+then recall them for year one, into memories four and five, and finish with today.
+
+05:52.433 --> 05:57.370
+B is what you get if you used three point oh nine nine two percent from question
+
+05:57.370 --> 05:58.049
+one's trap.
+
+05:58.049 --> 06:01.875
+Get question one wrong, and question three goes wrong with it.
+
+06:01.875 --> 06:05.146
+C discounts along a single path instead of averaging.
+
+06:05.766 --> 06:06.517
+On the list.
+
+06:07.887 --> 06:08.871
+Question four.
+
+06:08.871 --> 06:11.681
+Which of Ortega's statements is correct?
+
+06:11.681 --> 06:13.227
+A, statement one only.
+
+06:13.227 --> 06:14.772
+B, statement two only.
+
+06:14.772 --> 06:16.318
+Or C, both statements.
+
+06:16.938 --> 06:18.440
+What type of question is it?
+
+06:23.580 --> 06:24.350
+Now solve it.
+
+06:24.350 --> 06:25.355
+How sure are you?
+
+06:35.145 --> 06:38.826
+This is about what volatility changes in a calibrated tree.
+
+06:39.446 --> 06:40.042
+Step one.
+
+06:40.042 --> 06:42.294
+Higher volatility widens the tree,
+
+06:42.294 --> 06:45.738
+so the top rates go up and the bottom rates go down.
+
+06:45.738 --> 06:47.261
+Statement one is right.
+
+06:47.881 --> 06:48.467
+Step two.
+
+06:48.467 --> 06:53.482
+But the recalibrated tree still prices every benchmark par bond at a hundred.
+
+06:53.482 --> 06:55.436
+That's what calibrating means.
+
+06:56.056 --> 06:56.788
+Step three.
+
+06:56.788 --> 07:00.179
+Bond G is option-free, so its value doesn't change.
+
+07:00.179 --> 07:01.708
+Statement two is wrong.
+
+07:01.708 --> 07:04.101
+The answer is A, statement one only.
+
+07:04.721 --> 07:09.075
+B and C both fall for the idea that more volatility means more value.
+
+07:09.075 --> 07:13.808
+That's only true once a bond has an option in it, which is the next module.
+
+07:14.428 --> 07:15.179
+On the list.
+
+07:16.549 --> 07:18.544
+So item set A tested four things.
+
+07:18.544 --> 07:21.989
+A missing rate is its neighbour times e to the two sigma.
+
+07:22.609 --> 07:27.266
+With one payment left, a node's value is that payment divided by one plus the
+
+07:27.266 --> 07:27.992
+node's rate.
+
+07:28.612 --> 07:33.355
+Backward induction: average, add the coupon, and divide by one plus the rate.
+
+07:33.975 --> 07:39.597
+And higher volatility widens the tree without changing an option-free bond's value.
+
+07:39.597 --> 07:40.749
+Next, item set B.

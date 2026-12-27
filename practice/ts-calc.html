@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Term Structure calculation drill</title>
+<meta name="claude:search" content="CFA Level II Term Structure calculation drill: discount factors and spot rates, forward rates, 2-year forwards, forward prices, pricing with spot rates, par rates, bootstrapping, roll-down returns, swap rates, swap spreads and I-spreads, key rate durations, price volatility, duration-neutral sizing and breakeven inflation, with new random numbers every time, answer checking, working and BA II Plus keys.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Libre+Caslon+Text&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--muted:light-dark(#596067,#9eabad);--rule:light-dark(#dde1e3,#26363c);--panel:light-dark(#f2f5f5,#132228);--teal:light-dark(#0b5d63,#72c9ce);--head:light-dark(#0b5d63,#0c3a3f);--green:light-dark(#1b7442,#66d398);--red:light-dark(#b3261e,#ff9188);--gbg:light-dark(#e7f3eb,#123026);--rbg:light-dark(#fbeceb,#3a1d1c);--orange:light-dark(#b0530f,#f0a060)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.w{max-width:860px;margin:0 auto}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0 0 12px}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:clamp(24px,4vw,30px)}h3{font-size:19px}
+p{margin:0 0 12px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.top{background:var(--head);color:#fff}
+.top .sub{opacity:.85;font-size:15px}
+.top .lede{font-size:17px;max-width:62ch;opacity:.95}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));gap:12px;margin-top:20px}
+.stats>div{border-top:1px solid rgba(255,255,255,.35);padding-top:10px;display:flex;flex-direction:column}
+.big{font-family:"Libre Caslon Text",Georgia,serif;font-size:36px;line-height:1.05}
+.m{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.chip{border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px}
+.chip.on{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.card{border:1px solid var(--rule);border-radius:16px;padding:20px clamp(16px,3vw,28px);background:var(--bg);box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.tag{display:inline-block;font-size:13px;color:var(--teal);border:1px solid var(--rule);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+.q{font-size:20px;margin:4px 0 16px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;border:1px solid var(--rule);background:var(--bg);border-radius:12px;padding:12px 14px;min-height:48px;display:flex;gap:12px;align-items:flex-start}
+.opt .L{font-weight:600;color:var(--teal);flex:none}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt.ok{background:var(--gbg);border-color:var(--green)}
+.opt.no{background:var(--rbg);border-color:var(--red)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--panel)}
+.fb b.ok{color:var(--green)}.fb b.no{color:var(--red)}
+.hook{color:var(--orange);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+.btn{border:1px solid var(--teal);background:var(--teal);color:var(--bg);border-radius:999px;padding:10px 20px;min-height:44px;font-weight:600}
+.btn.ghost{background:none;color:var(--teal)}
+.bar{height:8px;border-radius:99px;background:var(--panel);overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:var(--teal);width:0}
+ul.miss{padding-left:20px}
+ul.miss li{margin-bottom:6px}
+textarea{width:100%;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:10px;padding:10px;background:var(--panel);color:var(--ink)}
+.inp{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.inp label{font-weight:600}
+.inp input,.inp select{font:inherit;font-size:18px;border:1px solid var(--rule);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);min-height:46px;width:min(240px,100%)}
+.steps{margin:10px 0 0;padding-left:22px}
+.steps li{margin-bottom:6px}
+.keys{margin-top:10px;font-size:15px}
+kbd{display:inline-block;border:1px solid var(--muted);border-bottom-width:2px;border-radius:6px;padding:0 6px;margin:0 1px;font:600 13px/1.6 Inter,system-ui,sans-serif;background:var(--panel)}
+.tally{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:8px;font-size:15px}
+.tally div{border:1px solid var(--rule);border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;gap:8px}
+</style></head><body>
+<header class="top band"><div class="w"><p class="sub">CFA Level II · Fixed Income: The Term Structure and Interest Rate Dynamics</p><h1>Term Structure calculation drill</h1>
+<p class="lede">Twelve kinds of Term Structure calculation, with new numbers every time. Type your answer, check it, then see the working and the BA II Plus keys. Do each type until it's automatic.</p>
+<div class="stats"><div><span class="big" id="s-done">0</span><span>attempted</span></div><div><span class="big" id="s-right">0</span><span>all right</span></div></div>
+</div></header>
+<section class="band"><div class="w">
+<p class="m" style="margin-bottom:4px">Pick a type, or mix them up like the exam:</p><div class="chips"><button type="button" class="chip on" data-t="mix">Mixed</button><button type="button" class="chip" data-t="df">Discount factor or spot rate</button><button type="button" class="chip" data-t="fwd">1-year forward</button><button type="button" class="chip" data-t="fwd2">2-year forward</button><button type="button" class="chip" data-t="fprice">Forward price</button><button type="button" class="chip" data-t="price">Price with spot rates</button><button type="button" class="chip" data-t="par">Par rate</button><button type="button" class="chip" data-t="boot">Bootstrapping</button><button type="button" class="chip" data-t="roll">Roll-down return</button><button type="button" class="chip" data-t="swap">Swap rate and spreads</button><button type="button" class="chip" data-t="krd">Key rate durations</button><button type="button" class="chip" data-t="vol">Price volatility</button><button type="button" class="chip" data-t="dn">Duration-neutral, breakeven</button></div>
+<div class="card" id="card" style="margin-top:16px"></div>
+<p class="m" style="margin-top:12px">Type numbers as you like: 4.70, 4.70% or 0.9517 all work. For bp answers, type the number of basis points.</p>
+<h2 style="margin-top:28px">Your scores</h2><div class="tally" id="tally"></div>
+<div class="row"><button type="button" class="btn ghost" id="copybtn">Copy my scores for Claude</button><button type="button" class="btn ghost" id="resetc">Clear scores</button><span class="m" id="copymsg"></span></div>
+<textarea id="copytext" rows="6" hidden aria-label="Your scores as text"></textarea>
+</div></section>
+<script>
+const KEY = 'ts-calc-v1';
+let st = {}; try { st = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { st = {}; }
+st.t = st.t || {}; st.mode = st.mode || 'mix';
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const $ = id => document.getElementById(id);
+const R = (lo, hi, step) => { const n = Math.round((hi - lo) / step); return +(lo + step * Math.floor(Math.random() * (n + 1))).toFixed(6); };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const f = (x, d) => (+x).toLocaleString('en-GB', { minimumFractionDigits: d, maximumFractionDigits: d });
+const money = x => (x < 0 ? '−$' : '$') + f(Math.abs(x), 0);
+const K = s => s.replace(/\[([^\]]+)\]/g, '<kbd>$1</kbd>');
+const G = {
+  df() {
+    const n = R(2, 5, 1), sp = R(1.5, 5, 0.05), P = Math.pow(1 + sp / 100, -n);
+    if (Math.random() < 0.5) return { los: 1, q: `The <b>${n}-year</b> spot rate is <b>${f(sp, 2)}%</b>. What is the ${n}-year discount factor? (4 decimals)`,
+      a: [{ lab: 'Discount factor', v: P, tol: 0.00006 }], steps: [`P<sub>${n}</sub> = 1 ÷ (1 + ${f(sp / 100, 4)})<sup>${n}</sup> = <b>${f(P, 4)}</b>`],
+      keys: `${f(1 + sp / 100, 4)} [yˣ] ${n} [=] [1/x]`, trap: 'Not 1 − n × spot rate: discounting compounds.' };
+    return { los: 1, q: `The <b>${n}-year</b> discount factor is <b>${f(P, 6)}</b>. What is the ${n}-year spot rate? (in %)`,
+      a: [{ lab: 'Spot rate (%)', v: sp, tol: 0.011 }], steps: [`1 ÷ ${f(P, 6)} = ${f(1 / P, 6)}`, `Take the ${n === 2 ? 'square' : n === 3 ? 'cube' : n + 'th'} root, then − 1: <b>${f(sp, 2)}%</b>`],
+      keys: `${f(P, 6)} [1/x] [yˣ] ${n} [1/x] [=] [−] 1 [=]`, trap: 'In AOS, 1/x after the n turns it into 1/n straight away.' };
+  },
+  fwd() {
+    const n = R(1, 3, 1), s1 = R(1.5, 4.5, 0.05), s2 = +(s1 + R(-0.4, 1.0, 0.05)).toFixed(2), fw = (Math.pow(1 + s2 / 100, n + 1) / Math.pow(1 + s1 / 100, n) - 1) * 100;
+    return { los: 1, q: `The <b>${n}-year</b> spot rate is <b>${f(s1, 2)}%</b> and the <b>${n + 1}-year</b> spot rate is <b>${f(s2, 2)}%</b>. What is the 1-year forward rate starting in year ${n} (${n}y1y)? (in %)`,
+      a: [{ lab: 'Forward rate (%)', v: fw, tol: 0.011 }], steps: [`1 + f = ${f(1 + s2 / 100, 4)}<sup>${n + 1}</sup> ÷ ${f(1 + s1 / 100, 4)}<sup>${n}</sup> = ${f(1 + fw / 100, 6)}`, `f = <b>${f(fw, 2)}%</b>`],
+      keys: `${f(1 + s2 / 100, 4)} [yˣ] ${n + 1} [÷] ${f(1 + s1 / 100, 4)} [yˣ] ${n} [=] [−] 1 [=]`, trap: `Not ${n + 1} × ${f(s2, 2)} − ${n} × ${f(s1, 2)}: that's only an approximation.` };
+  },
+  fwd2() {
+    const s1 = R(1.5, 4, 0.05), s3 = +(s1 + R(0.1, 1.5, 0.05)).toFixed(2), fw = (Math.sqrt(Math.pow(1 + s3 / 100, 3) / (1 + s1 / 100)) - 1) * 100;
+    return { los: 1, q: `The 1-year spot rate is <b>${f(s1, 2)}%</b> and the 3-year spot rate is <b>${f(s3, 2)}%</b>. What is the 2-year forward rate starting in one year (1y2y), as an annual rate? (in %)`,
+      a: [{ lab: '1y2y forward (%)', v: fw, tol: 0.011 }], steps: [`(1 + f)<sup>2</sup> = ${f(1 + s3 / 100, 4)}<sup>3</sup> ÷ ${f(1 + s1 / 100, 4)} = ${f(Math.pow(1 + s3 / 100, 3) / (1 + s1 / 100), 6)}`, `Square root, then − 1: <b>${f(fw, 2)}%</b>`],
+      keys: `${f(1 + s3 / 100, 4)} [yˣ] 3 [÷] ${f(1 + s1 / 100, 4)} [=] [yˣ] .5 [=] [−] 1 [=]`, trap: 'A 2-year forward needs the square root: its power is its length.' };
+  },
+  fprice() {
+    const n = R(1, 3, 1), sa = R(1.5, 4.5, 0.05), sb = +(sa + R(0, 1.0, 0.05)).toFixed(2), Pa = Math.pow(1 + sa / 100, -n), Pb = Math.pow(1 + sb / 100, -(n + 1)), F = Pb / Pa * 100;
+    return { los: 1, q: `Spot rates are <b>${f(sa, 2)}%</b> for ${n} year${n > 1 ? 's' : ''} and <b>${f(sb, 2)}%</b> for ${n + 1} years. What is the forward price, agreed today, of a 1-year zero (face 100) bought in year ${n}?`,
+      a: [{ lab: 'Forward price', v: F, tol: 0.011 }], steps: [`P<sub>${n}</sub> = ${f(Pa, 6)};  P<sub>${n + 1}</sub> = ${f(Pb, 6)}`, `F = P<sub>${n + 1}</sub> ÷ P<sub>${n}</sub> × 100 = <b>${f(F, 2)}</b>`],
+      keys: `${f(1 + sa / 100, 4)} [yˣ] ${n} [÷] ${f(1 + sb / 100, 4)} [yˣ] ${n + 1} [=] [×] 100 [=]`, trap: 'Later discount factor over earlier, not the other way round.' };
+  },
+  price() {
+    const c = R(2, 6, 0.25), s1 = R(1.5, 4, 0.05), s2 = +(s1 + R(0, 0.8, 0.05)).toFixed(2), s3 = +(s2 + R(0, 0.8, 0.05)).toFixed(2);
+    const v1 = c / (1 + s1 / 100), v2 = c / Math.pow(1 + s2 / 100, 2), v3 = (100 + c) / Math.pow(1 + s3 / 100, 3), p = v1 + v2 + v3;
+    return { los: 1, q: `Spot rates are <b>${f(s1, 2)}%</b>, <b>${f(s2, 2)}%</b> and <b>${f(s3, 2)}%</b> for 1, 2 and 3 years. What is the price of a 3-year, <b>${f(c, 2)}%</b> annual-coupon bond (face 100)?`,
+      a: [{ lab: 'Price', v: p, tol: 0.011 }], steps: [`${f(c, 2)} ÷ ${f(1 + s1 / 100, 4)} = ${f(v1, 4)}`, `${f(c, 2)} ÷ ${f(1 + s2 / 100, 4)}<sup>2</sup> = ${f(v2, 4)}`, `${f(100 + c, 2)} ÷ ${f(1 + s3 / 100, 4)}<sup>3</sup> = ${f(v3, 4)}`, `Price = <b>${f(p, 2)}</b>`],
+      keys: `${f(c, 2)} [÷] ${f(1 + s1 / 100, 4)} [=] [STO] 1; ${f(c, 2)} [÷] ${f(1 + s2 / 100, 4)} [x²] [=] [STO] 2; ${f(100 + c, 2)} [÷] ${f(1 + s3 / 100, 4)} [yˣ] 3 [=] [+] [RCL] 1 [+] [RCL] 2 [=]`,
+      trap: 'Each cash flow gets the spot rate for its own year, not one rate for all.' };
+  },
+  par() {
+    const s1 = R(1.5, 4, 0.05), s2 = +(s1 + R(-0.3, 0.8, 0.05)).toFixed(2), s3 = +(s2 + R(-0.3, 0.8, 0.05)).toFixed(2);
+    const P = [1 / (1 + s1 / 100), Math.pow(1 + s2 / 100, -2), Math.pow(1 + s3 / 100, -3)], sum = P[0] + P[1] + P[2], c = (1 - P[2]) / sum * 100;
+    return { los: 1, q: `Spot rates are <b>${f(s1, 2)}%</b>, <b>${f(s2, 2)}%</b> and <b>${f(s3, 2)}%</b> for 1, 2 and 3 years. What is the 3-year par rate (annual coupons)? (in %)`,
+      a: [{ lab: 'Par rate (%)', v: c, tol: 0.011 }], steps: [`Discount factors: ${P.map(x => f(x, 6)).join(', ')}`, `Par rate = (1 − ${f(P[2], 6)}) ÷ ${f(sum, 6)} = <b>${f(c, 2)}%</b>`],
+      keys: `${f(1 + s3 / 100, 4)} [yˣ] 3 [=] [1/x] [STO] 3; 1 [−] [RCL] 3 [=] [÷] [(] ${f(P[0], 6)} [+] ${f(P[1], 6)} [+] [RCL] 3 [)] [=]`, trap: `${s3 > s1 ? 'On a rising curve the par rate is just below the spot rate.' : 'On a falling curve the par rate is just above the spot rate.'}` };
+  },
+  boot() {
+    const c1 = R(1.5, 4, 0.05), c2 = +(c1 + R(0.1, 0.9, 0.05)).toFixed(2), P1 = 1 / (1 + c1 / 100), P2 = (1 - c2 / 100 * P1) / (1 + c2 / 100), s2 = (Math.pow(P2, -0.5) - 1) * 100;
+    return { los: 2, q: `Par rates (annual coupons) are <b>${f(c1, 2)}%</b> for 1 year and <b>${f(c2, 2)}%</b> for 2 years. Bootstrap the 2-year discount factor and spot rate.`,
+      a: [{ lab: 'P₂ (4 decimals)', v: P2, tol: 0.00006 }, { lab: '2-year spot (%)', v: s2, tol: 0.011 }],
+      steps: [`P<sub>1</sub> = 1 ÷ ${f(1 + c1 / 100, 4)} = ${f(P1, 6)}`, `P<sub>2</sub> = (1 − ${f(c2 / 100, 4)} × ${f(P1, 6)}) ÷ ${f(1 + c2 / 100, 4)} = <b>${f(P2, 4)}</b>`, `S<sub>2</sub> = P<sub>2</sub><sup>−½</sup> − 1 = <b>${f(s2, 2)}%</b>`],
+      keys: `1 [−] ${f(c2 / 100, 4)} [×] ${f(P1, 6)} [=] [÷] ${f(1 + c2 / 100, 4)} [=], then [1/x] [√x] [−] 1 [=]`, trap: 'In AOS the × goes first, which is what you want. In Chain, bracket it.' };
+  },
+  roll() {
+    const n = R(2, 5, 1), sn = R(2, 5, 0.05), sm = +(sn - R(0.1, 0.6, 0.05)).toFixed(2), r = (Math.pow(1 + sn / 100, n) / Math.pow(1 + sm / 100, n - 1) - 1) * 100;
+    return { los: 4, q: `The curve is stable and slopes up: the <b>${n}-year</b> spot rate is <b>${f(sn, 2)}%</b> and the <b>${n - 1}-year</b> is <b>${f(sm, 2)}%</b>. If it doesn't change, what is the one-year return on a ${n}-year zero bought today? (in %)`,
+      a: [{ lab: 'One-year return (%)', v: r, tol: 0.011 }], steps: [`Buy at 100 ÷ ${f(1 + sn / 100, 4)}<sup>${n}</sup> = ${f(100 / Math.pow(1 + sn / 100, n), 4)}`, `Sell in a year as a ${n - 1}-year zero: 100 ÷ ${f(1 + sm / 100, 4)}<sup>${n - 1}</sup> = ${f(100 / Math.pow(1 + sm / 100, n - 1), 4)}`, `Return = <b>${f(r, 2)}%</b>: the forward for the last year`],
+      keys: `${f(1 + sn / 100, 4)} [yˣ] ${n} [÷] ${f(1 + sm / 100, 4)} [yˣ] ${n - 1} [=] [−] 1 [=]`, trap: `Not the ${f(sn, 2)}% yield: rolling down earns more on a rising curve.` };
+  },
+  swap() {
+    const d1 = R(0.95, 0.99, 0.001), d2 = +(d1 - R(0.015, 0.04, 0.001)).toFixed(3), d3 = +(d2 - R(0.015, 0.04, 0.001)).toFixed(3), sr = (1 - d3) / (d1 + d2 + d3) * 100;
+    const g = +(sr - R(0.05, 0.45, 0.01)).toFixed(2), b = +(sr + R(0.5, 2, 0.01)).toFixed(2);
+    return { los: 6, q: `Swap curve discount factors are <b>${f(d1, 3)}</b>, <b>${f(d2, 3)}</b> and <b>${f(d3, 3)}</b> for 1, 2 and 3 years. The 3-year government bond yields <b>${f(g, 2)}%</b> and a 3-year corporate bond yields <b>${f(b, 2)}%</b>. Find the swap rate, the swap spread and the I-spread.`,
+      a: [{ lab: 'Swap rate (%)', v: sr, tol: 0.011 }, { lab: 'Swap spread (bp)', v: (sr - g) * 100, tol: 1.1 }, { lab: 'I-spread (bp)', v: (b - sr) * 100, tol: 1.1 }],
+      steps: [`Swap rate = (1 − ${f(d3, 3)}) ÷ (${f(d1, 3)} + ${f(d2, 3)} + ${f(d3, 3)}) = <b>${f(sr, 2)}%</b>`, `Swap spread = ${f(sr, 2)}% − ${f(g, 2)}% = <b>${f((sr - g) * 100, 0)}bp</b>`, `I-spread = ${f(b, 2)}% − ${f(sr, 2)}% = <b>${f((b - sr) * 100, 0)}bp</b>`],
+      keys: `1 [−] ${f(d3, 3)} [=] [÷] [(] ${f(d1, 3)} [+] ${f(d2, 3)} [+] ${f(d3, 3)} [)] [=]`, trap: 'Swap spread uses the government yield; the I-spread uses the swap rate as the benchmark.' };
+  },
+  krd() {
+    const k = [R(0.3, 1.5, 0.1), R(1, 3, 0.1), R(2, 5, 0.1)], m = [R(-30, 30, 5), R(-30, 30, 5), R(-30, 30, 5)], v = -(k[0] * m[0] + k[1] * m[1] + k[2] * m[2]) / 100;
+    const sgn = x => (x >= 0 ? '+' : '−') + Math.abs(x) + 'bp';
+    return { los: 9, q: `A portfolio has key rate durations of <b>${f(k[0], 1)}</b> (2-year), <b>${f(k[1], 1)}</b> (5-year) and <b>${f(k[2], 1)}</b> (10-year). The rates move <b>${sgn(m[0])}</b>, <b>${sgn(m[1])}</b> and <b>${sgn(m[2])}</b>. What is the approximate % change in its value?`,
+      a: [{ lab: 'Change in value (%)', v, tol: 0.006 }], steps: [`−(${f(k[0], 1)} × ${f(m[0] / 100, 2)} + ${f(k[1], 1)} × ${f(m[1] / 100, 2)} + ${f(k[2], 1)} × ${f(m[2] / 100, 2)})`, `= <b>${f(v, 3)}%</b>`],
+      keys: `${f(k[0], 1)} [×] ${f(Math.abs(m[0]) / 100, 2)}${m[0] < 0 ? ' [+|−]' : ''} [+] … [=] [+|−]`, trap: 'Use the sign key for each falling rate, then flip the total: falling rates raise prices.' };
+  },
+  vol() {
+    const d1 = R(1.6, 2.2, 0.1), y1 = R(0.8, 1.4, 0.05), d2 = R(7, 9.5, 0.1), y2 = R(0.5, 0.9, 0.05);
+    return { los: 10, q: `A 2-year bond has duration <b>${f(d1, 1)}</b> and yield volatility <b>${f(y1, 2)}%</b>. A 10-year bond has duration <b>${f(d2, 1)}</b> and yield volatility <b>${f(y2, 2)}%</b>. Estimate each one's price volatility.`,
+      a: [{ lab: '2-year price volatility (%)', v: d1 * y1, tol: 0.011 }, { lab: '10-year price volatility (%)', v: d2 * y2, tol: 0.011 }],
+      steps: [`2-year: ${f(d1, 1)} × ${f(y1, 2)}% = <b>${f(d1 * y1, 2)}%</b>`, `10-year: ${f(d2, 1)} × ${f(y2, 2)}% = <b>${f(d2 * y2, 2)}%</b>`, 'The short yield moves more, but the long bond\'s price moves more.'],
+      keys: `${f(d1, 1)} [×] ${f(y1, 2)} [=]`, trap: 'Higher yield volatility doesn\'t mean higher price volatility: duration multiplies the move.' };
+  },
+  dn() {
+    const n1 = pick([5, 10, 15, 20]), d1 = R(6.5, 9.5, 0.1), d2 = R(1.6, 2.4, 0.1), n2 = n1 * d1 / d2, nom = R(3, 5, 0.05), real = +(nom - R(1.5, 3, 0.05)).toFixed(2);
+    return { los: 11, q: `To offset a <b>$${n1}m</b> position in 10-year bonds (duration <b>${f(d1, 1)}</b>) with 2-year bonds (duration <b>${f(d2, 1)}</b>), what notional of 2-year bonds do you need? And if the 10-year nominal yield is <b>${f(nom, 2)}%</b> and the real yield <b>${f(real, 2)}%</b>, what is breakeven inflation?`,
+      a: [{ lab: '2-year notional ($m)', v: n2, tol: 0.06 }, { lab: 'Breakeven inflation (%)', v: nom - real, tol: 0.006 }],
+      steps: [`Notional = $${n1}m × ${f(d1, 1)} ÷ ${f(d2, 1)} = <b>$${f(n2, 1)}m</b>`, `Breakeven = ${f(nom, 2)}% − ${f(real, 2)}% = <b>${f(nom - real, 2)}%</b>`],
+      keys: `${n1} [×] ${f(d1, 1)} [÷] ${f(d2, 1)} [=]`, trap: 'Match notional × duration on the two legs, not the notionals.' };
+  },
+
+};
+const NAMES = {"df": "Discount factor or spot rate", "fwd": "1-year forward", "fwd2": "2-year forward", "fprice": "Forward price", "price": "Price with spot rates", "par": "Par rate", "boot": "Bootstrapping", "roll": "Roll-down return", "swap": "Swap rate and spreads", "krd": "Key rate durations", "vol": "Price volatility", "dn": "Duration-neutral, breakeven"};
+function parse(x) {
+  if (x == null) return NaN; let s = String(x).trim().toLowerCase().replace(/[,\s$£€%]/g, '').replace('−', '-').replace('–', '-');
+  let mult = 1; if (/k$/.test(s)) { mult = 1e3; s = s.slice(0, -1); } else if (/m$/.test(s)) { mult = 1e6; s = s.slice(0, -1); } else if (/bp$/.test(s)) s = s.slice(0, -2);
+  const v = parseFloat(s); return isNaN(v) ? NaN : v * mult;
+}
+let cur = null, curType = null;
+function newQ(type) {
+  curType = type || (st.mode === 'mix' ? pick(Object.keys(G)) : st.mode);
+  cur = G[curType]();
+  const card = $('card'); card.textContent = '';
+  card.insertAdjacentHTML('beforeend', `<span class="tag">LOS ${cur.los} · ${NAMES[curType]}</span><p class="q">${cur.q}</p>`);
+  cur.a.forEach((a, k) => {
+    const id = 'in' + k;
+    const ctl = a.choice ? `<select id="${id}"><option value="">Choose</option>${a.choice.map(c => `<option>${c}</option>`).join('')}</select>` : `<input id="${id}" inputmode="decimal" autocomplete="off" placeholder="your answer">`;
+    card.insertAdjacentHTML('beforeend', `<div class="inp"><label for="${id}">${a.lab}</label>${ctl}<span id="r${k}"></span></div>`);
+  });
+  card.insertAdjacentHTML('beforeend', `<div class="row"><button type="button" class="btn" id="check">Check</button><button type="button" class="btn ghost" id="show">Show the working</button></div><div id="work"></div>`);
+  $('check').addEventListener('click', check); $('show').addEventListener('click', () => reveal(false));
+  card.querySelectorAll('input').forEach(i => i.addEventListener('keydown', e => { if (e.key === 'Enter') check(); }));
+  const first = card.querySelector('input,select'); if (first) first.focus({ preventScroll: true });
+}
+function check() {
+  let all = true;
+  cur.a.forEach((a, k) => {
+    const el = $('in' + k), out = $('r' + k); let ok;
+    if (a.choice) ok = el.value === a.v;
+    else { let v = parse(el.value); if (a.abs) v = Math.abs(v); ok = !isNaN(v) && Math.abs(v - a.v) <= a.tol + 1e-9; }
+    all = all && ok;
+    out.innerHTML = ok ? '<b style="color:var(--green)">✓</b>' : `<b style="color:var(--red)">×</b> <span class="m">${a.choice ? a.v : f(a.v, a.tol < 0.01 ? 3 : a.tol < 1 ? 2 : 0)}</span>`;
+  });
+  reveal(all);
+}
+function reveal(ok) {
+  if (cur.logged == null) {
+    cur.logged = true; const t = st.t[curType] || (st.t[curType] = { r: 0, n: 0 }); t.n++; if (ok) t.r++; save(); tally();
+  }
+  $('check').disabled = true; $('show').disabled = true;
+  $('work').innerHTML = `<div class="fb"><b class="${ok ? 'ok' : 'no'}">${ok ? 'All right.' : 'Here\u2019s the working.'}</b><ol class="steps">${cur.steps.map(s => `<li>${s}</li>`).join('')}</ol>
+    <p class="keys"><b>On the BA II Plus:</b> ${K(cur.keys)}</p><p><span class="hook">Trap:</span> ${cur.trap}</p></div>
+    <div class="row"><button type="button" class="btn" id="again">New numbers, same type</button><button type="button" class="btn ghost" id="mix">Next question</button></div>`;
+  $('again').addEventListener('click', () => newQ(curType)); $('mix').addEventListener('click', () => newQ());
+}
+function tally() {
+  const box = $('tally'); box.textContent = ''; let r = 0, n = 0;
+  Object.keys(G).forEach(k => { const t = st.t[k] || { r: 0, n: 0 }; r += t.r; n += t.n;
+    box.insertAdjacentHTML('beforeend', `<div><span>${NAMES[k]}</span><span>${t.n ? t.r + '/' + t.n : '–'}</span></div>`); });
+  $('s-right').textContent = r; $('s-done').textContent = n;
+}
+document.querySelectorAll('.chip').forEach(c => { c.classList.toggle('on', c.dataset.t === st.mode); c.addEventListener('click', () => {
+  st.mode = c.dataset.t; save(); document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === c)); newQ(); }); });
+$('copybtn').addEventListener('click', () => {
+  const lines = ['Term Structure calculation drill: my scores']; Object.keys(G).forEach(k => { const t = st.t[k]; if (t && t.n) lines.push('- ' + NAMES[k] + ': ' + t.r + '/' + t.n); });
+  const ta = $('copytext'); ta.value = lines.join('\n'); ta.hidden = false; ta.select();
+  try { navigator.clipboard.writeText(ta.value).then(() => $('copymsg').textContent = 'Copied. Paste it into the chat with Claude.', () => {}); } catch (e) {}
+});
+$('resetc').addEventListener('click', () => { if (confirm('Clear your scores?')) { st.t = {}; save(); tally(); } });
+tally(); newQ();
+</script></body></html>

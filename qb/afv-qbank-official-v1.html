@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arbitrage-Free Valuation QBank</title>
+<meta name="claude:search" content="CFA Level II Fixed Income: The Arbitrage-Free Valuation Framework QBank in the official Level II item-set layout.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141516);--ink:light-dark(#111111,#ececec);--mut:light-dark(#595959,#a9a9a9);--rule:light-dark(#1a1a1a,#cfcfcf);--line:light-dark(#9c9c9c,#575757);--pick:light-dark(#eef2f7,#222a33);--pickb:light-dark(#2b4c7e,#8fb3e8);--ok:light-dark(#0c6b3a,#72d39e);--okbg:light-dark(#e7f4ec,#15301f);--no:light-dark(#a3271c,#ff9b8f);--nobg:light-dark(#fbebe9,#3a1c19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Calibri,Carlito,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+body.noscroll{overflow:hidden}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:1240px;margin:0 auto}.doc{max-width:860px;margin:0 auto}
+h1,h2,h3{line-height:1.15;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pickb);outline-offset:2px}
+.scroll{overflow-x:auto}.m{color:var(--mut)}
+[hidden]{display:none!important}
+mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{padding-bottom:10px}
+.hd h1{font-size:clamp(26px,3.6vw,36px);font-weight:700;text-align:center;line-height:1.2}
+.rule{border:0;border-top:1.5px solid var(--rule);margin:14px 0 18px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;color:var(--mut);margin:0 0 14px;padding:0;list-style:none}
+.how p{margin:0 0 8px}
+.bar{position:sticky;top:0;z-index:30;background:var(--bg);border-block:1px solid var(--line)}
+.barin{display:flex;align-items:center;gap:10px;padding:6px max(5vw,16px)}
+#prog{flex:1 1 auto;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#timerbtn,.go{flex:none}
+@media(max-width:600px){#timerbtn,.go{padding:6px 12px;font-size:15px}}
+#timerbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+#timerbtn.on{border-color:var(--pickb);color:var(--pickb);font-variant-numeric:tabular-nums}
+#timerbtn.over{border-color:var(--no);color:var(--no)}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+</style>
+<header class="band hd"><div class="doc">
+<h1>CFA Level II Practice<br>Item-Set Questions</h1>
+<hr class="rule">
+<ul class="facts"><li>Fixed Income: The Arbitrage-Free Valuation Framework</li><li>6 item sets</li><li>24 questions</li><li>72 minutes at exam pace</li></ul>
+<div class="how">
+<p>Read each vignette, then choose A, B or C for every question. Nothing is marked until you submit at the end, and your answers stay in this browser until then.</p>
+<p class="m">To highlight, select words in a vignette, exhibit or question and tap <b>Highlight</b>; tap a highlight to remove it. On a wide screen the vignette stays beside its questions. On a phone, tap <b>Vignette</b> at the bottom of the screen to read it again.</p>
+</div>
+</div></header>
+<div class="bar"><div class="barin"><span id="prog" aria-live="polite">Answered 0 of 24</span><button type="button" id="timerbtn" title="Start a 72-minute timer">Start timer</button><a class="go" id="golink" href="#submit">Submit</a></div></div>
+
+<style>
+.set{border-bottom:1px solid var(--line)}
+.setlbl{font-size:15px;font-weight:700;color:var(--mut);margin:0 0 12px}
+.topic{color:var(--mut);font-size:15.5px;line-height:1.35;margin:0 0 18px}
+.vig p{margin:0 0 14px}.vig ul{margin:0 0 14px;padding-left:1.4em}.vig li{margin:0 0 5px}
+.ex{margin:4px 0 20px}
+.ex figcaption{text-align:center;margin:0 0 6px}.ex figcaption b{display:block}
+.ex table{border-collapse:collapse;width:100%;font-size:15.5px}
+.ex th,.ex td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.ex th{font-weight:700}.ex .n{text-align:right;white-space:nowrap}.ex th.n{white-space:normal}.ex .tot td{font-weight:700}
+.qrule{border:0;border-top:1.5px solid var(--rule);margin:4px 0 22px}
+.q{margin:0 0 28px}
+.stem{margin:0 0 10px}.qn{font-weight:700;margin-right:6px}
+.opts{display:grid;gap:6px;margin-left:clamp(0px,2vw,22px)}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid transparent;border-radius:8px;min-height:44px;cursor:pointer}
+.opt:hover{background:var(--pick)}
+.opt input{margin:4px 0 0;width:18px;height:18px;flex:none;accent-color:var(--pickb)}
+.opt .L{font-weight:700;flex:none;width:1.5em}
+.opt.picked{background:var(--pick);border-color:var(--pickb)}
+.locked .opt{cursor:default}.locked .opt:hover{background:none}
+.locked .opt.picked{background:var(--pick)}
+.opt.is-ans{background:var(--okbg)!important;border-color:var(--ok)}
+.opt.is-wrong{background:var(--nobg)!important;border-color:var(--no)}
+.mk{margin:8px 0 0 clamp(0px,2vw,22px);font-weight:700}.mk.ok{color:var(--ok)}.mk.no{color:var(--no)}
+.casefab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+@media(min-width:1080px){.sgrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start}.ccol{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding-right:28px}.qcol{border-left:1.5px solid var(--rule);padding-left:28px}.qrule{display:none}.casefab{display:none!important}}
+@media(max-width:600px){.ex table{font-size:14px}.ex th,.ex td{padding:4px 6px}}
+</style>
+
+<section class="band set" id="set-1" data-set="1"><div class="w">
+<h2 class="setlbl">Item set 1 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-1"><div class="cin" id="cin-1">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 1 vignette" id="hb-1-c0">Sophie Marr, at Asterley Treasury, has the annual-pay government par rates in Exhibit 1. She is looking at a 2-year government bond with a 3% annual coupon, which trades at 101.20.</p><figure class="ex" data-hl data-hll="Item set 1, Exhibit 1" id="hb-1-x0"><figcaption><b>Exhibit 1</b>Government par rates</figcaption><div class="scroll"><table><thead><tr><th>Maturity</th><th>Par rate</th></tr></thead><tbody><tr><td>1 year</td><td class="n">1.70%</td></tr><tr><td>2 years</td><td class="n">2.25%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 1 vignette" id="hb-1-c1">Marr's colleague points out two other bonds. Bond P pays the same cash flows as Bond Q in every year, plus an extra 0.50 in year 2, yet Bond P costs less than Bond Q.</p>
+</div></div></div><div class="qcol" id="qcol-1"><hr class="qrule">
+<div class="q" id="q-1" data-n="1" data-set="1">
+<p class="stem" data-hl data-hll="Question 1" id="hb-1-s1"><span class="qn">1.</span>The 2-year spot rate is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s1"><label class="opt" id="o-1-0"><input type="radio" name="q1" id="r1a" value="0"><span class="L">A.</span><span class="ot">2.25%</span></label><label class="opt" id="o-1-1"><input type="radio" name="q1" id="r1b" value="1"><span class="L">B.</span><span class="ot">2.26%</span></label><label class="opt" id="o-1-2"><input type="radio" name="q1" id="r1c" value="2"><span class="L">C.</span><span class="ot">1.98%</span></label></div>
+<p class="mk" id="mk-1" hidden></p></div>
+<div class="q" id="q-2" data-n="2" data-set="1">
+<p class="stem" data-hl data-hll="Question 2" id="hb-1-s2"><span class="qn">2.</span>Using your answer to the previous question, the arbitrage-free value of the 2-year, 3% bond is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s2"><label class="opt" id="o-2-0"><input type="radio" name="q2" id="r2a" value="0"><span class="L">A.</span><span class="ot">102.54</span></label><label class="opt" id="o-2-1"><input type="radio" name="q2" id="r2b" value="1"><span class="L">B.</span><span class="ot">98.50</span></label><label class="opt" id="o-2-2"><input type="radio" name="q2" id="r2c" value="2"><span class="L">C.</span><span class="ot">101.45</span></label></div>
+<p class="mk" id="mk-2" hidden></p></div>
+<div class="q" id="q-3" data-n="3" data-set="1">
+<p class="stem" data-hl data-hll="Question 3" id="hb-1-s3"><span class="qn">3.</span>Using your answer to the previous question, the arbitrage trade in the 2-year bond, and the profit per 100 of par, is to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s3"><label class="opt" id="o-3-0"><input type="radio" name="q3" id="r3a" value="0"><span class="L">A.</span><span class="ot">buy the bond and sell the strips, earning about 0.25</span></label><label class="opt" id="o-3-1"><input type="radio" name="q3" id="r3b" value="1"><span class="L">B.</span><span class="ot">sell the bond and buy the strips, earning about 0.25</span></label><label class="opt" id="o-3-2"><input type="radio" name="q3" id="r3c" value="2"><span class="L">C.</span><span class="ot">buy the bond and sell the strips, earning about 1.20</span></label></div>
+<p class="mk" id="mk-3" hidden></p></div>
+<div class="q" id="q-4" data-n="4" data-set="1">
+<p class="stem" data-hl data-hll="Question 4" id="hb-1-s4"><span class="qn">4.</span>The situation with Bonds P and Q is best described as an example of:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s4"><label class="opt" id="o-4-0"><input type="radio" name="q4" id="r4a" value="0"><span class="L">A.</span><span class="ot">value additivity</span></label><label class="opt" id="o-4-1"><input type="radio" name="q4" id="r4b" value="1"><span class="L">B.</span><span class="ot">dominance</span></label><label class="opt" id="o-4-2"><input type="radio" name="q4" id="r4c" value="2"><span class="L">C.</span><span class="ot">no arbitrage, because the cash flows differ</span></label></div>
+<p class="mk" id="mk-4" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-2" data-set="2"><div class="w">
+<h2 class="setlbl">Item set 2 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-2"><div class="cin" id="cin-2">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 2 vignette" id="hb-2-c0">Kieran Doyle, at Brantwood Bank, calibrates a binomial interest rate tree to the government par rates in Exhibit 1, assuming interest rate volatility of 13%.</p><figure class="ex" data-hl data-hll="Item set 2, Exhibit 1" id="hb-2-x0"><figcaption><b>Exhibit 1</b>Government par rates</figcaption><div class="scroll"><table><thead><tr><th>Maturity</th><th>Par rate</th></tr></thead><tbody><tr><td>1 year</td><td class="n">1.60%</td></tr><tr><td>2 years</td><td class="n">2.15%</td></tr><tr><td>3 years</td><td class="n">2.60%</td></tr></tbody></table></div></figure><figure class="ex" data-hl data-hll="Item set 2, Exhibit 2" id="hb-2-x1"><figcaption><b>Exhibit 2</b>Calibrated tree (one-year rates)</figcaption><div class="scroll"><table><thead><tr><th>Year 0</th><th>Year 1</th><th>Year 2</th></tr></thead><tbody><tr><td></td><td></td><td>?</td></tr><tr><td></td><td>?</td><td></td></tr><tr><td class="n">1.6000%</td><td></td><td>?</td></tr><tr><td></td><td class="n">2.3650%</td><td></td></tr><tr><td></td><td></td><td class="n">2.6917%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 2 vignette" id="hb-2-c1">Exhibit 2 shows the lower rate at year 1 and the lowest rate at year 2. Doyle checks his work by valuing the 2-year par bond on the tree.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c2">His manager asks what would happen to the tree if Doyle used 10% volatility instead.</p>
+</div></div></div><div class="qcol" id="qcol-2"><hr class="qrule">
+<div class="q" id="q-5" data-n="5" data-set="2">
+<p class="stem" data-hl data-hll="Question 5" id="hb-2-s5"><span class="qn">5.</span>The upper year-1 rate is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s5"><label class="opt" id="o-5-0"><input type="radio" name="q5" id="r5a" value="0"><span class="L">A.</span><span class="ot">2.69%</span></label><label class="opt" id="o-5-1"><input type="radio" name="q5" id="r5b" value="1"><span class="L">B.</span><span class="ot">2.98%</span></label><label class="opt" id="o-5-2"><input type="radio" name="q5" id="r5c" value="2"><span class="L">C.</span><span class="ot">3.07%</span></label></div>
+<p class="mk" id="mk-5" hidden></p></div>
+<div class="q" id="q-6" data-n="6" data-set="2">
+<p class="stem" data-hl data-hll="Question 6" id="hb-2-s6"><span class="qn">6.</span>The top year-2 rate is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s6"><label class="opt" id="o-6-0"><input type="radio" name="q6" id="r6a" value="0"><span class="L">A.</span><span class="ot">4.53%</span></label><label class="opt" id="o-6-1"><input type="radio" name="q6" id="r6b" value="1"><span class="L">B.</span><span class="ot">3.49%</span></label><label class="opt" id="o-6-2"><input type="radio" name="q6" id="r6c" value="2"><span class="L">C.</span><span class="ot">4.09%</span></label></div>
+<p class="mk" id="mk-6" hidden></p></div>
+<div class="q" id="q-7" data-n="7" data-set="2">
+<p class="stem" data-hl data-hll="Question 7" id="hb-2-s7"><span class="qn">7.</span>Using your answer to the first question, the value of the 2-year par bond at the upper year-1 node is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s7"><label class="opt" id="o-7-0"><input type="radio" name="q7" id="r7a" value="0"><span class="L">A.</span><span class="ot">97.02</span></label><label class="opt" id="o-7-1"><input type="radio" name="q7" id="r7b" value="1"><span class="L">B.</span><span class="ot">99.11</span></label><label class="opt" id="o-7-2"><input type="radio" name="q7" id="r7c" value="2"><span class="L">C.</span><span class="ot">99.79</span></label></div>
+<p class="mk" id="mk-7" hidden></p></div>
+<div class="q" id="q-8" data-n="8" data-set="2">
+<p class="stem" data-hl data-hll="Question 8" id="hb-2-s8"><span class="qn">8.</span>If Doyle used 10% volatility and recalibrated, the two year-1 rates would most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s8"><label class="opt" id="o-8-0"><input type="radio" name="q8" id="r8a" value="0"><span class="L">A.</span><span class="ot">move closer together, with no change in the value of option-free bonds</span></label><label class="opt" id="o-8-1"><input type="radio" name="q8" id="r8b" value="1"><span class="L">B.</span><span class="ot">move closer together, and option-free bonds would rise in value</span></label><label class="opt" id="o-8-2"><input type="radio" name="q8" id="r8c" value="2"><span class="L">C.</span><span class="ot">stay the same, because they are set by the par rates</span></label></div>
+<p class="mk" id="mk-8" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-3" data-set="3"><div class="w">
+<h2 class="setlbl">Item set 3 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-3"><div class="cin" id="cin-3">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 3 vignette" id="hb-3-c0">Amara Nwosu, at Cheswick Life, values a 3-year government bond with a 5% annual coupon using the calibrated tree in Exhibit 1.</p><figure class="ex" data-hl data-hll="Item set 3, Exhibit 1" id="hb-3-x0"><figcaption><b>Exhibit 1</b>Calibrated tree (one-year rates)</figcaption><div class="scroll"><table><thead><tr><th>Year 0</th><th>Year 1</th><th>Year 2</th></tr></thead><tbody><tr><td></td><td></td><td class="n">6.18%</td></tr><tr><td></td><td class="n">4.12%</td><td></td></tr><tr><td class="n">2.40%</td><td></td><td class="n">4.40%</td></tr><tr><td></td><td class="n">2.93%</td><td></td></tr><tr><td></td><td></td><td class="n">3.13%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 3 vignette" id="hb-3-c1">Cheswick's actuary says: Statement 1: “For this bond, the tree gives the same value as discounting at the spot curve.”  Statement 2: “If the bond were callable, we would need the tree, because the call would change the cash flows at each node.”</p>
+</div></div></div><div class="qcol" id="qcol-3"><hr class="qrule">
+<div class="q" id="q-9" data-n="9" data-set="3">
+<p class="stem" data-hl data-hll="Question 9" id="hb-3-s9"><span class="qn">9.</span>The value of the bond at the bottom year-2 node is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s9"><label class="opt" id="o-9-0"><input type="radio" name="q9" id="r9a" value="0"><span class="L">A.</span><span class="ot">96.96</span></label><label class="opt" id="o-9-1"><input type="radio" name="q9" id="r9b" value="1"><span class="L">B.</span><span class="ot">100.57</span></label><label class="opt" id="o-9-2"><input type="radio" name="q9" id="r9c" value="2"><span class="L">C.</span><span class="ot">101.81</span></label></div>
+<p class="mk" id="mk-9" hidden></p></div>
+<div class="q" id="q-10" data-n="10" data-set="3">
+<p class="stem" data-hl data-hll="Question 10" id="hb-3-s10"><span class="qn">10.</span>Using your answer to the previous question, the value at the lower year-1 node is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s10"><label class="opt" id="o-10-0"><input type="radio" name="q10" id="r10a" value="0"><span class="L">A.</span><span class="ot">103.17</span></label><label class="opt" id="o-10-1"><input type="radio" name="q10" id="r10b" value="1"><span class="L">B.</span><span class="ot">98.31</span></label><label class="opt" id="o-10-2"><input type="radio" name="q10" id="r10c" value="2"><span class="L">C.</span><span class="ot">101.75</span></label></div>
+<p class="mk" id="mk-10" hidden></p></div>
+<div class="q" id="q-11" data-n="11" data-set="3">
+<p class="stem" data-hl data-hll="Question 11" id="hb-3-s11"><span class="qn">11.</span>Using your answer to the previous question, the value of the bond today is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s11"><label class="opt" id="o-11-0"><input type="radio" name="q11" id="r11a" value="0"><span class="L">A.</span><span class="ot">99.49</span></label><label class="opt" id="o-11-1"><input type="radio" name="q11" id="r11b" value="1"><span class="L">B.</span><span class="ot">104.37</span></label><label class="opt" id="o-11-2"><input type="radio" name="q11" id="r11c" value="2"><span class="L">C.</span><span class="ot">106.88</span></label></div>
+<p class="mk" id="mk-11" hidden></p></div>
+<div class="q" id="q-12" data-n="12" data-set="3">
+<p class="stem" data-hl data-hll="Question 12" id="hb-3-s12"><span class="qn">12.</span>Which of the actuary's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s12"><label class="opt" id="o-12-0"><input type="radio" name="q12" id="r12a" value="0"><span class="L">A.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-12-1"><input type="radio" name="q12" id="r12b" value="1"><span class="L">B.</span><span class="ot">Statement 2 only</span></label><label class="opt" id="o-12-2"><input type="radio" name="q12" id="r12c" value="2"><span class="L">C.</span><span class="ot">Both statements</span></label></div>
+<p class="mk" id="mk-12" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-4" data-set="4"><div class="w">
+<h2 class="setlbl">Item set 4 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-4"><div class="cin" id="cin-4">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 4 vignette" id="hb-4-c0">Lucy Fenton, at Dunholme Partners, values a 3-year government bond with a 3.5% annual coupon path by path, using the tree in Exhibit 1. She also plans to value an 8-year bond.</p><figure class="ex" data-hl data-hll="Item set 4, Exhibit 1" id="hb-4-x0"><figcaption><b>Exhibit 1</b>Binomial tree (one-year rates)</figcaption><div class="scroll"><table><thead><tr><th>Year 0</th><th>Year 1</th><th>Year 2</th></tr></thead><tbody><tr><td></td><td></td><td class="n">5.05%</td></tr><tr><td></td><td class="n">3.35%</td><td></td></tr><tr><td class="n">2.10%</td><td></td><td class="n">3.74%</td></tr><tr><td></td><td class="n">2.48%</td><td></td></tr><tr><td></td><td></td><td class="n">2.77%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 4 vignette" id="hb-4-c1">A colleague says: “Backward induction on the same tree would give a different value from pathwise valuation, because it doesn't trace each path.”</p>
+</div></div></div><div class="qcol" id="qcol-4"><hr class="qrule">
+<div class="q" id="q-13" data-n="13" data-set="4">
+<p class="stem" data-hl data-hll="Question 13" id="hb-4-s13"><span class="qn">13.</span>The number of interest rate paths Fenton will need for the 8-year bond is:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s13"><label class="opt" id="o-13-0"><input type="radio" name="q13" id="r13a" value="0"><span class="L">A.</span><span class="ot">36</span></label><label class="opt" id="o-13-1"><input type="radio" name="q13" id="r13b" value="1"><span class="L">B.</span><span class="ot">128</span></label><label class="opt" id="o-13-2"><input type="radio" name="q13" id="r13c" value="2"><span class="L">C.</span><span class="ot">256</span></label></div>
+<p class="mk" id="mk-13" hidden></p></div>
+<div class="q" id="q-14" data-n="14" data-set="4">
+<p class="stem" data-hl data-hll="Question 14" id="hb-4-s14"><span class="qn">14.</span>The value of the 3-year bond along the path where rates fall twice (down, down) is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s14"><label class="opt" id="o-14-0"><input type="radio" name="q14" id="r14a" value="0"><span class="L">A.</span><span class="ot">102.12</span></label><label class="opt" id="o-14-1"><input type="radio" name="q14" id="r14b" value="1"><span class="L">B.</span><span class="ot">100.12</span></label><label class="opt" id="o-14-2"><input type="radio" name="q14" id="r14c" value="2"><span class="L">C.</span><span class="ot">103.02</span></label></div>
+<p class="mk" id="mk-14" hidden></p></div>
+<div class="q" id="q-15" data-n="15" data-set="4">
+<p class="stem" data-hl data-hll="Question 15" id="hb-4-s15"><span class="qn">15.</span>Using your answer to the previous question, the pathwise value of the 3-year bond is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s15"><label class="opt" id="o-15-0"><input type="radio" name="q15" id="r15a" value="0"><span class="L">A.</span><span class="ot">101.64</span></label><label class="opt" id="o-15-1"><input type="radio" name="q15" id="r15b" value="1"><span class="L">B.</span><span class="ot">101.57</span></label><label class="opt" id="o-15-2"><input type="radio" name="q15" id="r15c" value="2"><span class="L">C.</span><span class="ot">103.02</span></label></div>
+<p class="mk" id="mk-15" hidden></p></div>
+<div class="q" id="q-16" data-n="16" data-set="4">
+<p class="stem" data-hl data-hll="Question 16" id="hb-4-s16"><span class="qn">16.</span>Using your answer to the previous question, the colleague's statement is:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s16"><label class="opt" id="o-16-0"><input type="radio" name="q16" id="r16a" value="0"><span class="L">A.</span><span class="ot">correct, because backward induction uses only the nodes</span></label><label class="opt" id="o-16-1"><input type="radio" name="q16" id="r16b" value="1"><span class="L">B.</span><span class="ot">incorrect, because both methods give 101.64 for this bond</span></label><label class="opt" id="o-16-2"><input type="radio" name="q16" id="r16c" value="2"><span class="L">C.</span><span class="ot">incorrect, because backward induction always gives a lower value</span></label></div>
+<p class="mk" id="mk-16" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-5" data-set="5"><div class="w">
+<h2 class="setlbl">Item set 5 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-5"><div class="cin" id="cin-5">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 5 vignette" id="hb-5-c0">Daniel Pryce, at Elmstead Asset Management, values a mortgage-backed security (MBS) with a Monte Carlo model of interest rates. Borrowers tend to repay early when rates fall.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c1">His first run, with 5,000 paths, priced government benchmark bonds below their market prices. Pryce then added a drift adjustment, after which the benchmarks priced correctly.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c2">Pryce is now thinking of running 40,000 paths. He also wants a short-rate model in which rates are always positive and which fits today's yield curve exactly.</p>
+</div></div></div><div class="qcol" id="qcol-5"><hr class="qrule">
+<div class="q" id="q-17" data-n="17" data-set="5">
+<p class="stem" data-hl data-hll="Question 17" id="hb-5-s17"><span class="qn">17.</span>Monte Carlo simulation is better suited than a binomial tree to this MBS mainly because:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s17"><label class="opt" id="o-17-0"><input type="radio" name="q17" id="r17a" value="0"><span class="L">A.</span><span class="ot">Monte Carlo needs no assumption about how volatile interest rates are</span></label><label class="opt" id="o-17-1"><input type="radio" name="q17" id="r17b" value="1"><span class="L">B.</span><span class="ot">the MBS cash flows depend on the path rates take, through prepayments</span></label><label class="opt" id="o-17-2"><input type="radio" name="q17" id="r17c" value="2"><span class="L">C.</span><span class="ot">a binomial tree cannot be calibrated to the government yield curve</span></label></div>
+<p class="mk" id="mk-17" hidden></p></div>
+<div class="q" id="q-18" data-n="18" data-set="5">
+<p class="stem" data-hl data-hll="Question 18" id="hb-5-s18"><span class="qn">18.</span>After the drift adjustment, the model is best described as:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s18"><label class="opt" id="o-18-0"><input type="radio" name="q18" id="r18a" value="0"><span class="L">A.</span><span class="ot">mean-reverting towards a long-run level of rates</span></label><label class="opt" id="o-18-1"><input type="radio" name="q18" id="r18b" value="1"><span class="L">B.</span><span class="ot">more precise, because its standard error is smaller</span></label><label class="opt" id="o-18-2"><input type="radio" name="q18" id="r18c" value="2"><span class="L">C.</span><span class="ot">calibrated, so it is arbitrage-free against the benchmarks</span></label></div>
+<p class="mk" id="mk-18" hidden></p></div>
+<div class="q" id="q-19" data-n="19" data-set="5">
+<p class="stem" data-hl data-hll="Question 19" id="hb-5-s19"><span class="qn">19.</span>Moving from 5,000 to 40,000 paths will most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s19"><label class="opt" id="o-19-0"><input type="radio" name="q19" id="r19a" value="0"><span class="L">A.</span><span class="ot">make the value more accurate, whatever rate model is used</span></label><label class="opt" id="o-19-1"><input type="radio" name="q19" id="r19b" value="1"><span class="L">B.</span><span class="ot">reduce the standard error, though the value is only as good as the rate model</span></label><label class="opt" id="o-19-2"><input type="radio" name="q19" id="r19c" value="2"><span class="L">C.</span><span class="ot">remove the need for the drift adjustment that Pryce added</span></label></div>
+<p class="mk" id="mk-19" hidden></p></div>
+<div class="q" id="q-20" data-n="20" data-set="5">
+<p class="stem" data-hl data-hll="Question 20" id="hb-5-s20"><span class="qn">20.</span>The short-rate model that best meets Pryce's needs is the:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s20"><label class="opt" id="o-20-0"><input type="radio" name="q20" id="r20a" value="0"><span class="L">A.</span><span class="ot">Kalotay-Williams-Fabozzi model</span></label><label class="opt" id="o-20-1"><input type="radio" name="q20" id="r20b" value="1"><span class="L">B.</span><span class="ot">Ho-Lee model</span></label><label class="opt" id="o-20-2"><input type="radio" name="q20" id="r20c" value="2"><span class="L">C.</span><span class="ot">Vasicek model</span></label></div>
+<p class="mk" id="mk-20" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-6" data-set="6"><div class="w">
+<h2 class="setlbl">Item set 6 of 6</h2>
+<div class="sgrid"><div class="ccol" id="ccol-6"><div class="cin" id="cin-6">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 6 vignette" id="hb-6-c0">Owen Ashdown, at Fairhaven Capital, uses the government par rates in Exhibit 1 for annual-pay bonds. He bootstraps spot rates from them and also builds a binomial tree calibrated to them, assuming 15% volatility.</p><figure class="ex" data-hl data-hll="Item set 6, Exhibit 1" id="hb-6-x0"><figcaption><b>Exhibit 1</b>Government par rates</figcaption><div class="scroll"><table><thead><tr><th>Maturity</th><th>Par rate</th></tr></thead><tbody><tr><td>1 year</td><td class="n">1.90%</td></tr><tr><td>2 years</td><td class="n">2.45%</td></tr><tr><td>3 years</td><td class="n">2.95%</td></tr></tbody></table></div></figure><figure class="ex" data-hl data-hll="Item set 6, Exhibit 2" id="hb-6-x1"><figcaption><b>Exhibit 2</b>Calibrated tree (one-year rates)</figcaption><div class="scroll"><table><thead><tr><th>Year 0</th><th>Year 1</th><th>Year 2</th></tr></thead><tbody><tr><td></td><td></td><td class="n">5.2999%</td></tr><tr><td></td><td>?</td><td></td></tr><tr><td class="n">1.9000%</td><td></td><td class="n">3.9263%</td></tr><tr><td></td><td class="n">2.5691%</td><td></td></tr><tr><td></td><td></td><td class="n">2.9087%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 6 vignette" id="hb-6-c1">Exhibit 2 shows part of the tree. Ashdown values a 3-year government bond with a 4% annual coupon, which trades at 103.40.</p>
+</div></div></div><div class="qcol" id="qcol-6"><hr class="qrule">
+<div class="q" id="q-21" data-n="21" data-set="6">
+<p class="stem" data-hl data-hll="Question 21" id="hb-6-s21"><span class="qn">21.</span>The 3-year spot rate is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s21"><label class="opt" id="o-21-0"><input type="radio" name="q21" id="r21a" value="0"><span class="L">A.</span><span class="ot">2.95%</span></label><label class="opt" id="o-21-1"><input type="radio" name="q21" id="r21b" value="1"><span class="L">B.</span><span class="ot">2.97%</span></label><label class="opt" id="o-21-2"><input type="radio" name="q21" id="r21c" value="2"><span class="L">C.</span><span class="ot">2.46%</span></label></div>
+<p class="mk" id="mk-21" hidden></p></div>
+<div class="q" id="q-22" data-n="22" data-set="6">
+<p class="stem" data-hl data-hll="Question 22" id="hb-6-s22"><span class="qn">22.</span>The missing year-1 rate in Exhibit 2 is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s22"><label class="opt" id="o-22-0"><input type="radio" name="q22" id="r22a" value="0"><span class="L">A.</span><span class="ot">3.47%</span></label><label class="opt" id="o-22-1"><input type="radio" name="q22" id="r22b" value="1"><span class="L">B.</span><span class="ot">2.98%</span></label><label class="opt" id="o-22-2"><input type="radio" name="q22" id="r22c" value="2"><span class="L">C.</span><span class="ot">3.93%</span></label></div>
+<p class="mk" id="mk-22" hidden></p></div>
+<div class="q" id="q-23" data-n="23" data-set="6">
+<p class="stem" data-hl data-hll="Question 23" id="hb-6-s23"><span class="qn">23.</span>Using Exhibit 2 and your answer to the previous question, the value of the 4% bond is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s23"><label class="opt" id="o-23-0"><input type="radio" name="q23" id="r23a" value="0"><span class="L">A.</span><span class="ot">103.05</span></label><label class="opt" id="o-23-1"><input type="radio" name="q23" id="r23b" value="1"><span class="L">B.</span><span class="ot">99.07</span></label><label class="opt" id="o-23-2"><input type="radio" name="q23" id="r23c" value="2"><span class="L">C.</span><span class="ot">102.99</span></label></div>
+<p class="mk" id="mk-23" hidden></p></div>
+<div class="q" id="q-24" data-n="24" data-set="6">
+<p class="stem" data-hl data-hll="Question 24" id="hb-6-s24"><span class="qn">24.</span>Using your answer to the previous question, the arbitrage trade, and the profit per 100 of par, is to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s24"><label class="opt" id="o-24-0"><input type="radio" name="q24" id="r24a" value="0"><span class="L">A.</span><span class="ot">sell the bond and buy the strips, earning about 0.41</span></label><label class="opt" id="o-24-1"><input type="radio" name="q24" id="r24b" value="1"><span class="L">B.</span><span class="ot">buy the bond and sell the strips, earning about 0.41</span></label><label class="opt" id="o-24-2"><input type="radio" name="q24" id="r24c" value="2"><span class="L">C.</span><span class="ot">sell the bond and buy the strips, earning about 0.43</span></label></div>
+<p class="mk" id="mk-24" hidden></p></div>
+</div></div></div></section>
+<style>
+.subsec .doc{text-align:left}
+.sbtns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+#submitbtn{background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:14px 26px;min-height:52px;font-weight:700;font-size:17px}
+#submitbtn.warn{background:var(--no);color:#fff}
+#restartbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;color:var(--mut)}
+</style>
+<section class="band subsec" id="submit"><div class="doc">
+<h2>End of test</h2>
+<p id="submitmsg">When you have answered all 24 questions, submit. Your score and the answers appear below once you do.</p>
+<div class="sbtns"><button type="button" id="submitbtn">Submit all answers</button><button type="button" id="restartbtn" hidden>Clear my answers and start again</button></div>
+</div></section>
+<style>
+#results{border-top:1.5px solid var(--rule)}
+#results h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}
+.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.big{font-size:clamp(44px,7vw,60px);font-weight:700;line-height:1}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,160px) 3em;gap:12px;align-items:center;margin:6px 0}
+.tr{height:10px;background:var(--pick);border-radius:999px;overflow:hidden}.fl{height:100%;background:var(--ok)}
+.kh{margin-top:34px!important}
+.ka{border-top:1px solid var(--line);padding:18px 0 8px}
+.ka p{margin:0 0 10px}
+.kopt{display:flex;gap:8px;margin:0 0 4px clamp(0px,2vw,22px)}
+.kopt .L{font-weight:700;flex:none;width:1.5em}
+.kopt.ok{color:var(--ok);font-weight:700}.kopt.no{color:var(--no)}
+.tag{font-size:13px;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 8px;margin-left:8px;white-space:nowrap}
+.ans{margin-top:12px!important}
+.calc{border-collapse:collapse;margin:2px 0 12px;font-size:15.5px;width:100%;max-width:680px}
+.calc td{border:1px solid var(--line);padding:5px 10px;vertical-align:top}.calc td+td{text-align:right}
+.keys{font-size:15px}
+.copy{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+#copybtn{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700}
+#copytext{width:100%;margin-top:10px;padding:10px;font:14px/1.45 Consolas,ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.hls{margin-top:26px}.hls ul{padding-left:20px}.hls li{margin:6px 0}
+.hltool{position:fixed;z-index:70;left:0;top:0}
+.hltool button{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap}
+.shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4)}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.shhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.shhead p{margin:0;font-weight:700}
+#sheetx{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+.shbody{overflow:auto;overscroll-behavior:contain;padding:14px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+</style>
+<section class="band" id="results" hidden><div class="doc">
+<h2>Your results</h2>
+<p class="score"><span class="big" id="score"></span><span id="pct" class="m"></span></p>
+<div id="bysets"></div>
+<h2 class="kh">Answers to the item-set questions</h2>
+<div id="key"></div>
+<div class="copy"><button type="button" id="copybtn">Copy my results for Claude</button><span id="copymsg" class="m" aria-live="polite"></span></div>
+<textarea id="copytext" rows="9" hidden aria-label="Your results as text"></textarea>
+<div class="hls"><h3>Your highlights</h3><ul id="hllist"></ul></div>
+</div></section>
+<div class="hltool" id="hltool" hidden><button type="button" id="hlbtn">Highlight</button></div>
+<button type="button" class="casefab" id="casefab" hidden aria-haspopup="dialog">Vignette</button>
+<div class="shade" id="shade" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+<div class="shhead"><p id="sheett">Vignette</p><button type="button" id="sheetx">Close</button></div>
+<div class="shbody" id="shbody"></div>
+</div>
+
+<script>
+{
+
+const ENC = 'eyJ0aXRsZSI6ICJBcmJpdHJhZ2UtRnJlZSBWYWx1YXRpb24gUUJhbmsiLCAic2V0cyI6IFt7Im5hbWUiOiAiQXN0ZXJsZXkgVHJlYXN1cnkiLCAicXMiOiBbMSwgMiwgMywgNF19LCB7Im5hbWUiOiAiQnJhbnR3b29kIEJhbmsiLCAicXMiOiBbNSwgNiwgNywgOF19LCB7Im5hbWUiOiAiQ2hlc3dpY2sgTGlmZSIsICJxcyI6IFs5LCAxMCwgMTEsIDEyXX0sIHsibmFtZSI6ICJEdW5ob2xtZSBQYXJ0bmVycyIsICJxcyI6IFsxMywgMTQsIDE1LCAxNl19LCB7Im5hbWUiOiAiRWxtc3RlYWQgQXNzZXQgTWFuYWdlbWVudCIsICJxcyI6IFsxNywgMTgsIDE5LCAyMF19LCB7Im5hbWUiOiAiRmFpcmhhdmVuIENhcGl0YWwiLCAicXMiOiBbMjEsIDIyLCAyMywgMjRdfV0sICJxcyI6IHsiMSI6IHsiYW5zIjogMSwgInRhZyI6ICJMT1MgMiDCtyBPcHRpb24tZnJlZSBib25kczogQm9vdHN0cmFwcGluZyBzcG90IHJhdGVzIiwgInRyYXBzIjogWyJwYXIgYXMgc3BvdCIsICIiLCAiYXZlcmFnZSJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIG9ubHkgdGhlIDEteWVhciBwYXIgcmF0ZSBpcyBhIHNwb3QgcmF0ZS4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgdGhlIDEteWVhciBzcG90IHJhdGUgaXMgdGhlIDEteWVhciBwYXIgcmF0ZSwgMS43MCUuIDEwMCA9IDIuMjUgw7cgMS4wMTcgKyAxMDIuMjUgw7cgKDEgKyBT4oKCKcKyLiBTbyAoMSArIFPigoIpwrIgPSAxMDIuMjUgw7cgOTcuNzg3NiA9IDEuMDQ1NjMzLiBT4oKCID0gPGI+Mi4yNiU8L2I+LCBhIGxpdHRsZSBhYm92ZSB0aGUgcGFyIHJhdGUsIGFzIG9uIGFueSByaXNpbmcgY3VydmUuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgYXZlcmFnZXMgdGhlIHBhciByYXRlcy4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMi4yNSBbw7ddIDEuMDE3IFs9XSBbK3ziiJJdIFsrXSAxMDAgWz1dIFtTVE9dIDE7IDEwMi4yNSBbw7ddIFtSQ0xdIDEgWz1dIFviiJp4XSBb4oiSXSAxIFs9XSDihpIgMC4wMjI1NiJ9LCAiMiI6IHsiYW5zIjogMiwgInRhZyI6ICJMT1MgMiDCtyBPcHRpb24tZnJlZSBib25kczogVmFsdWUgYXQgdGhlIHNwb3QgY3VydmUiLCAidHJhcHMiOiBbIm9uZSByYXRlIiwgImNvdXBvbiBsZWZ0IG91dCIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBkaXNjb3VudHMgYm90aCBjYXNoIGZsb3dzIGF0IHRoZSAxLXllYXIgcmF0ZS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBsZWF2ZXMgb3V0IHRoZSB5ZWFyLTEgY291cG9uLiIsICJDIGlzIGNvcnJlY3QuIDMgw7cgMS4wMTcgPSAyLjk0OTk7IDEwMyDDtyAxLjAyMjU2MsKyID0gOTguNTA0OS4gVmFsdWUgPSA8Yj4xMDEuNDU8L2I+LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiAzIFvDt10gMS4wMTcgWytdIDEwMyBbw7ddIDEuMDIyNTYyIFt4wrJdIFs9XSDihpIgMTAxLjQ1NDcifSwgIjMiOiB7ImFucyI6IDAsICJ0YWciOiAiTE9TIDEgwrcgQXJiaXRyYWdlLWZyZWUgdmFsdWF0aW9uOiBBcmJpdHJhZ2UgY2hlY2sgYW5kIHRyYWRlIiwgInRyYXBzIjogWyIiLCAid3JvbmcgZGlyZWN0aW9uIiwgInByZW1pdW0gYXMgcHJvZml0Il0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSBib25kIGNvc3RzIDEwMS4yMCBidXQgaXRzIGNhc2ggZmxvd3MgYXJlIHdvcnRoIDEwMS40NTogaXQgaXMgY2hlYXAuIEJ1eSB0aGUgYm9uZCwgc2VsbCB0aGUgbWF0Y2hpbmcgc3RyaXBzIGZvciAxMDEuNDUsIGFuZCBrZWVwIDxiPjAuMjU8L2I+IHRvZGF5LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIHNlbGxpbmcgdGhlIGNoZWFwIHNpZGUgbG9zZXMgbW9uZXkuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIHByZW1pdW0gb3ZlciBwYXIgaXMgbm90IGFuIGFyYml0cmFnZSBwcm9maXQuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDEwMS40NTQ3IFviiJJdIDEwMS4yMCBbPV0g4oaSIDAuMjU0NyJ9LCAiNCI6IHsiYW5zIjogMSwgInRhZyI6ICJMT1MgMSDCtyBBcmJpdHJhZ2UtZnJlZSB2YWx1YXRpb246IExhdyBvZiBvbmUgcHJpY2UsIGFkZGl0aXZpdHksIGRvbWluYW5jZSIsICJ0cmFwcyI6IFsiYWRkaXRpdml0eSIsICIiLCAiZGlmZmVyZW50IGNhc2ggZmxvd3MiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSB2YWx1ZSBhZGRpdGl2aXR5IGlzIGFib3V0IGEgd2hvbGUgZXF1YWxsaW5nIHRoZSBzdW0gb2YgaXRzIHBhcnRzLiIsICJCIGlzIGNvcnJlY3QuIEJvbmQgUCBwYXlzIGV2ZXJ5dGhpbmcgQm9uZCBRIHBheXMsIHBsdXMgbW9yZSwgc28gaXQgc2hvdWxkIGNvc3QgbW9yZS4gQmVjYXVzZSBpdCBjb3N0cyBsZXNzLCBidXkgUCBhbmQgc2VsbCBROiBhIDxiPmRvbWluYW5jZTwvYj4gYXJiaXRyYWdlLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGFyYml0cmFnZSBkb2VzIG5vdCBuZWVkIGlkZW50aWNhbCBjYXNoIGZsb3dzIHdoZW4gb25lIGFzc2V0IGlzIGJldHRlciBpbiBldmVyeSBzdGF0ZS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI1IjogeyJhbnMiOiAyLCAidGFnIjogIkxPUyAzIMK3IFRoZSBiaW5vbWlhbCB0cmVlOiBBZGphY2VudCByYXRlczogZV4oMs+DKSIsICJ0cmFwcyI6IFsiZV7PgyIsICIxICsgMs+DIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHVzZXMgZTxzdXA+z4M8L3N1cD4sIHdoaWNoIGlzIG9ubHkgaGFsZiB0aGUgc3RlcCBiZXR3ZWVuIG5laWdoYm91cmluZyByYXRlcy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhZGRzIGEgc3RyYWlnaHQgMjYlIGluc3RlYWQgb2YgbXVsdGlwbHlpbmcgYnkgZTxzdXA+Ms+DPC9zdXA+LCBzbyB0aGUgdHJlZSB3b3VsZCBub3QgYmUgbG9nbm9ybWFsLiIsICJDIGlzIGNvcnJlY3QuIGU8c3VwPjLPgzwvc3VwPiA9IGU8c3VwPjAuMjY8L3N1cD4gPSAxLjI5NjkuIDIuMzY1MCUgw5cgMS4yOTY5ID0gPGI+My4wNyU8L2I+LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiAyLjM2NTAgW8OXXSAuMjYgWzJORF0gW2XLo10gWz1dIOKGkiAzLjA2NzMifSwgIjYiOiB7ImFucyI6IDAsICJ0YWciOiAiTE9TIDMgwrcgVGhlIGJpbm9taWFsIHRyZWU6IEFkamFjZW50IHJhdGVzOiBlXigyz4MpIiwgInRyYXBzIjogWyIiLCAibWlkZGxlIHJhdGUiLCAibGluZWFyIHN0ZXBzIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSB0b3AgcmF0ZSBpcyB0d28gc3RlcHMgYWJvdmUgdGhlIGxvd2VzdDogZTxzdXA+NM+DPC9zdXA+ID0gZTxzdXA+MC41Mjwvc3VwPi4gMi42OTE3JSDDlyAxLjY4MjAgPSA8Yj40LjUzJTwvYj4uIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2Ugb25lIHN0ZXAgdXAgZ2l2ZXMgdGhlIG1pZGRsZSB5ZWFyLTIgcmF0ZS4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhZGRzIDUyJSBpbnN0ZWFkIG9mIHVzaW5nIGVeKDTPgykuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDIuNjkxNyBbw5ddIC41MiBbMk5EXSBbZcujXSBbPV0g4oaSIDQuNTI3NCJ9LCAiNyI6IHsiYW5zIjogMSwgInRhZyI6ICJMT1MgNSDCtyBCYWNrd2FyZCBpbmR1Y3Rpb246IE9uZSBub2RlIiwgInRyYXBzIjogWyJjb3Vwb24gbGVmdCBvdXQiLCAiIiwgImxvd2VyIG5vZGUiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgYm9uZCBwYXlzIDEwMi4xNSwgbm90IDEwMC4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgYXQgeWVhciAyIHRoZSBib25kIHBheXMgMTAyLjE1LiBVcHBlciBub2RlOiAxMDIuMTUgw7cgMS4wMzA2NzMgPSA8Yj45OS4xMTwvYj4uIENoZWNrOiBsb3dlciBub2RlIDk5Ljc5MDA7IHRvZGF5IMK9IMOXICg5OS4xMTAwICsgMi4xNSArIDk5Ljc5MDAgKyAyLjE1KSDDtyAxLjAxNiA9IDEwMC4wMDAwLiBUaGUgdHJlZSBwcmljZXMgdGhlIHBhciBib25kIGF0IDEwMDogaXQgaXMgY2FsaWJyYXRlZC4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCB1c2VzIHRoZSBsb3dlciB5ZWFyLTEgcmF0ZS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMTAyLjE1IFvDt10gMS4wMzA2NzMgWz1dIOKGkiA5OS4xMTAwIn0sICI4IjogeyJhbnMiOiAwLCAidGFnIjogIkxPUyA0IMK3IENhbGlicmF0aW9uOiBDYWxpYnJhdGluZyB0aGUgdHJlZSIsICJ0cmFwcyI6IFsiIiwgInZhbHVlIGNoYW5nZXMiLCAiZml4ZWQgYnkgcGFyIHJhdGVzIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdC4gTG93ZXIgz4MgbmFycm93cyB0aGUgZTxzdXA+Ms+DPC9zdXA+IGdhcDogYXQgMTAlIHRoZSB5ZWFyLTEgcmF0ZXMgYmVjb21lIDIuOTg2MyUgYW5kIDIuNDQ1MCUuIFRoZSB0cmVlIGlzIHJlY2FsaWJyYXRlZCB0byB0aGUgc2FtZSBwYXIgcmF0ZXMsIHNvIG9wdGlvbi1mcmVlIGJvbmRzIGtlZXAgdGhlaXIgdmFsdWVzOiA8Yj5BPC9iPi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBhIGNhbGlicmF0ZWQgdHJlZSBhbHdheXMgbWF0Y2hlcyB0aGUgY3VydmUgZm9yIG9wdGlvbi1mcmVlIGJvbmRzLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIHBhciByYXRlcyBmaXggdGhlIGF2ZXJhZ2UgbGV2ZWwsIG5vdCB0aGUgc3ByZWFkIGJldHdlZW4gbm9kZXMuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiOSI6IHsiYW5zIjogMiwgInRhZyI6ICJMT1MgNSDCtyBCYWNrd2FyZCBpbmR1Y3Rpb246IE9uZSBub2RlIiwgInRyYXBzIjogWyJjb3Vwb24gbGVmdCBvdXQiLCAid3Jvbmcgbm9kZSIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBkaXNjb3VudHMgb25seSB0aGUgMTAwIGFuZCBsZWF2ZXMgb3V0IHRoZSBmaW5hbCBjb3Vwb24uIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgdXNlcyB0aGUgbWlkZGxlIHllYXItMiByYXRlLCA0LjQwJS4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgYXQgeWVhciAzIHRoZSBib25kIHBheXMgMTA1LiBCb3R0b20gbm9kZTogMTA1IMO3IDEuMDMxMyA9IDxiPjEwMS44MTwvYj4uIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDEwNSBbw7ddIDEuMDMxMyBbPV0g4oaSIDEwMS44MTMyIn0sICIxMCI6IHsiYW5zIjogMCwgInRhZyI6ICJMT1MgNSDCtyBCYWNrd2FyZCBpbmR1Y3Rpb246IE9uZSBub2RlIiwgInRyYXBzIjogWyIiLCAiY291cG9uIGxlZnQgb3V0IiwgIndyb25nIGJyYW5jaGVzIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdC4gTWlkZGxlIHllYXItMjogMTA1IMO3IDEuMDQ0ID0gMTAwLjU3NDcuIMK9IMOXICgxMDAuNTc0NyArIDUgKyAxMDEuODEzMiArIDUpIMO3IDEuMDI5MyA9IDxiPjEwMy4xNzwvYj4uIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIHllYXItMiBjb3Vwb24gaXMgcGFpZCBvbiBib3RoIGJyYW5jaGVzLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHVzZXMgdGhlIHRvcCBhbmQgbWlkZGxlIG5vZGVzLCB3aGljaCBmb2xsb3cgdGhlIHVwcGVyIHllYXItMSBub2RlLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiBbKF0gMTAwLjU3NDcgWytdIDEwMS44MTMyIFspXSBbw7ddIDIgWytdIDUgWz1dIFvDt10gMS4wMjkzIFs9XSDihpIgMTAzLjE3MTEifSwgIjExIjogeyJhbnMiOiAxLCAidGFnIjogIkxPUyA1IMK3IEJhY2t3YXJkIGluZHVjdGlvbjogQmFja3dhcmQgaW5kdWN0aW9uLCB3aG9sZSBib25kIiwgInRyYXBzIjogWyJjb3Vwb24gbGVmdCBvdXQiLCAiIiwgIm5vIGRpc2NvdW50aW5nIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgbGVhdmVzIG91dCB0aGUgeWVhci0xIGNvdXBvbi4iLCAiQiBpcyBjb3JyZWN0LiBUb3AgeWVhci0yOiAxMDUgw7cgMS4wNjE4ID0gOTguODg4Ny4gVXBwZXIgeWVhci0xOiDCvSDDlyAoOTguODg4NyArIDUgKyAxMDAuNTc0NyArIDUpIMO3IDEuMDQxMiA9IDEwMC41ODc1LiBUb2RheTogwr0gw5cgKDEwMC41ODc1ICsgNSArIDEwMy4xNzExICsgNSkgw7cgMS4wMjQgPSA8Yj4xMDQuMzc8L2I+LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHN0b3BzIGJlZm9yZSBkaXZpZGluZyBieSAxLjAyNC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogWyhdIDEwMC41ODc1IFsrXSAxMDMuMTcxMSBbKV0gW8O3XSAyIFsrXSA1IFs9XSBbw7ddIDEuMDI0IFs9XSDihpIgMTA0LjM3NDMifSwgIjEyIjogeyJhbnMiOiAyLCAidGFnIjogIkxPUyA2IMK3IFplcm8gY3VydmUgdnMgdHJlZTogWmVybyBjdXJ2ZSB2cyB0cmVlIiwgInRyYXBzIjogWyJ6ZXJvIGN1cnZlIGZvciBvcHRpb25zIiwgInRyZWUgaXMgZGlmZmVyZW50IiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSB6ZXJvIGN1cnZlIGhhcyBubyB3YXkgdG8gbW9kZWwgYSBjYWxsIHRoYXQgZGVwZW5kcyBvbiByYXRlcy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBmb3Igb3B0aW9uLWZyZWUgYm9uZHMgdGhlIHR3byBhZ3JlZS4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgYSBjYWxpYnJhdGVkIHRyZWUgbWF0Y2hlcyB0aGUgc3BvdCBjdXJ2ZSwgc28gZm9yIGFuIG9wdGlvbi1mcmVlIGJvbmQgYm90aCBtZXRob2RzIGFncmVlLiBTdGF0ZW1lbnQgMSBpcyByaWdodC4gQSBjYWxsIGNoYW5nZXMgdGhlIGNhc2ggZmxvd3MgZGVwZW5kaW5nIG9uIHJhdGVzLiBPbmx5IGEgdHJlZSBjYW4gY2hlY2sgdGhlIGNhbGwgYXQgZWFjaCBub2RlLiBTdGF0ZW1lbnQgMiBpcyByaWdodDogPGI+Ym90aDwvYj4uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTMiOiB7ImFucyI6IDEsICJ0YWciOiAiTE9TIDcgwrcgUGF0aHdpc2UgdmFsdWF0aW9uOiBDb3VudGluZyBwYXRocyIsICJ0cmFwcyI6IFsibm9kZXMiLCAiIiwgIjJeTiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIDEgKyAyICsg4oCmICsgOCA9IDM2IG5vZGVzLiIsICJCIGlzIGNvcnJlY3QuIFJhdGVzIGFyZSBuZWVkZWQgYXQgeWVhcnMgMCB0byA3OiBzZXZlbiBjaG9pY2VzLiAy4oG3ID0gPGI+MTI4PC9iPiBwYXRocy4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBubyBjaG9pY2UgaXMgbmVlZGVkIGFmdGVyIHRoZSBsYXN0IHJhdGUuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDIgW3leeF0gNyBbPV0g4oaSIDEyOCJ9LCAiMTQiOiB7ImFucyI6IDIsICJ0YWciOiAiTE9TIDcgwrcgUGF0aHdpc2UgdmFsdWF0aW9uOiBWYWx1ZSBhbG9uZyBvbmUgcGF0aCIsICJ0cmFwcyI6IFsiZG93biwgdXAiLCAidXAsIHVwIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHVzZXMgdGhlIG1pZGRsZSB5ZWFyLTIgcmF0ZS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGF0IGlzIHRoZSB1cC11cCBwYXRoLCB3aXRoIHRoZSBoaWdoZXN0IHJhdGVzLiIsICJDIGlzIGNvcnJlY3QuIFJhdGVzIG9uIHRoZSBwYXRoOiAyLjEwJSDihpIgMi40OCUg4oaSIDIuNzclLiAzLjUgw7cgMS4wMjEgKyAzLjUgw7cgKDEuMDIxIMOXIDEuMDI0OCkgKyAxMDMuNSDDtyAoMS4wMjEgw5cgMS4wMjQ4IMOXIDEuMDI3NykgPSA8Yj4xMDMuMDI8L2I+LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiAzLjUgW8O3XSAxLjAyMSBbK10gMy41IFvDt10gWyhdIDEuMDIxIFvDl10gMS4wMjQ4IFspXSBbK10gMTAzLjUgW8O3XSBbKF0gMS4wMjEgW8OXXSAxLjAyNDggW8OXXSAxLjAyNzcgWyldIFs9XSDihpIgMTAzLjAyNDkifSwgIjE1IjogeyJhbnMiOiAwLCAidGFnIjogIkxPUyA3IMK3IFBhdGh3aXNlIHZhbHVhdGlvbjogUGF0aHdpc2UgdmFsdWUiLCAidHJhcHMiOiBbIiIsICJ0d28gcGF0aHMiLCAib25lIHBhdGgiXSwgImV4cCI6IFsiQSBpcyBjb3JyZWN0LiBVcC11cCAxMDAuMTE1MTsgdXAtZG93biAxMDEuMjk0MTsgZG93bi11cCAxMDIuMTI0OTsgZG93bi1kb3duIDEwMy4wMjQ5LiBBdmVyYWdlID0gPGI+MTAxLjY0PC9iPi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBhdmVyYWdlcyBvbmx5IHRoZSBvdXRzaWRlIHBhdGhzLiBUaGUgbWlkZGxlIG5vZGUgaXMgcmVhY2hlZCB0d28gd2F5cywgc28gdGhlcmUgYXJlIGZvdXIgcGF0aHMuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhhdCBpcyBvbmUgcGF0aCBvbmx5LCBjYXJyaWVkIG92ZXIgZnJvbSB0aGUgcHJldmlvdXMgcXVlc3Rpb24uIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IFsoXSAxMDAuMTE1MSBbK10gMTAxLjI5NDEgWytdIDEwMi4xMjQ5IFsrXSAxMDMuMDI0OSBbKV0gW8O3XSA0IFs9XSDihpIgMTAxLjYzOTgifSwgIjE2IjogeyJhbnMiOiAxLCAidGFnIjogIkxPUyA3IMK3IFBhdGh3aXNlIHZhbHVhdGlvbjogQmFja3dhcmQgaW5kdWN0aW9uLCB3aG9sZSBib25kIiwgInRyYXBzIjogWyJub2RlcyB2cyBwYXRocyIsICIiLCAiYWx3YXlzIGxvd2VyIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgZWFjaCBub2RlIGlzIGFuIGF2ZXJhZ2Ugb2YgcGF0aHMgdGhyb3VnaCBpdDsgdGhlIGFuc3dlciBpcyB0aGUgc2FtZS4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgYmFja3dhcmQgaW5kdWN0aW9uIG9uIEV4aGliaXQgMSBnaXZlcyAxMDEuNjM5OC4gVGhlIHR3byBtZXRob2RzIHVzZSB0aGUgc2FtZSByYXRlcyBhbmQgcHJvYmFiaWxpdGllcywgc28gdGhleSBhZ3JlZTogPGI+aW5jb3JyZWN0LCBib3RoIGdpdmUgMTAxLjY0PC9iPi4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGVyZSBpcyBubyBzdWNoIHJ1bGUuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTciOiB7ImFucyI6IDEsICJ0YWciOiAiTE9TIDggwrcgTW9udGUgQ2FybG86IE1vbnRlIENhcmxvIiwgInRyYXBzIjogWyJubyB2b2xhdGlsaXR5IiwgIiIsICJ0cmVlcyBjYW4ndCBjYWxpYnJhdGUiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBNb250ZSBDYXJsbyBzdGlsbCBuZWVkcyBhIHZvbGF0aWxpdHkgYXNzdW1wdGlvbi4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgcHJlcGF5bWVudHMgZGVwZW5kIG9uIGhvdyByYXRlcyBoYXZlIG1vdmVkLCBub3QganVzdCB3aGVyZSB0aGV5IGFyZSBub3cuIEEgcmVjb21iaW5pbmcgdHJlZSBsb3NlcyB0aGF0IGhpc3RvcnkuIE1vbnRlIENhcmxvIHNpbXVsYXRlcyB3aG9sZSBwYXRoczogPGI+QjwvYj4uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdHJlZXMgYXJlIGNhbGlicmF0ZWQgcm91dGluZWx5LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjE4IjogeyJhbnMiOiAyLCAidGFnIjogIkxPUyA4IMK3IE1vbnRlIENhcmxvOiBNb250ZSBDYXJsbyIsICJ0cmFwcyI6IFsibWVhbiByZXZlcnNpb24iLCAicHJlY2lzZSIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBtZWFuIHJldmVyc2lvbiBpcyBhIHNlcGFyYXRlIGZlYXR1cmUsIHB1bGxpbmcgcmF0ZXMgdG93YXJkcyBhIGxvbmctcnVuIGxldmVsLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIHByZWNpc2lvbiBkZXBlbmRzIG9uIHRoZSBudW1iZXIgb2YgcGF0aHMuIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSBkcmlmdCBhZGp1c3RtZW50IG1vdmVzIHRoZSBzaW11bGF0ZWQgcmF0ZXMgdW50aWwgYmVuY2htYXJrIGJvbmRzIHByaWNlIGF0IHRoZWlyIG1hcmtldCB2YWx1ZXMuIFRoYXQgaXMgY2FsaWJyYXRpb24sIGFuZCBtYWtlcyB0aGUgbW9kZWwgYXJiaXRyYWdlLWZyZWUgYWdhaW5zdCB0aG9zZSBiZW5jaG1hcmtzOiA8Yj5DPC9iPi4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxOSI6IHsiYW5zIjogMSwgInRhZyI6ICJMT1MgOCDCtyBNb250ZSBDYXJsbzogTW9udGUgQ2FybG8iLCAidHJhcHMiOiBbImFjY3VyYXRlIiwgIiIsICJubyBkcmlmdCBuZWVkZWQiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBwcmVjaXNpb24gaXMgbm90IGFjY3VyYWN5LiIsICJCIGlzIGNvcnJlY3QgYmVjYXVzZSBtb3JlIHBhdGhzIHNocmluayB0aGUgc2FtcGxpbmcgZXJyb3IsIHNvIHRoZSBlc3RpbWF0ZSBpcyBtb3JlIHByZWNpc2UuIElmIHRoZSByYXRlIG9yIHByZXBheW1lbnQgbW9kZWwgaXMgd3JvbmcsIHRoZSB2YWx1ZSBpcyBwcmVjaXNlbHkgd3Jvbmc6IDxiPkI8L2I+LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGNhbGlicmF0aW9uIGlzIHN0aWxsIG5lZWRlZCB3aGF0ZXZlciB0aGUgbnVtYmVyIG9mIHBhdGhzLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjIwIjogeyJhbnMiOiAwLCAidGFnIjogIkxPUyA5IMK3IFRlcm0gc3RydWN0dXJlIG1vZGVsczogTW9kZWwgZmVhdHVyZXMiLCAidHJhcHMiOiBbIiIsICJIby1MZWUiLCAiVmFzaWNlayJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBmaXR0aW5nIHRvZGF5J3MgY3VydmUgZXhhY3RseSBuZWVkcyBhbiBhcmJpdHJhZ2UtZnJlZSBtb2RlbDogSG8tTGVlIG9yIEtXRi4gSG8tTGVlIHJhdGVzIGNhbiBnbyBuZWdhdGl2ZS4gS1dGIG1vZGVscyB0aGUgbG9nIG9mIHRoZSByYXRlLCBzbyByYXRlcyBzdGF5IHBvc2l0aXZlOiA8Yj5LV0Y8L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSBIby1MZWUgbW9kZWwgZml0cyB0aGUgY3VydmUsIGJ1dCBpdHMgY29uc3RhbnQgz4MgbGV0cyByYXRlcyBnbyBuZWdhdGl2ZS4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBWYXNpY2VrIGlzIGFuIGVxdWlsaWJyaXVtIG1vZGVsLCBhbmQgaXRzIHJhdGVzIGNhbiBnbyBuZWdhdGl2ZS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIyMSI6IHsiYW5zIjogMSwgInRhZyI6ICJMT1MgMiDCtyBPcHRpb24tZnJlZSBib25kczogQm9vdHN0cmFwcGluZyBzcG90IHJhdGVzIiwgInRyYXBzIjogWyJwYXIgYXMgc3BvdCIsICIiLCAiMi15ZWFyIHNwb3QiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBhYm92ZSB5ZWFyIDEsIHBhciByYXRlcyBhcmUgbm90IHNwb3QgcmF0ZXMuIiwgIkIgaXMgY29ycmVjdC4gU+KCgjogKDEgKyBT4oKCKcKyID0gMTAyLjQ1IMO3ICgxMDAg4oiSIDIuNDUgw7cgMS4wMTkpLCBzbyBT4oKCID0gMi40NTY4JS4gU+KCgzogMTAwID0gMi45NSDDlyAoMC45ODEzNTQgKyAwLjk1MjYxOCkgKyAxMDIuOTUgw7cgKDEgKyBT4oKDKcKzLiAoMSArIFPigoMpwrMgPSAxMDIuOTUgw7cgOTQuMjk0OCwgc28gU+KCgyA9IDxiPjIuOTclPC9iPi4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGF0IGlzIFPigoIsIHRoZSBmaXJzdCBzdGVwLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiBT4oKCOiAyLjQ1IFvDt10gMS4wMTkgWz1dIFsrfOKIkl0gWytdIDEwMCBbPV0gW1NUT10gMTsgMTAyLjQ1IFvDt10gW1JDTF0gMSBbPV0gW+KImnhdIOKGkiAxLjAyNDU2OC4gU+KCgzogMTAwIFviiJJdIDIuOTUgW8OXXSBbKF0gMS4wMTkgWzEveF0gWytdIDEuMDI0NTY4IFt4wrJdIFsxL3hdIFspXSBbPV0gW1NUT10gMjsgMTAyLjk1IFvDt10gW1JDTF0gMiBbPV0gW3leeF0gMyBbMS94XSBbPV0gW+KIkl0gMSBbPV0g4oaSIDAuMDI5NzEifSwgIjIyIjogeyJhbnMiOiAwLCAidGFnIjogIkxPUyAzIMK3IFRoZSBiaW5vbWlhbCB0cmVlOiBBZGphY2VudCByYXRlczogZV4oMs+DKSIsICJ0cmFwcyI6IFsiIiwgImVez4MiLCAid3JvbmcgeWVhciJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QuIDIuNTY5MSUgw5cgZTxzdXA+MC4zMDwvc3VwPiA9IDIuNTY5MSUgw5cgMS4zNDk5ID0gPGI+My40NyU8L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHVzZXMgZTxzdXA+z4M8L3N1cD4sIHdoaWNoIGlzIG9ubHkgaGFsZiB0aGUgc3RlcC4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGF0IGlzIHRoZSBtaWRkbGUgeWVhci0yIHJhdGUuIl0sICJjYWxjIjogW10sICJrZXlzIjogIkJBIElJIFBsdXM6IDIuNTY5MSBbw5ddIC4zMCBbMk5EXSBbZcujXSBbPV0g4oaSIDMuNDY4MCJ9LCAiMjMiOiB7ImFucyI6IDIsICJ0YWciOiAiTE9TIDUgwrcgQmFja3dhcmQgaW5kdWN0aW9uOiBCYWNrd2FyZCBpbmR1Y3Rpb24sIHdob2xlIGJvbmQiLCAidHJhcHMiOiBbInBhciByYXRlcyBhcyBzcG90IHJhdGVzIiwgImNvdXBvbiBsZWZ0IG91dCIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBkaXNjb3VudHMgYXQgMS45MCUsIDIuNDUlIGFuZCAyLjk1JS4gT25seSB0aGUgZmlyc3QgaXMgYSBzcG90IHJhdGUuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgbGVhdmVzIG91dCB0aGUgeWVhci0xIGNvdXBvbi4iLCAiQyBpcyBjb3JyZWN0LiBZZWFyIDI6IDk4Ljc2NTUsIDEwMC4wNzA5LCAxMDEuMDYwNS4gWWVhciAxOiA5OS45NTE5LCAxMDEuOTQ2Ni4gVG9kYXk6IMK9IMOXICg5OS45NTE5ICsgNCArIDEwMS45NDY2ICsgNCkgw7cgMS4wMTkgPSA8Yj4xMDIuOTk8L2I+LiBTaG9ydGN1dDogdGhlIGNhbGlicmF0ZWQgdHJlZSBtdXN0IGFncmVlIHdpdGggdGhlIHNwb3QgY3VydmU6IDQgw7cgMS4wMTkgKyA0IMO3IDEuMDI0NTY4wrIgKyAxMDQgw7cgMS4wMjk3MDXCsyA9IDEwMi45OTI0LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICJCQSBJSSBQbHVzOiB5ZWFyIDI6IDEwNCBbw7ddIGVhY2ggcmF0ZTsgeWVhciAxOiBbKF0gViBbK10gViBbKV0gW8O3XSAyIFsrXSA0IFs9XSBbw7ddIDEuMDM0NyBvciAxLjAyNTc7IHRvZGF5IFsoXSA5OS45NTE5IFsrXSAxMDEuOTQ2NiBbKV0gW8O3XSAyIFsrXSA0IFs9XSBbw7ddIDEuMDE5IFs9XSDihpIgMTAyLjk5MjQifSwgIjI0IjogeyJhbnMiOiAwLCAidGFnIjogIkxPUyAxIMK3IEFyYml0cmFnZS1mcmVlIHZhbHVhdGlvbjogQXJiaXRyYWdlIGNoZWNrIGFuZCB0cmFkZSIsICJ0cmFwcyI6IFsiIiwgIndyb25nIGRpcmVjdGlvbiIsICJwYXIgeWllbGQiXSwgImV4cCI6IFsiQSBpcyBjb3JyZWN0LiBQcmljZSAxMDMuNDAgaXMgYWJvdmUgdGhlIHZhbHVlIG9mIDEwMi45OTogdGhlIGJvbmQgaXMgZGVhci4gU2VsbCBpdCwgYnV5IHRoZSBzdHJpcHMsIGFuZCBrZWVwIDxiPjAuNDE8L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIGJ1eWluZyB0aGUgZGVhciBzaWRlIGxvc2VzIG1vbmV5LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGl0IHZhbHVlcyB0aGUgYm9uZCBhdCB0aGUgMy15ZWFyIHBhciByYXRlIGFzIG9uZSB5aWVsZC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiQkEgSUkgUGx1czogMTAzLjQwIFviiJJdIDEwMi45OTI0IFs9XSDihpIgMC40MDc2In19fQ==';
+const CFG = { key: 'afv-qbank-official-v1', mins: 72 };
+let state = {};
+try { state = JSON.parse(localStorage.getItem(CFG.key) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(CFG.key, JSON.stringify(state)); } catch (e) {} };
+const hot = window.claude && window.claude.hot;
+let started = false;
+function go(d) { if (started) return; started = true; start(d || {}); }
+function start(d) {
+if (!state.p && d && d.p) state = d;
+if (!state.p || typeof state.p !== 'object') state.p = {};
+if (hot && hot.snapshot) { try { hot.snapshot(() => state); } catch (e) {} }
+const DATA = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(ENC), c => c.charCodeAt(0))));
+const L = 'ABC';
+const cards = [...document.querySelectorAll('.q')];
+const total = cards.length;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const done = () => !!state.sub;
+const pick = n => (state.p[n] == null ? null : +state.p[n]);
+const answered = () => cards.filter(q => pick(q.dataset.n) != null).length;
+const right = () => cards.filter(q => pick(q.dataset.n) === DATA.qs[q.dataset.n].ans).length;
+const golink = $('golink'), prog = $('prog'), sbtn = $('submitbtn'), smsg = $('submitmsg'), rbtn = $('restartbtn'), res = $('results'), tbtn = $('timerbtn');
+const MSG = smsg.textContent;
+
+function syncPicks() {
+  cards.forEach(q => {
+    const p = pick(q.dataset.n);
+    q.querySelectorAll('input').forEach(r => { r.checked = p === +r.value; r.closest('.opt').classList.toggle('picked', r.checked); });
+  });
+}
+function progress() {
+  prog.textContent = done() ? 'Score: ' + right() + '/' + total : 'Answered ' + answered() + ' of ' + total;
+}
+cards.forEach(q => q.querySelectorAll('input').forEach(r => r.addEventListener('change', () => {
+  if (done()) { syncPicks(); return; }
+  state.p[q.dataset.n] = +r.value; save(); syncPicks(); progress();
+  if (armed) { armed = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG; }
+})));
+
+function mark(on) {
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n), mk = $('mk-' + n);
+    q.classList.toggle('locked', on);
+    q.querySelectorAll('input').forEach(r => { r.disabled = on; });
+    q.querySelectorAll('.opt').forEach((o, i) => { o.classList.toggle('is-ans', on && i === K.ans); o.classList.toggle('is-wrong', on && p === i && p !== K.ans); });
+    mk.hidden = !on; mk.className = 'mk';
+    if (on) {
+      mk.classList.add(p === K.ans ? 'ok' : 'no');
+      mk.textContent = p === K.ans ? 'Correct: ' + L[K.ans] + '.' : (p == null ? 'Not answered. ' : 'Your answer: ' + L[p] + '. ') + (p === K.ans ? '' : 'Correct answer: ' + L[K.ans] + '.');
+    }
+  });
+}
+function renderKey() {
+  const bys = $('bysets'); bys.textContent = '';
+  DATA.sets.forEach((S, i) => {
+    const r = S.qs.filter(n => pick(n) === DATA.qs[n].ans).length;
+    const row = el('div', 'row'); row.append(el('span', null, 'Item set ' + (i + 1) + ': ' + S.name + ' (Questions ' + S.qs[0] + ' to ' + S.qs[S.qs.length - 1] + ')'));
+    const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (100 * r / S.qs.length) + '%'; tr.append(fl); row.append(tr);
+    row.append(el('span', null, r + '/' + S.qs.length)); bys.append(row);
+  });
+  const c = right();
+  $('score').textContent = c + '/' + total;
+  $('pct').textContent = Math.round(100 * c / total) + '% correct';
+  const out = [];
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    const stem = q.querySelector('.stem').textContent.replace(/^\s*\d+\.\s*/, '');
+    const opts = [...q.querySelectorAll('.ot')].map(o => o.textContent);
+    let h = '<div class="ka" id="ka-' + n + '"><p><span class="qn">' + n + '.</span>' + esc(stem) + '</p>';
+    opts.forEach((t, i) => {
+      const cls = i === K.ans ? ' ok' : (i === p ? ' no' : '');
+      h += '<div class="kopt' + cls + '"><span class="L">' + L[i] + '.</span><span>' + esc(t) +
+        (i === K.ans ? '<span class="tag">Correct</span>' : '') + (i === p ? '<span class="tag">Your answer</span>' : '') + '</span></div>';
+    });
+    h += '<p class="ans"><b>Answer: ' + L[K.ans] + '</b>' + (p == null ? ' <span class="m">(not answered)</span>' : '') + '</p>';
+    h += '<p>' + K.exp[K.ans] + '</p>';
+    if (K.calc.length) h += '<table class="calc"><tbody>' + K.calc.map(r => '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>').join('') + '</tbody></table>';
+    if (K.keys) h += '<p class="keys m">' + K.keys + '</p>';
+    [0, 1, 2].filter(i => i !== K.ans).forEach(i => { h += '<p>' + K.exp[i] + '</p>'; });
+    out.push(h + '</div>');
+  });
+  $('key').innerHTML = out.join('');
+}
+let th = 0;
+function tlabel() {
+  if (!state.tEnd) { tbtn.className = ''; tbtn.textContent = 'Start timer'; tbtn.title = 'Start a ' + CFG.mins + '-minute timer'; return; }
+  const left = Math.max(0, Math.round((state.tEnd - Date.now()) / 1000));
+  if (left === 0) { clearInterval(th); th = 0; tbtn.className = 'over'; tbtn.textContent = 'Time\u2019s up'; tbtn.title = 'Tap to reset the timer'; return; }
+  tbtn.className = 'on'; tbtn.title = 'Tap to stop the timer'; tbtn.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0') + ' left';
+}
+function runTimer() { clearInterval(th); th = 0; if (state.tEnd && Date.now() < state.tEnd) th = setInterval(tlabel, 1000); tlabel(); }
+tbtn.addEventListener('click', () => {
+  if (done()) return;
+  state.tEnd = state.tEnd ? 0 : Date.now() + CFG.mins * 60000; save(); runTimer();
+});
+function applySubmitted(scroll) {
+  state.tEnd = 0; runTimer(); tbtn.disabled = true; tbtn.textContent = 'Timer off';
+  mark(true); renderKey();
+  sbtn.hidden = true; rbtn.hidden = false; res.hidden = false; golink.textContent = 'Results'; golink.href = '#results';
+  smsg.textContent = 'Submitted. Your score and the answers are below.';
+  progress(); renderHL();
+  if (scroll) res.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+let armed = false;
+sbtn.addEventListener('click', () => {
+  if (done()) return;
+  const un = total - answered();
+  if (un && !armed) {
+    armed = true; sbtn.classList.add('warn'); sbtn.textContent = 'Submit anyway';
+    smsg.textContent = 'You have ' + un + ' unanswered question' + (un > 1 ? 's' : '') + '. There is no penalty for guessing in the exam, so answer ' + (un > 1 ? 'them' : 'it') + ' first, or tap Submit anyway.';
+    return;
+  }
+  state.sub = true; save(); applySubmitted(true); report();
+});
+let rarmed = false;
+rbtn.addEventListener('click', () => {
+  if (!rarmed) { rarmed = true; rbtn.textContent = 'Tap again to clear every answer'; return; }
+  rarmed = false; rbtn.textContent = 'Clear my answers and start again';
+  state.p = {}; state.sub = false; state.tEnd = 0; save();
+  mark(false); syncPicks(); $('key').textContent = '';
+  armed = false; sbtn.hidden = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG;
+  rbtn.hidden = true; res.hidden = true; tbtn.disabled = false; golink.textContent = 'Submit'; golink.href = '#submit'; runTimer(); progress();
+  $('set-1').scrollIntoView({ block: 'start' });
+});
+function summary() {
+  const c = right(), lines = [DATA.title + ': my results', 'Score ' + c + '/' + total + ' (' + Math.round(100 * c / total) + '%)'];
+  DATA.sets.forEach((S, i) => lines.push('Item set ' + (i + 1) + ' (' + S.name + '): ' + S.qs.filter(n => pick(n) === DATA.qs[n].ans).length + '/' + S.qs.length));
+  lines.push('');
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    lines.push('Q' + n + ' [' + K.tag + ']: ' + (p == null ? 'not answered (answer ' + L[K.ans] + ')' :
+      'picked ' + L[p] + (p === K.ans ? ' (right)' : ' (wrong, answer ' + L[K.ans] + (K.traps[p] ? '; trap: ' + K.traps[p] : '') + ')')));
+  });
+  const hs = hlItems();
+  if (hs.length) { lines.push('', 'My highlights:'); hs.forEach(h => lines.push('- ' + h.label + ': \u201c' + h.text + '\u201d')); }
+  return lines.join('\n');
+}
+function report() {
+  try {
+    const sets = DATA.sets.map(S => ({ name: S.name, c: S.qs.filter(n => pick(n) === DATA.qs[n].ans).length, n: S.qs.length }));
+    const qs = cards.map(q => { const n = q.dataset.n, K = DATA.qs[n], p = pick(n); return { n: +n, tag: K.tag || '', ok: p === K.ans }; });
+    if (window.parent !== window) window.parent.postMessage({ kind: 'cfa-result', key: CFG.key, title: DATA.title, c: right(), n: total, sets, qs, summary: summary() }, location.origin);
+  } catch (e) {}
+}
+$('copybtn').addEventListener('click', () => {
+  const t = summary(), ta = $('copytext'), msg = $('copymsg');
+  ta.value = t;
+  const fallback = () => { ta.hidden = false; ta.focus(); ta.select(); msg.textContent = 'Copy the text below, then paste it into the chat.'; };
+  try { navigator.clipboard.writeText(t).then(() => { msg.textContent = 'Copied. Paste it into the chat with Claude.'; ta.hidden = false; }, fallback); } catch (e) { fallback(); }
+});
+/* ---------- highlighting ---------- */
+if (!state._hl || typeof state._hl !== 'object') state._hl = {};
+const HL = state._hl;
+const tool = document.getElementById('hltool'), hbtn = document.getElementById('hlbtn');
+const BAD = /^(TABLE|THEAD|TBODY|TR|OL|UL)$/;
+function texts(block) {
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), a = []; let n;
+  while ((n = w.nextNode())) if (!BAD.test(n.parentNode.nodeName)) a.push(n);
+  return a;
+}
+function offsetIn(block, node, off) {
+  const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off);
+  return r.toString().length;
+}
+function unwrap(block) {
+  block.querySelectorAll('mark.hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+  block.normalize();
+}
+function paint(block) {
+  unwrap(block);
+  const rs = HL[block.id]; if (!rs || !rs.length) return;
+  rs.forEach(([s, e]) => {
+    let pos = 0;
+    texts(block).forEach(n => {
+      const len = n.length, a = Math.max(s, pos) - pos, b = Math.min(e, pos + len) - pos; pos += len;
+      if (a >= b || !n.data.slice(a, b).trim()) return;
+      let mid = n; if (a > 0) mid = n.splitText(a); if (b - a < mid.length) mid.splitText(b - a);
+      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.insertBefore(m, mid); m.append(mid);
+    });
+  });
+}
+function addRange(id, s, e) {
+  const rs = (HL[id] || []).concat([[s, e]]).sort((x, y) => x[0] - y[0]), out = [];
+  rs.forEach(r => { const last = out[out.length - 1]; if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else out.push([r[0], r[1]]); });
+  HL[id] = out;
+}
+let pend = null, hideT = 0;
+function hideTool() { tool.hidden = true; pend = null; }
+function place(rect) {
+  tool.hidden = false;
+  const w = tool.offsetWidth || 130, h = tool.offsetHeight || 46;
+  let x = rect.left + rect.width / 2 - w / 2, y = rect.bottom + 10;
+  if (y + h > innerHeight - 8) y = rect.top - h - 10;
+  x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(8, Math.min(innerHeight - h - 8, y));
+  tool.style.left = x + 'px'; tool.style.top = y + 'px';
+}
+function blockOf(node) { const e = node.nodeType === 1 ? node : node.parentNode; return e && e.closest ? e.closest('[data-hl]') : null; }
+function onSel() {
+  const sel = getSelection();
+  if (!sel || !sel.rangeCount || sel.isCollapsed) { if (pend && pend.add) { clearTimeout(hideT); hideT = setTimeout(hideTool, 450); } return; }
+  const r = sel.getRangeAt(0), b = blockOf(r.startContainer);
+  if (!b || b !== blockOf(r.endContainer) || !b.id) { hideTool(); return; }
+  let s = offsetIn(b, r.startContainer, r.startOffset), e = offsetIn(b, r.endContainer, r.endOffset);
+  const txt = b.textContent;
+  while (s < e && /\s/.test(txt[s])) s++;
+  while (e > s && /\s/.test(txt[e - 1])) e--;
+  if (e - s < 1) { hideTool(); return; }
+  clearTimeout(hideT);
+  pend = { add: true, block: b, s, e };
+  hbtn.textContent = 'Highlight';
+  place(r.getBoundingClientRect());
+}
+let selT = 0;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSel, 140); });
+tool.addEventListener('pointerdown', ev => { ev.preventDefault(); clearTimeout(hideT); });
+tool.addEventListener('mousedown', ev => ev.preventDefault());
+hbtn.addEventListener('click', () => {
+  if (!pend) return;
+  const b = pend.block;
+  if (pend.add) addRange(b.id, pend.s, pend.e);
+  else HL[b.id] = (HL[b.id] || []).filter(r => !(r[0] <= pend.at && pend.at < r[1]));
+  if (HL[b.id] && !HL[b.id].length) delete HL[b.id];
+  paint(b); save();
+  try { getSelection().removeAllRanges(); } catch (e) {}
+  hideTool(); renderHL();
+});
+document.addEventListener('click', ev => {
+  const m = ev.target.closest && ev.target.closest('mark.hl');
+  if (!m) { if (pend && !pend.add && !tool.contains(ev.target)) hideTool(); return; }
+  const sel = getSelection(); if (sel && !sel.isCollapsed) return;
+  const b = blockOf(m); if (!b) return;
+  pend = { add: false, block: b, mark: m, at: offsetIn(b, m.firstChild || m, 0) };
+  hbtn.textContent = 'Remove highlight';
+  place(m.getBoundingClientRect());
+});
+addEventListener('scroll', () => {
+  if (tool.hidden || !pend) return;
+  if (pend.add) { onSel(); return; }
+  const r = pend.mark && pend.mark.isConnected ? pend.mark.getBoundingClientRect() : null;
+  if (!r || r.bottom < 0 || r.top > innerHeight) hideTool(); else place(r);
+}, { passive: true });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !tool.hidden) hideTool(); });
+function hlItems() {
+  const out = [];
+  document.querySelectorAll('[data-hl]').forEach(b => (HL[b.id] || []).forEach(([s, e]) => {
+    let pos = 0, t = '', last = null;
+    texts(b).forEach(n => {
+      const L = n.length, a0 = Math.max(s, pos) - pos, b0 = Math.min(e, pos + L) - pos; pos += L;
+      const seg = n.data.slice(a0, b0);
+      if (a0 >= b0 || !seg.trim()) return;
+      const box = n.parentNode.closest('td,th,li,p,h4,figcaption,div');
+      t += (last && box !== last ? ' \u00b7 ' : '') + seg; last = box;
+    });
+    t = t.replace(/\s+/g, ' ').trim(); if (t.length > 160) t = t.slice(0, 157) + '\u2026';
+    out.push({ label: b.dataset.hll || b.id, text: t, id: b.id });
+  }));
+  return out;
+}
+function renderHL() {
+  const ul = document.getElementById('hllist'); if (!ul) return;
+  ul.textContent = '';
+  const hs = hlItems();
+  if (!hs.length) { ul.append(el('li', 'm', 'None. Select any words in a vignette, exhibit or question, then tap Highlight.')); return; }
+  hs.forEach(h => { const li = el('li'); li.append(el('b', null, h.label + ': '), el('mark', 'hl', h.text)); ul.append(li); });
+}
+document.querySelectorAll('[data-hl]').forEach(b => { if (HL[b.id]) paint(b); });
+Object.keys(HL).forEach(id => { if (!document.getElementById(id)) delete HL[id]; });
+document.querySelectorAll('.hlreset').forEach(btn => btn.addEventListener('click', () => {
+  const pre = 'hb-' + btn.dataset.set + '-';
+  Object.keys(HL).filter(id => id.startsWith(pre)).forEach(id => { delete HL[id]; const b = document.getElementById(id); if (b) paint(b); });
+  save(); renderHL();
+}));
+
+/* ---------- case sheet on narrow screens ---------- */
+const wideMQ = matchMedia('(min-width: 1080px)');
+const fab = document.getElementById('casefab'), sheet = document.getElementById('sheet'), shade = document.getElementById('shade');
+const shbody = document.getElementById('shbody'), sheett = document.getElementById('sheett'), sheetx = document.getElementById('sheetx');
+let curSet = null, openSet = null;
+const visQ = new Set(), visC = new Set();
+function updFab() {
+  if (wideMQ.matches || openSet) { fab.hidden = true; return; }
+  const ns = [...visQ].sort((a, b) => a - b);
+  curSet = ns.length ? ns[0] : null;
+  fab.hidden = !curSet || visC.has(curSet);
+  if (curSet) fab.textContent = 'Vignette \u00b7 set ' + curSet;
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      const n = +en.target.id.split('-')[1], bag = en.target.classList.contains('qcol') ? visQ : visC;
+      if (en.isIntersecting) bag.add(n); else bag.delete(n);
+    });
+    updFab();
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  document.querySelectorAll('.qcol,.ccol').forEach(x => io.observe(x));
+}
+function openSheet(n) {
+  const cin = document.getElementById('cin-' + n), col = document.getElementById('ccol-' + n);
+  col.style.minHeight = col.offsetHeight + 'px';
+  shbody.append(cin); openSet = n;
+  sheett.textContent = document.querySelector('#set-' + n + ' h2').textContent;
+  sheet.hidden = false; shade.hidden = false; fab.hidden = true;
+  document.body.classList.add('noscroll');
+  shbody.scrollTop = 0; sheetx.focus();
+}
+function closeSheet() {
+  if (!openSet) return;
+  const n = openSet, col = document.getElementById('ccol-' + n);
+  col.append(document.getElementById('cin-' + n)); col.style.minHeight = '';
+  openSet = null; sheet.hidden = true; shade.hidden = true;
+  document.body.classList.remove('noscroll');
+  hideTool(); updFab(); if (!fab.hidden) fab.focus();
+}
+fab.addEventListener('click', () => { if (curSet) openSheet(curSet); });
+sheetx.addEventListener('click', closeSheet);
+shade.addEventListener('click', closeSheet);
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && openSet) closeSheet(); });
+const onMQ = () => { if (wideMQ.matches) closeSheet(); updFab(); };
+if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
+
+syncPicks(); progress(); runTimer();
+if (done()) applySubmitted(false); else renderHL();
+}
+if (hot && hot.ready) { try { hot.ready(go); } catch (e) { go({}); } setTimeout(() => go({}), 1500); } else go({});
+}
+</script>
+</body>
+</html>
