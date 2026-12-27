@@ -1,0 +1,605 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.971
+This video is all about the calculator, for Credit Analysis Models.
+
+2
+00:00:03.971 --> 00:00:07.075
+Here's a B A two Plus, the one you'll use in the exam.
+
+3
+00:00:07.075 --> 00:00:11.386
+We'll press every key you need, in order, so you can follow along on yours.
+
+4
+00:00:11.386 --> 00:00:14.605
+One example runs all the way through: Castlemere Energy,
+
+5
+00:00:14.605 --> 00:00:19.146
+a four-year bond paying four and a half percent, with government rates of three
+
+6
+00:00:19.146 --> 00:00:23.515
+percent, a hazard rate of one and a half percent and forty percent recovery.
+
+7
+00:00:24.135 --> 00:00:25.002
+Five things.
+
+8
+00:00:25.002 --> 00:00:27.749
+The keyboard, and A O S or chain mode.
+
+9
+00:00:27.749 --> 00:00:30.135
+Survival and default probability.
+
+10
+00:00:30.135 --> 00:00:33.027
+Exposure, and the whole C V A in one go.
+
+11
+00:00:33.027 --> 00:00:35.123
+Fair value, yield and spread.
+
+12
+00:00:35.123 --> 00:00:37.726
+And spread moves and rating changes.
+
+13
+00:00:39.096 --> 00:00:40.344
+First, the keyboard.
+
+14
+00:00:40.344 --> 00:00:42.778
+Every key has a main job printed on it,
+
+15
+00:00:42.778 --> 00:00:45.836
+and many have a second job printed in gold above.
+
+16
+00:00:45.836 --> 00:00:49.767
+To use the gold one, press second first, then the key under it.
+
+17
+00:00:49.767 --> 00:00:53.012
+So second, then the clear key, gives you clear work.
+
+18
+00:00:53.632 --> 00:00:54.926
+The keys you'll need.
+
+19
+00:00:54.926 --> 00:00:58.068
+Y to the x and x squared, for survival and default.
+
+20
+00:00:58.688 --> 00:01:02.321
+The time value of money keys, for exposure, value and yield.
+
+21
+00:01:02.941 --> 00:01:06.433
+The cash flow worksheet, for the whole C V A in one go.
+
+22
+00:01:06.433 --> 00:01:08.274
+Store and recall, to keep it.
+
+23
+00:01:08.274 --> 00:01:10.178
+And the sign key and brackets.
+
+24
+00:01:11.548 --> 00:01:14.003
+Now the setting that catches people out.
+
+25
+00:01:14.003 --> 00:01:17.070
+Your calculator works in chain mode or A O S mode,
+
+26
+00:01:17.070 --> 00:01:20.260
+and the same key presses can give different answers.
+
+27
+00:01:20.880 --> 00:01:24.562
+Take Castlemere's exposure at year three: four point five,
+
+28
+00:01:24.562 --> 00:01:28.751
+plus a hundred and four point five, divided by one point oh three.
+
+29
+00:01:28.751 --> 00:01:32.560
+The coupon due that day, plus the value of the last payment.
+
+30
+00:01:33.180 --> 00:01:35.346
+In chain mode, the factory setting,
+
+31
+00:01:35.346 --> 00:01:38.812
+the calculator works left to right, like a till receipt.
+
+32
+00:01:38.812 --> 00:01:43.517
+So four point five plus a hundred and four point five is a hundred and nine,
+
+33
+00:01:43.517 --> 00:01:48.035
+then divided by one point oh three: a hundred and five point eight three.
+
+34
+00:01:48.035 --> 00:01:50.945
+That's wrong: it has discounted the coupon too.
+
+35
+00:01:51.565 --> 00:01:55.354
+In A O S mode it follows the rules of maths, like Excel.
+
+36
+00:01:55.354 --> 00:02:00.226
+It divides first, a hundred and four point five over one point oh three,
+
+37
+00:02:00.226 --> 00:02:04.692
+then four point five plus that: a hundred and five point nine six.
+
+38
+00:02:04.692 --> 00:02:05.571
+That's right.
+
+39
+00:02:06.191 --> 00:02:10.302
+Only the last payment should be discounted, so here A O S gets it right.
+
+40
+00:02:11.672 --> 00:02:14.284
+So how do you know which mode you're in?
+
+41
+00:02:14.284 --> 00:02:15.655
+Press second, format.
+
+42
+00:02:15.655 --> 00:02:18.005
+The screen shows the decimal places.
+
+43
+00:02:18.005 --> 00:02:22.118
+Then press down four times, and the screen says A O S or C H N.
+
+44
+00:02:22.738 --> 00:02:24.570
+To swap it, press second, set.
+
+45
+00:02:24.570 --> 00:02:26.279
+Then second, quit, to leave.
+
+46
+00:02:26.899 --> 00:02:32.137
+And the fix that works in either mode: brackets round the part you want done first.
+
+47
+00:02:32.137 --> 00:02:36.365
+Four point five, plus, open bracket, a hundred and four point five,
+
+48
+00:02:36.365 --> 00:02:39.710
+divided by one point oh three, close bracket, equals.
+
+49
+00:02:39.710 --> 00:02:42.739
+A hundred and five point nine six in both modes.
+
+50
+00:02:43.359 --> 00:02:47.976
+My suggestion: keep A O S, which works like Excel and like maths on paper,
+
+51
+00:02:47.976 --> 00:02:51.219
+and put brackets round anything you want done first.
+
+52
+00:02:52.589 --> 00:02:54.057
+Survival and default.
+
+53
+00:02:54.057 --> 00:02:57.621
+Castlemere's hazard rate is one point five percent.
+
+54
+00:02:57.621 --> 00:03:02.723
+To survive three years: point nine eight five, y to the x, three, equals.
+
+55
+00:03:02.723 --> 00:03:05.099
+Nought point nine five five seven.
+
+56
+00:03:05.719 --> 00:03:10.815
+To default in year two, survive year one, then times one point five percent.
+
+57
+00:03:10.815 --> 00:03:14.503
+Point nine eight five, times point oh one five, equals.
+
+58
+00:03:14.503 --> 00:03:16.581
+Nought point oh one four eight.
+
+59
+00:03:17.201 --> 00:03:20.148
+Default in year three: point nine eight five,
+
+60
+00:03:20.148 --> 00:03:22.963
+x squared, times point oh one five, equals.
+
+61
+00:03:22.963 --> 00:03:24.861
+Nought point oh one four six.
+
+62
+00:03:25.481 --> 00:03:27.877
+The power is always one less than the year.
+
+63
+00:03:27.877 --> 00:03:31.666
+To default in year three, you have to get through years one and two.
+
+64
+00:03:33.036 --> 00:03:33.715
+Exposure.
+
+65
+00:03:33.715 --> 00:03:38.018
+At year one, Castlemere still has three payments to come.
+
+66
+00:03:38.018 --> 00:03:39.528
+Second, clear T V M.
+
+67
+00:03:39.528 --> 00:03:40.207
+Three, N.
+
+68
+00:03:40.207 --> 00:03:41.415
+Three, I over Y.
+
+69
+00:03:41.415 --> 00:03:43.151
+Four point five, P M T.
+
+70
+00:03:43.151 --> 00:03:44.283
+A hundred, F V.
+
+71
+00:03:44.283 --> 00:03:48.359
+Compute, P V: minus a hundred and four point two four.
+
+72
+00:03:48.979 --> 00:03:54.079
+Change the sign, plus four point five, equals: a hundred and eight point seven four.
+
+73
+00:03:54.079 --> 00:03:55.293
+That's the exposure.
+
+74
+00:03:55.913 --> 00:04:01.364
+And the loss given default is that, times sixty percent: times point six, equals.
+
+75
+00:04:01.364 --> 00:04:03.114
+Sixty-five point two five.
+
+76
+00:04:03.734 --> 00:04:07.729
+T V M shows a price as a minus, because it's money you pay out.
+
+77
+00:04:07.729 --> 00:04:11.027
+Flip it with the sign key before you add the coupon.
+
+78
+00:04:12.397 --> 00:04:15.591
+Now the biggest time saver: the whole C V A in one go.
+
+79
+00:04:15.591 --> 00:04:19.199
+Each year's expected loss is the L G D times that year's P D.
+
+80
+00:04:19.199 --> 00:04:22.334
+For Castlemere, year one is sixty-five point two five
+
+81
+00:04:22.334 --> 00:04:25.823
+times one point five percent: point nine seven eight seven.
+
+82
+00:04:25.823 --> 00:04:30.318
+The same steps for years two, three and four give point nine five one eight,
+
+83
+00:04:30.318 --> 00:04:33.690
+point nine two five two and point eight nine eight eight.
+
+84
+00:04:33.690 --> 00:04:37.652
+Open the cash flow worksheet and clear it: C F, second, clear work.
+
+85
+00:04:38.272 --> 00:04:40.791
+Nothing happens today, so zero, enter.
+
+86
+00:04:40.791 --> 00:04:43.906
+Then down, point nine seven eight seven, enter.
+
+87
+00:04:43.906 --> 00:04:46.888
+Down, down, point nine five one eight, enter.
+
+88
+00:04:47.508 --> 00:04:50.010
+Down, down, point nine two five two, enter.
+
+89
+00:04:50.010 --> 00:04:52.803
+Down, down, point eight nine eight eight, enter.
+
+90
+00:04:53.423 --> 00:04:55.931
+N P V, three, enter, down, compute.
+
+91
+00:04:55.931 --> 00:04:59.012
+Three point four nine two seven: the C V A.
+
+92
+00:04:59.012 --> 00:05:00.660
+Store it in memory one.
+
+93
+00:05:01.280 --> 00:05:05.967
+N P V does all the discounting for you, so there's no discount factor column.
+
+94
+00:05:05.967 --> 00:05:08.585
+And the two downs skip past each frequency.
+
+95
+00:05:09.955 --> 00:05:12.122
+Fair value, yield and spread.
+
+96
+00:05:12.122 --> 00:05:16.307
+The value with no default: second, clear T V M, four, N,
+
+97
+00:05:16.307 --> 00:05:20.491
+three, I over Y, four point five, P M T, a hundred, F V.
+
+98
+00:05:20.491 --> 00:05:24.675
+Compute, P V: minus a hundred and five point five eight.
+
+99
+00:05:25.295 --> 00:05:26.390
+Here's the trick.
+
+100
+00:05:26.390 --> 00:05:30.574
+The price shows as a minus, so to take the C V A off, you add it.
+
+101
+00:05:30.574 --> 00:05:34.759
+Plus, recall one, equals: minus a hundred and two point oh eight.
+
+102
+00:05:34.759 --> 00:05:37.334
+Then press P V, so that's the new price.
+
+103
+00:05:37.954 --> 00:05:40.991
+Compute, I over Y: three point nine three percent.
+
+104
+00:05:40.991 --> 00:05:44.210
+Minus three, equals: nought point nine three percent.
+
+105
+00:05:44.210 --> 00:05:45.729
+That's the credit spread.
+
+106
+00:05:46.349 --> 00:05:50.543
+Adding to a minus price makes it smaller, which is the C V A coming off.
+
+107
+00:05:51.913 --> 00:05:53.865
+A spread move with convexity.
+
+108
+00:05:53.865 --> 00:05:58.443
+Take an A-rated bond with a modified duration of six point eight and
+
+109
+00:05:58.443 --> 00:06:02.886
+convexity of fifty-five, and its spread widens sixty basis points.
+
+110
+00:06:03.506 --> 00:06:06.859
+Six point eight, change the sign, times point oh oh six.
+
+111
+00:06:07.479 --> 00:06:12.711
+Then plus, point five, times fifty-five, times point oh oh six, x squared, equals.
+
+112
+00:06:12.711 --> 00:06:15.199
+Minus nought point oh three nine eight:
+
+113
+00:06:15.199 --> 00:06:18.581
+the price falls about three point nine eight percent.
+
+114
+00:06:19.201 --> 00:06:24.168
+That works in one line because A O S does every times and squared before the plus.
+
+115
+00:06:24.168 --> 00:06:27.620
+In chain mode, the same line would give the wrong answer.
+
+116
+00:06:28.990 --> 00:06:31.306
+Expected return with rating changes,
+
+117
+00:06:31.306 --> 00:06:35.360
+for the same A-rated bond, which yields four point two percent.
+
+118
+00:06:35.360 --> 00:06:39.027
+Over a year it could move from A to any of these ratings,
+
+119
+00:06:39.027 --> 00:06:42.051
+with these probabilities and changes in spread.
+
+120
+00:06:42.051 --> 00:06:45.654
+Each row is the probability, times the change in spread.
+
+121
+00:06:45.654 --> 00:06:49.707
+Add them all up, then times minus the duration once at the end.
+
+122
+00:06:50.327 --> 00:06:54.587
+AAA: point oh oh one, times point five, change the sign, plus.
+
+123
+00:06:54.587 --> 00:06:58.984
+AA: point oh two five, times point three, change the sign, plus.
+
+124
+00:06:58.984 --> 00:07:02.076
+Those spreads fall, so the changes are minus.
+
+125
+00:07:02.696 --> 00:07:05.883
+Then the downgrades: point oh six times point six,
+
+126
+00:07:05.883 --> 00:07:09.389
+plus point oh one times two point two, plus point oh oh
+
+127
+00:07:09.389 --> 00:07:13.150
+three times four, plus point oh oh one times eight, equals.
+
+128
+00:07:13.150 --> 00:07:14.552
+Nought point oh seven.
+
+129
+00:07:15.172 --> 00:07:20.786
+Times six point eight, change the sign, equals: minus nought point four seven six.
+
+130
+00:07:20.786 --> 00:07:24.825
+Plus four point two, equals: three point seven two percent.
+
+131
+00:07:24.825 --> 00:07:26.194
+The expected return.
+
+132
+00:07:26.814 --> 00:07:29.416
+The A row stays at A, so it adds nothing.
+
+133
+00:07:29.416 --> 00:07:32.906
+And duration goes on once at the end, not on every row.
+
+134
+00:07:34.276 --> 00:07:36.390
+Your turn, on your own calculator.
+
+135
+00:07:36.390 --> 00:07:40.867
+One: with a two percent hazard rate, the chance of surviving four years.
+
+136
+00:07:40.867 --> 00:07:45.158
+Two: the exposure when there's one payment of a hundred and six left,
+
+137
+00:07:45.158 --> 00:07:49.573
+a six pound coupon due that day, and a government rate of four percent.
+
+138
+00:08:00.713 --> 00:08:06.085
+One: point nine eight, y to the x, four, equals: nought point nine two two four.
+
+139
+00:08:06.085 --> 00:08:10.249
+Two: six, plus a hundred and six divided by one point oh four,
+
+140
+00:08:10.249 --> 00:08:13.807
+equals, in A O S: a hundred and seven point nine two.
+
+141
+00:08:15.177 --> 00:08:15.785
+To recap.
+
+142
+00:08:15.785 --> 00:08:19.094
+Y to the x or x squared for survival and default.
+
+143
+00:08:19.094 --> 00:08:22.336
+T V M, the sign key and the coupon for exposure.
+
+144
+00:08:22.336 --> 00:08:25.577
+The cash flow worksheet and N P V for the C V A.
+
+145
+00:08:25.577 --> 00:08:28.008
+T V M for the value with no default.
+
+146
+00:08:28.008 --> 00:08:32.668
+Plus recall one, then compute I over Y, for the fair value and yield.
+
+147
+00:08:32.668 --> 00:08:35.099
+One line in A O S for a spread move.
+
+148
+00:08:35.099 --> 00:08:38.340
+And for rating changes, add up probability times
+
+149
+00:08:38.340 --> 00:08:41.582
+change in spread, then times minus the duration.
+
+150
+00:08:42.202 --> 00:08:44.296
+Stay in A O S, and use brackets.
+
+151
+00:08:44.296 --> 00:08:49.073
+Next up, every formula and must-remember fact for Credit Analysis Models.

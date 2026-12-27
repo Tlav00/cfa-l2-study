@@ -1,0 +1,677 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:05.095
+These are practice questions on Credit Analysis Models, with brand new numbers.
+
+2
+00:00:05.095 --> 00:00:06.795
+Each one stands on its own.
+
+3
+00:00:06.795 --> 00:00:08.243
+Same routine as before.
+
+4
+00:00:08.863 --> 00:00:09.072
+One.
+
+5
+00:00:09.072 --> 00:00:10.689
+Answer before you see anything.
+
+6
+00:00:10.689 --> 00:00:13.453
+Pulling it out of your memory is what makes it stick.
+
+7
+00:00:14.073 --> 00:00:14.302
+Two.
+
+8
+00:00:14.302 --> 00:00:16.419
+Name the pattern before you solve it.
+
+9
+00:00:16.419 --> 00:00:19.222
+Spotting the type of question is half the battle.
+
+10
+00:00:19.842 --> 00:00:20.210
+Three.
+
+11
+00:00:20.210 --> 00:00:22.661
+Say how sure you are: one, two or three.
+
+12
+00:00:22.661 --> 00:00:26.092
+A confident wrong answer is the one to pay attention to.
+
+13
+00:00:26.712 --> 00:00:27.219
+And four.
+
+14
+00:00:27.219 --> 00:00:29.757
+Every wrong answer gets the name of its trap.
+
+15
+00:00:29.757 --> 00:00:32.802
+Once you can name the traps, they stop working on you.
+
+16
+00:00:33.422 --> 00:00:34.922
+Six quick ones to start.
+
+17
+00:00:36.292 --> 00:00:37.198
+Question one.
+
+18
+00:00:37.198 --> 00:00:42.006
+A bond has an expected exposure of a hundred and two forty at a date,
+
+19
+00:00:42.006 --> 00:00:45.141
+and the recovery rate is thirty-five percent.
+
+20
+00:00:45.141 --> 00:00:49.670
+The loss given default is closest to: A, thirty-five eighty-four.
+
+21
+00:00:49.670 --> 00:00:51.273
+B, sixty-six fifty-six.
+
+22
+00:00:51.273 --> 00:00:53.363
+Or C, a hundred and two forty.
+
+23
+00:00:53.983 --> 00:00:56.059
+First, what type of question is this?
+
+24
+00:00:56.059 --> 00:00:57.012
+Name the pattern.
+
+25
+00:01:02.152 --> 00:01:05.340
+Now solve it, and say how sure you are: one, two or three.
+
+26
+00:01:17.130 --> 00:01:18.854
+This is the L G D pattern.
+
+27
+00:01:18.854 --> 00:01:22.767
+Loss given default is how much you lose if default happens:
+
+28
+00:01:22.767 --> 00:01:25.154
+the exposure, less what you recover.
+
+29
+00:01:25.774 --> 00:01:26.305
+Step one.
+
+30
+00:01:26.305 --> 00:01:30.256
+You get back thirty-five percent, so you lose the other sixty-five.
+
+31
+00:01:30.876 --> 00:01:31.490
+Step two.
+
+32
+00:01:31.490 --> 00:01:36.198
+Sixty-five percent of a hundred and two forty is sixty-six fifty-six.
+
+33
+00:01:36.198 --> 00:01:37.290
+The answer is B.
+
+34
+00:01:37.910 --> 00:01:41.470
+A is the thirty-five percent you get back, not what you lose.
+
+35
+00:01:41.470 --> 00:01:44.563
+C is the whole exposure, as if you recovered nothing.
+
+36
+00:01:45.934 --> 00:01:46.823
+Question two.
+
+37
+00:01:46.823 --> 00:01:50.725
+An issuer's hazard rate is two point four percent a year.
+
+38
+00:01:50.725 --> 00:01:53.873
+The probability that it defaults in year three
+
+39
+00:01:53.873 --> 00:01:56.953
+is closest to: A, two point two nine percent.
+
+40
+00:01:56.953 --> 00:01:58.391
+B, two point four oh.
+
+41
+00:01:58.391 --> 00:02:00.102
+Or C, seven point two oh.
+
+42
+00:02:00.722 --> 00:02:02.224
+What type of question is it?
+
+43
+00:02:07.364 --> 00:02:08.133
+Now solve it.
+
+44
+00:02:08.133 --> 00:02:09.139
+How sure are you?
+
+45
+00:02:20.929 --> 00:02:24.005
+This is the hazard to default probability pattern.
+
+46
+00:02:24.005 --> 00:02:28.619
+The hazard rate is the chance of default in a year, given you got that far.
+
+47
+00:02:29.239 --> 00:02:29.829
+Step one.
+
+48
+00:02:29.829 --> 00:02:34.290
+To default in year three, the issuer has to survive two years first.
+
+49
+00:02:34.290 --> 00:02:38.883
+Nought point nine seven six squared is nought point nine five two six.
+
+50
+00:02:39.503 --> 00:02:40.057
+Step two.
+
+51
+00:02:40.057 --> 00:02:43.811
+Two point four percent of that is two point two nine percent.
+
+52
+00:02:43.811 --> 00:02:44.796
+The answer is A.
+
+53
+00:02:45.416 --> 00:02:49.521
+B uses the hazard rate as if the issuer was sure to reach year three.
+
+54
+00:02:49.521 --> 00:02:53.030
+C adds up three years, which isn't the chance for one year.
+
+55
+00:02:54.400 --> 00:02:55.402
+Question three.
+
+56
+00:02:55.402 --> 00:02:58.742
+The hazard rate is one point eight percent a year,
+
+57
+00:02:58.742 --> 00:03:01.681
+and the recovery rate is forty-five percent.
+
+58
+00:03:01.681 --> 00:03:06.490
+The approximate credit spread is closest to: A, eighty-one basis points.
+
+59
+00:03:06.490 --> 00:03:07.492
+B, ninety-nine.
+
+60
+00:03:07.492 --> 00:03:09.295
+Or C, a hundred and eighty.
+
+61
+00:03:09.915 --> 00:03:11.418
+What type of question is it?
+
+62
+00:03:16.558 --> 00:03:17.327
+Now solve it.
+
+63
+00:03:17.327 --> 00:03:18.333
+How sure are you?
+
+64
+00:03:28.123 --> 00:03:29.723
+This is the spread shortcut.
+
+65
+00:03:29.723 --> 00:03:33.724
+The credit spread is roughly the hazard rate times the share you lose.
+
+66
+00:03:34.344 --> 00:03:34.903
+Step one.
+
+67
+00:03:34.903 --> 00:03:38.315
+You recover forty-five percent, so you lose fifty-five.
+
+68
+00:03:38.935 --> 00:03:39.540
+Step two.
+
+69
+00:03:39.540 --> 00:03:43.238
+One point eight percent times nought point five five is
+
+70
+00:03:43.238 --> 00:03:47.271
+nought point nine nine percent, or ninety-nine basis points.
+
+71
+00:03:47.271 --> 00:03:48.347
+The answer is B.
+
+72
+00:03:48.967 --> 00:03:51.551
+Why it works: each year there's a one point
+
+73
+00:03:51.551 --> 00:03:54.555
+eight percent chance of losing fifty-five percent.
+
+74
+00:03:54.555 --> 00:03:57.620
+The spread is what pays you for that expected loss.
+
+75
+00:03:58.240 --> 00:04:00.728
+A uses the recovery instead of the loss.
+
+76
+00:04:00.728 --> 00:04:04.523
+C is the hazard rate on its own, as if you'd lose everything.
+
+77
+00:04:05.893 --> 00:04:06.716
+Question four.
+
+78
+00:04:06.716 --> 00:04:11.061
+A bond yields five point one oh percent, with a modified duration of four.
+
+79
+00:04:11.061 --> 00:04:14.644
+Over the year, there's a seven percent chance of a downgrade,
+
+80
+00:04:14.644 --> 00:04:17.991
+which widens the spread by nought point eight oh percent,
+
+81
+00:04:17.991 --> 00:04:22.865
+and a three percent chance of an upgrade, which narrows it by nought point four oh.
+
+82
+00:04:22.865 --> 00:04:26.917
+The expected return is closest to: A, four point eight eight percent.
+
+83
+00:04:26.917 --> 00:04:28.268
+B, four point nine two.
+
+84
+00:04:28.268 --> 00:04:29.677
+Or C, five point one oh.
+
+85
+00:04:30.297 --> 00:04:31.800
+What type of question is it?
+
+86
+00:04:36.940 --> 00:04:37.709
+Now solve it.
+
+87
+00:04:37.709 --> 00:04:38.715
+How sure are you?
+
+88
+00:04:54.505 --> 00:04:56.873
+This is the transition matrix pattern.
+
+89
+00:04:56.873 --> 00:05:01.796
+Start with the yield, then add the expected price effect of each rating change.
+
+90
+00:05:02.416 --> 00:05:06.043
+A downgrade widens the spread by nought point eight percent.
+
+91
+00:05:06.043 --> 00:05:10.334
+With a duration of four, the price falls about three point two percent.
+
+92
+00:05:10.334 --> 00:05:12.691
+That happens seven percent of the time,
+
+93
+00:05:12.691 --> 00:05:15.471
+so it costs nought point two two four percent.
+
+94
+00:05:16.091 --> 00:05:19.316
+An upgrade narrows the spread by nought point four.
+
+95
+00:05:19.316 --> 00:05:22.099
+The price rises about one point six percent,
+
+96
+00:05:22.099 --> 00:05:25.830
+three percent of the time: plus nought point oh four eight.
+
+97
+00:05:26.450 --> 00:05:27.357
+Add it all up.
+
+98
+00:05:27.357 --> 00:05:30.659
+Five point one oh, minus nought point two two four,
+
+99
+00:05:30.659 --> 00:05:34.804
+plus nought point oh four eight, is four point nine two percent.
+
+100
+00:05:34.804 --> 00:05:35.840
+The answer is B.
+
+101
+00:05:36.460 --> 00:05:37.743
+A forgets the upgrade.
+
+102
+00:05:37.743 --> 00:05:40.891
+C is just the yield, as if the rating couldn't change.
+
+103
+00:05:42.261 --> 00:05:45.603
+Here's warm-up four in one line on the B A two plus.
+
+104
+00:05:45.603 --> 00:05:49.651
+It needs A O S mode, which does multiplication before addition.
+
+105
+00:05:49.651 --> 00:05:53.121
+The calculator comes set to chain mode, which doesn't.
+
+106
+00:05:53.741 --> 00:05:59.008
+Second, format, arrow down four times, then second, set, until it says A O S.
+
+107
+00:05:59.008 --> 00:05:59.897
+Second, quit.
+
+108
+00:05:59.897 --> 00:06:01.265
+You only do it once.
+
+109
+00:06:01.885 --> 00:06:04.983
+Five point one, minus four, times, open bracket.
+
+110
+00:06:04.983 --> 00:06:09.179
+Nought point oh seven times nought point eight, plus nought point
+
+111
+00:06:09.179 --> 00:06:13.632
+oh three times nought point four, change sign, close bracket, equals.
+
+112
+00:06:13.632 --> 00:06:14.923
+Four point nine two.
+
+113
+00:06:15.543 --> 00:06:19.558
+And watch out: in chain mode, two plus three times four gives twenty.
+
+114
+00:06:19.558 --> 00:06:21.594
+Check your setting before the exam.
+
+115
+00:06:22.964 --> 00:06:23.935
+Question five.
+
+116
+00:06:23.935 --> 00:06:28.028
+In a structural model of credit risk, a company's equity is
+
+117
+00:06:28.028 --> 00:06:32.190
+best described as: A, a call option on the company's assets.
+
+118
+00:06:32.190 --> 00:06:34.965
+B, a put option on the company's assets.
+
+119
+00:06:34.965 --> 00:06:37.879
+Or C, a risk-free bond minus a put option.
+
+120
+00:06:38.499 --> 00:06:40.001
+What type of question is it?
+
+121
+00:06:45.141 --> 00:06:45.910
+Now solve it.
+
+122
+00:06:45.910 --> 00:06:46.916
+How sure are you?
+
+123
+00:06:56.706 --> 00:06:58.711
+This is the structural model pattern.
+
+124
+00:06:58.711 --> 00:07:01.690
+Think about what shareholders get when the debt is due.
+
+125
+00:07:02.310 --> 00:07:05.134
+If the company's assets are worth more than the debt,
+
+126
+00:07:05.134 --> 00:07:07.851
+shareholders pay off the debt and keep what's left.
+
+127
+00:07:08.471 --> 00:07:12.336
+If the assets are worth less, shareholders walk away with nothing.
+
+128
+00:07:12.336 --> 00:07:14.972
+Limited liability means they can't lose more.
+
+129
+00:07:15.592 --> 00:07:18.021
+Upside above a level, nothing below it.
+
+130
+00:07:18.021 --> 00:07:20.200
+That's a call option on the assets,
+
+131
+00:07:20.200 --> 00:07:23.439
+with the face value of the debt as the strike price.
+
+132
+00:07:23.439 --> 00:07:24.435
+The answer is A.
+
+133
+00:07:25.055 --> 00:07:25.779
+B flips it.
+
+134
+00:07:25.779 --> 00:07:29.263
+C is how the model values the debt: a risk-free bond,
+
+135
+00:07:29.263 --> 00:07:33.536
+minus the put that lenders have effectively sold to shareholders.
+
+136
+00:07:34.906 --> 00:07:35.769
+Question six.
+
+137
+00:07:35.769 --> 00:07:39.882
+A securitisation has a senior tranche of seventy-five percent,
+
+138
+00:07:39.882 --> 00:07:44.991
+a mezzanine tranche of fifteen percent, and an equity tranche of ten percent.
+
+139
+00:07:44.991 --> 00:07:49.304
+If the pool loses thirteen percent, the mezzanine tranche's loss,
+
+140
+00:07:49.304 --> 00:07:52.687
+as a share of its own size, is closest to: A, zero.
+
+141
+00:07:52.687 --> 00:07:54.014
+B, thirteen percent.
+
+142
+00:07:54.014 --> 00:07:55.408
+Or C, twenty percent.
+
+143
+00:07:56.028 --> 00:07:57.530
+What type of question is it?
+
+144
+00:08:02.670 --> 00:08:03.439
+Now solve it.
+
+145
+00:08:03.439 --> 00:08:04.445
+How sure are you?
+
+146
+00:08:18.235 --> 00:08:20.080
+This is the waterfall pattern.
+
+147
+00:08:20.080 --> 00:08:22.787
+Losses fill the tranches from the bottom up:
+
+148
+00:08:22.787 --> 00:08:25.617
+equity first, then mezzanine, and senior last.
+
+149
+00:08:26.237 --> 00:08:26.773
+Step one.
+
+150
+00:08:26.773 --> 00:08:31.359
+The equity tranche takes the first ten percent of losses, and it's wiped out.
+
+151
+00:08:31.979 --> 00:08:32.453
+Step two.
+
+152
+00:08:32.453 --> 00:08:34.768
+That leaves three percent for the mezzanine.
+
+153
+00:08:35.388 --> 00:08:36.061
+Step three.
+
+154
+00:08:36.061 --> 00:08:38.816
+The mezzanine is fifteen percent of the deal,
+
+155
+00:08:38.816 --> 00:08:41.815
+so losing three is a fifth of it: twenty percent.
+
+156
+00:08:41.815 --> 00:08:42.795
+The answer is C.
+
+157
+00:08:43.415 --> 00:08:47.289
+A stops at the equity tranche, but the loss is bigger than that.
+
+158
+00:08:47.289 --> 00:08:50.981
+B spreads the loss evenly, but tranches take losses in order.
+
+159
+00:08:52.351 --> 00:08:53.805
+Now a quick recall drill.
+
+160
+00:08:53.805 --> 00:08:55.143
+I'll read out each cue.
+
+161
+00:08:55.143 --> 00:08:58.400
+Say the pattern and the tool out loud before it appears.
+
+162
+00:08:59.020 --> 00:09:00.290
+Loss given default.
+
+163
+00:09:04.130 --> 00:09:05.337
+Defaults in year n.
+
+164
+00:09:09.177 --> 00:09:10.752
+The approximate credit spread.
+
+165
+00:09:14.592 --> 00:09:17.477
+A chance of a downgrade, and the expected return.
+
+166
+00:09:21.317 --> 00:09:23.327
+A structural model: what's the equity?
+
+167
+00:09:27.167 --> 00:09:29.808
+A pool loses money: what's the tranche's loss?
+
+168
+00:09:33.648 --> 00:09:37.663
+If any of those didn't come straight away, that's the one to rewatch.
+
+169
+00:09:37.663 --> 00:09:39.757
+Next, practice two: a full item set.

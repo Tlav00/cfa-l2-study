@@ -1,0 +1,1577 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.562
+Credit Analysis Models, LOS 2: exam cases.
+
+2
+00:00:04.182 --> 00:00:07.543
+The LOS: explain credit scores and credit ratings.
+
+3
+00:00:08.163 --> 00:00:12.531
+In plain words: credit scores rank individuals and small businesses;
+
+4
+00:00:12.531 --> 00:00:16.320
+credit ratings rank companies, governments and their bonds.
+
+5
+00:00:16.320 --> 00:00:21.586
+Both are ordinal rankings, not probabilities, and ratings change slowly by design.
+
+6
+00:00:22.207 --> 00:00:26.890
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+7
+00:00:26.890 --> 00:00:31.639
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+8
+00:00:31.639 --> 00:00:36.518
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+9
+00:00:38.488 --> 00:00:40.611
+Expected loss from a default rate.
+
+10
+00:00:40.611 --> 00:00:43.171
+Ratings themselves are not probabilities.
+
+11
+00:00:43.171 --> 00:00:47.105
+Pairing a rating with a historical default rate turns it into a
+
+12
+00:00:47.105 --> 00:00:51.413
+rough expected loss, which is also a sense check for a credit spread.
+
+13
+00:00:52.583 --> 00:00:56.274
+Credit scores are used for individuals and small businesses.
+
+14
+00:00:56.274 --> 00:01:01.380
+They depend on payment history, how much is owed, the length of the credit history,
+
+15
+00:01:01.380 --> 00:01:04.886
+the mix of credit and recent applications for new credit.
+
+16
+00:01:04.886 --> 00:01:09.622
+To remember it: Pay on time, owe little, borrow long, mix well, apply rarely.
+
+17
+00:01:10.242 --> 00:01:15.507
+Scores and ratings are ordinal: a higher score or rating means lower credit risk,
+
+18
+00:01:15.507 --> 00:01:19.018
+but not by how much, and not a probability of default.
+
+19
+00:01:19.018 --> 00:01:22.333
+To remember it: A ranking, not a number of percent.
+
+20
+00:01:22.953 --> 00:01:26.799
+Credit scores do not explicitly adjust for the economic cycle,
+
+21
+00:01:26.799 --> 00:01:31.575
+and credit ratings are designed to look through it, so ratings change slowly.
+
+22
+00:01:31.575 --> 00:01:35.793
+To remember it: Ratings are through-the-cycle; prices are right now.
+
+23
+00:01:36.413 --> 00:01:40.607
+Issue ratings are notched from the issuer rating: secured debt can
+
+24
+00:01:40.607 --> 00:01:44.674
+be notched up, subordinated debt down, because recovery differs.
+
+25
+00:01:44.674 --> 00:01:47.343
+To remember it: Seniority moves the notch.
+
+26
+00:01:48.513 --> 00:01:51.726
+Investment grade is BBB− (Baa3) and above.
+
+27
+00:01:51.726 --> 00:01:57.540
+A fall below it often forces sales by investors limited to investment grade.
+
+28
+00:01:57.540 --> 00:02:01.671
+To remember it: Below BBB−, the forced sellers arrive.
+
+29
+00:02:02.291 --> 00:02:06.372
+Market prices and spreads usually move before ratings change,
+
+30
+00:02:06.372 --> 00:02:10.854
+and agencies paid by issuers face a potential conflict of interest.
+
+31
+00:02:10.854 --> 00:02:13.664
+To remember it: Spreads lead, ratings lag.
+
+32
+00:02:14.834 --> 00:02:18.215
+When it says “which would most likely lower a credit score”:
+
+33
+00:02:18.215 --> 00:02:22.159
+Missed payments, more debt, a short history, lots of new applications.
+
+34
+00:02:22.779 --> 00:02:26.504
+When it says “a score of 790 compared with 720”:
+
+35
+00:02:26.504 --> 00:02:30.850
+Lower risk, but ordinal: it does not say how much lower.
+
+36
+00:02:31.470 --> 00:02:36.211
+When it says “through-the-cycle”: Ratings change slowly, so they lag market prices.
+
+37
+00:02:36.831 --> 00:02:40.742
+When it says “the highest issue rating”: The most senior, best secured debt.
+
+38
+00:02:41.362 --> 00:02:44.670
+When it says “downgraded from BBB− to BB+”:
+
+39
+00:02:44.670 --> 00:02:48.593
+Fallen angel: forced selling, a jump in the spread.
+
+40
+00:02:49.213 --> 00:02:53.988
+When it says “expected loss for a rating”: Default rate × (1 − recovery).
+
+41
+00:02:55.158 --> 00:02:59.002
+LOS 1: default probability × loss given default
+
+42
+00:02:59.002 --> 00:03:02.437
+is the same expected loss used in the CVA.
+
+43
+00:03:03.057 --> 00:03:05.635
+LOS 3: ratings drift between grades,
+
+44
+00:03:05.635 --> 00:03:10.147
+and a transition matrix turns that drift into expected returns.
+
+45
+00:03:10.767 --> 00:03:13.959
+LOS 6: spreads widen before downgrades because
+
+46
+00:03:13.959 --> 00:03:16.944
+the market reacts faster than the agencies.
+
+47
+00:03:17.564 --> 00:03:22.201
+CDS (FI3 LOS 2): a downgrade on its own is not a credit event,
+
+48
+00:03:22.201 --> 00:03:24.894
+so it does not trigger a CDS payout.
+
+49
+00:03:26.064 --> 00:03:28.414
+Case 1: Norcott Building Society.
+
+50
+00:03:28.414 --> 00:03:32.472
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+51
+00:03:33.092 --> 00:03:36.059
+Read the four questions first, so you know what to hunt for.
+
+52
+00:03:36.679 --> 00:03:40.305
+Then read the case once, marking the numbers each question needs.
+
+53
+00:03:40.925 --> 00:03:42.827
+Budget 3 minutes a question.
+
+54
+00:03:42.827 --> 00:03:47.515
+A long calculation can take 4; a concept question should take 1 or 2.
+
+55
+00:03:48.135 --> 00:03:49.457
+Stuck after 4 minutes?
+
+56
+00:03:49.457 --> 00:03:51.499
+Pick your best answer and move on.
+
+57
+00:03:51.499 --> 00:03:53.842
+There is no penalty for a wrong answer.
+
+58
+00:03:55.012 --> 00:03:56.577
+Norcott Building Society.
+
+59
+00:03:56.577 --> 00:03:59.958
+A mortgage lender using credit scores, two applicants,
+
+60
+00:03:59.958 --> 00:04:04.966
+a committee member who treats scores as percentages, and a recession on the way.
+
+61
+00:04:05.586 --> 00:04:06.937
+Read the whole case now.
+
+62
+00:04:06.937 --> 00:04:09.638
+Pause the video if you need longer on this page.
+
+63
+00:04:12.308 --> 00:04:13.702
+And the four questions.
+
+64
+00:04:13.702 --> 00:04:17.095
+Do them now, at exam pace: about 12 minutes for the set.
+
+65
+00:04:18.265 --> 00:04:21.871
+Here is the whole case and all four questions on one screen.
+
+66
+00:04:21.871 --> 00:04:24.576
+Pause the video now and do them at exam pace.
+
+67
+00:04:24.576 --> 00:04:28.603
+Write down your answers, and how sure you are, before you carry on.
+
+68
+00:04:33.223 --> 00:04:33.495
+Done?
+
+69
+00:04:33.495 --> 00:04:37.086
+Let's go through it together, the way you'd tackle it in the exam.
+
+70
+00:04:38.556 --> 00:04:40.222
+Let's read the case together.
+
+71
+00:04:40.222 --> 00:04:43.841
+As we go, I'll mark what matters, and which question it is for.
+
+72
+00:04:44.861 --> 00:04:46.631
+Paragraph 2: two applicants,
+
+73
+00:04:46.631 --> 00:04:50.233
+and Applicant 2 has been applying for lots of new credit.
+
+74
+00:04:50.233 --> 00:04:52.760
+That’s a scoring factor, so I’d mark it.
+
+75
+00:04:53.680 --> 00:04:57.174
+Paragraph 3: someone turning scores into percentages.
+
+76
+00:04:57.174 --> 00:04:59.678
+Scores are rankings, so that’s a trap.
+
+77
+00:05:00.598 --> 00:05:04.098
+Paragraph 4: does a score include a recession forecast?
+
+78
+00:05:04.098 --> 00:05:07.025
+Scores describe the borrower, not the economy.
+
+79
+00:05:07.945 --> 00:05:08.775
+Paragraph 5.
+
+80
+00:05:08.775 --> 00:05:12.164
+Mark: some personal characteristics are excluded.
+
+81
+00:05:12.164 --> 00:05:13.754
+That is for Question 4.
+
+82
+00:05:14.674 --> 00:05:16.330
+That is everything we need.
+
+83
+00:05:16.330 --> 00:05:17.925
+Now, question by question.
+
+84
+00:05:19.495 --> 00:05:20.304
+Question 1.
+
+85
+00:05:20.304 --> 00:05:25.669
+Which fact in paragraph 2 most likely lowered Applicant 2’s credit score?
+
+86
+00:05:25.669 --> 00:05:31.108
+A, Applying for several new credit cards and a car loan in a short period.
+
+87
+00:05:31.108 --> 00:05:33.313
+B, Being a mortgage applicant.
+
+88
+00:05:33.313 --> 00:05:35.371
+C, Having a score below 790.
+
+89
+00:05:35.991 --> 00:05:37.535
+So what is it really asking?
+
+90
+00:05:37.535 --> 00:05:40.072
+Which behaviour counts against a credit score?
+
+91
+00:05:40.692 --> 00:05:41.786
+Where do we look?
+
+92
+00:05:41.786 --> 00:05:44.552
+Paragraph 2: Applicant 2’s recent activity.
+
+93
+00:05:45.172 --> 00:05:46.640
+So, the numbers we need.
+
+94
+00:05:47.260 --> 00:05:50.778
+Applicant 2: 720 score; four card applications
+
+95
+00:05:50.778 --> 00:05:54.525
+and a car loan in three months, from paragraph 2.
+
+96
+00:05:55.695 --> 00:05:56.222
+The rule.
+
+97
+00:05:56.222 --> 00:05:59.790
+Pay on time, owe little, borrow long, mix well, apply rarely.
+
+98
+00:05:59.790 --> 00:06:01.838
+And our numbers are right under it.
+
+99
+00:06:02.458 --> 00:06:03.320
+Your turn first.
+
+100
+00:06:03.320 --> 00:06:07.415
+Have a go with these numbers, then press play and we will check it together.
+
+101
+00:06:10.535 --> 00:06:11.998
+Right, here's how I'd work it.
+
+102
+00:06:12.818 --> 00:06:16.083
+First, recent searches for new credit lower a score:
+
+103
+00:06:16.083 --> 00:06:20.605
+lots of applications in a short period suggest the borrower needs money.
+
+104
+00:06:21.225 --> 00:06:24.732
+Then, five applications in three months is exactly that.
+
+105
+00:06:25.902 --> 00:06:27.136
+Which one would you pick?
+
+106
+00:06:27.136 --> 00:06:28.764
+Let us check each option in turn.
+
+107
+00:06:30.584 --> 00:06:33.713
+A is correct because many recent applications for new
+
+108
+00:06:33.713 --> 00:06:37.019
+credit are a standard negative factor in credit scoring.
+
+109
+00:06:37.639 --> 00:06:42.792
+B is incorrect because applying for a mortgage is not in itself a scoring factor.
+
+110
+00:06:43.412 --> 00:06:47.127
+C is incorrect because the score is the result, not a cause:
+
+111
+00:06:47.127 --> 00:06:50.285
+it is low because of factors like the applications.
+
+112
+00:06:50.905 --> 00:06:52.164
+So the answer is A.
+
+113
+00:06:52.784 --> 00:06:54.340
+Remember it: Apply rarely.
+
+114
+00:06:54.340 --> 00:06:57.991
+Lots of new applications look like a borrower who needs cash.
+
+115
+00:06:58.611 --> 00:06:59.989
+Time: 20 seconds.
+
+116
+00:07:01.759 --> 00:07:02.472
+Question 2.
+
+117
+00:07:02.472 --> 00:07:06.558
+The committee member’s reasoning in paragraph 3 is most likely:
+
+118
+00:07:06.558 --> 00:07:09.152
+A, correct, because scores are cardinal.
+
+119
+00:07:09.152 --> 00:07:13.108
+B, correct, because a score difference of 70 points is large.
+
+120
+00:07:13.108 --> 00:07:16.350
+C, incorrect, because scores rank borrowers but do
+
+121
+00:07:16.350 --> 00:07:19.657
+not measure how much more likely one is to default.
+
+122
+00:07:20.277 --> 00:07:21.827
+So what is it really asking?
+
+123
+00:07:21.827 --> 00:07:25.589
+Can you read a percentage difference in default risk off two scores?
+
+124
+00:07:26.209 --> 00:07:27.367
+Where do we look?
+
+125
+00:07:27.367 --> 00:07:29.613
+Paragraph 3: the claim about 10%.
+
+126
+00:07:30.233 --> 00:07:31.702
+So, the numbers we need.
+
+127
+00:07:32.322 --> 00:07:39.873
+The claim: 790 is about 10% less likely to default than 720, from paragraph 3.
+
+128
+00:07:41.043 --> 00:07:41.594
+The rule.
+
+129
+00:07:41.594 --> 00:07:44.594
+Scores are ordinal: a ranking, not a probability.
+
+130
+00:07:44.594 --> 00:07:46.738
+And our numbers are right under it.
+
+131
+00:07:47.358 --> 00:07:48.220
+Your turn first.
+
+132
+00:07:48.220 --> 00:07:52.314
+Have a go with these numbers, then press play and we will check it together.
+
+133
+00:07:55.434 --> 00:07:56.898
+Right, here's how I'd work it.
+
+134
+00:07:57.718 --> 00:08:04.074
+First, A higher score means lower risk: 790 is safer than 720.
+
+135
+00:08:04.694 --> 00:08:06.522
+Then, but scores are ordinal.
+
+136
+00:08:06.522 --> 00:08:09.802
+They rank borrowers; they do not say how much safer,
+
+137
+00:08:09.802 --> 00:08:12.261
+so “about 10%” cannot be read off them.
+
+138
+00:08:13.431 --> 00:08:14.665
+Which one would you pick?
+
+139
+00:08:14.665 --> 00:08:16.293
+Let us check each option in turn.
+
+140
+00:08:18.113 --> 00:08:21.206
+A is incorrect because scores are ordinal, not cardinal.
+
+141
+00:08:21.826 --> 00:08:25.304
+B is incorrect because the size of the gap still does not
+
+142
+00:08:25.304 --> 00:08:28.966
+translate into a measured difference in default probability.
+
+143
+00:08:29.586 --> 00:08:33.496
+C is correct because a credit score ranks borrowers by risk but
+
+144
+00:08:33.496 --> 00:08:37.406
+does not give a probability of default or a size of difference.
+
+145
+00:08:38.026 --> 00:08:39.296
+So the answer is C.
+
+146
+00:08:39.916 --> 00:08:42.583
+Remember it: A ranking, not a number of percent.
+
+147
+00:08:43.203 --> 00:08:44.581
+Time: 20 seconds.
+
+148
+00:08:45.201 --> 00:08:45.967
+Still unsure?
+
+149
+00:08:45.967 --> 00:08:49.620
+Rewatch the Credit lesson on credit scores and credit ratings.
+
+150
+00:08:51.390 --> 00:08:52.128
+Question 3.
+
+151
+00:08:52.128 --> 00:08:56.220
+The best answer to the committee’s question in paragraph 4 is
+
+152
+00:08:56.220 --> 00:09:00.513
+that credit scores: A, already include the economist’s forecast.
+
+153
+00:09:00.513 --> 00:09:03.934
+B, do not explicitly adjust for the economic cycle.
+
+154
+00:09:03.934 --> 00:09:08.630
+C, automatically fall for every borrower when a recession is forecast.
+
+155
+00:09:09.250 --> 00:09:10.895
+So what is it really asking?
+
+156
+00:09:10.895 --> 00:09:13.245
+Do scores build in the economic outlook?
+
+157
+00:09:13.865 --> 00:09:14.923
+Where do we look?
+
+158
+00:09:14.923 --> 00:09:15.670
+Paragraph 4.
+
+159
+00:09:16.290 --> 00:09:17.895
+So, what we need from the case.
+
+160
+00:09:18.515 --> 00:09:22.866
+The question: will scores already reflect the recession, from paragraph 4.
+
+161
+00:09:24.036 --> 00:09:24.574
+The rule.
+
+162
+00:09:24.574 --> 00:09:27.321
+Scores do not explicitly adjust for the cycle.
+
+163
+00:09:27.321 --> 00:09:29.412
+And our numbers are right under it.
+
+164
+00:09:30.032 --> 00:09:30.894
+Your turn first.
+
+165
+00:09:30.894 --> 00:09:34.988
+Have a go with these numbers, then press play and we will check it together.
+
+166
+00:09:38.108 --> 00:09:39.572
+Right, here's how I'd work it.
+
+167
+00:09:40.392 --> 00:09:42.851
+First, A score summarises the borrower’s
+
+168
+00:09:42.851 --> 00:09:45.618
+own credit record, not the economic forecast.
+
+169
+00:09:46.238 --> 00:09:48.921
+So a recession forecast is not built in.
+
+170
+00:09:48.921 --> 00:09:52.608
+Scores only change as borrowers’ own behaviour changes.
+
+171
+00:09:53.778 --> 00:09:55.012
+Which one would you pick?
+
+172
+00:09:55.012 --> 00:09:56.641
+Let us check each option in turn.
+
+173
+00:09:58.461 --> 00:10:01.118
+A is incorrect because the score is built from
+
+174
+00:10:01.118 --> 00:10:04.065
+the borrower’s record, not from economic forecasts.
+
+175
+00:10:04.685 --> 00:10:08.450
+B is correct because credit scores do not explicitly adjust for
+
+176
+00:10:08.450 --> 00:10:12.513
+the business cycle, so a lender has to allow for the outlook itself.
+
+177
+00:10:13.133 --> 00:10:16.326
+C is incorrect because scores move with each borrower’s
+
+178
+00:10:16.326 --> 00:10:19.171
+own behaviour, not automatically with a forecast.
+
+179
+00:10:19.791 --> 00:10:21.095
+So the answer is B.
+
+180
+00:10:21.715 --> 00:10:25.173
+Remember it: Scores describe the borrower, not the economy.
+
+181
+00:10:25.793 --> 00:10:27.171
+Time: 20 seconds.
+
+182
+00:10:28.941 --> 00:10:29.660
+Question 4.
+
+183
+00:10:29.660 --> 00:10:33.059
+Which of the following would most likely be excluded
+
+184
+00:10:33.059 --> 00:10:36.850
+from Norcott’s scoring model, as described in paragraph 5?
+
+185
+00:10:36.850 --> 00:10:39.987
+A, The length of the applicant’s credit history.
+
+186
+00:10:39.987 --> 00:10:42.863
+B, The applicant’s record of paying on time.
+
+187
+00:10:42.863 --> 00:10:44.563
+C, The applicant’s gender.
+
+188
+00:10:45.183 --> 00:10:46.763
+So what is it really asking?
+
+189
+00:10:46.763 --> 00:10:49.925
+Which characteristic is not allowed as a scoring factor?
+
+190
+00:10:50.545 --> 00:10:51.619
+Where do we look?
+
+191
+00:10:51.619 --> 00:10:54.209
+Paragraph 5: only factors allowed by law.
+
+192
+00:10:54.829 --> 00:10:56.433
+So, what we need from the case.
+
+193
+00:10:57.053 --> 00:11:00.509
+Model: only factors allowed by law, from paragraph 5.
+
+194
+00:11:01.679 --> 00:11:02.239
+The rule.
+
+195
+00:11:02.239 --> 00:11:04.603
+Factors: payment history, amount owed,
+
+196
+00:11:04.603 --> 00:11:07.777
+length of history, mix of credit, new applications.
+
+197
+00:11:07.777 --> 00:11:09.955
+And our numbers are right under it.
+
+198
+00:11:10.575 --> 00:11:11.437
+Your turn first.
+
+199
+00:11:11.437 --> 00:11:15.531
+Have a go with these numbers, then press play and we will check it together.
+
+200
+00:11:18.651 --> 00:11:20.115
+Right, here's how I'd work it.
+
+201
+00:11:20.935 --> 00:11:25.052
+First, length of history and payment record are core scoring factors.
+
+202
+00:11:25.672 --> 00:11:29.053
+Then, personal characteristics such as gender are not used,
+
+203
+00:11:29.053 --> 00:11:31.403
+and in many countries the law forbids it.
+
+204
+00:11:32.573 --> 00:11:33.807
+Which one would you pick?
+
+205
+00:11:33.807 --> 00:11:35.435
+Let us check each option in turn.
+
+206
+00:11:37.255 --> 00:11:39.436
+A is incorrect because the length of the
+
+207
+00:11:39.436 --> 00:11:41.836
+credit history is a standard scoring factor.
+
+208
+00:11:42.456 --> 00:11:47.079
+B is incorrect because payment history is the most important scoring factor.
+
+209
+00:11:47.699 --> 00:11:50.502
+C is correct because personal characteristics
+
+210
+00:11:50.502 --> 00:11:53.493
+such as gender are excluded from credit scoring.
+
+211
+00:11:54.113 --> 00:11:55.383
+So the answer is C.
+
+212
+00:11:56.003 --> 00:11:59.700
+Remember it: Scores use the credit record, not who the person is.
+
+213
+00:12:00.320 --> 00:12:01.769
+Time: 15 seconds.
+
+214
+00:12:03.539 --> 00:12:04.326
+That's case 1.
+
+215
+00:12:04.326 --> 00:12:06.180
+Check your answers against these.
+
+216
+00:12:06.800 --> 00:12:08.329
+Here is what this case trained.
+
+217
+00:12:10.499 --> 00:12:12.159
+Case 2: Ormsby Capital.
+
+218
+00:12:12.159 --> 00:12:16.271
+Questions 5 to 8, twelve points, 12 minutes at exam pace.
+
+219
+00:12:16.891 --> 00:12:20.704
+Same routine: questions first, then the case, 3 minutes a question.
+
+220
+00:12:21.874 --> 00:12:22.861
+Ormsby Capital.
+
+221
+00:12:22.861 --> 00:12:27.663
+A BBB-minus issuer with three bonds, a spread that has already blown out,
+
+222
+00:12:27.663 --> 00:12:32.070
+a likely downgrade, and clients who can only hold investment grade.
+
+223
+00:12:32.690 --> 00:12:34.040
+Read the whole case now.
+
+224
+00:12:34.040 --> 00:12:36.742
+Pause the video if you need longer on this page.
+
+225
+00:12:39.412 --> 00:12:40.805
+And the four questions.
+
+226
+00:12:40.805 --> 00:12:44.199
+Do them now, at exam pace: about 12 minutes for the set.
+
+227
+00:12:45.369 --> 00:12:48.975
+Here is the whole case and all four questions on one screen.
+
+228
+00:12:48.975 --> 00:12:51.680
+Pause the video now and do them at exam pace.
+
+229
+00:12:51.680 --> 00:12:55.707
+Write down your answers, and how sure you are, before you carry on.
+
+230
+00:13:00.327 --> 00:13:00.599
+Done?
+
+231
+00:13:00.599 --> 00:13:04.190
+Let's go through it together, the way you'd tackle it in the exam.
+
+232
+00:13:05.660 --> 00:13:07.326
+Let's read the case together.
+
+233
+00:13:07.326 --> 00:13:10.944
+As we go, I'll mark what matters, and which question it is for.
+
+234
+00:13:11.964 --> 00:13:16.721
+Paragraph 1: a BBB-minus issuer, right on the investment-grade line,
+
+235
+00:13:16.721 --> 00:13:19.519
+with three bonds of different seniority.
+
+236
+00:13:19.519 --> 00:13:20.848
+Notching is coming.
+
+237
+00:13:21.768 --> 00:13:28.121
+Paragraph 2: the spread has widened by 130 basis points but the rating hasn’t moved.
+
+238
+00:13:28.121 --> 00:13:30.087
+Spreads lead, ratings lag.
+
+239
+00:13:31.007 --> 00:13:35.551
+Paragraph 3: a likely downgrade to BB-plus, below investment grade,
+
+240
+00:13:35.551 --> 00:13:38.738
+and clients who can only hold investment grade.
+
+241
+00:13:39.658 --> 00:13:40.729
+Paragraph 4.
+
+242
+00:13:40.729 --> 00:13:43.139
+Mark: recovery rate of 35%.
+
+243
+00:13:43.139 --> 00:13:45.192
+That is for Question 8.
+
+244
+00:13:46.112 --> 00:13:48.665
+Exhibit 1: default rates by rating.
+
+245
+00:13:48.665 --> 00:13:53.112
+After a downgrade to BB-plus, the bond belongs in the BB row.
+
+246
+00:13:54.032 --> 00:13:55.689
+That is everything we need.
+
+247
+00:13:55.689 --> 00:13:57.284
+Now, question by question.
+
+248
+00:13:58.854 --> 00:13:59.674
+Question 5.
+
+249
+00:13:59.674 --> 00:14:03.924
+Of Haverstock’s three bonds, the one most likely to carry
+
+250
+00:14:03.924 --> 00:14:07.951
+the highest issue rating is the: A, subordinated bond.
+
+251
+00:14:07.951 --> 00:14:09.815
+B, senior unsecured bond.
+
+252
+00:14:09.815 --> 00:14:11.530
+C, senior secured bond.
+
+253
+00:14:12.150 --> 00:14:13.828
+So what is it really asking?
+
+254
+00:14:13.828 --> 00:14:17.426
+Which bond recovers most in default, and so gets notched up?
+
+255
+00:14:18.046 --> 00:14:19.037
+Where do we look?
+
+256
+00:14:19.037 --> 00:14:20.728
+Paragraph 1: the three bonds.
+
+257
+00:14:21.348 --> 00:14:22.952
+So, what we need from the case.
+
+258
+00:14:23.572 --> 00:14:26.635
+Issuer rating: BBB−, from paragraph 1.
+
+259
+00:14:27.255 --> 00:14:31.231
+Bonds: secured, unsecured, subordinated, from paragraph 1.
+
+260
+00:14:32.401 --> 00:14:32.935
+The rule.
+
+261
+00:14:32.935 --> 00:14:34.480
+Seniority moves the notch.
+
+262
+00:14:34.480 --> 00:14:36.559
+And our numbers are right under it.
+
+263
+00:14:37.179 --> 00:14:38.041
+Your turn first.
+
+264
+00:14:38.041 --> 00:14:42.136
+Have a go with these numbers, then press play and we will check it together.
+
+265
+00:14:45.256 --> 00:14:46.720
+Right, here's how I'd work it.
+
+266
+00:14:47.540 --> 00:14:51.251
+First, the issuer rating, BBB−, is the starting point.
+
+267
+00:14:51.871 --> 00:14:55.093
+Then, secured debt has a claim on specific assets,
+
+268
+00:14:55.093 --> 00:14:57.928
+so recovery is higher: it can be notched up.
+
+269
+00:14:57.928 --> 00:15:00.119
+Subordinated debt is notched down.
+
+270
+00:15:01.289 --> 00:15:02.522
+Which one would you pick?
+
+271
+00:15:02.522 --> 00:15:04.151
+Let us check each option in turn.
+
+272
+00:15:05.971 --> 00:15:08.825
+A is incorrect because subordinated debt is paid
+
+273
+00:15:08.825 --> 00:15:11.918
+after senior debt in default, so it is notched down.
+
+274
+00:15:12.538 --> 00:15:15.318
+B is incorrect because senior unsecured debt
+
+275
+00:15:15.318 --> 00:15:17.909
+usually carries the issuer rating itself.
+
+276
+00:15:18.529 --> 00:15:22.008
+C is correct because security raises expected recovery,
+
+277
+00:15:22.008 --> 00:15:24.919
+so secured debt can be rated above the issuer.
+
+278
+00:15:25.539 --> 00:15:26.809
+So the answer is C.
+
+279
+00:15:27.429 --> 00:15:29.691
+Remember it: Seniority moves the notch.
+
+280
+00:15:30.311 --> 00:15:31.761
+Time: 15 seconds.
+
+281
+00:15:33.531 --> 00:15:34.273
+Question 6.
+
+282
+00:15:34.273 --> 00:15:39.737
+The spread move in paragraph 2 is best explained by the fact that credit ratings:
+
+283
+00:15:39.737 --> 00:15:44.593
+A, are through-the-cycle, so they change more slowly than market prices.
+
+284
+00:15:44.593 --> 00:15:47.494
+B, are point-in-time, so they change daily.
+
+285
+00:15:47.494 --> 00:15:50.192
+C, only change when spreads stop moving.
+
+286
+00:15:50.812 --> 00:15:52.368
+So what is it really asking?
+
+287
+00:15:52.368 --> 00:15:55.534
+Why has the spread jumped while the rating has not moved?
+
+288
+00:15:56.154 --> 00:15:57.626
+Where do we look?
+
+289
+00:15:57.626 --> 00:16:02.303
+Paragraph 2: spread from 180 to 310, rating unchanged.
+
+290
+00:16:02.923 --> 00:16:04.391
+So, the numbers we need.
+
+291
+00:16:05.011 --> 00:16:11.376
+Spread: 180 bp to 310 bp in four months, from paragraph 2.
+
+292
+00:16:11.996 --> 00:16:14.485
+Rating: unchanged, from paragraph 2.
+
+293
+00:16:15.655 --> 00:16:16.185
+The rule.
+
+294
+00:16:16.185 --> 00:16:19.247
+Ratings are through-the-cycle; prices are right now.
+
+295
+00:16:19.247 --> 00:16:21.307
+And our numbers are right under it.
+
+296
+00:16:21.927 --> 00:16:22.789
+Your turn first.
+
+297
+00:16:22.789 --> 00:16:26.884
+Have a go with these numbers, then press play and we will check it together.
+
+298
+00:16:30.004 --> 00:16:31.467
+Right, here's how I'd work it.
+
+299
+00:16:32.287 --> 00:16:36.245
+First, agencies aim for stable ratings that look through the cycle,
+
+300
+00:16:36.245 --> 00:16:39.967
+so they change only when they are confident a change will last.
+
+301
+00:16:40.587 --> 00:16:42.665
+Then, investors reprice every day.
+
+302
+00:16:42.665 --> 00:16:46.211
+So the spread moves first and the rating catches up later.
+
+303
+00:16:47.381 --> 00:16:48.615
+Which one would you pick?
+
+304
+00:16:48.615 --> 00:16:50.243
+Let us check each option in turn.
+
+305
+00:16:52.063 --> 00:16:56.292
+A is correct because ratings are designed to be stable through the cycle,
+
+306
+00:16:56.292 --> 00:16:59.478
+so market spreads react to news well before ratings do.
+
+307
+00:17:00.098 --> 00:17:02.384
+B is incorrect because ratings are not
+
+308
+00:17:02.384 --> 00:17:05.212
+point-in-time measures and do not change daily.
+
+309
+00:17:05.832 --> 00:17:10.955
+C is incorrect because there is no rule linking rating changes to spreads settling.
+
+310
+00:17:11.575 --> 00:17:12.834
+So the answer is A.
+
+311
+00:17:13.454 --> 00:17:15.904
+Remember it: Spreads lead, ratings lag.
+
+312
+00:17:16.524 --> 00:17:17.902
+Time: 20 seconds.
+
+313
+00:17:18.522 --> 00:17:19.288
+Still unsure?
+
+314
+00:17:19.288 --> 00:17:22.940
+Rewatch the Credit lesson on credit scores and credit ratings.
+
+315
+00:17:24.710 --> 00:17:25.515
+Question 7.
+
+316
+00:17:25.515 --> 00:17:29.976
+If Haverstock is downgraded to BB+, the most likely immediate
+
+317
+00:17:29.976 --> 00:17:35.316
+consequence for its bonds is: A, buying from investment-grade-only funds.
+
+318
+00:17:35.316 --> 00:17:38.387
+B, selling by investment-grade-only funds.
+
+319
+00:17:38.387 --> 00:17:41.971
+C, no effect, because the downgrade was expected.
+
+320
+00:17:42.591 --> 00:17:44.240
+So what is it really asking?
+
+321
+00:17:44.240 --> 00:17:47.420
+What happens when a bond drops below investment grade?
+
+322
+00:17:48.040 --> 00:17:49.088
+Where do we look?
+
+323
+00:17:49.088 --> 00:17:52.111
+Paragraph 3: clients limited to investment grade.
+
+324
+00:17:52.731 --> 00:17:54.336
+So, what we need from the case.
+
+325
+00:17:54.956 --> 00:17:59.140
+New rating: BB+, below BBB−, from paragraph 3.
+
+326
+00:17:59.760 --> 00:18:03.279
+Clients: investment-grade-only funds, from paragraph 3.
+
+327
+00:18:04.449 --> 00:18:05.050
+The rule.
+
+328
+00:18:05.050 --> 00:18:07.591
+Below BBB−, the forced sellers arrive.
+
+329
+00:18:07.591 --> 00:18:09.930
+And our numbers are right under it.
+
+330
+00:18:10.550 --> 00:18:11.412
+Your turn first.
+
+331
+00:18:11.412 --> 00:18:15.507
+Have a go with these numbers, then press play and we will check it together.
+
+332
+00:18:18.627 --> 00:18:20.091
+Right, here's how I'd work it.
+
+333
+00:18:20.911 --> 00:18:25.881
+First, BB+ is below the investment-grade line of BBB−.
+
+334
+00:18:26.501 --> 00:18:30.714
+Then, funds that may hold only investment-grade bonds have to sell,
+
+335
+00:18:30.714 --> 00:18:33.418
+which pushes prices down and spreads wider.
+
+336
+00:18:34.588 --> 00:18:35.822
+Which one would you pick?
+
+337
+00:18:35.822 --> 00:18:37.450
+Let us check each option in turn.
+
+338
+00:18:39.270 --> 00:18:42.543
+A is incorrect because investment-grade-only funds can
+
+339
+00:18:42.543 --> 00:18:45.876
+no longer hold the bonds, so they sell rather than buy.
+
+340
+00:18:46.496 --> 00:18:51.225
+B is correct because a fall to BB+ makes Haverstock a fallen angel,
+
+341
+00:18:51.225 --> 00:18:54.331
+forcing investment-grade-only funds to sell.
+
+342
+00:18:54.951 --> 00:18:57.920
+C is incorrect because even an expected downgrade
+
+343
+00:18:57.920 --> 00:19:01.071
+can trigger forced selling when mandates require it.
+
+344
+00:19:01.691 --> 00:19:02.995
+So the answer is B.
+
+345
+00:19:03.615 --> 00:19:07.241
+Remember it: Below BBB−, the forced sellers arrive.
+
+346
+00:19:07.861 --> 00:19:09.310
+Time: 15 seconds.
+
+347
+00:19:11.080 --> 00:19:12.161
+Question 8.
+
+348
+00:19:12.161 --> 00:19:19.723
+Using Exhibit 1 and Underwood’s recovery assumption, the expected annual loss
+
+349
+00:19:19.723 --> 00:19:27.384
+on the senior unsecured bond after a downgrade to BB+ is closest to: A, 23 bp.
+
+350
+00:19:27.384 --> 00:19:28.268
+B, 42 bp.
+
+351
+00:19:28.268 --> 00:19:29.152
+C, 65 bp.
+
+352
+00:19:29.772 --> 00:19:31.327
+So what is it really asking?
+
+353
+00:19:31.327 --> 00:19:34.270
+Default rate for the new rating times the share lost.
+
+354
+00:19:34.890 --> 00:19:36.380
+Where do we look?
+
+355
+00:19:36.380 --> 00:19:38.309
+Exhibit 1: the BB row.
+
+356
+00:19:38.309 --> 00:19:40.588
+Paragraph 4: recovery 35%.
+
+357
+00:19:41.208 --> 00:19:42.677
+So, the numbers we need.
+
+358
+00:19:43.297 --> 00:19:47.556
+BB default rate: 0.65%, from Exhibit 1.
+
+359
+00:19:48.176 --> 00:19:51.385
+Recovery rate: 35%, from paragraph 4.
+
+360
+00:19:52.555 --> 00:19:53.456
+The formula.
+
+361
+00:19:53.456 --> 00:19:57.284
+Expected loss ≈ default rate × (1 − recovery rate).
+
+362
+00:19:57.284 --> 00:19:59.912
+And our numbers are right under it.
+
+363
+00:20:00.532 --> 00:20:01.394
+Your turn first.
+
+364
+00:20:01.394 --> 00:20:05.489
+Have a go with these numbers, then press play and we will check it together.
+
+365
+00:20:08.609 --> 00:20:10.072
+Right, here's how I'd work it.
+
+366
+00:20:10.892 --> 00:20:16.100
+First, BB+ sits in the BB category: 0.65% a year.
+
+367
+00:20:16.720 --> 00:20:29.956
+Then, 0.65% × (1 − 0.35) = 0.65% × 0.65 = 0.4225% = 42 bp
+
+368
+00:20:31.126 --> 00:20:32.359
+Which one would you pick?
+
+369
+00:20:32.359 --> 00:20:33.988
+Let us check each option in turn.
+
+370
+00:20:35.808 --> 00:20:41.920
+A is incorrect because 23 bp multiplies by the recovery rate,
+
+371
+00:20:41.920 --> 00:20:45.828
+0.65% × 35%, instead of the share lost.
+
+372
+00:20:46.448 --> 00:20:51.461
+B is correct because the BB default rate of 0.65%
+
+373
+00:20:51.461 --> 00:20:57.087
+times the 65% loss given default is about 42 bp a year.
+
+374
+00:20:57.707 --> 00:21:02.019
+C is incorrect because 65 bp is the default rate alone,
+
+375
+00:21:02.019 --> 00:21:04.371
+assuming nothing is recovered.
+
+376
+00:21:04.991 --> 00:21:06.294
+So the answer is B.
+
+377
+00:21:06.914 --> 00:21:09.897
+Remember it: Ratings are not probabilities.
+
+378
+00:21:09.897 --> 00:21:14.059
+Pair them with default rates, then multiply by 1 − recovery.
+
+379
+00:21:14.679 --> 00:21:16.038
+Time: 30 seconds.
+
+380
+00:21:16.658 --> 00:21:17.723
+Still unsure?
+
+381
+00:21:17.723 --> 00:21:22.229
+Rewatch the Credit lesson on exposure, LGD, PD and CVA.
+
+382
+00:21:23.999 --> 00:21:24.785
+That's case 2.
+
+383
+00:21:24.785 --> 00:21:26.639
+Check your answers against these.
+
+384
+00:21:27.259 --> 00:21:28.788
+Here is what this case trained.
+
+385
+00:21:30.958 --> 00:21:34.674
+Scores for people, ratings for companies and governments.
+
+386
+00:21:34.674 --> 00:21:37.737
+Both are ordinal: a ranking, not a probability.
+
+387
+00:21:38.357 --> 00:21:42.371
+Pay on time, owe little, borrow long, mix well, apply rarely.
+
+388
+00:21:42.371 --> 00:21:45.529
+And scores do not adjust for the economic cycle.
+
+389
+00:21:46.149 --> 00:21:49.530
+Ratings are through-the-cycle; prices are right now.
+
+390
+00:21:49.530 --> 00:21:51.221
+Spreads lead, ratings lag.
+
+391
+00:21:51.221 --> 00:21:52.912
+Seniority moves the notch.
+
+392
+00:21:53.532 --> 00:21:56.894
+Below BBB−, the forced sellers arrive.
+
+393
+00:21:56.894 --> 00:22:00.965
+Expected loss ≈ default rate × (1 − recovery).
+
+394
+00:22:01.585 --> 00:22:05.786
+Next: LOS 3, expected returns with rating changes.
