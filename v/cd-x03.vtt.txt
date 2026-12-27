@@ -1,0 +1,2249 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.480
+Credit Default Swaps, LOS 3: exam cases.
+
+2
+00:00:04.100 --> 00:00:07.464
+The LOS: explain the principles underlying and
+
+3
+00:00:07.464 --> 00:00:11.194
+factors that influence the market’s pricing of CDS.
+
+4
+00:00:11.814 --> 00:00:14.127
+In plain words: a CDS has two legs.
+
+5
+00:00:14.127 --> 00:00:19.018
+The premium leg is the coupons the buyer pays while the borrower survives;
+
+6
+00:00:19.018 --> 00:00:23.313
+the protection leg is the payout the seller makes if it defaults.
+
+7
+00:00:23.313 --> 00:00:26.551
+The upfront payment settles the gap between them,
+
+8
+00:00:26.551 --> 00:00:31.111
+and after the trade the CDS gains or loses value as the spread moves.
+
+9
+00:00:31.731 --> 00:00:36.430
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+10
+00:00:36.430 --> 00:00:41.194
+Then 3 full exam cases, four questions each, laid out like the real exam.
+
+11
+00:00:41.194 --> 00:00:46.089
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+12
+00:00:48.059 --> 00:00:49.511
+Default and survival.
+
+13
+00:00:49.511 --> 00:00:52.069
+Exactly as in Credit Analysis Models.
+
+14
+00:00:52.689 --> 00:00:53.483
+The two legs.
+
+15
+00:00:53.483 --> 00:00:57.086
+The buyer pays the coupon only while the borrower is alive.
+
+16
+00:00:57.706 --> 00:01:00.296
+Upfront and par spread.
+
+17
+00:01:00.296 --> 00:01:07.275
+Duration is the premium leg per 1% of coupon: Σ POS t × DF t .
+
+18
+00:01:08.445 --> 00:01:09.676
+The exam shortcut.
+
+19
+00:01:09.676 --> 00:01:11.386
+Positive: the buyer pays.
+
+20
+00:01:11.386 --> 00:01:13.164
+Negative: the seller pays.
+
+21
+00:01:13.164 --> 00:01:15.284
+Use brackets on the calculator.
+
+22
+00:01:15.904 --> 00:01:16.927
+Change in value.
+
+23
+00:01:16.927 --> 00:01:19.613
+Use the duration at the time you value it.
+
+24
+00:01:20.783 --> 00:01:25.501
+Spread above the coupon: the buyer pays upfront and the price is below 100.
+
+25
+00:01:25.501 --> 00:01:29.780
+Spread below the coupon: the seller pays and the price is above 100.
+
+26
+00:01:29.780 --> 00:01:33.429
+To remember it: Price like a bond, from the seller’s side.
+
+27
+00:01:34.049 --> 00:01:38.368
+A higher hazard rate widens the spread and raises the upfront;
+
+28
+00:01:38.368 --> 00:01:42.130
+a higher recovery rate narrows the spread and cuts it.
+
+29
+00:01:42.130 --> 00:01:46.310
+To remember it: Spread ≈ hazard × (1 − recovery), as always.
+
+30
+00:01:46.930 --> 00:01:50.096
+A higher standard coupon does not change the spread,
+
+31
+00:01:50.096 --> 00:01:53.628
+but more is paid through coupons, so less is paid upfront.
+
+32
+00:01:53.628 --> 00:01:56.428
+To remember it: The coupon moves money between
+
+33
+00:01:56.428 --> 00:01:59.107
+the upfront and the coupons, not the spread.
+
+34
+00:01:59.727 --> 00:02:03.937
+The buyer gains when the spread widens; the seller loses the same.
+
+35
+00:02:03.937 --> 00:02:08.466
+To lock in a gain, take the offsetting position with the same maturity.
+
+36
+00:02:08.466 --> 00:02:10.635
+To remember it: Widen: buyer wins.
+
+37
+00:02:10.635 --> 00:02:11.975
+Offset to lock it in.
+
+38
+00:02:13.145 --> 00:02:18.252
+The credit curve usually slopes upward; it is inverted for a distressed name.
+
+39
+00:02:18.252 --> 00:02:23.824
+As a CDS nears maturity, its spread and duration shrink and its value heads to zero.
+
+40
+00:02:23.824 --> 00:02:26.676
+To remember it: Less time, less to protect.
+
+41
+00:02:27.846 --> 00:02:34.956
+When it says “the value of the protection leg”: Σ POD × (1 − RR) × DF.
+
+42
+00:02:35.576 --> 00:02:38.591
+When it says “the upfront payment, and who pays”:
+
+43
+00:02:38.591 --> 00:02:42.283
+Protection leg − premium leg; positive means the buyer pays.
+
+44
+00:02:42.903 --> 00:02:48.946
+When it says “the CDS spread that makes the legs equal”: Protection leg ÷ duration.
+
+45
+00:02:49.566 --> 00:02:52.604
+When it says “given the spread and duration”:
+
+46
+00:02:52.604 --> 00:02:55.237
+Shortcut: (spread − coupon) × duration.
+
+47
+00:02:55.858 --> 00:03:01.519
+When it says “given the upfront payment”: Spread = coupon + upfront ÷ duration.
+
+48
+00:03:02.139 --> 00:03:08.096
+When it says “after the spread widens”: Buyer gains Δspread × duration × notional.
+
+49
+00:03:09.266 --> 00:03:14.843
+Credit (FI2 LOS 1 and 5): the same hazard rates, survival probabilities and
+
+50
+00:03:14.843 --> 00:03:20.716
+loss given default, and the same sense check: spread ≈ hazard × (1 − recovery).
+
+51
+00:03:21.336 --> 00:03:24.684
+Credit (FI2 LOS 3): a CDS price moves with the
+
+52
+00:03:24.684 --> 00:03:28.178
+spread just as a bond price moves with duration.
+
+53
+00:03:28.798 --> 00:03:33.930
+Term Structure (FI1 LOS 5): a swap is fair when its two legs are equal.
+
+54
+00:03:33.930 --> 00:03:35.593
+A CDS is the same idea.
+
+55
+00:03:36.213 --> 00:03:41.359
+LOS 4: the change-in-value formula is what makes hedges and curve trades work.
+
+56
+00:03:42.529 --> 00:03:44.270
+Case 1: Rothbury Energy.
+
+57
+00:03:44.270 --> 00:03:48.404
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+58
+00:03:49.024 --> 00:03:51.991
+Read the four questions first, so you know what to hunt for.
+
+59
+00:03:52.611 --> 00:03:56.237
+Then read the case once, marking the numbers each question needs.
+
+60
+00:03:56.857 --> 00:03:58.759
+Budget 3 minutes a question.
+
+61
+00:03:58.759 --> 00:04:03.447
+A long calculation can take 4; a concept question should take 1 or 2.
+
+62
+00:04:04.067 --> 00:04:05.389
+Stuck after 4 minutes?
+
+63
+00:04:05.389 --> 00:04:07.431
+Pick your best answer and move on.
+
+64
+00:04:07.431 --> 00:04:09.774
+There is no penalty for a wrong answer.
+
+65
+00:04:10.944 --> 00:04:11.938
+Rothbury Energy.
+
+66
+00:04:11.938 --> 00:04:15.046
+A two-leg pricing table with its last row missing,
+
+67
+00:04:15.046 --> 00:04:17.843
+then the upfront payment and the fair spread.
+
+68
+00:04:18.463 --> 00:04:19.814
+Read the whole case now.
+
+69
+00:04:19.814 --> 00:04:22.515
+Pause the video if you need longer on this page.
+
+70
+00:04:25.185 --> 00:04:26.579
+And the four questions.
+
+71
+00:04:26.579 --> 00:04:29.972
+Do them now, at exam pace: about 12 minutes for the set.
+
+72
+00:04:31.142 --> 00:04:34.748
+Here is the whole case and all four questions on one screen.
+
+73
+00:04:34.748 --> 00:04:37.453
+Pause the video now and do them at exam pace.
+
+74
+00:04:37.453 --> 00:04:41.480
+Write down your answers, and how sure you are, before you carry on.
+
+75
+00:04:46.100 --> 00:04:46.372
+Done?
+
+76
+00:04:46.372 --> 00:04:49.963
+Let's go through it together, the way you'd tackle it in the exam.
+
+77
+00:04:51.433 --> 00:04:53.099
+Let's read the case together.
+
+78
+00:04:53.099 --> 00:04:56.718
+As we go, I'll mark what matters, and which question it is for.
+
+79
+00:04:57.738 --> 00:05:02.517
+Paragraph 2: annual coupons, year-end defaults,
+
+80
+00:05:02.517 --> 00:05:06.584
+rates 2.50%, hazard 2.50%, recovery 35%.
+
+81
+00:05:06.584 --> 00:05:10.651
+So the loss given default is 65 per 100.
+
+82
+00:05:11.571 --> 00:05:12.433
+Paragraph 3.
+
+83
+00:05:12.433 --> 00:05:16.601
+Mark: probability of default times the loss given default;
+
+84
+00:05:16.601 --> 00:05:19.835
+and coupon times the probability of survival.
+
+85
+00:05:19.835 --> 00:05:21.990
+That is for Questions 2 and 3.
+
+86
+00:05:22.910 --> 00:05:25.239
+Exhibit 1: Years 1 and 2 are done.
+
+87
+00:05:25.239 --> 00:05:28.526
+Year 3 is blank, apart from the discount factor.
+
+88
+00:05:29.446 --> 00:05:32.512
+Paragraph 4: upfront, who pays, and the par spread.
+
+89
+00:05:33.432 --> 00:05:35.088
+That is everything we need.
+
+90
+00:05:35.088 --> 00:05:36.683
+Now, question by question.
+
+91
+00:05:38.253 --> 00:05:39.549
+Question 1.
+
+92
+00:05:39.549 --> 00:05:49.447
+The probability that Rothbury survives to the end of Year 3 is closest to: A, 7.31%.
+
+93
+00:05:49.447 --> 00:05:50.625
+B, 92.50%.
+
+94
+00:05:50.625 --> 00:05:51.804
+C, 92.69%.
+
+95
+00:05:52.424 --> 00:05:54.388
+So what is it really asking?
+
+96
+00:05:54.388 --> 00:05:58.035
+Survive three years in a row at a 2.50% hazard rate.
+
+97
+00:05:58.655 --> 00:05:59.724
+Where do we look?
+
+98
+00:05:59.724 --> 00:06:03.875
+Paragraph 2 for the hazard rate, Exhibit 1 for survival to Year 2.
+
+99
+00:06:04.495 --> 00:06:05.964
+So, the numbers we need.
+
+100
+00:06:06.584 --> 00:06:09.823
+Hazard rate: 2.50%, from paragraph 2.
+
+101
+00:06:10.443 --> 00:06:15.931
+POS at Year 2: 95.06%, from Exhibit 1.
+
+102
+00:06:17.101 --> 00:06:18.513
+The formula.
+
+103
+00:06:18.513 --> 00:06:23.219
+POS 3 = (1 − h) cubed = POS 2 × (1 − h).
+
+104
+00:06:23.219 --> 00:06:27.337
+And our numbers are right under it.
+
+105
+00:06:27.957 --> 00:06:28.819
+Your turn first.
+
+106
+00:06:28.819 --> 00:06:32.913
+Have a go with these numbers, then press play and we will check it together.
+
+107
+00:06:36.033 --> 00:06:37.497
+Right, here's how I'd work it.
+
+108
+00:06:38.317 --> 00:06:47.938
+First, POS 3 = 0.975 cubed , or 95.06% × 0.975
+
+109
+00:06:48.558 --> 00:06:51.398
+Then, = 92.69%
+
+110
+00:06:52.568 --> 00:06:53.802
+Which one would you pick?
+
+111
+00:06:53.802 --> 00:06:55.430
+Let us check each option in turn.
+
+112
+00:06:57.250 --> 00:07:01.300
+A is incorrect because 7.31% is the chance of defaulting
+
+113
+00:07:01.300 --> 00:07:04.989
+at some point in the three years, not of surviving.
+
+114
+00:07:05.609 --> 00:07:11.410
+B is incorrect because 92.50% takes off 2.50% three times,
+
+115
+00:07:11.410 --> 00:07:17.210
+ignoring that each year’s 2.50% applies only to survivors.
+
+116
+00:07:17.830 --> 00:07:26.671
+C is correct because Rothbury must survive each year in turn: 0.975³ = 92.69%.
+
+117
+00:07:27.291 --> 00:07:28.561
+So the answer is C.
+
+118
+00:07:29.181 --> 00:07:32.472
+Remember it: Survival multiplies; it does not subtract.
+
+119
+00:07:33.092 --> 00:07:34.470
+Time: 20 seconds.
+
+120
+00:07:36.240 --> 00:07:37.508
+Question 2.
+
+121
+00:07:37.508 --> 00:07:43.849
+The value of the protection leg is closest to: A, 4.53.
+
+122
+00:07:43.849 --> 00:07:44.772
+B, 4.64.
+
+123
+00:07:44.772 --> 00:07:45.694
+C, 4.75.
+
+124
+00:07:46.314 --> 00:07:47.998
+So what is it really asking?
+
+125
+00:07:47.998 --> 00:07:51.846
+Finish Year 3 of the payout column, then add the present values.
+
+126
+00:07:52.466 --> 00:07:53.544
+Where do we look?
+
+127
+00:07:53.544 --> 00:07:58.301
+Exhibit 1, paragraph 3 for the payout definition, and your Year 3 survival.
+
+128
+00:07:58.921 --> 00:08:00.390
+So, the numbers we need.
+
+129
+00:08:01.010 --> 00:08:06.357
+Loss given default: 65, from 35% recovery, from paragraph 2.
+
+130
+00:08:06.977 --> 00:08:11.260
+Year 3 discount factor: 0.9286, from Exhibit 1.
+
+131
+00:08:11.880 --> 00:08:18.411
+PVs for Years 1 and 2: 1.5854 and 1.5080, from Exhibit 1.
+
+132
+00:08:19.581 --> 00:08:20.881
+The formula.
+
+133
+00:08:20.881 --> 00:08:25.000
+Protection leg = Σ POD t × 65 × DF t .
+
+134
+00:08:25.000 --> 00:08:28.794
+And our numbers are right under it.
+
+135
+00:08:29.414 --> 00:08:30.276
+Your turn first.
+
+136
+00:08:30.276 --> 00:08:34.371
+Have a go with these numbers, then press play and we will check it together.
+
+137
+00:08:37.491 --> 00:08:38.954
+Right, here's how I'd work it.
+
+138
+00:08:39.774 --> 00:08:55.390
+First, POD 3 = 2.50% × 95.06% = 2.38%; expected payout = 65 × 2.38% = 1.5448
+
+139
+00:08:56.010 --> 00:09:03.972
+Then, PV = 1.5448 × 0.9286 = 1.4345
+
+140
+00:09:04.592 --> 00:09:14.975
+And finally, protection leg = 1.5854 + 1.5080 + 1.4345 = 4.53
+
+141
+00:09:16.145 --> 00:09:17.379
+Which one would you pick?
+
+142
+00:09:17.379 --> 00:09:19.007
+Let us check each option in turn.
+
+143
+00:09:20.827 --> 00:09:26.262
+A is correct because the three discounted expected payouts add up to 4.53.
+
+144
+00:09:26.882 --> 00:09:31.048
+B is incorrect because 4.64 uses the 2.50% hazard
+
+145
+00:09:31.048 --> 00:09:35.130
+rate every year without the survival adjustment.
+
+146
+00:09:35.750 --> 00:09:41.683
+C is incorrect because 4.75 adds the expected payouts without discounting them.
+
+147
+00:09:42.303 --> 00:09:43.562
+So the answer is A.
+
+148
+00:09:44.182 --> 00:09:46.626
+Remember it: Survive, lose, discount, add.
+
+149
+00:09:47.246 --> 00:09:48.671
+Time: about 2 minutes.
+
+150
+00:09:49.291 --> 00:09:50.254
+Still unsure?
+
+151
+00:09:50.254 --> 00:09:55.513
+Rewatch the CDS lesson on pricing a CDS, hazard rates and the two legs.
+
+152
+00:09:57.283 --> 00:09:58.342
+Question 3.
+
+153
+00:09:58.342 --> 00:10:03.543
+The upfront payment on the Rothbury CDS is closest to:
+
+154
+00:10:03.543 --> 00:10:07.299
+A, 1.81%, paid by the protection buyer.
+
+155
+00:10:07.299 --> 00:10:11.151
+B, 1.81%, paid by the protection seller.
+
+156
+00:10:11.151 --> 00:10:14.908
+C, 4.53%, paid by the protection buyer.
+
+157
+00:10:15.528 --> 00:10:17.184
+So what is it really asking?
+
+158
+00:10:17.184 --> 00:10:21.504
+Finish the premium leg, then protection minus premium, and read the sign.
+
+159
+00:10:22.124 --> 00:10:23.213
+Where do we look?
+
+160
+00:10:23.213 --> 00:10:27.249
+Exhibit 1’s coupon columns, paragraph 3, and Questions 1 and 2.
+
+161
+00:10:27.869 --> 00:10:29.338
+So, the numbers we need.
+
+162
+00:10:29.958 --> 00:10:32.526
+Coupon: 1%, from paragraph 1.
+
+163
+00:10:33.146 --> 00:10:40.296
+PV coupons for Years 1 and 2: 0.9512 and 0.9048, from Exhibit 1.
+
+164
+00:10:40.916 --> 00:10:44.090
+Protection leg: 4.53, from Question 2.
+
+165
+00:10:45.260 --> 00:10:46.123
+The formula.
+
+166
+00:10:46.123 --> 00:10:48.928
+Upfront = protection leg − premium leg.
+
+167
+00:10:48.928 --> 00:10:51.445
+And our numbers are right under it.
+
+168
+00:10:52.065 --> 00:10:52.928
+Your turn first.
+
+169
+00:10:52.928 --> 00:10:57.022
+Have a go with these numbers, then press play and we will check it together.
+
+170
+00:11:00.142 --> 00:11:01.606
+Right, here's how I'd work it.
+
+171
+00:11:02.426 --> 00:11:13.773
+First, Year 3 expected coupon = 1 × 92.69% = 0.9269; PV = 0.8607
+
+172
+00:11:14.393 --> 00:11:24.966
+Then, premium leg = 0.9512 + 0.9048 + 0.8607 = 2.7167
+
+173
+00:11:25.586 --> 00:11:31.881
+And finally, upfront = 4.5279 − 2.7167 = 1.81.
+
+174
+00:11:31.881 --> 00:11:35.712
+Positive, so the buyer pays.
+
+175
+00:11:36.882 --> 00:11:38.116
+Which one would you pick?
+
+176
+00:11:38.116 --> 00:11:39.744
+Let us check each option in turn.
+
+177
+00:11:41.564 --> 00:11:46.486
+A is correct because the protection leg is worth more than the premium leg,
+
+178
+00:11:46.486 --> 00:11:49.832
+so the buyer tops it up with 1.81% of the notional.
+
+179
+00:11:50.452 --> 00:11:53.485
+B is incorrect because the seller pays only when the
+
+180
+00:11:53.485 --> 00:11:56.401
+premium leg is worth more than the protection leg.
+
+181
+00:11:57.021 --> 00:12:00.829
+C is incorrect because 4.53 is the whole protection leg;
+
+182
+00:12:00.829 --> 00:12:02.937
+the coupons pay for part of it.
+
+183
+00:12:03.557 --> 00:12:04.816
+So the answer is A.
+
+184
+00:12:05.436 --> 00:12:08.105
+Remember it: Positive upfront: the buyer pays.
+
+185
+00:12:08.725 --> 00:12:10.150
+Time: about 2 minutes.
+
+186
+00:12:11.920 --> 00:12:13.247
+Question 4.
+
+187
+00:12:13.247 --> 00:12:22.170
+The CDS spread that would make the two legs equal is closest to: A, 1.63%.
+
+188
+00:12:22.170 --> 00:12:23.255
+B, 1.67%.
+
+189
+00:12:23.255 --> 00:12:24.341
+C, 1.81%.
+
+190
+00:12:24.961 --> 00:12:26.575
+So what is it really asking?
+
+191
+00:12:26.575 --> 00:12:30.265
+What coupon would make the premium leg equal the protection leg?
+
+192
+00:12:30.885 --> 00:12:31.849
+Where do we look?
+
+193
+00:12:31.849 --> 00:12:35.027
+Your protection and premium legs from Questions 2 and 3.
+
+194
+00:12:35.647 --> 00:12:37.115
+So, the numbers we need.
+
+195
+00:12:37.735 --> 00:12:41.544
+Protection leg: 4.5279, from Question 2.
+
+196
+00:12:42.164 --> 00:12:46.732
+Premium leg (duration): 2.7167, from Question 3.
+
+197
+00:12:47.902 --> 00:12:48.891
+The formula.
+
+198
+00:12:48.891 --> 00:12:55.488
+Par spread = protection leg ÷ duration; duration = premium leg per 1% of coupon.
+
+199
+00:12:55.488 --> 00:12:58.374
+And our numbers are right under it.
+
+200
+00:12:58.994 --> 00:12:59.856
+Your turn first.
+
+201
+00:12:59.856 --> 00:13:03.950
+Have a go with these numbers, then press play and we will check it together.
+
+202
+00:13:07.070 --> 00:13:08.534
+Right, here's how I'd work it.
+
+203
+00:13:09.354 --> 00:13:15.752
+First, duration = 2.7167: what each 1% of coupon is worth today.
+
+204
+00:13:16.372 --> 00:13:26.464
+Then, par spread = 4.5279 ÷ 2.7167 × 1% = 1.67%
+
+205
+00:13:27.084 --> 00:13:32.700
+Sense check: 2.50% × 65% = 1.63%.
+
+206
+00:13:32.700 --> 00:13:33.722
+Close.
+
+207
+00:13:34.892 --> 00:13:36.125
+Which one would you pick?
+
+208
+00:13:36.125 --> 00:13:37.754
+Let us check each option in turn.
+
+209
+00:13:39.574 --> 00:13:43.501
+A is incorrect because 1.63% is the sense check,
+
+210
+00:13:43.501 --> 00:13:47.266
+hazard × (1 − recovery), not the exact spread.
+
+211
+00:13:47.886 --> 00:13:52.143
+B is correct because a coupon of 1.67% would make
+
+212
+00:13:52.143 --> 00:13:56.749
+the premium leg worth exactly the 4.53 of protection.
+
+213
+00:13:57.369 --> 00:14:02.672
+C is incorrect because 1.81% is the upfront payment, not the spread.
+
+214
+00:14:03.292 --> 00:14:04.595
+So the answer is B.
+
+215
+00:14:05.215 --> 00:14:09.376
+Remember it: Spread = protection leg ÷ duration.
+
+216
+00:14:09.996 --> 00:14:11.305
+Time: about a minute.
+
+217
+00:14:11.925 --> 00:14:12.887
+Still unsure?
+
+218
+00:14:12.887 --> 00:14:18.146
+Rewatch the CDS lesson on pricing a CDS, hazard rates and the two legs.
+
+219
+00:14:19.916 --> 00:14:20.702
+That's case 1.
+
+220
+00:14:20.702 --> 00:14:22.556
+Check your answers against these.
+
+221
+00:14:23.176 --> 00:14:24.705
+Here is what this case trained.
+
+222
+00:14:26.875 --> 00:14:28.709
+Case 2: Winterton Capital.
+
+223
+00:14:28.709 --> 00:14:32.730
+Questions 5 to 8, twelve points, 10 minutes at exam pace.
+
+224
+00:14:33.350 --> 00:14:37.164
+Same routine: questions first, then the case, 3 minutes a question.
+
+225
+00:14:38.334 --> 00:14:39.478
+Winterton Capital.
+
+226
+00:14:39.478 --> 00:14:43.867
+The exam shortcut both ways: a high-yield name where the seller pays,
+
+227
+00:14:43.867 --> 00:14:48.191
+an investment-grade name to run backwards, and what moves the price.
+
+228
+00:14:48.811 --> 00:14:50.162
+Read the whole case now.
+
+229
+00:14:50.162 --> 00:14:52.863
+Pause the video if you need longer on this page.
+
+230
+00:14:55.533 --> 00:14:56.933
+And the four questions.
+
+231
+00:14:56.933 --> 00:15:00.340
+Do them now, at exam pace: about 10 minutes for the set.
+
+232
+00:15:01.510 --> 00:15:05.117
+Here is the whole case and all four questions on one screen.
+
+233
+00:15:05.117 --> 00:15:07.821
+Pause the video now and do them at exam pace.
+
+234
+00:15:07.821 --> 00:15:11.848
+Write down your answers, and how sure you are, before you carry on.
+
+235
+00:15:16.468 --> 00:15:16.740
+Done?
+
+236
+00:15:16.740 --> 00:15:20.332
+Let's go through it together, the way you'd tackle it in the exam.
+
+237
+00:15:21.802 --> 00:15:23.467
+Let's read the case together.
+
+238
+00:15:23.467 --> 00:15:27.086
+As we go, I'll mark what matters, and which question it is for.
+
+239
+00:15:28.106 --> 00:15:28.983
+Paragraph 1.
+
+240
+00:15:28.983 --> 00:15:31.615
+Mark: standard North American terms.
+
+241
+00:15:31.615 --> 00:15:33.296
+That is for Question 5.
+
+242
+00:15:34.216 --> 00:15:40.910
+Paragraph 2: Ketley is high yield, so the coupon is 5%, above its 3.60% spread.
+
+243
+00:15:41.830 --> 00:15:45.313
+Paragraph 3: Morland gives us the upfront and duration.
+
+244
+00:15:45.313 --> 00:15:47.403
+We’ll run the shortcut backwards.
+
+245
+00:15:48.324 --> 00:15:49.183
+Paragraph 5.
+
+246
+00:15:49.183 --> 00:15:52.977
+Mark: raised its estimate of Morland’s recovery rate.
+
+247
+00:15:52.977 --> 00:15:54.623
+That is for Question 8.
+
+248
+00:15:55.543 --> 00:15:56.316
+Paragraph 6.
+
+249
+00:15:56.316 --> 00:15:58.635
+Mark: credit spread would be higher.
+
+250
+00:15:58.635 --> 00:16:00.116
+That is for Question 8.
+
+251
+00:16:01.036 --> 00:16:02.693
+That is everything we need.
+
+252
+00:16:02.693 --> 00:16:04.288
+Now, question by question.
+
+253
+00:16:05.858 --> 00:16:06.888
+Question 5.
+
+254
+00:16:06.888 --> 00:16:14.755
+For the Ketley CDS, the upfront payment is: A, 6.02% of notional, paid by the buyer.
+
+255
+00:16:14.755 --> 00:16:18.594
+B, 6.02% of notional, paid by the seller.
+
+256
+00:16:18.594 --> 00:16:22.434
+C, 15.48% of notional, paid by the buyer.
+
+257
+00:16:23.054 --> 00:16:24.872
+So what is it really asking?
+
+258
+00:16:24.872 --> 00:16:28.053
+Spread minus the standard coupon, times duration.
+
+259
+00:16:28.053 --> 00:16:29.286
+Then read the sign.
+
+260
+00:16:29.906 --> 00:16:30.950
+Where do we look?
+
+261
+00:16:30.950 --> 00:16:33.653
+Paragraph 2, with high yield in paragraph 1.
+
+262
+00:16:34.273 --> 00:16:35.741
+So, the numbers we need.
+
+263
+00:16:36.361 --> 00:16:41.662
+Spread and duration: 3.60% and 4.3, from paragraph 2.
+
+264
+00:16:42.282 --> 00:16:46.238
+Coupon: 5%, high yield, from paragraphs 1 and 2.
+
+265
+00:16:47.408 --> 00:16:48.356
+The formula.
+
+266
+00:16:48.356 --> 00:16:51.595
+Upfront % ≈ (spread − coupon) × duration.
+
+267
+00:16:51.595 --> 00:16:54.360
+And our numbers are right under it.
+
+268
+00:16:54.980 --> 00:16:55.842
+Your turn first.
+
+269
+00:16:55.842 --> 00:16:59.937
+Have a go with these numbers, then press play and we will check it together.
+
+270
+00:17:03.057 --> 00:17:04.521
+Right, here's how I'd work it.
+
+271
+00:17:05.341 --> 00:17:08.603
+First, high yield: the standard coupon is 5%.
+
+272
+00:17:09.223 --> 00:17:12.435
+Then, brackets first: three point six minus five,
+
+273
+00:17:12.435 --> 00:17:16.236
+times four point three, is minus six point oh two percent.
+
+274
+00:17:16.236 --> 00:17:19.120
+It’s negative, so the seller pays the buyer.
+
+275
+00:17:20.290 --> 00:17:21.524
+Which one would you pick?
+
+276
+00:17:21.524 --> 00:17:23.152
+Let us check each option in turn.
+
+277
+00:17:24.972 --> 00:17:28.981
+A is incorrect because the 5% coupon is more than protection on
+
+278
+00:17:28.981 --> 00:17:33.180
+Ketley is worth, so the payment runs from the seller to the buyer.
+
+279
+00:17:33.800 --> 00:17:40.020
+B is correct because (3.60% − 5%) × 4.3 = −6.02%:
+
+280
+00:17:40.020 --> 00:17:46.875
+the coupon overpays, so the seller pays 6.02% upfront.
+
+281
+00:17:47.495 --> 00:17:51.159
+C is incorrect because 15.48% multiplies the
+
+282
+00:17:51.159 --> 00:17:55.157
+whole spread by duration and ignores the coupon.
+
+283
+00:17:55.777 --> 00:17:57.081
+So the answer is B.
+
+284
+00:17:57.701 --> 00:18:00.623
+Remember it: Spread below the coupon: the seller pays.
+
+285
+00:18:01.243 --> 00:18:02.911
+Time: 45 seconds.
+
+286
+00:18:04.681 --> 00:18:05.919
+Question 6.
+
+287
+00:18:05.919 --> 00:18:14.019
+The price of the Ketley CDS per 100 of notional is closest to: A, 93.98.
+
+288
+00:18:14.019 --> 00:18:15.144
+B, 100.00.
+
+289
+00:18:15.144 --> 00:18:16.269
+C, 106.02.
+
+290
+00:18:16.889 --> 00:18:18.604
+So what is it really asking?
+
+291
+00:18:18.604 --> 00:18:21.545
+100 minus the upfront percentage, with its sign.
+
+292
+00:18:22.165 --> 00:18:23.177
+Where do we look?
+
+293
+00:18:23.177 --> 00:18:24.726
+Your answer to Question 5.
+
+294
+00:18:25.346 --> 00:18:26.814
+So, the numbers we need.
+
+295
+00:18:27.434 --> 00:18:31.117
+Upfront: −6.02%, from Question 5.
+
+296
+00:18:31.737 --> 00:18:34.770
+Notional: $15 million, from paragraph 2.
+
+297
+00:18:35.940 --> 00:18:36.895
+The formula.
+
+298
+00:18:36.895 --> 00:18:38.804
+Price = 100 − upfront %.
+
+299
+00:18:38.804 --> 00:18:41.589
+And our numbers are right under it.
+
+300
+00:18:42.209 --> 00:18:43.071
+Your turn first.
+
+301
+00:18:43.071 --> 00:18:47.166
+Have a go with these numbers, then press play and we will check it together.
+
+302
+00:18:50.286 --> 00:18:51.749
+Right, here's how I'd work it.
+
+303
+00:18:52.569 --> 00:18:58.860
+First, price = 100 − (−6.02) = 106.02
+
+304
+00:18:59.480 --> 00:19:08.040
+Then, on $15 million, the seller pays the buyer 6.02% = $903,000 at the start.
+
+305
+00:19:09.210 --> 00:19:10.443
+Which one would you pick?
+
+306
+00:19:10.443 --> 00:19:12.072
+Let us check each option in turn.
+
+307
+00:19:13.892 --> 00:19:19.070
+A is incorrect because 93.98 treats the upfront as paid by the buyer.
+
+308
+00:19:19.690 --> 00:19:24.700
+B is incorrect because 100 would mean the spread equals the coupon, and it does not.
+
+309
+00:19:25.320 --> 00:19:30.370
+C is correct because a negative upfront of
+
+310
+00:19:30.370 --> 00:19:35.901
+6.02% gives a price of 100 − (−6.02) = 106.02.
+
+311
+00:19:36.521 --> 00:19:37.791
+So the answer is C.
+
+312
+00:19:38.411 --> 00:19:41.298
+Remember it: Price like a bond, from the seller’s side.
+
+313
+00:19:41.918 --> 00:19:43.368
+Time: 15 seconds.
+
+314
+00:19:43.988 --> 00:19:44.903
+Still unsure?
+
+315
+00:19:44.903 --> 00:19:49.834
+Rewatch the CDS lesson on upfront payment, price and changes in value.
+
+316
+00:19:51.604 --> 00:19:52.839
+Question 7.
+
+317
+00:19:52.839 --> 00:20:00.811
+The credit spread implied by the Morland quote is closest to: A, 1.50%.
+
+318
+00:20:00.811 --> 00:20:01.821
+B, 2.30%.
+
+319
+00:20:01.821 --> 00:20:02.831
+C, 3.30%.
+
+320
+00:20:03.451 --> 00:20:05.036
+So what is it really asking?
+
+321
+00:20:05.036 --> 00:20:07.810
+Spread from the upfront payment and the duration.
+
+322
+00:20:08.430 --> 00:20:09.576
+Where do we look?
+
+323
+00:20:09.576 --> 00:20:13.284
+Paragraph 3, with investment grade meaning a 1% coupon.
+
+324
+00:20:13.904 --> 00:20:15.373
+So, the numbers we need.
+
+325
+00:20:15.993 --> 00:20:21.380
+Upfront and duration: 2.30% and 4.6, from paragraph 3.
+
+326
+00:20:22.000 --> 00:20:25.785
+Coupon: 1%, investment grade, from paragraph 3.
+
+327
+00:20:26.955 --> 00:20:27.960
+The formula.
+
+328
+00:20:27.960 --> 00:20:31.229
+Spread = coupon + upfront % ÷ duration.
+
+329
+00:20:31.229 --> 00:20:34.163
+And our numbers are right under it.
+
+330
+00:20:34.783 --> 00:20:35.645
+Your turn first.
+
+331
+00:20:35.645 --> 00:20:39.739
+Have a go with these numbers, then press play and we will check it together.
+
+332
+00:20:42.859 --> 00:20:44.323
+Right, here's how I'd work it.
+
+333
+00:20:45.143 --> 00:20:48.366
+First, investment grade: the coupon is 1%.
+
+334
+00:20:48.986 --> 00:21:00.004
+Then, spread = 1% + 2.30% ÷ 4.6 = 1% + 0.50% = 1.50%
+
+335
+00:21:01.174 --> 00:21:02.407
+Which one would you pick?
+
+336
+00:21:02.407 --> 00:21:04.036
+Let us check each option in turn.
+
+337
+00:21:05.856 --> 00:21:10.490
+A is correct because the upfront of 2.30% over a
+
+338
+00:21:10.490 --> 00:21:15.897
+duration of 4.6 is 0.50% a year on top of the 1% coupon.
+
+339
+00:21:16.517 --> 00:21:21.782
+B is incorrect because 2.30% is the upfront payment, not a yearly spread.
+
+340
+00:21:22.402 --> 00:21:25.831
+C is incorrect because 3.30% adds the upfront
+
+341
+00:21:25.831 --> 00:21:29.411
+to the coupon without dividing by the duration.
+
+342
+00:21:30.031 --> 00:21:31.290
+So the answer is A.
+
+343
+00:21:31.910 --> 00:21:37.279
+Remember it: Upfront ÷ duration turns a lump sum into a yearly spread.
+
+344
+00:21:37.899 --> 00:21:39.258
+Time: 30 seconds.
+
+345
+00:21:41.028 --> 00:21:41.801
+Question 8.
+
+346
+00:21:41.801 --> 00:21:45.593
+Which of the junior colleague’s statements is correct?
+
+347
+00:21:45.593 --> 00:21:46.998
+A, Statement 1 only.
+
+348
+00:21:46.998 --> 00:21:48.402
+B, Statement 2 only.
+
+349
+00:21:48.402 --> 00:21:49.737
+C, Both statements.
+
+350
+00:21:50.357 --> 00:21:51.941
+So what is it really asking?
+
+351
+00:21:51.941 --> 00:21:53.977
+What does recovery do to the spread?
+
+352
+00:21:53.977 --> 00:21:56.126
+And does the coupon change the spread?
+
+353
+00:21:56.746 --> 00:21:57.891
+Where do we look?
+
+354
+00:21:57.891 --> 00:21:59.171
+Paragraphs 5 and 6.
+
+355
+00:21:59.791 --> 00:22:01.260
+So, the numbers we need.
+
+356
+00:22:01.880 --> 00:22:06.491
+Statements: recovery up; coupon 5%, from paragraphs 5 and 6.
+
+357
+00:22:07.661 --> 00:22:08.517
+The formula.
+
+358
+00:22:08.517 --> 00:22:13.440
+Spread ≈ hazard × (1 − recovery); the coupon only splits the payment.
+
+359
+00:22:13.440 --> 00:22:15.937
+And our numbers are right under it.
+
+360
+00:22:16.557 --> 00:22:17.419
+Your turn first.
+
+361
+00:22:17.419 --> 00:22:21.514
+Have a go with these numbers, then press play and we will check it together.
+
+362
+00:22:24.634 --> 00:22:26.097
+Right, here's how I'd work it.
+
+363
+00:22:26.917 --> 00:22:31.026
+First, Statement 1: higher recovery, smaller loss given default,
+
+364
+00:22:31.026 --> 00:22:33.465
+narrower spread and a smaller upfront.
+
+365
+00:22:33.465 --> 00:22:33.979
+Correct.
+
+366
+00:22:34.599 --> 00:22:38.415
+Then, Statement 2: the coupon does not change the credit risk.
+
+367
+00:22:38.415 --> 00:22:41.616
+More would be paid through coupons and less upfront.
+
+368
+00:22:41.616 --> 00:22:42.232
+Incorrect.
+
+369
+00:22:43.402 --> 00:22:44.635
+Which one would you pick?
+
+370
+00:22:44.635 --> 00:22:46.264
+Let us check each option in turn.
+
+371
+00:22:48.084 --> 00:22:51.746
+A is correct because higher recovery cuts the expected loss,
+
+372
+00:22:51.746 --> 00:22:56.202
+while a higher coupon only moves money from the upfront into the coupons.
+
+373
+00:22:56.822 --> 00:22:59.413
+B is incorrect because Statement 2 is wrong:
+
+374
+00:22:59.413 --> 00:23:03.301
+the spread depends on the credit risk, not on the standard coupon.
+
+375
+00:23:03.921 --> 00:23:06.456
+C is incorrect because Statement 2 is wrong.
+
+376
+00:23:07.076 --> 00:23:08.335
+So the answer is A.
+
+377
+00:23:08.955 --> 00:23:12.387
+Remember it: The coupon moves money; it does not move the spread.
+
+378
+00:23:13.007 --> 00:23:14.366
+Time: 30 seconds.
+
+379
+00:23:16.136 --> 00:23:16.923
+That's case 2.
+
+380
+00:23:16.923 --> 00:23:18.777
+Check your answers against these.
+
+381
+00:23:19.397 --> 00:23:20.926
+Here is what this case trained.
+
+382
+00:23:23.096 --> 00:23:24.956
+Case 3: Solway Chemicals.
+
+383
+00:23:24.956 --> 00:23:29.271
+Questions 9 to 12, twelve points, 10 minutes at exam pace.
+
+384
+00:23:29.891 --> 00:23:33.704
+Same routine: questions first, then the case, 3 minutes a question.
+
+385
+00:23:34.874 --> 00:23:35.994
+Solway Chemicals.
+
+386
+00:23:35.994 --> 00:23:41.002
+A CDS the fund already owns: what it has gained, what the credit curve says,
+
+387
+00:23:41.002 --> 00:23:44.560
+what happens near maturity, and how to lock in a gain.
+
+388
+00:23:45.180 --> 00:23:46.530
+Read the whole case now.
+
+389
+00:23:46.530 --> 00:23:49.232
+Pause the video if you need longer on this page.
+
+390
+00:23:51.902 --> 00:23:53.301
+And the four questions.
+
+391
+00:23:53.301 --> 00:23:56.709
+Do them now, at exam pace: about 10 minutes for the set.
+
+392
+00:23:57.879 --> 00:24:01.485
+Here is the whole case and all four questions on one screen.
+
+393
+00:24:01.485 --> 00:24:04.190
+Pause the video now and do them at exam pace.
+
+394
+00:24:04.190 --> 00:24:08.217
+Write down your answers, and how sure you are, before you carry on.
+
+395
+00:24:12.837 --> 00:24:13.109
+Done?
+
+396
+00:24:13.109 --> 00:24:16.700
+Let's go through it together, the way you'd tackle it in the exam.
+
+397
+00:24:18.170 --> 00:24:19.836
+Let's read the case together.
+
+398
+00:24:19.836 --> 00:24:23.455
+As we go, I'll mark what matters, and which question it is for.
+
+399
+00:24:24.475 --> 00:24:29.088
+Paragraph 1: bought at 1.80% with duration 4.5.
+
+400
+00:24:30.008 --> 00:24:34.321
+Paragraph 2: now 2.45% and duration 4.3.
+
+401
+00:24:34.321 --> 00:24:36.585
+Use today’s duration.
+
+402
+00:24:37.505 --> 00:24:39.572
+Exhibit 1: the credit curve today.
+
+403
+00:24:40.492 --> 00:24:41.401
+Paragraph 4.
+
+404
+00:24:41.401 --> 00:24:43.975
+Mark: simply ran towards maturity.
+
+405
+00:24:43.975 --> 00:24:45.793
+That is for Question 11.
+
+406
+00:24:46.713 --> 00:24:47.719
+Paragraph 6.
+
+407
+00:24:47.719 --> 00:24:51.662
+Mark: buying another $25 million of protection.
+
+408
+00:24:51.662 --> 00:24:53.675
+That is for Question 12.
+
+409
+00:24:54.595 --> 00:24:55.453
+Paragraph 7.
+
+410
+00:24:55.453 --> 00:24:58.884
+Mark: lost about as much as the fund has gained.
+
+411
+00:24:58.884 --> 00:25:00.599
+That is for Question 12.
+
+412
+00:25:01.519 --> 00:25:03.175
+That is everything we need.
+
+413
+00:25:03.175 --> 00:25:04.770
+Now, question by question.
+
+414
+00:25:06.340 --> 00:25:08.303
+Question 9.
+
+415
+00:25:08.303 --> 00:25:20.433
+The fund’s gain on its Solway protection is closest to: A, $698,750.
+
+416
+00:25:20.433 --> 00:25:22.574
+B, $731,250.
+
+417
+00:25:22.574 --> 00:25:25.071
+C, $1,558,750.
+
+418
+00:25:25.691 --> 00:25:27.470
+So what is it really asking?
+
+419
+00:25:27.470 --> 00:25:31.347
+Change in spread, times today’s duration, times the notional.
+
+420
+00:25:31.967 --> 00:25:32.975
+Where do we look?
+
+421
+00:25:32.975 --> 00:25:34.102
+Paragraphs 1 and 2.
+
+422
+00:25:34.722 --> 00:25:36.190
+So, the numbers we need.
+
+423
+00:25:36.810 --> 00:25:43.230
+Spread then and now: 1.80% and 2.45%, from paragraphs 1 and 2.
+
+424
+00:25:43.850 --> 00:25:46.896
+Duration now: 4.3, from paragraph 2.
+
+425
+00:25:47.516 --> 00:25:50.950
+Notional: $25 million, from paragraph 1.
+
+426
+00:25:52.120 --> 00:25:53.102
+The formula.
+
+427
+00:25:53.102 --> 00:25:56.783
+Buyer’s gain ≈ Δspread × duration × notional.
+
+428
+00:25:56.783 --> 00:25:59.647
+And our numbers are right under it.
+
+429
+00:26:00.267 --> 00:26:01.129
+Your turn first.
+
+430
+00:26:01.129 --> 00:26:05.223
+Have a go with these numbers, then press play and we will check it together.
+
+431
+00:26:08.343 --> 00:26:09.807
+Right, here's how I'd work it.
+
+432
+00:26:10.627 --> 00:26:18.092
+First, δspread = 2.45% − 1.80% = 0.65%
+
+433
+00:26:18.712 --> 00:26:28.702
+Then, 0.65% × 4.3 × $25 million = $698,750
+
+434
+00:26:29.872 --> 00:26:31.106
+Which one would you pick?
+
+435
+00:26:31.106 --> 00:26:32.734
+Let us check each option in turn.
+
+436
+00:26:34.554 --> 00:26:40.251
+A is correct because the spread has widened 0.65%,
+
+437
+00:26:40.251 --> 00:26:48.112
+and at today’s duration of 4.3 that is worth $698,750 on $25 million.
+
+438
+00:26:48.732 --> 00:26:55.398
+B is incorrect because $731,250 uses the old duration of 4.5.
+
+439
+00:26:55.398 --> 00:27:00.207
+The value today depends on today’s duration.
+
+440
+00:27:00.827 --> 00:27:08.775
+C is incorrect because $1,558,750 uses the spread minus the coupon,
+
+441
+00:27:08.775 --> 00:27:13.401
+1.45%, instead of the change in spread.
+
+442
+00:27:14.021 --> 00:27:15.280
+So the answer is A.
+
+443
+00:27:15.900 --> 00:27:20.419
+Remember it: Widen: buyer wins, by Δspread × duration.
+
+444
+00:27:21.039 --> 00:27:22.398
+Time: 30 seconds.
+
+445
+00:27:23.018 --> 00:27:23.934
+Still unsure?
+
+446
+00:27:23.934 --> 00:27:28.865
+Rewatch the CDS lesson on upfront payment, price and changes in value.
+
+447
+00:27:30.635 --> 00:27:31.466
+Question 10.
+
+448
+00:27:31.466 --> 00:27:35.552
+Solway’s credit curve in Exhibit 1 is best described as: A,
+
+449
+00:27:35.552 --> 00:27:39.707
+inverted, so the market sees the most risk in the next year.
+
+450
+00:27:39.707 --> 00:27:44.139
+B, flat, so the hazard rate is about the same at every maturity.
+
+451
+00:27:44.139 --> 00:27:48.917
+C, upward sloping, so the market sees more risk over longer horizons.
+
+452
+00:27:49.537 --> 00:27:50.992
+So what is it really asking?
+
+453
+00:27:50.992 --> 00:27:52.913
+Read the shape and say what it means.
+
+454
+00:27:53.533 --> 00:27:54.593
+Where do we look?
+
+455
+00:27:54.593 --> 00:27:55.216
+Exhibit 1.
+
+456
+00:27:55.836 --> 00:27:57.305
+So, the numbers we need.
+
+457
+00:27:57.925 --> 00:28:07.429
+CDS spreads: 0.95%, 1.60%, 2.45%, 3.10%, from Exhibit 1.
+
+458
+00:28:08.599 --> 00:28:09.191
+The rule.
+
+459
+00:28:09.191 --> 00:28:10.176
+Upward: normal.
+
+460
+00:28:10.176 --> 00:28:11.621
+Flat: constant hazard.
+
+461
+00:28:11.621 --> 00:28:12.869
+Inverted: distress.
+
+462
+00:28:12.869 --> 00:28:15.169
+And our numbers are right under it.
+
+463
+00:28:15.789 --> 00:28:16.651
+Your turn first.
+
+464
+00:28:16.651 --> 00:28:20.745
+Have a go with these numbers, then press play and we will check it together.
+
+465
+00:28:23.865 --> 00:28:25.329
+Right, here's how I'd work it.
+
+466
+00:28:26.149 --> 00:28:35.495
+First, spreads rise with maturity: 0.95%, 1.60%, 2.45%, 3.10%.
+
+467
+00:28:36.115 --> 00:28:41.324
+That is the normal shape for a healthy name: more can go wrong over longer horizons.
+
+468
+00:28:41.324 --> 00:28:42.254
+Upward sloping.
+
+469
+00:28:43.424 --> 00:28:44.658
+Which one would you pick?
+
+470
+00:28:44.658 --> 00:28:46.286
+Let us check each option in turn.
+
+471
+00:28:48.106 --> 00:28:51.185
+A is incorrect because an inverted curve has the highest
+
+472
+00:28:51.185 --> 00:28:54.263
+spreads at the short end, and Solway’s are lowest there.
+
+473
+00:28:54.883 --> 00:28:59.677
+B is incorrect because a flat curve has the same spread
+
+474
+00:28:59.677 --> 00:29:04.645
+at every maturity, and Solway’s rise from 0.95% to 3.10%.
+
+475
+00:29:05.265 --> 00:29:08.846
+C is correct because the spreads rise steadily with maturity,
+
+476
+00:29:08.846 --> 00:29:11.077
+the usual shape for a healthy company.
+
+477
+00:29:11.697 --> 00:29:12.967
+So the answer is C.
+
+478
+00:29:13.587 --> 00:29:16.558
+Remember it: The slope says when the market expects trouble.
+
+479
+00:29:17.178 --> 00:29:18.627
+Time: 15 seconds.
+
+480
+00:29:20.397 --> 00:29:21.217
+Question 11.
+
+481
+00:29:21.217 --> 00:29:25.926
+If Solway’s credit did not change, as the CDS approached maturity its
+
+482
+00:29:25.926 --> 00:29:30.908
+value would most likely: A, rise, because the fund has paid more coupons.
+
+483
+00:29:30.908 --> 00:29:35.140
+B, head towards zero, because less time is left for a default.
+
+484
+00:29:35.140 --> 00:29:38.552
+C, stay the same, because the spread is unchanged.
+
+485
+00:29:39.172 --> 00:29:40.813
+So what is it really asking?
+
+486
+00:29:40.813 --> 00:29:44.213
+What happens to the protection as the time left runs down?
+
+487
+00:29:44.833 --> 00:29:45.891
+Where do we look?
+
+488
+00:29:45.891 --> 00:29:46.638
+Paragraph 4.
+
+489
+00:29:47.258 --> 00:29:48.863
+So, what we need from the case.
+
+490
+00:29:49.483 --> 00:29:53.783
+Scenario: credit unchanged, runs to maturity, from paragraph 4.
+
+491
+00:29:54.953 --> 00:29:55.518
+The rule.
+
+492
+00:29:55.518 --> 00:29:58.280
+Less time left: smaller spread and duration.
+
+493
+00:29:58.280 --> 00:30:00.477
+And our numbers are right under it.
+
+494
+00:30:01.097 --> 00:30:01.959
+Your turn first.
+
+495
+00:30:01.959 --> 00:30:06.054
+Have a go with these numbers, then press play and we will check it together.
+
+496
+00:30:09.174 --> 00:30:10.638
+Right, here's how I'd work it.
+
+497
+00:30:11.458 --> 00:30:13.766
+First, with less time left, there is less
+
+498
+00:30:13.766 --> 00:30:16.299
+chance of a default before the contract ends.
+
+499
+00:30:16.919 --> 00:30:21.620
+Then, the spread and the duration both shrink, so the value heads to zero.
+
+500
+00:30:21.620 --> 00:30:21.747
+B.
+
+501
+00:30:22.917 --> 00:30:24.151
+Which one would you pick?
+
+502
+00:30:24.151 --> 00:30:25.779
+Let us check each option in turn.
+
+503
+00:30:27.599 --> 00:30:30.507
+A is incorrect because coupons already paid are gone;
+
+504
+00:30:30.507 --> 00:30:33.415
+they do not add value to the protection that is left.
+
+505
+00:30:34.035 --> 00:30:37.581
+B is correct because with less time left for a default,
+
+506
+00:30:37.581 --> 00:30:42.417
+the spread and duration shrink, so the CDS value heads to zero at maturity.
+
+507
+00:30:43.037 --> 00:30:46.221
+C is incorrect because even with unchanged credit,
+
+508
+00:30:46.221 --> 00:30:50.169
+a shorter contract protects against less and so is worth less.
+
+509
+00:30:50.789 --> 00:30:52.093
+So the answer is B.
+
+510
+00:30:52.713 --> 00:30:55.001
+Remember it: Less time, less to protect.
+
+511
+00:30:55.621 --> 00:30:56.999
+Time: 20 seconds.
+
+512
+00:30:58.769 --> 00:30:59.630
+Question 12.
+
+513
+00:30:59.630 --> 00:31:02.859
+Which of the analyst’s statements is correct?
+
+514
+00:31:02.859 --> 00:31:04.294
+A, Statement 1 only.
+
+515
+00:31:04.294 --> 00:31:05.729
+B, Statement 2 only.
+
+516
+00:31:05.729 --> 00:31:07.093
+C, Both statements.
+
+517
+00:31:07.713 --> 00:31:09.399
+So what is it really asking?
+
+518
+00:31:09.399 --> 00:31:10.844
+How do you offset a CDS?
+
+519
+00:31:10.844 --> 00:31:13.735
+And who is on the other side of the fund’s gain?
+
+520
+00:31:14.355 --> 00:31:15.468
+Where do we look?
+
+521
+00:31:15.468 --> 00:31:16.712
+Paragraphs 6 and 7.
+
+522
+00:31:17.332 --> 00:31:18.937
+So, what we need from the case.
+
+523
+00:31:19.557 --> 00:31:24.058
+Statements: buy more to lock in; seller lost, from paragraphs 6 and 7.
+
+524
+00:31:25.228 --> 00:31:25.787
+The rule.
+
+525
+00:31:25.787 --> 00:31:29.579
+Offset: take the opposite position, same name, same maturity.
+
+526
+00:31:29.579 --> 00:31:31.755
+And our numbers are right under it.
+
+527
+00:31:32.375 --> 00:31:33.237
+Your turn first.
+
+528
+00:31:33.237 --> 00:31:37.332
+Have a go with these numbers, then press play and we will check it together.
+
+529
+00:31:40.452 --> 00:31:41.915
+Right, here's how I'd work it.
+
+530
+00:31:42.735 --> 00:31:46.909
+First, Statement 1: to offset bought protection you sell protection.
+
+531
+00:31:46.909 --> 00:31:48.628
+Buying more doubles the bet.
+
+532
+00:31:48.628 --> 00:31:49.242
+Incorrect.
+
+533
+00:31:49.862 --> 00:31:52.505
+Then, Statement 2: a CDS is two-sided,
+
+534
+00:31:52.505 --> 00:31:55.705
+so the seller’s loss mirrors the buyer’s gain.
+
+535
+00:31:55.705 --> 00:31:56.261
+Correct.
+
+536
+00:31:57.431 --> 00:31:58.665
+Which one would you pick?
+
+537
+00:31:58.665 --> 00:32:00.293
+Let us check each option in turn.
+
+538
+00:32:02.113 --> 00:32:04.685
+A is incorrect because Statement 1 is wrong:
+
+539
+00:32:04.685 --> 00:32:08.952
+the fund must sell protection with the same maturity to lock in its gain.
+
+540
+00:32:09.572 --> 00:32:12.798
+B is correct because the seller’s position is the mirror
+
+541
+00:32:12.798 --> 00:32:16.140
+image of the fund’s, so its loss is about the fund’s gain.
+
+542
+00:32:16.760 --> 00:32:19.275
+C is incorrect because Statement 1 is wrong.
+
+543
+00:32:19.895 --> 00:32:21.199
+So the answer is B.
+
+544
+00:32:21.819 --> 00:32:23.867
+Remember it: Widen: buyer wins.
+
+545
+00:32:23.867 --> 00:32:25.255
+Offset to lock it in.
+
+546
+00:32:25.875 --> 00:32:27.253
+Time: 20 seconds.
+
+547
+00:32:27.873 --> 00:32:28.788
+Still unsure?
+
+548
+00:32:28.788 --> 00:32:33.719
+Rewatch the CDS lesson on upfront payment, price and changes in value.
+
+549
+00:32:35.489 --> 00:32:36.289
+That's case 3.
+
+550
+00:32:36.289 --> 00:32:38.172
+Check your answers against these.
+
+551
+00:32:38.792 --> 00:32:40.322
+Here is what this case trained.
+
+552
+00:32:42.492 --> 00:32:46.026
+Upfront = protection leg − premium leg.
+
+553
+00:32:46.026 --> 00:32:48.291
+Positive: the buyer pays.
+
+554
+00:32:48.291 --> 00:32:51.101
+Spread = protection ÷ duration.
+
+555
+00:32:51.721 --> 00:32:55.130
+Shortcut: (spread − coupon) × duration.
+
+556
+00:32:55.130 --> 00:32:57.053
+Price = 100 − upfront.
+
+557
+00:32:57.053 --> 00:32:59.413
+Brackets on the calculator.
+
+558
+00:33:00.033 --> 00:33:02.472
+The coupon moves money, not the spread.
+
+559
+00:33:02.472 --> 00:33:05.287
+Hazard up or recovery down widens the spread.
+
+560
+00:33:05.907 --> 00:33:09.331
+Buyer gains Δspread × duration × notional.
+
+561
+00:33:09.331 --> 00:33:13.978
+Offset to lock it in; near maturity, value heads to zero.
+
+562
+00:33:14.598 --> 00:33:18.302
+Next: LOS 4, hedging, long/short and curve trades.

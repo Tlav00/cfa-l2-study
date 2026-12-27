@@ -1,0 +1,581 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.814
+This whole module really asks one question.
+
+2
+00:00:02.814 --> 00:00:06.323
+How much is a bond's chance of default worth, in pounds?
+
+3
+00:00:06.943 --> 00:00:09.292
+Think about how an insurer prices cover.
+
+4
+00:00:09.292 --> 00:00:13.109
+It takes the chance of a claim, times how big the claim would be,
+
+5
+00:00:13.109 --> 00:00:15.810
+for each year, and discounts it back to today.
+
+6
+00:00:16.430 --> 00:00:20.028
+Pricing default risk on a bond works exactly the same way.
+
+7
+00:00:20.028 --> 00:00:24.494
+The chance of default, times what you'd lose, for each year, discounted.
+
+8
+00:00:24.494 --> 00:00:28.774
+Add it all up and you get the credit valuation adjustment, the C V A.
+
+9
+00:00:28.774 --> 00:00:31.875
+It's what credit risk knocks off the bond's price.
+
+10
+00:00:32.495 --> 00:00:34.712
+You already know this from work.
+
+11
+00:00:34.712 --> 00:00:39.769
+It's the same idea as I F R S nine expected credit losses on a loan book.
+
+12
+00:00:39.769 --> 00:00:44.271
+Probability of default, times loss given default, times exposure.
+
+13
+00:00:44.891 --> 00:00:47.496
+So let's take the three ingredients one at a time.
+
+14
+00:00:48.866 --> 00:00:49.695
+Here they are.
+
+15
+00:00:49.695 --> 00:00:52.534
+First, expected exposure: how much you'd have at
+
+16
+00:00:52.534 --> 00:00:55.315
+stake if default happened on a particular date.
+
+17
+00:00:55.935 --> 00:00:58.553
+Second, loss given default: how much of that
+
+18
+00:00:58.553 --> 00:01:01.410
+you'd actually lose, after whatever you recover.
+
+19
+00:01:02.030 --> 00:01:06.150
+Third, the probability of default: how likely it is to happen in that year.
+
+20
+00:01:06.770 --> 00:01:10.817
+Multiply the loss given default by the probability of default,
+
+21
+00:01:10.817 --> 00:01:13.690
+and you get the expected loss for that year.
+
+22
+00:01:13.690 --> 00:01:19.173
+Discount each year's expected loss back to today, add them up, and that's the C V A.
+
+23
+00:01:20.543 --> 00:01:23.102
+Expected exposure is what you'd have at stake
+
+24
+00:01:23.102 --> 00:01:25.489
+if the borrower defaulted on a given date.
+
+25
+00:01:25.489 --> 00:01:27.820
+For a bond, that's what the bond would be
+
+26
+00:01:27.820 --> 00:01:30.492
+worth on that date, plus the coupon that's due.
+
+27
+00:01:31.112 --> 00:01:35.434
+We'll use one example all the way through this module: Castlemere Energy.
+
+28
+00:01:35.434 --> 00:01:38.690
+A four-year bond paying four and a half percent a year,
+
+29
+00:01:38.690 --> 00:01:40.999
+with government rates at three percent.
+
+30
+00:01:41.619 --> 00:01:43.974
+Say default hits at the end of year one.
+
+31
+00:01:43.974 --> 00:01:46.919
+You're owed that year's coupon, four pounds fifty.
+
+32
+00:01:47.539 --> 00:01:50.485
+And you lose your claim on everything still to come.
+
+33
+00:01:50.485 --> 00:01:52.865
+At three percent, those remaining payments
+
+34
+00:01:52.865 --> 00:01:55.528
+are worth about a hundred and four twenty-four.
+
+35
+00:01:56.148 --> 00:02:01.147
+Add the two, and the exposure at year one is about a hundred and eight seventy-four.
+
+36
+00:02:01.147 --> 00:02:04.658
+It shrinks a little each year, as there's less left to pay.
+
+37
+00:02:04.658 --> 00:02:08.050
+By year four, it's just the final hundred and four fifty.
+
+38
+00:02:09.420 --> 00:02:12.401
+Here's the exposure on the B A two plus.
+
+39
+00:02:12.401 --> 00:02:15.979
+At the end of year one, three payments are left.
+
+40
+00:02:15.979 --> 00:02:17.470
+Second, clear T V M.
+
+41
+00:02:17.470 --> 00:02:18.141
+Three, N.
+
+42
+00:02:18.141 --> 00:02:19.333
+Three, I over Y.
+
+43
+00:02:19.333 --> 00:02:21.047
+Four point five, P M T.
+
+44
+00:02:21.047 --> 00:02:22.165
+A hundred, F V.
+
+45
+00:02:22.165 --> 00:02:25.892
+Compute P V: minus a hundred and four twenty-four.
+
+46
+00:02:26.512 --> 00:02:30.242
+Change the sign, then add the four fifty coupon due at year one.
+
+47
+00:02:30.242 --> 00:02:32.165
+A hundred and eight seventy-four.
+
+48
+00:02:33.535 --> 00:02:34.716
+Second ingredient.
+
+49
+00:02:34.716 --> 00:02:37.797
+Loss given default is what you'd actually lose.
+
+50
+00:02:37.797 --> 00:02:41.272
+It's the exposure, times one minus the recovery rate.
+
+51
+00:02:41.892 --> 00:02:44.482
+Castlemere's recovery rate is forty percent.
+
+52
+00:02:44.482 --> 00:02:47.543
+So if it defaulted in year one, you'd get back about
+
+53
+00:02:47.543 --> 00:02:50.898
+forty-three fifty of your hundred and eight seventy-four.
+
+54
+00:02:51.518 --> 00:02:56.885
+The other sixty percent, about sixty-five twenty-five, is the loss given default.
+
+55
+00:02:56.885 --> 00:02:59.999
+Sixty percent is also called the loss severity.
+
+56
+00:03:00.619 --> 00:03:02.824
+Recovery depends on where you sit.
+
+57
+00:03:02.824 --> 00:03:06.260
+Senior secured bonds recover more, so they lose less.
+
+58
+00:03:06.260 --> 00:03:09.566
+Subordinated bonds recover less, so they lose more.
+
+59
+00:03:10.186 --> 00:03:11.336
+One trap to watch.
+
+60
+00:03:11.336 --> 00:03:13.828
+The forty percent is what you get back.
+
+61
+00:03:13.828 --> 00:03:15.617
+The loss is the other sixty.
+
+62
+00:03:15.617 --> 00:03:18.301
+Mixing those up is a classic wrong answer.
+
+63
+00:03:19.671 --> 00:03:21.637
+Third, the probability of default.
+
+64
+00:03:21.637 --> 00:03:24.702
+It's built from a hazard rate, which is the chance of
+
+65
+00:03:24.702 --> 00:03:28.114
+default in a year, given the borrower has made it that far.
+
+66
+00:03:28.734 --> 00:03:31.163
+Say the hazard rate is one and a half percent.
+
+67
+00:03:31.163 --> 00:03:34.755
+In year one, the chance of default is simply one and a half percent,
+
+68
+00:03:34.755 --> 00:03:38.980
+so there's a ninety-eight and a half percent chance of getting through the year.
+
+69
+00:03:39.600 --> 00:03:43.101
+In year two, you can only default if you survived year one.
+
+70
+00:03:43.101 --> 00:03:47.373
+So the chance is one and a half percent of that ninety-eight and a half,
+
+71
+00:03:47.373 --> 00:03:50.280
+which is one point four seven seven five percent.
+
+72
+00:03:50.900 --> 00:03:51.513
+And so on.
+
+73
+00:03:51.513 --> 00:03:54.513
+Each year's chance of default is the hazard rate,
+
+74
+00:03:54.513 --> 00:03:56.963
+times the chance you've survived so far.
+
+75
+00:03:57.583 --> 00:04:00.293
+So the yearly probability drifts down a little.
+
+76
+00:04:00.293 --> 00:04:02.484
+Not because the issuer gets any safer,
+
+77
+00:04:02.484 --> 00:04:05.713
+but because there's a little less of it left to default.
+
+78
+00:04:05.713 --> 00:04:08.192
+Picture a game where one and a half percent
+
+79
+00:04:08.192 --> 00:04:10.614
+of the players get knocked out each round.
+
+80
+00:04:10.614 --> 00:04:12.978
+Fewer players left means fewer knockouts.
+
+81
+00:04:14.348 --> 00:04:15.531
+On the calculator.
+
+82
+00:04:15.531 --> 00:04:20.199
+Year two's default probability is nought point oh one five times nought
+
+83
+00:04:20.199 --> 00:04:24.539
+point nine eight five, equals: about one point four eight percent.
+
+84
+00:04:25.159 --> 00:04:27.755
+For a later year, use the y to the x key.
+
+85
+00:04:27.755 --> 00:04:32.884
+Surviving three years is nought point nine eight five, y to the x, three, equals.
+
+86
+00:04:33.504 --> 00:04:37.439
+Then carry straight on: times nought point oh one five, equals.
+
+87
+00:04:37.439 --> 00:04:42.123
+That's year four's default probability, about one point four three percent.
+
+88
+00:04:43.493 --> 00:04:45.909
+Now put the three together for year one.
+
+89
+00:04:45.909 --> 00:04:50.259
+The loss given default, sixty-five twenty-five, times the one and a half
+
+90
+00:04:50.259 --> 00:04:54.971
+percent chance of default, gives an expected loss of about ninety-eight pence.
+
+91
+00:04:55.591 --> 00:04:58.274
+Discount that back a year at the government rate,
+
+92
+00:04:58.274 --> 00:05:00.737
+and it's worth about ninety-five pence today.
+
+93
+00:05:01.357 --> 00:05:03.959
+Do the same for every year and add them up.
+
+94
+00:05:03.959 --> 00:05:07.892
+For Castlemere, the C V A comes to about three pounds forty-nine.
+
+95
+00:05:08.512 --> 00:05:11.334
+The bond's fair value is what it would be worth
+
+96
+00:05:11.334 --> 00:05:13.976
+with no chance of default, minus that C V A.
+
+97
+00:05:13.976 --> 00:05:18.660
+Learning outcome five builds the full table and turns it into a credit spread.
+
+98
+00:05:19.280 --> 00:05:24.088
+So think of the C V A as the insurance premium on the bond's default risk.
+
+99
+00:05:24.088 --> 00:05:26.167
+Except you don't pay it in cash.
+
+100
+00:05:26.167 --> 00:05:28.636
+You pay it by accepting a lower price.
+
+101
+00:05:30.006 --> 00:05:31.791
+One question the exam likes.
+
+102
+00:05:31.791 --> 00:05:34.277
+Which default probabilities do you use?
+
+103
+00:05:34.897 --> 00:05:37.773
+For pricing, you use risk-neutral probabilities.
+
+104
+00:05:37.773 --> 00:05:40.050
+Those are backed out of market prices.
+
+105
+00:05:40.670 --> 00:05:43.549
+And they're higher than historical default rates.
+
+106
+00:05:43.549 --> 00:05:47.309
+That's because bond prices don't just pay for the expected loss.
+
+107
+00:05:47.309 --> 00:05:52.244
+They also pay investors for bearing the risk, and for the bond being harder to sell.
+
+108
+00:05:52.864 --> 00:05:56.706
+Historical default rates are what you'd use for risk management.
+
+109
+00:05:56.706 --> 00:05:59.888
+And the name C V A comes from bank derivatives desks,
+
+110
+00:05:59.888 --> 00:06:04.810
+which knock it off a derivative's value for the risk that the other side defaults.
+
+111
+00:06:06.180 --> 00:06:09.366
+Before you try some, here are the four traps that catch people.
+
+112
+00:06:09.986 --> 00:06:13.887
+Using the recovery rate as the loss, when it's what you get back.
+
+113
+00:06:13.887 --> 00:06:18.927
+Using the hazard rate for every year, when later years need the survival adjustment.
+
+114
+00:06:18.927 --> 00:06:21.268
+Leaving out the coupon in the exposure.
+
+115
+00:06:21.268 --> 00:06:25.168
+And adding up the expected losses without discounting them first.
+
+116
+00:06:26.538 --> 00:06:27.156
+Your turn.
+
+117
+00:06:27.156 --> 00:06:29.196
+The hazard rate is three percent.
+
+118
+00:06:29.196 --> 00:06:32.038
+What's the probability of default in year two,
+
+119
+00:06:32.038 --> 00:06:34.449
+and the chance of surviving both years?
+
+120
+00:06:34.449 --> 00:06:35.994
+Pause if you need longer.
+
+121
+00:06:44.133 --> 00:06:47.763
+To default in year two, you have to survive year one first.
+
+122
+00:06:47.763 --> 00:06:52.870
+So it's three percent of ninety-seven percent, which is two point nine one percent.
+
+123
+00:06:52.870 --> 00:06:56.192
+And surviving both years is ninety-seven percent times
+
+124
+00:06:56.192 --> 00:06:59.515
+ninety-seven percent, about ninety-four point oh nine.
+
+125
+00:07:00.885 --> 00:07:01.443
+One more.
+
+126
+00:07:01.443 --> 00:07:04.547
+A bond's exposure at a date is a hundred and four,
+
+127
+00:07:04.547 --> 00:07:07.030
+and the recovery rate is thirty percent.
+
+128
+00:07:07.030 --> 00:07:10.258
+The probability of default that year is two percent.
+
+129
+00:07:10.258 --> 00:07:13.672
+What are the loss given default, and the expected loss?
+
+130
+00:07:21.812 --> 00:07:24.194
+You lose seventy percent, not thirty.
+
+131
+00:07:24.194 --> 00:07:27.219
+So the loss given default is a hundred and four
+
+132
+00:07:27.219 --> 00:07:30.696
+times nought point seven, which is seventy-two eighty.
+
+133
+00:07:30.696 --> 00:07:35.266
+Times the two percent chance, the expected loss is about one forty-six.
+
+134
+00:07:36.636 --> 00:07:38.029
+So, four things to keep.
+
+135
+00:07:38.649 --> 00:07:38.893
+One.
+
+136
+00:07:38.893 --> 00:07:41.149
+Expected exposure is what's at stake:
+
+137
+00:07:41.149 --> 00:07:44.075
+the bond's value on a date, plus the coupon due.
+
+138
+00:07:44.695 --> 00:07:44.959
+Two.
+
+139
+00:07:44.959 --> 00:07:49.585
+Loss given default is the exposure, times one minus the recovery rate.
+
+140
+00:07:50.205 --> 00:07:50.579
+Three.
+
+141
+00:07:50.579 --> 00:07:53.939
+Each year's probability of default is the hazard rate,
+
+142
+00:07:53.939 --> 00:07:56.241
+times the chance of surviving so far.
+
+143
+00:07:56.861 --> 00:07:57.472
+And four.
+
+144
+00:07:57.472 --> 00:08:01.549
+The C V A is the present value of all those expected losses.
+
+145
+00:08:01.549 --> 00:08:05.898
+Next up, learning outcome two, credit scores and credit ratings.

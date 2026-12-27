@@ -1,0 +1,645 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.771
+Before the credit material, a quick refresher.
+
+2
+00:00:02.771 --> 00:00:06.055
+A corporate bond's yield is really two things stacked up.
+
+3
+00:00:06.055 --> 00:00:08.648
+The government yield, which is the safe rate,
+
+4
+00:00:08.648 --> 00:00:11.990
+and on top of it, a credit spread for the risk of default.
+
+5
+00:00:12.610 --> 00:00:15.883
+When that credit spread widens, the bond's price falls,
+
+6
+00:00:15.883 --> 00:00:20.228
+and it falls by exactly the same duration maths you learned at level one.
+
+7
+00:00:20.848 --> 00:00:23.539
+So the whole module leans on three tools.
+
+8
+00:00:23.539 --> 00:00:25.508
+Price, duration and convexity.
+
+9
+00:00:25.508 --> 00:00:28.264
+Let's rebuild each one with a single bond.
+
+10
+00:00:29.634 --> 00:00:32.136
+Before we start, set up your B A two plus.
+
+11
+00:00:32.136 --> 00:00:35.591
+You only do this once, and from here on, every calculation
+
+12
+00:00:35.591 --> 00:00:39.284
+in these videos is followed by the fast way on the calculator.
+
+13
+00:00:39.904 --> 00:00:41.700
+Second, format, four, enter.
+
+14
+00:00:41.700 --> 00:00:46.382
+That shows four decimal places, which you need for default probabilities.
+
+15
+00:00:47.002 --> 00:00:52.439
+Then arrow down four times to C H N, and press second, set, until it says A O S.
+
+16
+00:00:52.439 --> 00:00:53.323
+Second, quit.
+
+17
+00:00:53.323 --> 00:00:56.993
+In chain mode, two plus three times four gives twenty.
+
+18
+00:00:56.993 --> 00:01:00.527
+In A O S, it gives fourteen, which is what you want.
+
+19
+00:01:01.147 --> 00:01:04.380
+Next, second, P over Y, one, enter, second, quit.
+
+20
+00:01:04.380 --> 00:01:06.954
+It comes set to twelve payments a year,
+
+21
+00:01:06.954 --> 00:01:10.385
+which quietly breaks every bond with annual coupons.
+
+22
+00:01:11.005 --> 00:01:16.976
+And the habit that saves the most marks: clear the T V M keys before every question.
+
+23
+00:01:16.976 --> 00:01:18.397
+Second, clear T V M.
+
+24
+00:01:19.767 --> 00:01:20.752
+Start with price.
+
+25
+00:01:20.752 --> 00:01:24.342
+Take a five-year bond paying a four percent coupon every year,
+
+26
+00:01:24.342 --> 00:01:27.412
+and say the market yield is three and a half percent.
+
+27
+00:01:28.032 --> 00:01:32.432
+It pays four pounds a year for four years, then a hundred and four at the end.
+
+28
+00:01:32.432 --> 00:01:36.155
+To price it, you discount each payment back to today at the yield.
+
+29
+00:01:36.775 --> 00:01:40.350
+The first four pounds is worth about three eighty-six today.
+
+30
+00:01:40.350 --> 00:01:44.580
+Each later payment is worth a bit less, because you wait longer for it.
+
+31
+00:01:44.580 --> 00:01:48.810
+And the final hundred and four is worth about eighty-seven fifty-seven.
+
+32
+00:01:49.430 --> 00:01:53.761
+Add them up, and the bond is worth about a hundred and two pounds twenty-six.
+
+33
+00:01:53.761 --> 00:01:56.967
+It's above a hundred because the four percent coupon pays
+
+34
+00:01:56.967 --> 00:02:00.117
+more than the three and a half percent the market wants.
+
+35
+00:02:00.737 --> 00:02:03.053
+So price is just answering one question.
+
+36
+00:02:03.053 --> 00:02:06.354
+What are all the future payments worth, in today's money?
+
+37
+00:02:07.724 --> 00:02:10.222
+Here's the price the fast way.
+
+38
+00:02:10.222 --> 00:02:11.887
+Second, clear T V M.
+
+39
+00:02:11.887 --> 00:02:12.553
+Five, N.
+
+40
+00:02:12.553 --> 00:02:14.801
+Three point five, I over Y.
+
+41
+00:02:14.801 --> 00:02:15.801
+Four, P M T.
+
+42
+00:02:15.801 --> 00:02:17.050
+A hundred, F V.
+
+43
+00:02:17.050 --> 00:02:18.049
+Compute P V.
+
+44
+00:02:18.669 --> 00:02:20.829
+Minus a hundred and two twenty-six.
+
+45
+00:02:20.829 --> 00:02:23.360
+The minus sign just means you pay it out.
+
+46
+00:02:23.360 --> 00:02:25.952
+The price is a hundred and two twenty-six.
+
+47
+00:02:27.322 --> 00:02:28.779
+Next, Macaulay duration.
+
+48
+00:02:28.779 --> 00:02:31.935
+It's the average time until you get your money back,
+
+49
+00:02:31.935 --> 00:02:36.001
+where each year is weighted by how much its payment is worth today.
+
+50
+00:02:36.621 --> 00:02:38.947
+Here are those present values as bars.
+
+51
+00:02:38.947 --> 00:02:43.478
+The four small coupons, and then the big final payment towering over them.
+
+52
+00:02:44.098 --> 00:02:48.978
+Multiply each year by its present value, add them up, and divide by the price.
+
+53
+00:02:48.978 --> 00:02:51.544
+You get about four point six three years.
+
+54
+00:02:52.164 --> 00:02:53.731
+Think of it like a seesaw.
+
+55
+00:02:53.731 --> 00:02:57.707
+The balance point sits right up near year five, because that final
+
+56
+00:02:57.707 --> 00:03:01.503
+hundred and four pounds outweighs all the coupons put together.
+
+57
+00:03:02.873 --> 00:03:05.126
+Macaulay duration is about time.
+
+58
+00:03:05.126 --> 00:03:09.351
+To turn it into a sensitivity, divide by one plus the yield.
+
+59
+00:03:09.351 --> 00:03:13.364
+Four point six three, divided by one point oh three five,
+
+60
+00:03:13.364 --> 00:03:15.546
+is about four point four eight.
+
+61
+00:03:15.546 --> 00:03:17.588
+That's the modified duration.
+
+62
+00:03:18.208 --> 00:03:21.563
+It means a one percentage point rise in yields knocks
+
+63
+00:03:21.563 --> 00:03:24.728
+about four point four eight percent off the price.
+
+64
+00:03:24.728 --> 00:03:28.399
+And a fall in yields of the same size adds about the same.
+
+65
+00:03:29.019 --> 00:03:32.883
+In pounds, on a holding of a million pounds, a one percent move
+
+66
+00:03:32.883 --> 00:03:36.932
+in yields is worth about forty-four thousand eight hundred pounds.
+
+67
+00:03:36.932 --> 00:03:40.919
+A single basis point is worth about four hundred and forty-eight.
+
+68
+00:03:41.539 --> 00:03:44.012
+So think of duration as the bond's lever.
+
+69
+00:03:44.012 --> 00:03:47.390
+It tells you how hard the price swings when yields move.
+
+70
+00:03:48.760 --> 00:03:50.168
+Duration has one flaw.
+
+71
+00:03:50.168 --> 00:03:54.133
+It treats the link between price and yield as a straight line.
+
+72
+00:03:54.133 --> 00:03:55.669
+In reality it's a curve.
+
+73
+00:03:56.289 --> 00:03:59.867
+Here's the real price of our bond at every yield, in blue.
+
+74
+00:03:59.867 --> 00:04:00.422
+It bends.
+
+75
+00:04:01.042 --> 00:04:03.615
+And here's what duration predicts, in orange.
+
+76
+00:04:03.615 --> 00:04:07.274
+A straight line, touching the curve at three and a half percent.
+
+77
+00:04:07.894 --> 00:04:11.510
+Notice the real price sits above the line on both sides.
+
+78
+00:04:11.510 --> 00:04:15.642
+When yields rise, the price falls a bit less than duration says.
+
+79
+00:04:15.642 --> 00:04:18.096
+When yields fall, it rises a bit more.
+
+80
+00:04:18.096 --> 00:04:20.808
+That green gap is what convexity captures.
+
+81
+00:04:21.428 --> 00:04:25.001
+So duration on its own always underestimates the price.
+
+82
+00:04:25.001 --> 00:04:27.794
+Convexity measures how much the line bends.
+
+83
+00:04:27.794 --> 00:04:31.041
+For this bond, it's about twenty-five point three.
+
+84
+00:04:32.411 --> 00:04:36.553
+So the full estimate is duration, plus a small convexity correction.
+
+85
+00:04:37.173 --> 00:04:40.562
+Say yields rise fifty basis points, to four percent.
+
+86
+00:04:40.562 --> 00:04:44.472
+Duration says minus four point four eight times nought point
+
+87
+00:04:44.472 --> 00:04:48.513
+nought nought five, which is minus two point two four percent.
+
+88
+00:04:49.133 --> 00:04:52.557
+Then add half the convexity times the change squared.
+
+89
+00:04:52.557 --> 00:04:56.241
+That's only about plus nought point nought three percent.
+
+90
+00:04:56.241 --> 00:05:00.376
+So the estimate is minus two point two one, and the actual price
+
+91
+00:05:00.376 --> 00:05:04.641
+at four percent is exactly a hundred, a fall of two point two one.
+
+92
+00:05:04.641 --> 00:05:05.158
+Spot on.
+
+93
+00:05:05.778 --> 00:05:08.533
+If yields fall fifty basis points instead,
+
+94
+00:05:08.533 --> 00:05:12.666
+duration gives plus two point two four, convexity adds the same
+
+95
+00:05:12.666 --> 00:05:16.865
+nought point nought three, and you get plus two point two seven.
+
+96
+00:05:16.865 --> 00:05:18.045
+Again, it matches.
+
+97
+00:05:18.665 --> 00:05:21.741
+Notice the convexity term was added both times.
+
+98
+00:05:21.741 --> 00:05:27.042
+That's because the change in yield gets squared, and a square is always positive.
+
+99
+00:05:27.042 --> 00:05:30.445
+For a plain bond, convexity is always a small bonus.
+
+100
+00:05:31.815 --> 00:05:33.529
+One more version you'll see.
+
+101
+00:05:33.529 --> 00:05:36.958
+Effective duration gets the same number a different way.
+
+102
+00:05:36.958 --> 00:05:41.980
+Instead of a formula, you reprice the bond with yields nudged down, and nudged up.
+
+103
+00:05:42.600 --> 00:05:46.567
+At three percent, the bond's worth a hundred and four fifty-eight.
+
+104
+00:05:46.567 --> 00:05:48.852
+At four percent, it's worth a hundred.
+
+105
+00:05:48.852 --> 00:05:53.601
+Take the difference, and divide by two times the starting price times the move.
+
+106
+00:05:54.221 --> 00:05:56.473
+You get four point four eight again.
+
+107
+00:05:56.473 --> 00:05:58.912
+For a plain bond, the two always match.
+
+108
+00:05:58.912 --> 00:06:03.352
+Effective duration matters for bonds with options, like callable bonds,
+
+109
+00:06:03.352 --> 00:06:06.792
+where the cash flows themselves change when rates move.
+
+110
+00:06:08.162 --> 00:06:10.691
+Effective duration, the fast way.
+
+111
+00:06:10.691 --> 00:06:14.445
+Second, clear T V M, then five N, three I over Y,
+
+112
+00:06:14.445 --> 00:06:17.434
+four P M T, a hundred F V, compute P V.
+
+113
+00:06:17.434 --> 00:06:19.809
+A hundred and four fifty-eight.
+
+114
+00:06:20.429 --> 00:06:23.654
+The other numbers stay in, so for the higher yield,
+
+115
+00:06:23.654 --> 00:06:26.690
+just type four, I over Y, and compute P V again.
+
+116
+00:06:26.690 --> 00:06:27.323
+A hundred.
+
+117
+00:06:27.943 --> 00:06:32.868
+Then the formula in one line: a hundred and four fifty-eight minus a hundred,
+
+118
+00:06:32.868 --> 00:06:37.985
+divided by two times a hundred and two twenty-six times nought point oh oh five.
+
+119
+00:06:37.985 --> 00:06:39.392
+Four point four eight.
+
+120
+00:06:40.762 --> 00:06:42.945
+Here's why all this matters for credit.
+
+121
+00:06:42.945 --> 00:06:46.417
+A bond's yield is the government yield plus its credit spread.
+
+122
+00:06:47.037 --> 00:06:51.453
+So if only the credit spread moves, you use exactly the same maths.
+
+123
+00:06:51.453 --> 00:06:56.924
+The price changes by about minus the modified duration, times the change in spread.
+
+124
+00:06:57.544 --> 00:07:01.676
+If a bond's spread widens by forty basis points, and its modified
+
+125
+00:07:01.676 --> 00:07:06.317
+duration is five and a half, its price falls about two point two percent.
+
+126
+00:07:06.317 --> 00:07:11.149
+Learning outcome three uses exactly this to work out what a downgrade costs.
+
+127
+00:07:11.769 --> 00:07:14.472
+And duration bites hardest on long bonds.
+
+128
+00:07:14.472 --> 00:07:18.163
+After the UK mini-budget in September twenty twenty-two,
+
+129
+00:07:18.163 --> 00:07:22.778
+long gilt yields jumped by more than a percentage point in a few days.
+
+130
+00:07:22.778 --> 00:07:26.601
+Long gilts have huge durations, so their prices collapsed,
+
+131
+00:07:26.601 --> 00:07:30.886
+and that forced pension funds using L D I into emergency selling.
+
+132
+00:07:32.256 --> 00:07:32.954
+Your turn.
+
+133
+00:07:32.954 --> 00:07:37.351
+A bond has a modified duration of five, and convexity of forty.
+
+134
+00:07:37.351 --> 00:07:39.794
+Yields rise a hundred basis points.
+
+135
+00:07:39.794 --> 00:07:42.865
+Estimate the percentage change in its price.
+
+136
+00:07:42.865 --> 00:07:44.610
+Pause if you need longer.
+
+137
+00:07:52.750 --> 00:07:53.741
+Duration first.
+
+138
+00:07:53.741 --> 00:07:57.901
+Minus five times nought point nought one is minus five percent.
+
+139
+00:07:57.901 --> 00:07:58.891
+Then convexity.
+
+140
+00:07:58.891 --> 00:08:02.391
+Half of forty, times nought point nought one squared,
+
+141
+00:08:02.391 --> 00:08:04.569
+is plus nought point two percent.
+
+142
+00:08:04.569 --> 00:08:07.871
+So the estimate is minus four point eight percent.
+
+143
+00:08:09.241 --> 00:08:09.838
+One more.
+
+144
+00:08:09.838 --> 00:08:12.692
+A bond has a Macaulay duration of six point
+
+145
+00:08:12.692 --> 00:08:15.611
+two four years, and a yield of four percent.
+
+146
+00:08:15.611 --> 00:08:19.128
+Then its credit spread widens by thirty basis points.
+
+147
+00:08:19.128 --> 00:08:23.840
+What's its modified duration, and roughly how much does the price fall?
+
+148
+00:08:31.980 --> 00:08:34.478
+Divide Macaulay by one plus the yield.
+
+149
+00:08:34.478 --> 00:08:37.699
+Six point two four over one point oh four is six.
+
+150
+00:08:37.699 --> 00:08:41.446
+Then the spread move: minus six times nought point nought
+
+151
+00:08:41.446 --> 00:08:44.865
+nought three is about minus one point eight percent.
+
+152
+00:08:46.235 --> 00:08:47.628
+So, four things to keep.
+
+153
+00:08:48.248 --> 00:08:48.488
+One.
+
+154
+00:08:48.488 --> 00:08:52.024
+A bond's price is every cash flow, discounted at the yield.
+
+155
+00:08:52.644 --> 00:08:52.899
+Two.
+
+156
+00:08:52.899 --> 00:08:58.047
+Modified duration is the percentage price change for a one percent move in yield.
+
+157
+00:08:58.667 --> 00:08:59.030
+Three.
+
+158
+00:08:59.030 --> 00:09:03.380
+Convexity is a small correction, and for a plain bond it's always added.
+
+159
+00:09:04.000 --> 00:09:04.587
+And four.
+
+160
+00:09:04.587 --> 00:09:09.282
+When a credit spread widens, the price falls by the same duration maths.
+
+161
+00:09:09.282 --> 00:09:13.912
+Next up, learning outcome one, the ingredients of expected credit loss.

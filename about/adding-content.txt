@@ -1,7 +1,7 @@
 CFA Level II study site: how to add new material (read this first, Claude)
 ==========================================================================
 
-This artifact is Tolu's private CFA Level II study site. It works on his phone and desktop.
+This is Tolu's private CFA Level II study site. It works on his phone and desktop.
 index.html is the shell, app.js draws every view, and content.json says what appears where.
 It lives in the GitHub repo Tlav00/cfa-l2-study and GitHub Pages serves it from the main
 branch at https://tlav00.github.io/cfa-l2-study/. To add material: attach the repo, add or
@@ -12,7 +12,7 @@ What lives where
   content.json         The 10 topics, the 51 modules in his tracker's order (with their LOS),
                        and the materials of every module that has been built.
   v/<id>.mp4           Small web copies of the videos (each under 31 MiB; see "Videos").
-  v/<id>.vtt           Subtitles for a video (WebVTT). Optional.
+  v/<id>.vtt.txt       Subtitles for a video (WebVTT, saved with .txt on the end). Optional.
   qb/<key>.html        QBanks in the official Level II item-set layout.
   practice/<id>.html   Item-set pages, drills, end-of-chapter question pages.
   fb/<code>.json       Formula bank cards for one module (format below).
@@ -31,7 +31,6 @@ Adding a module that has been built
                    "ch": [ {"t": seconds, "title": "chapter title"} ] } ],
       "practice": [ {"id": "...", "kind": "qbank|itemsets|eoc|drill", "title": "...",
                      "file": "qb/....html or practice/....html", "key": "its localStorage key"} ],
-      "links": [ {"title": "Study guide", "url": "https://claude.ai/artifact/..."} ],
       "formulas": "fb/<code>.json"
     Video ids: <code>-l01 (lesson for LOS 1), <code>-l99 (calculator video), <code>-e0 (the
     every-formula video), <code>-e<words> (other end-of-chapter videos), <code>-p1 (practice 1),
@@ -39,9 +38,14 @@ Adding a module that has been built
     "Practice 1: ...", and for cat "exam" "LOS 1: ..." or "End-of-topic exam".
     Order inside each cat is the order the site shows them in.
  3. A new mixed or midpoint QBank goes in the top-level "mixed" list instead.
+    Ethics sets go in the top-level "ethics" list: they show on every Ethics module and in Practice.
  4. Set "updated" to today's date. Commit the files and content.json together, then push.
 
 Videos
+  Look: plain white background (#FFFFFF), dark text, navy accents, white cards with a thin grey
+  border, no paper texture, the same as the site and every existing video. Question videos keep
+  the case on the left and the answers so far along the bottom. Give every video chapters.
+  If you render them yourself, draw them straight at the web settings below.
   ffmpeg -i in.mp4 -map 0:v:0 -map 0:a:0 -vf fps=5 -c:v libx264 -preset medium -tune stillimage
          -crf 34 -g 600 -pix_fmt yuv420p -c:a aac -b:a 32k -ar 24000 -ac 1 -movflags +faststart out.mp4
   Use fps=10 and -crf 33 for lessons, end-of-chapter and practice videos (they move more).

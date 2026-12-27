@@ -1,0 +1,521 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.219
+A bond's yield is what you'd earn if nothing changes.
+
+2
+00:00:03.219 --> 00:00:06.025
+But over a year, its credit rating might change.
+
+3
+00:00:06.645 --> 00:00:07.784
+It could be upgraded.
+
+4
+00:00:07.784 --> 00:00:12.012
+That's fairly unlikely, and when it happens, the spread only narrows a little.
+
+5
+00:00:12.632 --> 00:00:14.159
+Or it could be downgraded.
+
+6
+00:00:14.159 --> 00:00:17.155
+That's more likely, and the spread can widen a lot,
+
+7
+00:00:17.155 --> 00:00:19.328
+especially if it falls a few notches.
+
+8
+00:00:19.948 --> 00:00:22.747
+Because the risks are lopsided, the return you
+
+9
+00:00:22.747 --> 00:00:25.668
+should actually expect is a bit below the yield.
+
+10
+00:00:25.668 --> 00:00:29.197
+This learning outcome is about working out how much below.
+
+11
+00:00:30.567 --> 00:00:33.065
+The tool for this is a transition matrix.
+
+12
+00:00:33.065 --> 00:00:35.746
+It's a table of the chances that a bond with
+
+13
+00:00:35.746 --> 00:00:38.549
+one rating ends the year at each other rating.
+
+14
+00:00:39.169 --> 00:00:41.823
+Here's the row for a bond rated single A today.
+
+15
+00:00:41.823 --> 00:00:46.059
+There's a ninety percent chance it's still single A at the end of the year.
+
+16
+00:00:46.679 --> 00:00:50.566
+A small chance it's upgraded, two and a half percent to double A,
+
+17
+00:00:50.566 --> 00:00:52.778
+and a tenth of a percent to triple A.
+
+18
+00:00:52.778 --> 00:00:56.007
+And a bigger chance it slips: six percent to triple B,
+
+19
+00:00:56.007 --> 00:00:58.339
+and smaller chances of falling further.
+
+20
+00:00:58.959 --> 00:01:02.438
+A full matrix has a row like this for every starting rating,
+
+21
+00:01:02.438 --> 00:01:04.874
+and each row adds up to a hundred percent.
+
+22
+00:01:05.494 --> 00:01:08.929
+Now, each rating comes with a typical credit spread.
+
+23
+00:01:08.929 --> 00:01:12.959
+Single A bonds trade about one percent over government bonds.
+
+24
+00:01:12.959 --> 00:01:14.941
+Triple B, about one point six.
+
+25
+00:01:14.941 --> 00:01:18.045
+And the further down you go, the wider it gets.
+
+26
+00:01:19.415 --> 00:01:22.304
+To turn a rating change into a price change,
+
+27
+00:01:22.304 --> 00:01:25.062
+use the duration maths from the refresher.
+
+28
+00:01:25.062 --> 00:01:30.511
+The price changes by about minus the modified duration, times the change in spread.
+
+29
+00:01:31.131 --> 00:01:35.142
+Our bond yields four point two percent, with a spread of one percent,
+
+30
+00:01:35.142 --> 00:01:38.979
+and a modified duration of six point eight at the end of the year.
+
+31
+00:01:39.599 --> 00:01:44.726
+If it's downgraded to triple B, its spread goes from one percent to one point six.
+
+32
+00:01:44.726 --> 00:01:47.790
+That's a change of plus nought point six percent.
+
+33
+00:01:48.410 --> 00:01:52.527
+So its price falls by about six point eight times nought point six,
+
+34
+00:01:52.527 --> 00:01:55.169
+which is about four point oh eight percent.
+
+35
+00:01:55.169 --> 00:01:57.750
+One notch down, and you lose four percent.
+
+36
+00:01:58.370 --> 00:02:00.496
+That's exactly the refresher maths.
+
+37
+00:02:00.496 --> 00:02:04.868
+When only the spread moves, the price moves by duration times that move.
+
+38
+00:02:06.238 --> 00:02:08.323
+Now do that for every possible rating,
+
+39
+00:02:08.323 --> 00:02:11.395
+and weight each price change by its chance of happening.
+
+40
+00:02:12.015 --> 00:02:15.521
+Staying at single A changes nothing, so it contributes zero,
+
+41
+00:02:15.521 --> 00:02:17.799
+even though it's ninety percent likely.
+
+42
+00:02:18.419 --> 00:02:22.137
+An upgrade to double A narrows the spread by nought point three,
+
+43
+00:02:22.137 --> 00:02:24.285
+so the price rises about two percent.
+
+44
+00:02:24.285 --> 00:02:27.189
+But that only has a two and a half percent chance,
+
+45
+00:02:27.189 --> 00:02:30.035
+so it adds just nought point nought five percent.
+
+46
+00:02:30.655 --> 00:02:32.376
+Triple A would be a bigger gain,
+
+47
+00:02:32.376 --> 00:02:35.602
+but with a one in a thousand chance, it adds almost nothing.
+
+48
+00:02:36.222 --> 00:02:37.473
+Now the downgrades.
+
+49
+00:02:37.473 --> 00:02:40.371
+Triple B: minus four point oh eight percent,
+
+50
+00:02:40.371 --> 00:02:44.585
+times a six percent chance, is minus nought point two four five.
+
+51
+00:02:44.585 --> 00:02:47.878
+That one row costs more than all the upgrades add.
+
+52
+00:02:48.498 --> 00:02:49.946
+Then the bigger falls.
+
+53
+00:02:49.946 --> 00:02:52.907
+Double B, single B and triple C are unlikely,
+
+54
+00:02:52.907 --> 00:02:56.725
+but each one is a huge price drop, so they still cost you.
+
+55
+00:02:57.345 --> 00:03:00.844
+Add up the last column, and the expected price change from
+
+56
+00:03:00.844 --> 00:03:04.465
+rating moves is about minus nought point four eight percent.
+
+57
+00:03:05.835 --> 00:03:07.883
+Here's the same thing as a picture.
+
+58
+00:03:07.883 --> 00:03:09.756
+The green bars are the upgrades.
+
+59
+00:03:09.756 --> 00:03:10.985
+They barely register.
+
+60
+00:03:11.605 --> 00:03:13.504
+The red bars are the downgrades.
+
+61
+00:03:13.504 --> 00:03:17.834
+Much bigger, and the biggest one is the plain one-notch slip to triple B.
+
+62
+00:03:18.454 --> 00:03:21.328
+A six percent chance of falling one notch costs
+
+63
+00:03:21.328 --> 00:03:24.447
+you more than all the upgrade chances put together.
+
+64
+00:03:24.447 --> 00:03:26.831
+That's the lopsidedness in one picture.
+
+65
+00:03:28.202 --> 00:03:32.078
+So the expected return is the yield, four point two percent,
+
+66
+00:03:32.078 --> 00:03:36.278
+plus that expected price change of minus nought point four eight.
+
+67
+00:03:36.278 --> 00:03:38.604
+About three point seven two percent.
+
+68
+00:03:39.224 --> 00:03:43.129
+In plain English, the yield is what you'd earn if nothing happened.
+
+69
+00:03:43.129 --> 00:03:46.392
+But slipping down a notch is likelier than climbing one,
+
+70
+00:03:46.392 --> 00:03:50.997
+and slipping costs more, so the return you should really expect is a bit lower.
+
+71
+00:03:51.617 --> 00:03:56.781
+For one big move, you can add a convexity correction, the same way as the refresher.
+
+72
+00:03:56.781 --> 00:04:00.470
+For the downgrade to triple B, with convexity of fifty-five,
+
+73
+00:04:00.470 --> 00:04:05.328
+it softens the loss from four point oh eight percent to three point nine eight.
+
+74
+00:04:06.698 --> 00:04:10.364
+Here's that whole table in one line on the B A two plus.
+
+75
+00:04:10.364 --> 00:04:14.490
+It needs A O S mode, which does multiplication before addition.
+
+76
+00:04:14.490 --> 00:04:16.978
+If you haven't set it: second, format,
+
+77
+00:04:16.978 --> 00:04:20.186
+arrow down four times, second, set, second, quit.
+
+78
+00:04:20.806 --> 00:04:24.554
+Four point two, minus six point eight, times, open bracket.
+
+79
+00:04:24.554 --> 00:04:27.158
+Then each chance times its spread change:
+
+80
+00:04:27.158 --> 00:04:30.968
+nought point oh oh one times nought point five, change sign.
+
+81
+00:04:30.968 --> 00:04:35.287
+Plus nought point oh two five times nought point three, change sign.
+
+82
+00:04:35.287 --> 00:04:36.875
+Plus the four downgrades.
+
+83
+00:04:36.875 --> 00:04:38.272
+Close bracket, equals.
+
+84
+00:04:38.272 --> 00:04:39.987
+Three point seven two four.
+
+85
+00:04:40.607 --> 00:04:42.404
+Only the rows that move count.
+
+86
+00:04:42.404 --> 00:04:46.895
+The ninety percent that stays at single A adds nothing, so you can skip it.
+
+87
+00:04:48.265 --> 00:04:50.019
+A few traps before you try one.
+
+88
+00:04:50.639 --> 00:04:54.540
+Dropping the minus sign, when a wider spread means a lower price.
+
+89
+00:04:54.540 --> 00:04:57.841
+Using the new spread, rather than the change in spread.
+
+90
+00:04:57.841 --> 00:05:01.023
+Forgetting to weight each price change by its chance.
+
+91
+00:05:01.023 --> 00:05:02.583
+And ignoring the upgrades.
+
+92
+00:05:02.583 --> 00:05:04.744
+They're small, but they still count.
+
+93
+00:05:05.364 --> 00:05:09.104
+In the exam, the wrong answers usually leave out the upgrades,
+
+94
+00:05:09.104 --> 00:05:12.423
+or just give you the yield, as if ratings never change.
+
+95
+00:05:13.793 --> 00:05:14.376
+Your turn.
+
+96
+00:05:14.376 --> 00:05:18.111
+A single A bond yields four and a half percent, with a spread of
+
+97
+00:05:18.111 --> 00:05:22.021
+one percent and a modified duration of five at the end of the year.
+
+98
+00:05:22.021 --> 00:05:26.222
+Over the year, there's a three percent chance it's upgraded to double A,
+
+99
+00:05:26.222 --> 00:05:29.899
+ninety-two percent it stays, four percent it drops to triple B,
+
+100
+00:05:29.899 --> 00:05:32.058
+and one percent it drops to double B.
+
+101
+00:05:32.058 --> 00:05:33.634
+What's its expected return?
+
+102
+00:05:33.634 --> 00:05:35.326
+Take your time with this one.
+
+103
+00:05:46.466 --> 00:05:47.329
+Upgrade first.
+
+104
+00:05:47.329 --> 00:05:52.322
+The spread narrows nought point three, so the price rises one and a half percent,
+
+105
+00:05:52.322 --> 00:05:56.328
+times a three percent chance, plus nought point nought four five.
+
+106
+00:05:56.328 --> 00:05:59.410
+The triple B downgrade: price falls three percent,
+
+107
+00:05:59.410 --> 00:06:02.307
+times four percent, minus nought point one two.
+
+108
+00:06:02.927 --> 00:06:05.640
+And double B: price falls eleven percent,
+
+109
+00:06:05.640 --> 00:06:08.685
+times one percent, minus nought point one one.
+
+110
+00:06:08.685 --> 00:06:11.795
+Add them up: minus nought point one eight five.
+
+111
+00:06:11.795 --> 00:06:15.832
+So the expected return is about four point three two percent.
+
+112
+00:06:17.202 --> 00:06:18.459
+Last one, in words.
+
+113
+00:06:18.459 --> 00:06:21.434
+Why does the chance of rating changes usually
+
+114
+00:06:21.434 --> 00:06:24.475
+pull a bond's expected return below its yield?
+
+115
+00:06:30.615 --> 00:06:32.725
+Because rating moves are lopsided.
+
+116
+00:06:32.725 --> 00:06:36.385
+Downgrades are more likely than upgrades, and spreads widen
+
+117
+00:06:36.385 --> 00:06:39.797
+far more on a downgrade than they narrow on an upgrade.
+
+118
+00:06:39.797 --> 00:06:43.085
+So the probability-weighted price change is negative.
+
+119
+00:06:44.455 --> 00:06:45.849
+So, four things to keep.
+
+120
+00:06:46.469 --> 00:06:46.703
+One.
+
+121
+00:06:46.703 --> 00:06:49.863
+A transition matrix gives you the chance of ending the
+
+122
+00:06:49.863 --> 00:06:53.140
+year at each rating, and each rating has its own spread.
+
+123
+00:06:53.760 --> 00:06:54.016
+Two.
+
+124
+00:06:54.016 --> 00:06:59.013
+A change in spread moves the price by about minus duration, times that change.
+
+125
+00:06:59.633 --> 00:07:00.011
+Three.
+
+126
+00:07:00.011 --> 00:07:02.085
+The expected return is the yield,
+
+127
+00:07:02.085 --> 00:07:05.604
+plus every possible price change weighted by its chance.
+
+128
+00:07:06.224 --> 00:07:06.787
+And four.
+
+129
+00:07:06.787 --> 00:07:11.417
+Downgrades usually outweigh upgrades, so expect a bit less than the yield.
+
+130
+00:07:11.417 --> 00:07:15.858
+Next up, learning outcome four, the two main ways of modelling default.

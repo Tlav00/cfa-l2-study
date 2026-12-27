@@ -1,0 +1,437 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.544
+There are two ways to model default, and an analogy makes the difference obvious.
+
+2
+00:00:05.164 --> 00:00:07.635
+A mechanic looks at your car and says it'll
+
+3
+00:00:07.635 --> 00:00:10.106
+break down because the brake pads are worn.
+
+4
+00:00:10.106 --> 00:00:11.658
+That explains why it fails.
+
+5
+00:00:11.658 --> 00:00:13.152
+That's a structural model.
+
+6
+00:00:13.772 --> 00:00:16.553
+An insurer says cars like yours break down at
+
+7
+00:00:16.553 --> 00:00:19.335
+about two percent a year, and more in winter.
+
+8
+00:00:19.335 --> 00:00:23.476
+It doesn't know why your car fails, just how often cars like it do.
+
+9
+00:00:23.476 --> 00:00:25.206
+That's a reduced-form model.
+
+10
+00:00:25.826 --> 00:00:28.691
+Same question, answered two very different ways.
+
+11
+00:00:28.691 --> 00:00:30.958
+Let's take the structural model first.
+
+12
+00:00:32.328 --> 00:00:36.183
+The structural model starts from the company's balance sheet.
+
+13
+00:00:36.183 --> 00:00:38.585
+Picture a company with assets worth V,
+
+14
+00:00:38.585 --> 00:00:42.187
+and one zero-coupon debt of a hundred, due on a set date.
+
+15
+00:00:42.807 --> 00:00:45.612
+If the assets end up worth a hundred and thirty,
+
+16
+00:00:45.612 --> 00:00:47.833
+the company simply repays the hundred.
+
+17
+00:00:47.833 --> 00:00:52.274
+Bondholders get their hundred, and shareholders keep the thirty that's left.
+
+18
+00:00:52.894 --> 00:00:55.500
+But if the assets end up worth only seventy,
+
+19
+00:00:55.500 --> 00:00:57.869
+the shareholders walk away with nothing.
+
+20
+00:00:57.869 --> 00:01:00.119
+They can't lose more than they put in.
+
+21
+00:01:00.119 --> 00:01:04.265
+The bondholders take the assets, so they get seventy, and lose thirty.
+
+22
+00:01:04.885 --> 00:01:07.980
+So in this model, default happens for a clear reason.
+
+23
+00:01:07.980 --> 00:01:10.316
+The assets are worth less than the debt.
+
+24
+00:01:11.686 --> 00:01:13.464
+Here's that as a payoff picture.
+
+25
+00:01:13.464 --> 00:01:17.689
+Along the bottom, the value of the company's assets when the debt falls due.
+
+26
+00:01:18.309 --> 00:01:22.405
+Bondholders, in blue, get whatever the assets are worth, up to a hundred.
+
+27
+00:01:22.405 --> 00:01:26.445
+Beyond that, they're capped at a hundred, however well the company does.
+
+28
+00:01:27.065 --> 00:01:29.751
+Shareholders, in orange, get nothing until the
+
+29
+00:01:29.751 --> 00:01:32.787
+assets pass a hundred, and then everything above it.
+
+30
+00:01:33.407 --> 00:01:36.184
+If that orange shape looks familiar, it should.
+
+31
+00:01:36.184 --> 00:01:38.607
+It's exactly the payoff of a call option.
+
+32
+00:01:39.977 --> 00:01:43.752
+So, shareholders own a call option on the company's assets,
+
+33
+00:01:43.752 --> 00:01:45.863
+with a strike price of a hundred.
+
+34
+00:01:45.863 --> 00:01:49.383
+Limited liability means they can't lose more than zero,
+
+35
+00:01:49.383 --> 00:01:51.622
+but there's no limit on the upside.
+
+36
+00:01:52.242 --> 00:01:54.607
+Bondholders are in a different position.
+
+37
+00:01:54.607 --> 00:01:59.396
+Their bond is like risk-free debt of a hundred, minus a put option on the assets.
+
+38
+00:02:00.016 --> 00:02:01.817
+Who did they sell that put to?
+
+39
+00:02:01.817 --> 00:02:02.838
+The shareholders.
+
+40
+00:02:02.838 --> 00:02:05.840
+By defaulting, shareholders can in effect hand the
+
+41
+00:02:05.840 --> 00:02:08.962
+assets to the bondholders, instead of repaying them.
+
+42
+00:02:08.962 --> 00:02:11.244
+That's exactly what a put lets you do.
+
+43
+00:02:11.864 --> 00:02:14.743
+And that's why riskier assets make debt worth less.
+
+44
+00:02:14.743 --> 00:02:17.960
+The more volatile the assets, the more that put is worth,
+
+45
+00:02:17.960 --> 00:02:21.008
+and the more value it takes away from the bondholders.
+
+46
+00:02:22.378 --> 00:02:25.560
+The structural model rests on some big assumptions.
+
+47
+00:02:25.560 --> 00:02:30.175
+The company's assets trade in a frictionless market with lognormal values,
+
+48
+00:02:30.175 --> 00:02:34.666
+the risk-free rate is constant, and there's one simple zero-coupon debt.
+
+49
+00:02:35.286 --> 00:02:38.203
+Its strengths: it explains why default happens,
+
+50
+00:02:38.203 --> 00:02:41.803
+it's built on option pricing, and it's useful to insiders,
+
+51
+00:02:41.803 --> 00:02:45.712
+like a bank or a regulator, who can see the full balance sheet.
+
+52
+00:02:46.332 --> 00:02:49.454
+Its big weakness: a company's assets don't trade,
+
+53
+00:02:49.454 --> 00:02:52.767
+so you can't actually see their value or volatility.
+
+54
+00:02:52.767 --> 00:02:57.100
+It also misses off-balance-sheet debts and messy capital structures.
+
+55
+00:02:57.720 --> 00:03:00.909
+In practice, banks use Moody's K M V style distance
+
+56
+00:03:00.909 --> 00:03:03.972
+to default measures, which are structural models.
+
+57
+00:03:03.972 --> 00:03:06.849
+They get round the weakness by backing out the
+
+58
+00:03:06.849 --> 00:03:09.850
+asset value and volatility from the share price.
+
+59
+00:03:11.220 --> 00:03:15.287
+The reduced-form model doesn't try to explain why default happens.
+
+60
+00:03:15.287 --> 00:03:19.662
+It treats default as an outside event that simply arrives at some rate.
+
+61
+00:03:19.662 --> 00:03:22.928
+That's the hazard rate, just like in the C V A table.
+
+62
+00:03:23.548 --> 00:03:26.243
+The clever part is that the hazard rate can
+
+63
+00:03:26.243 --> 00:03:28.875
+depend on things you can actually observe.
+
+64
+00:03:28.875 --> 00:03:33.701
+The state of the economy, interest rates, the company's own financial ratios.
+
+65
+00:03:34.321 --> 00:03:36.799
+So in a recession, the hazard rate goes up.
+
+66
+00:03:36.799 --> 00:03:40.833
+And notice it never needs to know what the company's assets are worth.
+
+67
+00:03:42.203 --> 00:03:46.688
+The reduced-form model assumes the company's zero-coupon bonds trade in a
+
+68
+00:03:46.688 --> 00:03:50.927
+frictionless market, and that the risk-free rate, the hazard rate and
+
+69
+00:03:50.927 --> 00:03:55.596
+recovery can all change over time, with the hazard rate tied to the economy.
+
+70
+00:03:56.216 --> 00:04:00.340
+Its strengths are the mirror image of the structural model's weakness.
+
+71
+00:04:00.340 --> 00:04:04.465
+It only uses inputs you can see, so it can be fitted to market prices.
+
+72
+00:04:04.465 --> 00:04:06.468
+It can reflect the business cycle.
+
+73
+00:04:06.468 --> 00:04:08.649
+And it needs no private company data.
+
+74
+00:04:09.269 --> 00:04:12.496
+Its weaknesses: it doesn't explain why default happens,
+
+75
+00:04:12.496 --> 00:04:17.133
+and its hazard rate estimates need back-testing to check they actually hold up.
+
+76
+00:04:18.503 --> 00:04:19.634
+So who uses which?
+
+77
+00:04:19.634 --> 00:04:23.281
+A bank lending to a company it knows well, or a regulator,
+
+78
+00:04:23.281 --> 00:04:27.682
+can use a structural model, because it can see the full balance sheet.
+
+79
+00:04:28.302 --> 00:04:32.191
+An outside bond investor usually uses a reduced-form model,
+
+80
+00:04:32.191 --> 00:04:36.408
+because it can be fitted to prices and data that anyone can see.
+
+81
+00:04:37.028 --> 00:04:39.221
+In the exam, watch for the clues.
+
+82
+00:04:39.221 --> 00:04:43.874
+Comparing assets with debt, or talk of a put option, means structural.
+
+83
+00:04:43.874 --> 00:04:48.526
+Default arriving at a rate tied to observable data means reduced-form.
+
+84
+00:04:49.896 --> 00:04:50.509
+Your turn.
+
+85
+00:04:50.509 --> 00:04:53.696
+A company's zero-coupon debt of a hundred falls due.
+
+86
+00:04:53.696 --> 00:04:58.477
+What do shareholders and bondholders each get if the assets are worth seventy?
+
+87
+00:04:58.477 --> 00:05:00.989
+And if they're worth a hundred and fifty?
+
+88
+00:05:08.129 --> 00:05:11.331
+At seventy, the shareholders walk away with nothing,
+
+89
+00:05:11.331 --> 00:05:14.717
+and the bondholders take the seventy, a loss of thirty.
+
+90
+00:05:14.717 --> 00:05:17.857
+At a hundred and fifty, the debt is repaid in full,
+
+91
+00:05:17.857 --> 00:05:21.428
+so bondholders get a hundred, and shareholders keep fifty.
+
+92
+00:05:22.798 --> 00:05:23.351
+One more.
+
+93
+00:05:23.351 --> 00:05:25.868
+In the structural model, what option have
+
+94
+00:05:25.868 --> 00:05:28.692
+the bondholders effectively sold, and to whom?
+
+95
+00:05:34.832 --> 00:05:38.608
+A put option on the company's assets, sold to the shareholders,
+
+96
+00:05:38.608 --> 00:05:41.305
+with a strike equal to the debt's face value.
+
+97
+00:05:41.305 --> 00:05:45.919
+By defaulting, the shareholders can hand over the assets instead of repaying.
+
+98
+00:05:47.289 --> 00:05:48.683
+So, four things to keep.
+
+99
+00:05:49.303 --> 00:05:49.527
+One.
+
+100
+00:05:49.527 --> 00:05:53.739
+In a structural model, default happens when the assets fall below the debt.
+
+101
+00:05:54.359 --> 00:05:54.615
+Two.
+
+102
+00:05:54.615 --> 00:05:59.997
+Equity is a call option on the assets, and risky debt is risk-free debt minus a put.
+
+103
+00:06:00.617 --> 00:06:00.989
+Three.
+
+104
+00:06:00.989 --> 00:06:03.780
+In a reduced-form model, default just arrives
+
+105
+00:06:03.780 --> 00:06:06.571
+at a hazard rate, linked to data you can see.
+
+106
+00:06:07.191 --> 00:06:07.773
+And four.
+
+107
+00:06:07.773 --> 00:06:12.750
+Insiders can use structural models, while outside investors use reduced-form.
+
+108
+00:06:12.750 --> 00:06:16.047
+Next up, learning outcome five, where you build the
+
+109
+00:06:16.047 --> 00:06:19.279
+full C V A table and turn it into a credit spread.

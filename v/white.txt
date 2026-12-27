@@ -19,3 +19,16 @@ cd-p4
 cd-x01
 cd-x02
 ts-p3
+cd-x03
+cd-x04
+cd-x05
+cd-xm
+cr-l00
+cr-l01
+cr-l02
+cr-l03
+cr-l04
+cr-l05
+cr-l06
+cr-l07
+cr-l08
