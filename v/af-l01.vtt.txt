@@ -1,241 +1,313 @@
 WEBVTT
 
-00:00.120 --> 00:02.304
+1
+00:00:00.120 --> 00:00:02.304
 This module starts with one question.
 
-00:02.304 --> 00:06.258
+2
+00:00:02.304 --> 00:00:06.258
 What is a bond worth, if nobody can make free money from its price?
 
-00:06.878 --> 00:09.852
+3
+00:00:06.878 --> 00:00:09.852
 An arbitrage is a trade that makes a sure profit,
 
-00:09.852 --> 00:12.038
+4
+00:00:09.852 --> 00:00:12.038
 with none of your own money at risk.
 
-00:12.038 --> 00:15.740
+5
+00:00:12.038 --> 00:00:15.740
 In a market full of people hunting for them, they don't last.
 
-00:15.740 --> 00:19.625
+6
+00:00:15.740 --> 00:00:19.625
 Everyone piles in, and prices move until the free money is gone.
 
-00:20.245 --> 00:25.243
+7
+00:00:20.245 --> 00:00:25.243
 So the right value for a bond is the price that leaves no sure profit for anyone.
 
-00:25.243 --> 00:27.217
+8
+00:00:25.243 --> 00:00:27.217
 That's its arbitrage-free value.
 
-00:27.837 --> 00:29.492
+9
+00:00:27.837 --> 00:00:29.492
 Think of a concert ticket.
 
-00:29.492 --> 00:33.564
+10
+00:00:29.492 --> 00:00:33.564
 If it's forty pounds at the box office and forty-five on resale,
 
-00:33.564 --> 00:36.300
+11
+00:00:33.564 --> 00:00:36.300
 people buy and resell until the gap closes.
 
-00:36.300 --> 00:39.100
+12
+00:00:36.300 --> 00:00:39.100
 Where it closes is the arbitrage-free price.
 
-00:40.470 --> 00:42.642
+13
+00:00:40.470 --> 00:00:42.642
 The exam names two kinds of arbitrage.
 
-00:43.262 --> 00:47.628
+14
+00:00:43.262 --> 00:00:47.628
 The first is value additivity, also called the law of one price.
 
-00:47.628 --> 00:51.926
+15
+00:00:47.628 --> 00:00:51.926
 Two things with exactly the same cash flows must cost the same.
 
-00:51.926 --> 00:56.975
+16
+00:00:51.926 --> 00:00:56.975
 A coupon bond is just a bundle of zero-coupon bonds, one for each payment.
 
-00:56.975 --> 01:00.114
+17
+00:00:56.975 --> 00:01:00.114
 So it must cost exactly what the bundle costs.
 
-01:00.734 --> 01:02.212
+18
+00:01:00.734 --> 00:01:02.212
 The second is dominance.
 
-01:02.212 --> 01:06.954
+19
+00:01:02.212 --> 00:01:06.954
 If one security pays more than another whatever happens, it has to cost more.
 
-01:06.954 --> 01:10.958
+20
+00:01:06.954 --> 00:01:10.958
 If it doesn't, you buy the one that pays more and sell the other.
 
-01:11.578 --> 01:15.543
-In everyday terms: a meal deal can't stay dearer than the sandwich,
+21
+00:01:11.578 --> 00:01:14.380
+In everyday terms: a meal deal can't stay dearer
 
-01:15.543 --> 01:17.614
-crisps and drink bought separately.
+22
+00:01:14.380 --> 00:01:17.532
+than the sandwich, crisps and drink bought separately.
 
-01:17.614 --> 01:19.508
+23
+00:01:17.532 --> 00:01:19.399
 People would just buy the parts.
 
-01:20.878 --> 01:22.787
+24
+00:01:20.769 --> 00:01:22.678
 Here's the example we'll use.
 
-01:22.787 --> 01:27.263
+25
+00:01:22.678 --> 00:01:27.154
 Nadia, an analyst at Halsey Capital, is looking at government bonds.
 
-01:27.263 --> 01:32.133
+26
+00:01:27.154 --> 00:01:32.025
 Zero-coupon government bonds trade at these prices, per one of face value.
 
-01:32.753 --> 01:36.892
+27
+00:01:32.645 --> 00:01:36.783
 A three-year government bond pays a four percent coupon once a year.
 
-01:36.892 --> 01:39.691
+28
+00:01:36.783 --> 00:01:39.582
 So it pays four, four, and a hundred and four.
 
-01:39.691 --> 01:44.073
-That's the same as four of the one-year zero, four of the two-year zero,
+29
+00:01:39.582 --> 00:01:42.321
+That's the same as four of the one-year zero,
 
-01:44.073 --> 01:46.872
-and a hundred and four of the three-year zero.
+30
+00:01:42.321 --> 00:01:46.764
+four of the two-year zero, and a hundred and four of the three-year zero.
 
-01:47.492 --> 01:52.075
-Add up what those cost: three point nine two, plus three point eight one,
+31
+00:01:47.384 --> 00:01:50.198
+Add up what those cost: three point nine two,
 
-01:52.075 --> 01:54.021
-plus ninety-five point one two.
+32
+00:01:50.198 --> 00:01:53.887
+plus three point eight one, plus ninety-five point one two.
 
-01:54.021 --> 01:56.218
+33
+00:01:53.887 --> 00:01:56.076
 A hundred and two point eight five.
 
-01:56.218 --> 01:58.666
+34
+00:01:56.076 --> 00:01:58.515
 That's the bond's arbitrage-free value.
 
-01:59.286 --> 02:01.342
-On the calculator, in A O S mode,
+35
+00:01:59.135 --> 00:02:03.469
+On the calculator, in A O S mode, it's one line: four times point nine
 
-02:01.342 --> 02:05.143
-it's one line: four times point nine eight oh three nine two,
+36
+00:02:03.469 --> 00:02:08.175
+eight oh three nine two, plus four times point nine five one six nine eight,
 
-02:05.143 --> 02:08.321
-plus four times point nine five one six nine eight,
-
-02:08.321 --> 02:12.870
+37
+00:02:08.175 --> 00:02:12.695
 plus a hundred and four times point nine one four five nine nine, equals.
 
-02:14.240 --> 02:16.307
+38
+00:02:14.065 --> 00:02:16.132
 Now suppose the market price is wrong.
 
-02:16.927 --> 02:21.037
+39
+00:02:16.752 --> 00:02:20.862
 If the bond trades at a hundred and two point two oh, it's too cheap.
 
-02:21.037 --> 02:23.301
+40
+00:02:20.862 --> 00:02:23.126
 Buy it, strip it into the three zeros,
 
-02:23.301 --> 02:26.458
+41
+00:02:23.126 --> 00:02:26.283
 and sell them for a hundred and two point eight five.
 
-02:26.458 --> 02:29.615
+42
+00:02:26.283 --> 00:02:29.440
 That's a profit of nought point six five per hundred.
 
-02:30.235 --> 02:34.127
+43
+00:02:30.060 --> 00:02:33.952
 If it trades at a hundred and three point three oh, it's too dear.
 
-02:34.127 --> 02:35.070
+44
+00:02:33.952 --> 00:02:34.895
 Do the opposite.
 
-02:35.070 --> 02:38.549
+45
+00:02:34.895 --> 00:02:38.374
 Buy the three zeros for a hundred and two point eight five,
 
-02:38.549 --> 02:42.618
+46
+00:02:38.374 --> 00:02:42.442
 put them back together into the bond, which is called reconstituting,
 
-02:42.618 --> 02:45.448
+47
+00:02:42.442 --> 00:02:45.273
 and sell it for a hundred and three point three.
 
-02:45.448 --> 02:47.276
+48
+00:02:45.273 --> 00:02:47.101
 Profit, nought point four five.
 
-02:47.896 --> 02:49.498
+49
+00:02:47.721 --> 00:02:49.323
 Either way there's no risk.
 
-02:49.498 --> 02:54.067
+50
+00:02:49.323 --> 00:02:53.892
 The cash flows you receive match the ones you owe, whatever happens to rates.
 
-02:54.067 --> 02:58.873
+51
+00:02:53.892 --> 00:02:58.698
 The profit is just the gap between the market price and the arbitrage-free value.
 
-03:00.243 --> 03:02.554
+52
+00:03:00.068 --> 00:03:02.379
 This idea runs through the whole module.
 
-03:03.174 --> 03:07.767
+53
+00:03:02.999 --> 00:03:07.538
 Every model you'll meet is built to be arbitrage-free: the binomial tree,
 
-03:07.767 --> 03:12.422
+54
+00:03:07.538 --> 00:03:12.140
 pathwise valuation, Monte Carlo, and the term structure models at the end.
 
-03:13.042 --> 03:18.173
-In practice, that means the model prices the benchmark government bonds exactly
+55
+00:03:12.760 --> 00:03:15.357
+In practice, that means the model prices
 
-03:18.173 --> 03:18.562
-right.
+56
+00:03:15.357 --> 00:03:18.280
+the benchmark government bonds exactly right.
 
-03:19.182 --> 03:22.739
+57
+00:03:18.900 --> 00:03:22.457
 Because a model that got those wrong could itself be arbitraged.
 
-03:22.739 --> 03:25.295
+58
+00:03:22.457 --> 00:03:25.013
 You'd trade against it and make a sure profit.
 
-03:26.665 --> 03:27.255
+59
+00:03:26.383 --> 00:03:26.972
 Your turn.
 
-03:27.255 --> 03:31.794
-Zero-coupon bonds are worth nought point nine seven five six for one year and
+60
+00:03:26.972 --> 00:03:31.276
+Zero-coupon bonds are worth nought point nine seven five six for one year
 
-03:31.794 --> 03:35.862
-nought point nine four seven oh for two years, per one of face value.
+61
+00:03:31.276 --> 00:03:35.579
+and nought point nine four seven oh for two years, per one of face value.
 
-03:35.862 --> 03:38.338
+62
+00:03:35.579 --> 00:03:38.055
 What's a two-year five percent bond worth?
 
-03:38.338 --> 03:42.405
-And if it trades at a hundred and three point one oh, what do you do,
+63
+00:03:38.055 --> 00:03:41.180
+And if it trades at a hundred and three point one oh,
 
-03:42.405 --> 03:43.702
-and what's the profit?
+64
+00:03:41.180 --> 00:03:43.420
+what do you do, and what's the profit?
 
-03:54.842 --> 03:57.817
-It's five times nought point nine seven five six,
+65
+00:03:54.560 --> 00:03:58.963
+It's five times nought point nine seven five six, plus a hundred and five
 
-03:57.817 --> 04:01.399
-plus a hundred and five times nought point nine four seven,
+66
+00:03:58.963 --> 00:04:03.788
+times nought point nine four seven, which is a hundred and four point three one.
 
-04:01.399 --> 04:04.070
-which is a hundred and four point three one.
-
-04:04.690 --> 04:07.716
+67
+00:04:04.408 --> 00:04:07.433
 At a hundred and three point one oh, it's cheap.
 
-04:07.716 --> 04:10.678
+68
+00:04:07.433 --> 00:04:10.396
 Buy the bond, strip it, and sell the two zeros.
 
-04:10.678 --> 04:13.073
+69
+00:04:10.396 --> 00:04:12.791
 Profit, one point two one per hundred.
 
-04:14.443 --> 04:15.011
+70
+00:04:14.161 --> 00:04:14.729
 To recap.
 
-04:15.011 --> 04:19.051
-An arbitrage is a sure profit with no money of your own at risk,
+71
+00:04:14.729 --> 00:04:17.632
+An arbitrage is a sure profit with no money of
 
-04:19.051 --> 04:20.755
-and markets remove it fast.
+72
+00:04:17.632 --> 00:04:20.473
+your own at risk, and markets remove it fast.
 
-04:21.375 --> 04:25.718
+73
+00:04:21.093 --> 00:04:25.436
 Value additivity says the same cash flows have the same price.
 
-04:25.718 --> 04:28.170
+74
+00:04:25.436 --> 00:04:27.887
 A coupon bond is a bundle of zeros.
 
-04:28.790 --> 04:32.703
+75
+00:04:28.507 --> 00:04:32.420
 Dominance says what pays more in every situation must cost more.
 
-04:33.323 --> 04:37.033
+76
+00:04:33.040 --> 00:04:36.751
 If the bond is cheap, buy it, strip it and sell the zeros.
 
-04:37.033 --> 04:38.888
+77
+00:04:36.751 --> 00:04:38.606
 If it's dear, do the reverse.
 
-04:38.888 --> 04:43.814
+78
+00:04:38.606 --> 00:04:43.531
 Next up, valuing an option-free bond, with spot rates and with forward rates.

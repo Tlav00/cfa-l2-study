@@ -1,199 +1,257 @@
 WEBVTT
 
-00:00.120 --> 00:04.817
+1
+00:00:00.120 --> 00:00:04.817
 Pathwise valuation gets the same answer as backward induction, a different way.
 
-00:05.437 --> 00:07.706
-Instead of walking back through the nodes,
+2
+00:00:05.437 --> 00:00:09.463
+Instead of walking back through the nodes, you list every route rates could
 
-00:07.706 --> 00:11.001
-you list every route rates could take from today to maturity,
+3
+00:00:09.463 --> 00:00:13.811
+take from today to maturity, value the bond along each one, and take the average.
 
-00:11.001 --> 00:13.811
-value the bond along each one, and take the average.
-
-00:14.431 --> 00:18.219
+4
+00:00:14.431 --> 00:00:18.219
 Think of each path as one possible story of what rates do.
 
-00:18.219 --> 00:19.721
+5
+00:00:18.219 --> 00:00:19.721
 Same tree, same answer.
 
-00:21.091 --> 00:25.360
+6
+00:00:21.091 --> 00:00:25.360
 A path is one route through the tree, choosing up or down at each step.
 
-00:25.360 --> 00:30.410
+7
+00:00:25.360 --> 00:00:30.410
 Nadia's tree has rates at years zero, one and two, so there are two choices to make.
 
-00:31.030 --> 00:31.916
+8
+00:00:31.030 --> 00:00:31.916
 Up, then up.
 
-00:32.536 --> 00:33.574
+9
+00:00:32.536 --> 00:00:33.574
 Up, then down.
 
-00:34.194 --> 00:35.081
+10
+00:00:34.194 --> 00:00:35.081
 Down, then up.
 
-00:35.701 --> 00:37.061
+11
+00:00:35.701 --> 00:00:37.061
 And down, then down.
 
-00:37.061 --> 00:37.808
+12
+00:00:37.061 --> 00:00:37.808
 Four paths.
 
-00:38.428 --> 00:42.235
+13
+00:00:38.428 --> 00:00:42.235
 Up-down and down-up end at the same node, but they're different paths,
 
-00:42.235 --> 00:45.008
+14
+00:00:42.235 --> 00:00:45.008
 because the year-one rate on the way was different.
 
-00:45.628 --> 00:51.102
+15
+00:00:45.628 --> 00:00:51.089
 The rule: a bond with N annual cash flows has two to the power N minus one paths.
 
-00:51.102 --> 00:52.318
+16
+00:00:51.089 --> 00:00:52.303
 Three years, four.
 
-00:52.318 --> 00:53.534
+17
+00:00:52.303 --> 00:00:53.516
 Four years, eight.
 
-00:53.534 --> 00:54.886
+18
+00:00:53.516 --> 00:00:54.865
 Five years, sixteen.
 
-00:56.256 --> 01:00.705
-Along each path, you discount each cash flow by every rate it passes through on
+19
+00:00:56.235 --> 00:00:58.713
+Along each path, you discount each cash flow
 
-01:00.705 --> 01:01.269
-that path.
+20
+00:00:58.713 --> 00:01:01.248
+by every rate it passes through on that path.
 
-01:01.889 --> 01:06.326
-Path one, up then up, uses two percent, three point four six six two,
+21
+00:01:01.868 --> 00:01:04.376
+Path one, up then up, uses two percent,
 
-01:06.326 --> 01:08.577
-and five point three six six eight.
+22
+00:01:04.376 --> 00:01:08.556
+three point four six six two, and five point three six six eight.
 
-01:08.577 --> 01:13.143
+23
+00:01:08.556 --> 00:01:13.122
 The bond's worth a hundred and one point two three seven four along it.
 
-01:13.763 --> 01:17.609
+24
+00:01:13.742 --> 00:01:17.652
 Path two, up then down: a hundred and two point four eight eight five.
 
-01:18.229 --> 01:22.268
+25
+00:01:18.272 --> 00:01:22.203
 Path three, down then up: a hundred and three point three five one nine.
 
-01:22.888 --> 01:27.334
-Path four, down then down, with the lowest rates and so the highest value: a
+26
+00:01:22.823 --> 00:01:27.178
+Path four, down then down, with the lowest rates and so the highest value:
 
-01:27.334 --> 01:29.850
-hundred and four point three oh eight nine.
+27
+00:01:27.178 --> 00:01:29.827
+a hundred and four point three oh eight nine.
 
-01:30.470 --> 01:31.551
+28
+00:01:30.447 --> 00:01:31.528
 Average the four.
 
-01:31.551 --> 01:34.413
+29
+00:01:31.528 --> 00:01:34.390
 A hundred and two point eight four six seven.
 
-01:34.413 --> 01:38.420
+30
+00:01:34.390 --> 00:01:38.396
 The same as backward induction, and the same as the spot rates.
 
-01:38.420 --> 01:40.010
+31
+00:01:38.396 --> 00:01:39.986
 Three methods, one value.
 
-01:41.380 --> 01:44.833
+32
+00:01:41.356 --> 00:01:44.809
 On the calculator, path one is one line in A O S mode.
 
-01:44.833 --> 01:47.327
+33
+00:01:44.809 --> 00:01:47.303
 The brackets round each product matter.
 
-01:47.947 --> 01:51.918
-Store it in memory one, then do the other three paths into memories two,
+34
+00:01:47.923 --> 00:01:50.185
+Store it in memory one, then do the other
 
-01:51.918 --> 01:52.745
-three and four.
+35
+00:01:50.185 --> 00:01:52.722
+three paths into memories two, three and four.
 
-01:53.365 --> 01:56.501
+36
+00:01:53.342 --> 00:01:56.477
 Then recall all four, add them, and divide by four.
 
-01:57.120 --> 02:02.238
+37
+00:01:57.097 --> 00:02:02.214
 Leave out the brackets and four divided by one point oh two times one point oh
 
-02:02.238 --> 02:07.420
+38
+00:02:02.214 --> 00:02:07.397
 three four six six two multiplies by the second rate instead of dividing by it.
 
-02:08.790 --> 02:10.150
+39
+00:02:08.767 --> 00:02:10.126
 So why bother with paths?
 
-02:10.150 --> 02:13.141
+40
+00:02:10.126 --> 00:02:13.118
 Because some cash flows depend on the route rates took.
 
-02:13.761 --> 02:16.591
+41
+00:02:13.738 --> 00:02:16.567
 Mortgage-backed securities are the classic case.
 
-02:16.591 --> 02:21.483
+42
+00:02:16.567 --> 00:02:21.459
 Homeowners who already refinanced when rates fell aren't around to refinance again.
 
-02:21.483 --> 02:26.434
+43
+00:02:21.459 --> 00:02:26.410
 So the cash flows depend on the whole history of rates, not just where they are now.
 
-02:26.434 --> 02:30.795
+44
+00:02:26.410 --> 00:02:30.772
 Backward induction only knows which node you're at, not how you got there.
 
-02:31.415 --> 02:34.308
+45
+00:02:31.392 --> 00:02:34.285
 The catch is that the number of paths explodes.
 
-02:34.308 --> 02:38.124
+46
+00:02:34.285 --> 00:02:38.101
 A ten-year bond with annual steps has five hundred and twelve.
 
-02:38.124 --> 02:42.556
+47
+00:02:38.101 --> 00:02:42.532
 A thirty-year mortgage pool with monthly steps has far too many to list.
 
-02:42.556 --> 02:45.818
+48
+00:02:42.532 --> 00:02:45.795
 That's where Monte Carlo comes in, in the next video.
 
-02:47.188 --> 02:47.794
+49
+00:02:47.165 --> 00:02:47.770
 Your turn.
 
-02:47.794 --> 02:51.246
+50
+00:02:47.770 --> 00:02:51.222
 How many paths are there for a four-year annual-pay bond?
 
-02:51.246 --> 02:54.455
+51
+00:02:51.222 --> 00:02:54.431
 And one path has rates of one, two and three percent.
 
-02:54.455 --> 02:57.725
+52
+00:02:54.431 --> 00:02:57.702
 What's a three-year three percent bond worth along it?
 
-03:10.865 --> 03:15.533
-Four years means rates at years zero to three, so three choices: two cubed,
+53
+00:03:10.842 --> 00:03:13.659
+Four years means rates at years zero to three,
 
-03:15.533 --> 03:16.280
-eight paths.
+54
+00:03:13.659 --> 00:03:16.171
+so three choices: two cubed, eight paths.
 
-03:16.900 --> 03:19.963
-And along that path: three over one point oh one,
+55
+00:03:16.791 --> 00:03:21.408
+And along that path: three over one point oh one, plus three over one point
 
-03:19.963 --> 03:23.463
-plus three over one point oh one times one point oh two,
+56
+00:03:21.408 --> 00:03:25.778
+oh one times one point oh two, plus a hundred and three over all three.
 
-03:23.463 --> 03:25.963
-plus a hundred and three over all three.
-
-03:25.963 --> 03:28.088
+57
+00:03:25.778 --> 00:03:27.871
 A hundred and two point nine five.
 
-03:29.458 --> 03:30.049
+58
+00:03:29.241 --> 00:03:29.832
 To recap.
 
-03:30.049 --> 03:34.512
+59
+00:03:29.832 --> 00:03:34.294
 A path is one route from today to maturity, up or down at each step.
 
-03:35.132 --> 03:37.136
+60
+00:03:34.914 --> 00:03:36.918
 There are two to the N minus one of them.
 
-03:37.756 --> 03:40.208
+61
+00:03:37.538 --> 00:03:39.990
 Value the bond along each, and average.
 
-03:40.208 --> 03:42.346
+62
+00:03:39.990 --> 00:03:42.128
 Same answer as backward induction.
 
-03:42.966 --> 03:45.860
+63
+00:03:42.748 --> 00:03:45.643
 You need it when cash flows depend on the route.
 
-03:45.860 --> 03:47.126
+64
+00:03:45.643 --> 00:03:46.909
 Next up, Monte Carlo.

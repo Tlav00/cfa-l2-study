@@ -1,1903 +1,2537 @@
 WEBVTT
 
-00:00.120 --> 00:02.945
+1
+00:00:00.120 --> 00:00:02.945
 Term Structure, LOS 2: exam cases.
 
-00:03.565 --> 00:08.774
-The LOS: describe how zero-coupon rates (spot rates) may be obtained from the par
+2
+00:00:03.565 --> 00:00:06.909
+The LOS: describe how zero-coupon rates (spot rates)
 
-00:08.774 --> 00:10.254
-curve by bootstrapping.
+3
+00:00:06.909 --> 00:00:10.254
+may be obtained from the par curve by bootstrapping.
 
-00:10.874 --> 00:15.775
+4
+00:00:10.874 --> 00:00:15.775
 In plain words: turning the par curve, the coupons that price bonds at 100,
 
-00:15.775 --> 00:19.957
+5
+00:00:15.775 --> 00:00:19.957
 into spot rates, one year at a time, starting from the shortest.
 
-00:20.577 --> 00:25.275
+6
+00:00:20.577 --> 00:00:25.275
 First, the toolkit: every formula and rule you need, with memory tricks.
 
-00:25.275 --> 00:30.040
+7
+00:00:25.275 --> 00:00:30.040
 Then 3 full exam cases, four questions each, laid out like the real exam.
 
-00:30.040 --> 00:34.934
+8
+00:00:30.040 --> 00:00:34.934
 Do each case at exam pace, then I'll show you how to tackle every question.
 
-00:36.904 --> 00:38.670
+9
+00:00:36.904 --> 00:00:38.670
 A par bond prices at 100.
 
-00:38.670 --> 00:40.788
+10
+00:00:38.670 --> 00:00:40.788
 A par bond is worth a hundred.
 
-00:40.788 --> 00:46.649
+11
+00:00:40.788 --> 00:00:46.649
 Its coupon is the par rate, and every cash flow is discounted at its own spot rate.
 
-00:47.269 --> 00:49.447
+12
+00:00:47.269 --> 00:00:49.447
 Bootstrap the 2-year spot rate.
 
-00:49.447 --> 00:53.662
+13
+00:00:49.447 --> 00:00:53.662
 One plus S two, squared, equals one hundred plus the coupon,
 
-00:53.662 --> 00:58.931
+14
+00:00:53.662 --> 00:00:58.931
 divided by one hundred minus the year-one coupon divided by one plus S one.
 
-00:59.551 --> 01:01.087
+15
+00:00:59.551 --> 00:01:01.087
 Bootstrap any year N.
 
-01:01.087 --> 01:05.844
+16
+00:01:01.087 --> 00:01:05.844
 One plus S N, to the power N, equals one hundred plus the coupon,
 
-01:05.844 --> 01:10.673
+17
+00:01:05.844 --> 00:01:10.673
 divided by one hundred minus the value of all the earlier coupons.
 
-01:10.673 --> 01:12.430
+18
+00:01:10.673 --> 00:01:12.430
 Then take the N-th root.
 
-01:13.600 --> 01:15.835
+19
+00:01:13.600 --> 00:01:15.835
 Price of a zero from a spot rate.
 
-01:15.835 --> 01:21.322
+20
+00:01:15.835 --> 00:01:21.322
 Once you have (1 + S N ) to the power of N , the zero price is one division away.
 
-01:22.492 --> 01:25.578
+21
+00:01:22.492 --> 00:01:25.578
 The 1-year spot rate equals the 1-year par rate.
 
-01:25.578 --> 01:29.820
-To remember it: Year one is free: a 1-year bond has one cash flow,
+22
+00:01:25.578 --> 00:01:28.599
+To remember it: Year one is free: a 1-year bond
 
-01:29.820 --> 01:31.942
-so there is nothing to strip out.
+23
+00:01:28.599 --> 00:01:31.942
+has one cash flow, so there is nothing to strip out.
 
-01:32.562 --> 01:35.435
+24
+00:01:32.562 --> 00:01:35.435
 Each spot rate needs every spot rate before it,
 
-01:35.435 --> 01:38.431
+25
+00:01:35.435 --> 00:01:38.431
 so you always work from the shortest maturity up.
 
-01:38.431 --> 01:41.548
+26
+00:01:38.431 --> 00:01:41.548
 To remember it: Bootstrapping is climbing a ladder.
 
-01:41.548 --> 01:45.094
+27
+00:01:41.548 --> 00:01:45.094
 You cannot reach rung 3 without standing on rungs 1 and 2.
 
-01:45.714 --> 01:49.287
+28
+00:01:45.714 --> 00:01:49.287
 Rising par curve: spot rates sit above the par rates,
 
-01:49.287 --> 01:51.512
+29
+00:01:49.287 --> 00:01:51.512
 and the gap widens with maturity.
 
-01:51.512 --> 01:54.208
+30
+00:01:51.512 --> 00:01:54.208
 Falling par curve: spot rates sit below.
 
-01:54.208 --> 01:56.028
+31
+00:01:54.208 --> 00:01:56.028
 Flat par curve: spot = par.
 
-01:56.028 --> 02:01.556
+32
+00:01:56.028 --> 00:02:01.556
 To remember it: The spot curve exaggerates the par curve: same direction, steeper.
 
-02:02.176 --> 02:07.393
-The value left after you strip the earlier coupons is the value of the final
+33
+00:02:02.176 --> 00:02:05.815
+The value left after you strip the earlier coupons is
 
-02:07.393 --> 02:09.384
-payment, 100 + c, not of 100.
+34
+00:02:05.815 --> 00:02:09.384
+the value of the final payment, 100 + c, not of 100.
 
-02:09.384 --> 02:13.435
+35
+00:02:09.384 --> 00:02:13.435
 To remember it: Strip the coupons, keep the last cash flow,
 
-02:13.435 --> 02:16.386
+36
+00:02:13.435 --> 00:02:16.386
 and the last cash flow includes its coupon.
 
-02:17.556 --> 02:20.164
+37
+00:02:17.556 --> 00:02:20.164
 Take the N-th root, not divide by N.
 
-02:20.164 --> 02:23.206
+38
+00:02:20.164 --> 00:02:23.206
 Dividing by N is the classic wrong answer.
 
-02:23.206 --> 02:27.624
+39
+00:02:23.206 --> 00:02:27.624
 To remember it: Growth compounds, so you undo it with a root.
 
-02:27.624 --> 02:29.941
+40
+00:02:27.624 --> 00:02:29.941
 Dividing is for simple interest.
 
-02:30.561 --> 02:32.989
+41
+00:02:30.561 --> 00:02:32.989
 If there is no par bond for a maturity,
 
-02:32.989 --> 02:36.413
+42
+00:02:32.989 --> 00:02:36.413
 you interpolate a par rate before you can bootstrap it.
 
-02:36.413 --> 02:39.774
+43
+00:02:36.413 --> 00:02:39.774
 To remember it: No rung, no climb: fill the gap first.
 
-02:40.944 --> 02:46.399
-When it says “Using the par rates … the 3-year spot rate is closest to”: Strip the
+44
+00:02:40.944 --> 00:02:45.734
+When it says “Using the par rates … the 3-year spot rate is closest to”:
 
-02:46.399 --> 02:50.257
-year-1 and year-2 coupons at S 1 and S 2 , then cube root.
+45
+00:02:45.734 --> 00:02:50.257
+Strip the year-1 and year-2 coupons at S 1 and S 2 , then cube root.
 
-02:50.877 --> 02:56.641
-When it says “the price of a 4-year zero-coupon bond”: 100 ÷ (1 + S 4 ) to the
+46
+00:02:50.877 --> 00:02:54.867
+When it says “the price of a 4-year zero-coupon bond”:
 
-02:56.641 --> 03:00.483
-power of 4 , using the growth factor you just found.
+47
+00:02:54.867 --> 00:03:00.483
+100 ÷ (1 + S 4 ) to the power of 4 , using the growth factor you just found.
 
-03:01.103 --> 03:05.563
-When it says “value the bond using the bootstrapped rates”: Each cash flow at its
+48
+00:03:01.103 --> 00:03:04.352
+When it says “value the bond using the bootstrapped rates”:
 
-03:05.563 --> 03:07.490
-own spot rate, not at the par rate.
+49
+00:03:04.352 --> 00:03:07.490
+Each cash flow at its own spot rate, not at the par rate.
 
-03:08.110 --> 03:12.968
+50
+00:03:08.110 --> 00:03:12.968
 When it says “relative to the par curve, the spot curve”: Same direction, steeper.
 
-03:12.968 --> 03:15.220
+51
+00:03:12.968 --> 00:03:15.220
 Above when rising, below when falling.
 
-03:15.840 --> 03:20.806
-When it says “the one-year forward rate … implied by the par curve”: Bootstrap the
+52
+00:03:15.840 --> 00:03:19.958
+When it says “the one-year forward rate … implied by the par curve”:
 
-03:20.806 --> 03:23.956
-spots first, then divide the growth factors (LOS 1).
+53
+00:03:19.958 --> 00:03:23.956
+Bootstrap the spots first, then divide the growth factors (LOS 1).
 
-03:24.576 --> 03:29.152
-When it says Statements about the method: Par bonds at 100, shortest first,
+54
+00:03:24.576 --> 00:03:27.077
+When it says Statements about the method:
 
-03:29.152 --> 03:30.433
-interpolate any gaps.
+55
+00:03:27.077 --> 00:03:30.433
+Par bonds at 100, shortest first, interpolate any gaps.
 
-03:31.603 --> 03:36.087
+56
+00:03:31.603 --> 00:03:36.087
 LOS 1 (spot rates, forwards and YTM): once you have the spots,
 
-03:36.087 --> 03:39.052
+57
+00:03:36.087 --> 00:03:39.052
 forwards are just growth factors divided.
 
-03:39.672 --> 03:42.946
+58
+00:03:39.672 --> 00:03:42.946
 Swap curve (FI1 LOS 5): swap rates are par rates,
 
-03:42.946 --> 03:46.822
+59
+00:03:42.946 --> 00:03:46.822
 so the same bootstrapping turns them into swap zero rates.
 
-03:47.442 --> 03:52.744
-Arbitrage-free valuation (FI4 LOS 2 and 4): the zero curve values option-free
+60
+00:03:47.442 --> 00:03:51.918
+Arbitrage-free valuation (FI4 LOS 2 and 4): the zero curve values
 
-03:52.744 --> 03:58.254
-bonds, and calibrating a binomial tree is bootstrapping with a tree: each year’s
+61
+00:03:51.918 --> 00:03:57.427
+option-free bonds, and calibrating a binomial tree is bootstrapping with a tree:
 
-03:58.254 --> 04:01.009
-rates are set so par bonds price at 100.
+62
+00:03:57.427 --> 00:04:01.009
+each year’s rates are set so par bonds price at 100.
 
-04:01.629 --> 04:06.272
-Credit (FI2 LOS 7): a corporate spot curve is bootstrapped from corporate par
+63
+00:04:01.629 --> 00:04:05.126
+Credit (FI2 LOS 7): a corporate spot curve is bootstrapped
 
-04:06.272 --> 04:08.142
-yields in exactly the same way,
+64
+00:04:05.126 --> 00:04:08.142
+from corporate par yields in exactly the same way,
 
-04:08.142 --> 04:12.182
+65
+00:04:08.142 --> 00:04:12.182
 and the credit spread curve is the gap between the two spot curves.
 
-04:13.352 --> 04:15.786
+66
+00:04:13.352 --> 00:04:15.786
 Case 1: Larkspur Asset Management.
 
-04:15.786 --> 04:19.867
+67
+00:04:15.786 --> 00:04:19.867
 Questions 1 to 4, twelve points, 12 minutes at exam pace.
 
-04:20.487 --> 04:23.454
+68
+00:04:20.487 --> 00:04:23.454
 Read the four questions first, so you know what to hunt for.
 
-04:24.074 --> 04:27.700
+69
+00:04:24.074 --> 00:04:27.700
 Then read the case once, marking the numbers each question needs.
 
-04:28.320 --> 04:30.222
+70
+00:04:28.320 --> 00:04:30.222
 Budget 3 minutes a question.
 
-04:30.222 --> 04:34.910
+71
+00:04:30.222 --> 00:04:34.910
 A long calculation can take 4; a concept question should take 1 or 2.
 
-04:35.530 --> 04:36.852
+72
+00:04:35.530 --> 00:04:36.852
 Stuck after 4 minutes?
 
-04:36.852 --> 04:38.894
+73
+00:04:36.852 --> 00:04:38.894
 Pick your best answer and move on.
 
-04:38.894 --> 04:41.237
+74
+00:04:38.894 --> 00:04:41.237
 There is no penalty for a wrong answer.
 
-04:42.407 --> 04:44.194
+75
+00:04:42.407 --> 00:04:44.194
 Larkspur Asset Management.
 
-04:44.194 --> 04:49.623
-An analyst only has par rates, a colleague who wants to use them as spot rates,
+76
+00:04:44.194 --> 00:04:47.768
+An analyst only has par rates, a colleague who wants
 
-04:49.623 --> 04:51.204
-and a 2% bond to value.
+77
+00:04:47.768 --> 00:04:51.204
+to use them as spot rates, and a 2% bond to value.
 
-04:51.824 --> 04:53.175
+78
+00:04:51.824 --> 00:04:53.175
 Read the whole case now.
 
-04:53.175 --> 04:55.876
+79
+00:04:53.175 --> 00:04:55.876
 Pause the video if you need longer on this page.
 
-04:58.546 --> 04:59.940
+80
+00:04:58.546 --> 00:04:59.940
 And the four questions.
 
-04:59.940 --> 05:03.333
+81
+00:04:59.940 --> 00:05:03.333
 Do them now, at exam pace: about 12 minutes for the set.
 
-05:04.503 --> 05:08.109
+82
+00:05:04.503 --> 00:05:08.109
 Here is the whole case and all four questions on one screen.
 
-05:08.109 --> 05:10.814
+83
+00:05:08.109 --> 00:05:10.814
 Pause the video now and do them at exam pace.
 
-05:10.814 --> 05:14.841
+84
+00:05:10.814 --> 00:05:14.841
 Write down your answers, and how sure you are, before you carry on.
 
-05:19.461 --> 05:19.733
+85
+00:05:19.461 --> 00:05:19.733
 Done?
 
-05:19.733 --> 05:23.324
+86
+00:05:19.733 --> 00:05:23.324
 Let's go through it together, the way you'd tackle it in the exam.
 
-05:24.794 --> 05:26.460
+87
+00:05:24.794 --> 00:05:26.460
 Let's read the case together.
 
-05:26.460 --> 05:30.079
+88
+00:05:26.460 --> 00:05:30.079
 As we go, I'll mark what matters, and which question it is for.
 
-05:31.099 --> 05:31.974
+89
+00:05:31.099 --> 00:05:31.974
 Paragraph 2.
 
-05:31.974 --> 05:35.401
+90
+00:05:31.974 --> 00:05:35.401
 Mark: annual coupons, have a face value of 100.
 
-05:35.401 --> 05:37.078
+91
+00:05:35.401 --> 00:05:37.078
 That is for Question 1.
 
-05:37.998 --> 05:40.232
+92
+00:05:37.998 --> 00:05:40.232
 Exhibit 1 is par rates, not spot rates.
 
-05:40.232 --> 05:43.441
+93
+00:05:40.232 --> 00:05:43.441
 That tells us straight away that we’ll be bootstrapping.
 
-05:44.361 --> 05:48.366
+94
+00:05:44.361 --> 00:05:48.366
 Paragraph 3: Prentice wants to use the par rates as spot rates.
 
-05:48.366 --> 05:53.071
+95
+00:05:48.366 --> 00:05:53.071
 That’s a wrong answer waiting to happen, probably an option in Question 1.
 
-05:53.991 --> 05:59.537
+96
+00:05:53.991 --> 00:05:59.537
 Paragraph 4: Bond L, a 3-year 2% bond, valued off the spot rates she builds.
 
-05:59.537 --> 06:05.668
+97
+00:05:59.537 --> 00:06:05.668
 Question 3 reuses everything from Questions 1 and 2, so I’d keep the growth factors.
 
-06:06.588 --> 06:10.641
+98
+00:06:06.588 --> 00:06:10.641
 Paragraph 5: how the spot curve compares with the par curve.
 
-06:10.641 --> 06:13.613
+99
+00:06:10.641 --> 00:06:13.613
 The par curve rises, so spot sits above par.
 
-06:13.613 --> 06:14.829
+100
+00:06:13.613 --> 00:06:14.829
 That’s Question 4.
 
-06:15.749 --> 06:17.405
+101
+00:06:15.749 --> 00:06:17.405
 That is everything we need.
 
-06:17.405 --> 06:19.000
+102
+00:06:17.405 --> 00:06:19.000
 Now, question by question.
 
-06:20.570 --> 06:21.834
+103
+00:06:20.570 --> 00:06:21.834
 Question 1.
 
-06:21.834 --> 06:28.958
+104
+00:06:21.834 --> 00:06:28.958
 Using Exhibit 1, the 2-year spot rate is closest to: A, 3.00%.
 
-06:28.958 --> 06:29.993
+105
+00:06:28.958 --> 00:06:29.993
 B, 3.02%.
 
-06:29.993 --> 06:31.027
+106
+00:06:29.993 --> 00:06:31.027
 C, 4.57%.
 
-06:31.647 --> 06:33.269
+107
+00:06:31.647 --> 00:06:33.269
 So what is it really asking?
 
-06:33.269 --> 06:36.109
+108
+00:06:33.269 --> 00:06:36.109
 Turn the 2-year par rate into a 2-year spot rate.
 
-06:36.729 --> 06:38.117
+109
+00:06:36.729 --> 00:06:38.117
 Where do we look?
 
-06:38.117 --> 06:42.933
+110
+00:06:38.117 --> 00:06:42.933
 Exhibit 1: the 1-year, 1.50%, and 2-year, 3.00%, par rates.
 
-06:42.933 --> 06:46.525
+111
+00:06:42.933 --> 00:06:46.525
 Paragraph 2: annual coupons, face value 100.
 
-06:47.145 --> 06:48.614
+112
+00:06:47.145 --> 00:06:48.614
 So, the numbers we need.
 
-06:49.234 --> 06:53.533
+113
+00:06:49.234 --> 00:06:53.533
 S 1 : 1.50%, the 1-year par rate, from Exhibit 1.
 
-06:54.153 --> 06:57.635
+114
+00:06:54.153 --> 00:06:57.635
 Coupon c: 3, the 2-year par rate, from Exhibit 1.
 
-06:58.255 --> 07:01.948
+115
+00:06:58.255 --> 00:07:01.948
 Price: 100, because it is a par bond, from paragraph 2.
 
-07:03.118 --> 07:03.935
+116
+00:07:03.118 --> 00:07:03.935
 The formula.
 
-07:03.935 --> 07:08.024
+117
+00:07:03.935 --> 00:07:08.024
 One plus S two, squared, equals one hundred plus the coupon,
 
-07:08.024 --> 07:13.134
+118
+00:07:08.024 --> 00:07:13.134
 divided by one hundred minus the year-one coupon divided by one plus S one.
 
-07:13.134 --> 07:15.518
+119
+00:07:13.134 --> 00:07:15.518
 And our numbers are right under it.
 
-07:16.138 --> 07:17.000
+120
+00:07:16.138 --> 00:07:17.000
 Your turn first.
 
-07:17.000 --> 07:21.095
+121
+00:07:17.000 --> 00:07:21.095
 Have a go with these numbers, then press play and we will check it together.
 
-07:24.215 --> 07:25.679
+122
+00:07:24.215 --> 00:07:25.679
 Right, here's how I'd work it.
 
-07:26.499 --> 07:33.518
+123
+00:07:26.499 --> 00:07:33.518
 First, the 2-year par bond pays 3 in year 1 and 103 in year 2, and it is worth 100.
 
-07:33.518 --> 07:37.831
+124
+00:07:33.518 --> 00:07:37.831
 The 1-year spot rate is the 1-year par rate, 1.50%.
 
-07:38.451 --> 07:45.666
+125
+00:07:38.451 --> 00:07:45.666
 Then, the year-one coupon is worth 3 divided by 1.015, which is 2.9557.
 
-07:45.666 --> 07:51.561
+126
+00:07:45.666 --> 00:07:51.561
 So the 103 at the end must be worth what is left: 97.0443.
 
-07:52.181 --> 08:00.583
+127
+00:07:52.181 --> 00:08:00.583
 Then, (1 + S 2 ) squared = 103 ÷ 97.044335 = 1.061371
 
-08:01.753 --> 08:05.624
+128
+00:08:01.753 --> 00:08:05.624
 And finally, square root, minus one: S two is 3.02%.
 
-08:05.624 --> 08:10.016
+129
+00:08:05.624 --> 00:08:10.016
 Just above the par rate, as it should be on a rising curve.
 
-08:11.186 --> 08:12.420
+130
+00:08:11.186 --> 00:08:12.420
 Which one would you pick?
 
-08:12.420 --> 08:14.048
+131
+00:08:12.420 --> 00:08:14.048
 Let us check each option in turn.
 
-08:15.868 --> 08:19.416
+132
+00:08:15.868 --> 00:08:19.416
 A is incorrect because 3.00% is the 2-year par rate.
 
-08:19.416 --> 08:24.806
+133
+00:08:19.416 --> 00:08:24.806
 That is Prentice’s shortcut: a par rate is a coupon bond’s yield, not a zero’s.
 
-08:25.426 --> 08:34.621
-B is correct because stripping the year-1 coupon leaves 97.0443 for the 103 in year
+134
+00:08:25.426 --> 00:08:33.291
+B is correct because stripping the year-1 coupon leaves 97.0443 for the
 
-08:34.621 --> 08:41.378
-2: 103 ÷ 97.0443 = 1.061371, and its square root gives 3.02%.
+135
+00:08:33.291 --> 00:08:41.378
+103 in year 2: 103 ÷ 97.0443 = 1.061371, and its square root gives 3.02%.
 
-08:41.998 --> 08:49.717
-C is incorrect because 4.57% is the one-year forward rate one year from now,
+136
+00:08:41.998 --> 00:08:46.467
+C is incorrect because 4.57% is the one-year
 
-08:49.717 --> 08:51.850
-1.061371 ÷ 1.015 − 1.
+137
+00:08:46.467 --> 00:08:51.850
+forward rate one year from now, 1.061371 ÷ 1.015 − 1.
 
-08:51.850 --> 08:57.538
+138
+00:08:51.850 --> 00:08:57.538
 It is a rate for year 2 alone, not the 2-year spot rate.
 
-08:58.158 --> 08:59.462
+139
+00:08:58.158 --> 00:08:59.462
 So the answer is B.
 
-09:00.082 --> 09:03.778
+140
+00:09:00.082 --> 00:09:03.778
 Remember it: Strip the coupons, keep the last cash flow.
 
-09:03.778 --> 09:07.409
+141
+00:09:03.778 --> 00:09:07.409
 What is left of the 100 is what the 103 is worth today.
 
-09:08.029 --> 09:09.508
+142
+00:09:08.029 --> 00:09:09.508
 Time: about 90 seconds.
 
-09:09.508 --> 09:12.338
+143
+00:09:09.508 --> 00:09:12.338
 Set up the bracket once and it is one chain.
 
-09:12.958 --> 09:13.719
+144
+00:09:12.958 --> 00:09:13.719
 Still unsure?
 
-09:13.719 --> 09:17.349
+145
+00:09:13.719 --> 00:09:17.349
 Rewatch the Term Structure lesson on bootstrapping spot rates.
 
-09:19.119 --> 09:20.362
+146
+00:09:19.119 --> 00:09:20.362
 Question 2.
 
-09:20.362 --> 09:29.401
-Using Exhibit 1 and the 2-year spot rate, the 3-year spot rate is closest to: A,
+147
+00:09:20.362 --> 00:09:24.994
+Using Exhibit 1 and the 2-year spot rate,
 
-09:29.401 --> 09:30.079
-4.20%.
+148
+00:09:24.994 --> 00:09:30.079
+the 3-year spot rate is closest to: A, 4.20%.
 
-09:30.079 --> 09:31.096
+149
+00:09:30.079 --> 00:09:31.096
 B, 4.27%.
 
-09:31.096 --> 09:32.113
+150
+00:09:31.096 --> 00:09:32.113
 C, 4.46%.
 
-09:32.733 --> 09:34.603
+151
+00:09:32.733 --> 00:09:34.603
 So what is it really asking?
 
-09:34.603 --> 09:39.011
+152
+00:09:34.603 --> 00:09:39.011
 Climb one more rung: use S 1 and S 2 to strip the 3-year par bond.
 
-09:39.631 --> 09:40.887
+153
+00:09:39.631 --> 00:09:40.887
 Where do we look?
 
-09:40.887 --> 09:46.872
+154
+00:09:40.887 --> 00:09:46.872
 Exhibit 1: the 3-year par rate, 4.20%, and your 2-year spot rate from Question 1.
 
-09:47.492 --> 09:48.960
+155
+00:09:47.492 --> 00:09:48.960
 So, the numbers we need.
 
-09:49.580 --> 09:52.664
+156
+00:09:49.580 --> 00:09:52.664
 S 1 : 1.50%, from Exhibit 1.
 
-09:53.284 --> 09:58.451
+157
+00:09:53.284 --> 00:09:58.451
 (1 + S 2 ) squared : 1.061371, from your answer to Question 1.
 
-09:59.071 --> 10:03.111
+158
+00:09:59.071 --> 00:10:03.111
 Coupon c: 4.2, the 3-year par rate, from Exhibit 1.
 
-10:04.281 --> 10:05.092
+159
+00:10:04.281 --> 00:10:05.092
 The formula.
 
-10:05.092 --> 10:09.151
+160
+00:10:05.092 --> 00:10:09.151
 One plus S three, cubed, equals one hundred plus the coupon,
 
-10:09.151 --> 10:14.563
+161
+00:10:09.151 --> 00:10:14.563
 divided by one hundred minus the two earlier coupons, each at its own spot rate.
 
-10:14.563 --> 10:16.930
+162
+00:10:14.563 --> 00:10:16.930
 And our numbers are right under it.
 
-10:17.550 --> 10:18.412
+163
+00:10:17.550 --> 00:10:18.412
 Your turn first.
 
-10:18.412 --> 10:22.507
+164
+00:10:18.412 --> 00:10:22.507
 Have a go with these numbers, then press play and we will check it together.
 
-10:25.627 --> 10:27.090
+165
+00:10:25.627 --> 00:10:27.090
 Right, here's how I'd work it.
 
-10:27.910 --> 10:34.239
+166
+00:10:27.910 --> 00:10:34.239
 First, the year-one coupon is 4.2 divided by 1.015: 4.1379.
 
-10:34.239 --> 10:42.712
-The year-two coupon is 4.2 divided by the 2-year growth factor from Question 1:
+167
+00:10:34.239 --> 00:10:38.636
+The year-two coupon is 4.2 divided by the
 
-10:42.712 --> 10:43.463
-3.9571.
+168
+00:10:38.636 --> 00:10:43.463
+2-year growth factor from Question 1: 3.9571.
 
-10:44.083 --> 10:54.759
+169
+00:10:44.083 --> 00:10:54.759
 Then, what is left for the 104.20: 100 − 4.137931 − 3.957148 = 91.904921
 
-10:55.379 --> 11:04.382
+170
+00:10:55.379 --> 00:11:04.382
 Then, (1 + S 3 ) cubed = 104.2 ÷ 91.904921 = 1.133780
 
-11:05.002 --> 11:10.886
+171
+00:11:05.002 --> 00:11:10.886
 Then the cube root: y to the x, 3, one over x, equals, minus one.
 
-11:10.886 --> 11:12.425
+172
+00:11:10.886 --> 00:11:12.425
 S three is 4.27%.
 
-11:13.595 --> 11:14.829
+173
+00:11:13.595 --> 00:11:14.829
 Which one would you pick?
 
-11:14.829 --> 11:16.457
+174
+00:11:14.829 --> 00:11:16.457
 Let us check each option in turn.
 
-11:18.277 --> 11:23.499
+175
+00:11:18.277 --> 00:11:23.499
 A is incorrect because 4.20% is the 3-year par rate, not a spot rate.
 
-11:24.119 --> 11:31.650
+176
+00:11:24.119 --> 00:11:31.650
 B is correct because the two earlier coupons are worth 8.0951,
 
-11:31.650 --> 11:38.817
-leaving 91.9049 for the 104.20: 104.2 ÷ 91.9049 = 1.133780,
+177
+00:11:31.650 --> 00:11:35.416
+leaving 91.9049 for the 104.20:
 
-11:38.817 --> 11:42.461
-and its cube root gives 4.27%.
+178
+00:11:35.416 --> 00:11:42.461
+104.2 ÷ 91.9049 = 1.133780, and its cube root gives 4.27%.
 
-11:43.081 --> 11:51.175
-C is incorrect because it divides the 3-year growth by 3: (1.133780 − 1) ÷ 3 =
+179
+00:11:43.081 --> 00:11:47.647
+C is incorrect because it divides the 3-year
 
-11:51.175 --> 11:51.797
-4.46%.
+180
+00:11:47.647 --> 00:11:51.797
+growth by 3: (1.133780 − 1) ÷ 3 = 4.46%.
 
-11:51.797 --> 11:56.363
+181
+00:11:51.797 --> 00:11:56.363
 Growth compounds, so you need the cube root.
 
-11:56.983 --> 11:58.287
+182
+00:11:56.983 --> 00:11:58.287
 So the answer is B.
 
-11:58.907 --> 12:02.478
+183
+00:11:58.907 --> 00:12:02.478
 Remember it: Take the N-th root, never divide by N.
 
-12:02.478 --> 12:06.609
+184
+00:12:02.478 --> 00:12:06.609
 Dividing is simple interest, and the exam always offers it.
 
-12:07.229 --> 12:08.654
+185
+00:12:07.229 --> 00:12:08.654
 Time: about 2 minutes.
 
-12:09.274 --> 12:10.035
+186
+00:12:09.274 --> 00:12:10.035
 Still unsure?
 
-12:10.035 --> 12:13.665
+187
+00:12:10.035 --> 00:12:13.665
 Rewatch the Term Structure lesson on bootstrapping spot rates.
 
-12:15.435 --> 12:16.665
+188
+00:12:15.435 --> 00:12:16.665
 Question 3.
 
-12:16.665 --> 12:25.385
-Using her bootstrapped spot rates, Mensah’s value for Bond L is closest to: A,
+189
+00:12:16.665 --> 00:12:20.466
+Using her bootstrapped spot rates,
 
-12:25.385 --> 12:26.056
-93.82.
+190
+00:12:20.466 --> 00:12:26.056
+Mensah’s value for Bond L is closest to: A, 93.82.
 
-12:26.056 --> 12:27.062
+191
+00:12:26.056 --> 00:12:27.062
 B, 93.92.
 
-12:27.062 --> 12:28.068
+192
+00:12:27.062 --> 00:12:28.068
 C, 94.01.
 
-12:28.688 --> 12:30.382
+193
+00:12:28.688 --> 00:12:30.382
 So what is it really asking?
 
-12:30.382 --> 12:34.433
+194
+00:12:30.382 --> 00:12:34.433
 Value an off-market coupon bond with the spot rates you just built.
 
-12:35.053 --> 12:36.238
+195
+00:12:35.053 --> 00:12:36.238
 Where do we look?
 
-12:36.238 --> 12:39.791
+196
+00:12:36.238 --> 00:12:39.791
 Paragraph 4: Bond L is 3 years with a 2.00% coupon.
 
-12:39.791 --> 12:42.508
+197
+00:12:39.791 --> 00:12:42.508
 Your spot rates from Questions 1 and 2.
 
-12:43.128 --> 12:44.596
+198
+00:12:43.128 --> 00:12:44.596
 So, the numbers we need.
 
-12:45.216 --> 12:48.851
+199
+00:12:45.216 --> 00:12:48.851
 Bond L coupon: 2 a year for 3 years, from paragraph 4.
 
-12:49.471 --> 12:57.285
+200
+00:12:49.471 --> 00:12:57.285
 Growth factors: 1.015, 1.061371, 1.133780, from Questions 1 and 2.
 
-12:58.455 --> 12:59.715
+201
+00:12:58.455 --> 00:12:59.715
 The formula.
 
-12:59.715 --> 13:07.691
+202
+00:12:59.715 --> 00:13:07.691
 P = c ÷ (1 + S 1 ) + c ÷ (1 + S 2 ) squared + (100 + c) ÷ (1 + S 3 ) cubed .
 
-13:07.691 --> 13:11.365
+203
+00:13:07.691 --> 00:13:11.365
 And our numbers are right under it.
 
-13:11.985 --> 13:12.847
+204
+00:13:11.985 --> 00:13:12.847
 Your turn first.
 
-13:12.847 --> 13:16.941
+205
+00:13:12.847 --> 00:13:16.941
 Have a go with these numbers, then press play and we will check it together.
 
-13:20.061 --> 13:21.525
+206
+00:13:20.061 --> 00:13:21.525
 Right, here's how I'd work it.
 
-13:22.345 --> 13:29.663
+207
+00:13:22.345 --> 00:13:29.663
 First, you already have every growth factor: 1.015, 1.061371 and 1.133780.
 
-13:29.663 --> 13:32.036
+208
+00:13:29.663 --> 00:13:32.036
 No need to rebuild them.
 
-13:32.656 --> 13:50.401
+209
+00:13:32.656 --> 00:13:50.401
 Then, 2 ÷ 1.015 + 2 ÷ 1.061371 + 102 ÷ 1.133780 = 1.9704 + 1.8844 + 89.9645
 
-13:51.021 --> 13:52.366
+210
+00:13:51.021 --> 00:13:52.366
 Add them: 93.82.
 
-13:52.366 --> 13:58.167
+211
+00:13:52.366 --> 00:13:58.167
 Below 100, because a 2% coupon is well below the rates on this curve.
 
-13:59.337 --> 14:00.570
+212
+00:13:59.337 --> 00:14:00.570
 Which one would you pick?
 
-14:00.570 --> 14:02.199
+213
+00:14:00.570 --> 00:14:02.199
 Let us check each option in turn.
 
-14:04.019 --> 14:13.093
-A is correct because each cash flow is discounted at its own bootstrapped spot
+214
+00:14:04.019 --> 00:14:10.999
+A is correct because each cash flow is discounted at its own
 
-14:13.093 --> 14:17.747
-rate: 1.9704 + 1.8844 + 89.9645 = 93.82.
+215
+00:14:10.999 --> 00:14:17.747
+bootstrapped spot rate: 1.9704 + 1.8844 + 89.9645 = 93.82.
 
-14:18.367 --> 14:24.844
-B is incorrect because it discounts every cash flow at the 3-year par rate of
+216
+00:14:18.367 --> 00:14:24.171
+B is incorrect because it discounts every cash flow at the 3-year par
 
-14:24.844 --> 14:30.311
-4.20%, a yield that belongs to a 4.20% coupon bond, not a 2% one.
+217
+00:14:24.171 --> 00:14:30.311
+rate of 4.20%, a yield that belongs to a 4.20% coupon bond, not a 2% one.
 
-14:30.931 --> 14:35.141
-C is incorrect because it uses each par rate as if it were a spot rate,
+218
+00:14:30.931 --> 00:14:33.896
+C is incorrect because it uses each par rate as if
 
-14:35.141 --> 14:36.802
-which is Prentice’s mistake.
+219
+00:14:33.896 --> 00:14:36.802
+it were a spot rate, which is Prentice’s mistake.
 
-14:37.422 --> 14:38.681
+220
+00:14:37.422 --> 00:14:38.681
 So the answer is A.
 
-14:39.301 --> 14:41.077
-Remember it: Bootstrapped once,
+221
+00:14:39.301 --> 00:14:42.051
+Remember it: Bootstrapped once, used everywhere:
 
-14:41.077 --> 14:45.661
-used everywhere: keep the growth factors and every later question is a division.
+222
+00:14:42.051 --> 00:14:45.661
+keep the growth factors and every later question is a division.
 
-14:46.281 --> 14:49.585
+223
+00:14:46.281 --> 00:14:49.585
 Time: about a minute, because you reuse your earlier numbers.
 
-14:51.355 --> 14:52.107
+224
+00:14:51.355 --> 00:14:52.107
 Question 4.
 
-14:52.107 --> 14:57.508
-In her report, Mensah should most likely state that, relative to the par curve,
+225
+00:14:52.107 --> 00:14:55.662
+In her report, Mensah should most likely state that,
 
-14:57.508 --> 15:00.859
-her spot curve is: A, below it at every maturity.
+226
+00:14:55.662 --> 00:15:00.859
+relative to the par curve, her spot curve is: A, below it at every maturity.
 
-15:00.859 --> 15:02.158
+227
+00:15:00.859 --> 00:15:02.158
 B, identical to it.
 
-15:02.158 --> 15:06.123
+228
+00:15:02.158 --> 00:15:06.123
 C, above it beyond one year, by more at longer maturities.
 
-15:06.743 --> 15:08.395
+229
+00:15:06.743 --> 00:15:08.395
 So what is it really asking?
 
-15:08.395 --> 15:12.585
+230
+00:15:08.395 --> 00:15:12.585
 Describe how a bootstrapped spot curve sits against a rising par curve.
 
-15:13.205 --> 15:14.339
+231
+00:15:13.205 --> 00:15:14.339
 Where do we look?
 
-15:14.339 --> 15:17.473
+232
+00:15:14.339 --> 00:15:17.473
 Exhibit 1, a rising par curve, and paragraph 5.
 
-15:18.093 --> 15:19.561
+233
+00:15:18.093 --> 00:15:19.561
 So, the numbers we need.
 
-15:20.181 --> 15:25.524
+234
+00:15:20.181 --> 00:15:25.524
 Par rates: 1.50%, 3.00%, 4.20%, from Exhibit 1.
 
-15:26.144 --> 15:33.532
+235
+00:15:26.144 --> 00:15:33.532
 Spot rates: 1.50%, 3.02%, 4.27%, from Questions 1 and 2.
 
-15:34.702 --> 15:35.303
+236
+00:15:34.702 --> 00:15:35.303
 The rule.
 
-15:35.303 --> 15:38.440
+237
+00:15:35.303 --> 00:15:38.440
 Rising par curve: spot above par, gap widening.
 
-15:38.440 --> 15:40.710
+238
+00:15:38.440 --> 00:15:40.710
 Falling par curve: spot below par.
 
-15:40.710 --> 15:43.046
+239
+00:15:40.710 --> 00:15:43.046
 And our numbers are right under it.
 
-15:43.666 --> 15:44.528
+240
+00:15:43.666 --> 00:15:44.528
 Your turn first.
 
-15:44.528 --> 15:48.623
+241
+00:15:44.528 --> 00:15:48.623
 Have a go with these numbers, then press play and we will check it together.
 
-15:51.743 --> 15:53.207
+242
+00:15:51.743 --> 00:15:53.207
 Right, here's how I'd work it.
 
-15:54.027 --> 15:59.648
+243
+00:15:54.027 --> 00:15:59.648
 First, Year 1: spot = par = 1.50%.
 
-15:59.648 --> 16:03.451
+244
+00:15:59.648 --> 00:16:03.451
 Year 2: 3.02% vs 3.00%.
 
-16:03.451 --> 16:07.254
+245
+00:16:03.451 --> 00:16:07.254
 Year 3: 4.27% vs 4.20%.
 
-16:07.874 --> 16:12.549
+246
+00:16:07.874 --> 00:16:12.549
 Then, the gap grows from 0 to 2 basis points to 7 basis points.
 
-16:13.169 --> 16:17.297
+247
+00:16:13.169 --> 00:16:17.297
 Why: a par rate is an average that includes the low early spot rates.
 
-16:17.297 --> 16:21.963
+248
+00:16:17.297 --> 00:16:21.963
 To pull that average up to the par rate, the last spot rate must sit above it.
 
-16:23.133 --> 16:24.367
+249
+00:16:23.133 --> 00:16:24.367
 Which one would you pick?
 
-16:24.367 --> 16:25.995
+250
+00:16:24.367 --> 00:16:25.995
 Let us check each option in turn.
 
-16:27.815 --> 16:32.509
-A is incorrect because spot rates are below the par rates only when the par curve
+251
+00:16:27.815 --> 00:16:30.539
+A is incorrect because spot rates are below the
 
-16:32.509 --> 16:33.204
-slopes down.
+252
+00:16:30.539 --> 00:16:33.204
+par rates only when the par curve slopes down.
 
-16:33.824 --> 16:37.392
+253
+00:16:33.824 --> 00:16:37.392
 B is incorrect because the two curves match only in year 1,
 
-16:37.392 --> 16:39.206
+254
+00:16:37.392 --> 00:16:39.206
 or when the par curve is flat.
 
-16:39.826 --> 16:45.200
-C is correct because on a rising par curve each spot rate must sit above its par
+255
+00:16:39.826 --> 00:16:44.932
+C is correct because on a rising par curve each spot rate must sit above its
 
-16:45.200 --> 16:49.971
-rate, and the gap widens with maturity: 0, then 2 basis points, then 7.
+256
+00:16:44.932 --> 00:16:49.971
+par rate, and the gap widens with maturity: 0, then 2 basis points, then 7.
 
-16:50.591 --> 16:51.861
+257
+00:16:50.591 --> 00:16:51.861
 So the answer is C.
 
-16:52.481 --> 16:57.053
+258
+00:16:52.481 --> 00:16:57.053
 Remember it: The spot curve exaggerates the par curve: same direction, steeper.
 
-16:57.673 --> 16:59.051
+259
+00:16:57.673 --> 00:16:59.051
 Time: 20 seconds.
 
-16:59.671 --> 17:00.432
+260
+00:16:59.671 --> 00:17:00.432
 Still unsure?
 
-17:00.432 --> 17:04.061
+261
+00:17:00.432 --> 00:17:04.061
 Rewatch the Term Structure lesson on bootstrapping spot rates.
 
-17:05.831 --> 17:06.618
+262
+00:17:05.831 --> 00:17:06.618
 That's case 1.
 
-17:06.618 --> 17:08.472
+263
+00:17:06.618 --> 00:17:08.472
 Check your answers against these.
 
-17:09.092 --> 17:10.621
+264
+00:17:09.092 --> 00:17:10.621
 Here is what this case trained.
 
-17:12.791 --> 17:14.304
+265
+00:17:12.791 --> 00:17:14.304
 Case 2: Halewood Bank.
 
-17:14.304 --> 17:18.222
+266
+00:17:14.304 --> 00:17:18.222
 Questions 5 to 8, twelve points, 12 minutes at exam pace.
 
-17:18.842 --> 17:22.655
+267
+00:17:18.842 --> 00:17:22.655
 Same routine: questions first, then the case, 3 minutes a question.
 
-17:23.825 --> 17:24.655
+268
+00:17:23.825 --> 00:17:24.655
 Halewood Bank.
 
-17:24.655 --> 17:29.337
+269
+00:17:24.655 --> 00:17:29.337
 A treasury desk has bootstrapped three years of the curve and needs the fourth,
 
-17:29.337 --> 17:33.011
+270
+00:17:29.337 --> 00:17:33.011
 a zero to price, and a trainee with opinions about the method.
 
-17:33.631 --> 17:34.982
+271
+00:17:33.631 --> 00:17:34.982
 Read the whole case now.
 
-17:34.982 --> 17:37.683
+272
+00:17:34.982 --> 00:17:37.683
 Pause the video if you need longer on this page.
 
-17:40.353 --> 17:41.747
+273
+00:17:40.353 --> 00:17:41.747
 And the four questions.
 
-17:41.747 --> 17:45.140
+274
+00:17:41.747 --> 00:17:45.140
 Do them now, at exam pace: about 12 minutes for the set.
 
-17:46.310 --> 17:49.916
+275
+00:17:46.310 --> 00:17:49.916
 Here is the whole case and all four questions on one screen.
 
-17:49.916 --> 17:52.621
+276
+00:17:49.916 --> 00:17:52.621
 Pause the video now and do them at exam pace.
 
-17:52.621 --> 17:56.648
+277
+00:17:52.621 --> 00:17:56.648
 Write down your answers, and how sure you are, before you carry on.
 
-18:01.268 --> 18:01.540
+278
+00:18:01.268 --> 00:18:01.540
 Done?
 
-18:01.540 --> 18:05.131
+279
+00:18:01.540 --> 00:18:05.131
 Let's go through it together, the way you'd tackle it in the exam.
 
-18:06.601 --> 18:08.267
+280
+00:18:06.601 --> 00:18:08.267
 Let's read the case together.
 
-18:08.267 --> 18:11.886
+281
+00:18:08.267 --> 00:18:11.886
 As we go, I'll mark what matters, and which question it is for.
 
-18:12.906 --> 18:13.754
+282
+00:18:12.906 --> 00:18:13.754
 Paragraph 2.
 
-18:13.754 --> 18:17.643
+283
+00:18:13.754 --> 00:18:17.643
 Mark: The 4-year spot rate has not yet been calculated.
 
-18:17.643 --> 18:19.269
+284
+00:18:17.643 --> 00:18:19.269
 That is for Question 5.
 
-18:20.189 --> 18:24.133
-Exhibit 1 gives the par rates and the first three spot rates,
+285
+00:18:20.189 --> 00:18:22.969
+Exhibit 1 gives the par rates and the first
 
-18:24.133 --> 18:26.137
-with a question mark at year 4.
+286
+00:18:22.969 --> 00:18:26.137
+three spot rates, with a question mark at year 4.
 
-18:26.137 --> 18:28.981
+287
+00:18:26.137 --> 00:18:28.981
 Question 5 is filling in that question mark.
 
-18:29.901 --> 18:32.282
+288
+00:18:29.901 --> 00:18:32.282
 Paragraph 3: a 4-year zero to price.
 
-18:32.282 --> 18:35.920
+289
+00:18:32.282 --> 00:18:35.920
 Once we have the 4-year spot rate, that’s one division.
 
-18:36.840 --> 18:42.056
+290
+00:18:36.840 --> 00:18:42.056
 Statement 1 says spot rates sit below par rates on a rising curve.
 
-18:42.056 --> 18:48.299
+291
+00:18:42.056 --> 00:18:48.299
 The exhibit itself shows 2.81% against 2.80%, so I can check it from the table.
 
-18:49.219 --> 18:53.179
+292
+00:18:49.219 --> 00:18:53.179
 Statement 2 is about filling a missing par rate by interpolation.
 
-18:53.179 --> 18:55.920
+293
+00:18:53.179 --> 00:18:55.920
 Bootstrapping needs every rung of the ladder.
 
-18:56.840 --> 18:59.749
+294
+00:18:56.840 --> 00:18:59.749
 Paragraph 7 switches to a flat par curve.
 
-18:59.749 --> 19:03.651
+295
+00:18:59.749 --> 00:19:03.651
 Nothing to exaggerate, so I’d expect spot to equal par.
 
-19:04.571 --> 19:06.228
+296
+00:19:04.571 --> 00:19:06.228
 That is everything we need.
 
-19:06.228 --> 19:07.823
+297
+00:19:06.228 --> 00:19:07.823
 Now, question by question.
 
-19:09.393 --> 19:10.801
+298
+00:19:09.393 --> 00:19:10.801
 Question 5.
 
-19:10.801 --> 19:18.740
+299
+00:19:10.801 --> 00:19:18.740
 Using Exhibit 1, the 4-year spot rate is closest to: A, 3.30%.
 
-19:18.740 --> 19:19.892
+300
+00:19:18.740 --> 00:19:19.892
 B, 3.32%.
 
-19:19.892 --> 19:21.045
+301
+00:19:19.892 --> 00:19:21.045
 C, 3.49%.
 
-19:21.665 --> 19:23.435
+302
+00:19:21.665 --> 00:19:23.435
 So what is it really asking?
 
-19:23.435 --> 19:28.430
+303
+00:19:23.435 --> 00:19:28.430
 Strip three coupons off the 4-year par bond using the spot rates you are given.
 
-19:29.050 --> 19:30.332
+304
+00:19:29.050 --> 00:19:30.332
 Where do we look?
 
-19:30.332 --> 19:35.990
+305
+00:19:30.332 --> 00:19:35.990
 Exhibit 1: the 4-year par rate, 3.30%, and the spot rates for years 1 to 3.
 
-19:36.610 --> 19:38.078
+306
+00:19:36.610 --> 00:19:38.078
 So, the numbers we need.
 
-19:38.698 --> 19:46.690
+307
+00:19:38.698 --> 00:19:46.690
 S 1 , S 2 , S 3 : 2.40%, 2.81%, 3.11%, from Exhibit 1.
 
-19:47.310 --> 19:51.439
+308
+00:19:47.310 --> 00:19:51.439
 Coupon c: 3.3, the 4-year par rate, from Exhibit 1.
 
-19:52.609 --> 19:53.482
+309
+00:19:52.609 --> 00:19:53.482
 The formula.
 
-19:53.482 --> 19:57.048
-One plus S four, to the power four, equals 103.3,
+310
+00:19:53.482 --> 00:19:58.140
+One plus S four, to the power four, equals 103.3, divided by one
 
-19:57.048 --> 20:03.017
-divided by one hundred minus the three earlier coupons, each at its own spot rate.
+311
+00:19:58.140 --> 00:20:03.017
+hundred minus the three earlier coupons, each at its own spot rate.
 
-20:03.017 --> 20:05.564
+312
+00:20:03.017 --> 00:20:05.564
 And our numbers are right under it.
 
-20:06.184 --> 20:07.046
+313
+00:20:06.184 --> 00:20:07.046
 Your turn first.
 
-20:07.046 --> 20:11.141
+314
+00:20:07.046 --> 00:20:11.141
 Have a go with these numbers, then press play and we will check it together.
 
-20:14.261 --> 20:15.724
+315
+00:20:14.261 --> 00:20:15.724
 Right, here's how I'd work it.
 
-20:16.544 --> 20:23.968
+316
+00:20:16.544 --> 00:20:23.968
 First, the three coupons are worth 3.2227, 3.1221 and 3.0103.
 
-20:24.588 --> 20:32.007
+317
+00:20:24.588 --> 00:20:32.007
 Then, left for the 103.30: 100 − 9.3550 = 90.6450
 
-20:32.627 --> 20:42.530
+318
+00:20:32.627 --> 00:20:42.530
 Then, (1 + S 4 ) to the power of 4 = 103.3 ÷ 90.6450 = 1.139611
 
-20:43.700 --> 20:49.997
+319
+00:20:43.700 --> 00:20:49.997
 And finally, fourth root: y to the x, 4, one over x, equals, minus one.
 
-20:49.997 --> 20:51.416
+320
+00:20:49.997 --> 00:20:51.416
 S four is 3.32%.
 
-20:52.586 --> 20:53.820
+321
+00:20:52.586 --> 00:20:53.820
 Which one would you pick?
 
-20:53.820 --> 20:55.448
+322
+00:20:53.820 --> 00:20:55.448
 Let us check each option in turn.
 
-20:57.268 --> 21:02.618
+323
+00:20:57.268 --> 00:21:02.618
 A is incorrect because 3.30% is the 4-year par rate, not the spot rate.
 
-21:03.238 --> 21:10.933
+324
+00:21:03.238 --> 00:21:10.933
 B is correct because the three earlier coupons are worth 9.3550,
 
-21:10.933 --> 21:18.026
-leaving 90.6450 for the 103.30: 103.3 ÷ 90.6450 = 1.139611,
+325
+00:21:10.933 --> 00:21:14.660
+leaving 90.6450 for the 103.30:
 
-21:18.026 --> 21:21.873
-and its fourth root gives 3.32%.
+326
+00:21:14.660 --> 00:21:21.873
+103.3 ÷ 90.6450 = 1.139611, and its fourth root gives 3.32%.
 
-21:22.493 --> 21:31.584
-C is incorrect because it divides by 4 instead of taking the fourth root: (1.139611
+327
+00:21:22.493 --> 00:21:27.860
+C is incorrect because it divides by 4 instead of
 
-21:31.584 --> 21:33.446
-− 1) ÷ 4 = 3.49%.
+328
+00:21:27.860 --> 00:21:33.446
+taking the fourth root: (1.139611 − 1) ÷ 4 = 3.49%.
 
-21:34.066 --> 21:35.370
+329
+00:21:34.066 --> 00:21:35.370
 So the answer is B.
 
-21:35.990 --> 21:40.709
-Remember it: Climb the ladder: the rungs for years 1 to 3 are already in the
+330
+00:21:35.990 --> 00:21:39.777
+Remember it: Climb the ladder: the rungs for years 1 to 3 are
 
-21:40.709 --> 21:43.751
-exhibit, so this is one subtraction and one root.
+331
+00:21:39.777 --> 00:21:43.751
+already in the exhibit, so this is one subtraction and one root.
 
-21:44.371 --> 21:45.819
+332
+00:21:44.371 --> 00:21:45.819
 Time: about 2 minutes.
 
-21:45.819 --> 21:48.979
+333
+00:21:45.819 --> 00:21:48.979
 In AOS mode the whole bracket goes in one chain.
 
-21:49.599 --> 21:50.360
+334
+00:21:49.599 --> 00:21:50.360
 Still unsure?
 
-21:50.360 --> 21:53.989
+335
+00:21:50.360 --> 00:21:53.989
 Rewatch the Term Structure lesson on bootstrapping spot rates.
 
-21:55.759 --> 21:57.113
+336
+00:21:55.759 --> 00:21:57.113
 Question 6.
 
-21:57.113 --> 22:05.111
+337
+00:21:57.113 --> 00:22:05.111
 The value of the 4-year zero-coupon bond is closest to: A, 87.75.
 
-22:05.111 --> 22:06.218
+338
+00:22:05.111 --> 00:22:06.218
 B, 87.82.
 
-22:06.218 --> 22:07.325
+339
+00:22:06.218 --> 00:22:07.325
 C, 90.64.
 
-22:07.945 --> 22:09.605
+340
+00:22:07.945 --> 00:22:09.605
 So what is it really asking?
 
-22:09.605 --> 22:11.916
+341
+00:22:09.605 --> 00:22:11.916
 Price a zero with the 4-year spot rate.
 
-22:12.536 --> 22:13.594
+342
+00:22:12.536 --> 00:22:13.594
 Where do we look?
 
-22:13.594 --> 22:16.271
+343
+00:22:13.594 --> 00:22:16.271
 Paragraph 3, and your answer to Question 5.
 
-22:16.891 --> 22:18.360
+344
+00:22:16.891 --> 00:22:18.360
 So, the numbers we need.
 
-22:18.980 --> 22:25.339
+345
+00:22:18.980 --> 00:22:25.339
 (1 + S 4 ) to the power of 4 : 1.139611, from your answer to Question 5.
 
-22:25.959 --> 22:28.598
+346
+00:22:25.959 --> 00:22:28.598
 Face value: 100, from paragraph 2.
 
-22:29.768 --> 22:30.755
+347
+00:22:29.768 --> 00:22:30.755
 The formula.
 
-22:30.755 --> 22:34.373
+348
+00:22:30.755 --> 00:22:34.373
 Price = 100 ÷ (1 + S 4 ) to the power of 4 .
 
-22:34.373 --> 22:37.251
+349
+00:22:34.373 --> 00:22:37.251
 And our numbers are right under it.
 
-22:37.871 --> 22:38.733
+350
+00:22:37.871 --> 00:22:38.733
 Your turn first.
 
-22:38.733 --> 22:42.828
+351
+00:22:38.733 --> 00:22:42.828
 Have a go with these numbers, then press play and we will check it together.
 
-22:45.948 --> 22:47.412
+352
+00:22:45.948 --> 00:22:47.412
 Right, here's how I'd work it.
 
-22:48.232 --> 22:55.739
+353
+00:22:48.232 --> 00:22:55.739
 First, you already have (1 + S 4 ) to the power of 4 = 1.139611 from Question 5.
 
-22:56.359 --> 23:03.507
+354
+00:22:56.359 --> 00:23:03.507
 Then, price = 100 ÷ 1.139611 = 87.75
 
-23:04.677 --> 23:05.911
+355
+00:23:04.677 --> 00:23:05.911
 Which one would you pick?
 
-23:05.911 --> 23:07.540
+356
+00:23:05.911 --> 00:23:07.540
 Let us check each option in turn.
 
-23:09.360 --> 23:14.917
+357
+00:23:09.360 --> 00:23:14.917
 A is correct because the zero pays 100 in four years,
 
-23:14.917 --> 23:21.104
+358
+00:23:14.917 --> 00:23:21.104
 discounted at the 4-year spot rate: 100 ÷ 1.139611 = 87.75.
 
-23:21.724 --> 23:30.090
-B is incorrect because it discounts at the 4-year par rate: 100 ÷ 1.033 to the
+359
+00:23:21.724 --> 00:23:28.052
+B is incorrect because it discounts at the 4-year par rate:
 
-23:30.090 --> 23:32.128
-power of 4 = 87.82.
+360
+00:23:28.052 --> 00:23:32.128
+100 ÷ 1.033 to the power of 4 = 87.82.
 
-23:32.748 --> 23:39.720
-C is incorrect because 90.64 is what the final 103.30 of the par bond is worth,
+361
+00:23:32.748 --> 00:23:37.690
+C is incorrect because 90.64 is what the final 103.30 of
 
-23:39.720 --> 23:42.809
-not what a payment of 100 is worth.
+362
+00:23:37.690 --> 00:23:42.809
+the par bond is worth, not what a payment of 100 is worth.
 
-23:43.429 --> 23:44.688
+363
+00:23:43.429 --> 00:23:44.688
 So the answer is A.
 
-23:45.308 --> 23:51.254
+364
+00:23:45.308 --> 00:23:51.254
 Remember it: The leftover is what 103.30 is worth.
 
-23:51.254 --> 23:59.222
+365
+00:23:51.254 --> 00:23:59.222
 Scale it to 100 and you have the zero price: 90.64 ÷ 1.033 = 87.75.
 
-23:59.842 --> 24:01.220
+366
+00:23:59.842 --> 00:24:01.220
 Time: 20 seconds.
 
-24:02.990 --> 24:03.805
+367
+00:24:02.990 --> 00:24:03.805
 Question 7.
 
-24:03.805 --> 24:06.621
+368
+00:24:03.805 --> 00:24:06.621
 Which of Iyer’s statements is correct?
 
-24:06.621 --> 24:08.104
+369
+00:24:06.621 --> 00:24:08.104
 A, Statement 1 only.
 
-24:08.104 --> 24:09.586
+370
+00:24:08.104 --> 00:24:09.586
 B, Statement 2 only.
 
-24:09.586 --> 24:10.994
+371
+00:24:09.586 --> 00:24:10.994
 C, Both statements.
 
-24:11.614 --> 24:13.246
+372
+00:24:11.614 --> 00:24:13.246
 So what is it really asking?
 
-24:13.246 --> 24:17.267
+373
+00:24:13.246 --> 00:24:17.267
 Judge one statement about the shape and one about missing maturities.
 
-24:17.887 --> 24:18.934
+374
+00:24:17.887 --> 00:24:18.934
 Where do we look?
 
-24:18.934 --> 24:22.260
+375
+00:24:18.934 --> 00:24:22.260
 Paragraphs 5 and 6, the two statements, and Exhibit 1.
 
-24:22.880 --> 24:24.349
+376
+00:24:22.880 --> 00:24:24.349
 So, the numbers we need.
 
-24:24.969 --> 24:34.567
+377
+00:24:24.969 --> 00:24:34.567
 Par vs spot: 2.80% vs 2.81%, 3.10% vs 3.11%, from Exhibit 1.
 
-24:35.737 --> 24:36.346
+378
+00:24:35.737 --> 00:24:36.346
 The rule.
 
-24:36.346 --> 24:38.578
+379
+00:24:36.346 --> 00:24:38.578
 Rising par curve: spot above par.
 
-24:38.578 --> 24:42.029
+380
+00:24:38.578 --> 00:24:42.029
 Every maturity needs a par rate: no rung, no climb.
 
-24:42.029 --> 24:44.397
+381
+00:24:42.029 --> 00:24:44.397
 And our numbers are right under it.
 
-24:45.017 --> 24:45.879
+382
+00:24:45.017 --> 00:24:45.879
 Your turn first.
 
-24:45.879 --> 24:49.974
+383
+00:24:45.879 --> 00:24:49.974
 Have a go with these numbers, then press play and we will check it together.
 
-24:53.094 --> 24:54.557
+384
+00:24:53.094 --> 00:24:54.557
 Right, here's how I'd work it.
 
-24:55.377 --> 25:03.536
+385
+00:24:55.377 --> 00:25:03.536
 First, Statement 1: the exhibit shows 2.81% against 2.80% and 3.11% against 3.10%.
 
-25:03.536 --> 25:08.511
+386
+00:25:03.536 --> 00:25:08.511
 The spot rates are above the par rates, not below.
 
-25:08.511 --> 25:09.506
+387
+00:25:08.511 --> 00:25:09.506
 Incorrect.
 
-25:10.126 --> 25:14.850
-Then, Statement 2: the 4-year spot rate needs the 3-year spot rate,
+388
+00:25:10.126 --> 00:25:13.581
+Then, Statement 2: the 4-year spot rate needs the
 
-25:14.850 --> 25:16.965
-which needs a 3-year par rate.
+389
+00:25:13.581 --> 00:25:16.965
+3-year spot rate, which needs a 3-year par rate.
 
-25:16.965 --> 25:19.926
+390
+00:25:16.965 --> 00:25:19.926
 No par bond means interpolating one first.
 
-25:19.926 --> 25:20.490
+391
+00:25:19.926 --> 00:25:20.490
 Correct.
 
-25:21.660 --> 25:22.893
+392
+00:25:21.660 --> 00:25:22.893
 Which one would you pick?
 
-25:22.893 --> 25:24.522
+393
+00:25:22.893 --> 00:25:24.522
 Let us check each option in turn.
 
-25:26.342 --> 25:31.270
-A is incorrect because Statement 1 has the direction backwards: Exhibit 1 itself
+394
+00:25:26.342 --> 00:25:30.223
+A is incorrect because Statement 1 has the direction backwards:
 
-25:31.270 --> 25:33.735
-shows each spot rate above its par rate.
+395
+00:25:30.223 --> 00:25:33.735
+Exhibit 1 itself shows each spot rate above its par rate.
 
-25:34.355 --> 25:39.492
-B is correct because on a rising par curve the spot rates sit above the par rates,
+396
+00:25:34.355 --> 00:25:38.176
+B is correct because on a rising par curve the spot rates sit
 
-25:39.492 --> 25:43.877
-not below, while bootstrapping does need a par rate at every maturity,
+397
+00:25:38.176 --> 00:25:42.373
+above the par rates, not below, while bootstrapping does need a par
 
-25:43.877 --> 25:46.445
-so a gap must be filled by interpolation.
+398
+00:25:42.373 --> 00:25:46.446
+rate at every maturity, so a gap must be filled by interpolation.
 
-25:47.066 --> 25:49.581
+399
+00:25:47.066 --> 00:25:49.581
 C is incorrect because Statement 1 is wrong.
 
-25:50.201 --> 25:51.505
+400
+00:25:50.201 --> 00:25:51.505
 So the answer is B.
 
-25:52.125 --> 25:55.350
+401
+00:25:52.125 --> 00:25:55.350
 Remember it: The spot curve exaggerates the par curve,
 
-25:55.350 --> 25:57.441
+402
+00:25:55.350 --> 00:25:57.441
 so on a rising curve it runs above.
 
-25:58.061 --> 25:59.370
+403
+00:25:58.061 --> 00:25:59.370
 Time: about a minute.
 
-26:01.140 --> 26:02.045
+404
+00:26:01.140 --> 00:26:02.045
 Question 8.
 
-26:02.045 --> 26:07.312
+405
+00:26:02.045 --> 00:26:07.312
 If the government par curve is flat at 3.00% for every maturity,
 
-26:07.312 --> 26:11.015
+406
+00:26:07.312 --> 00:26:11.015
 the 4-year spot rate will be: A, below 3.00%.
 
-26:11.015 --> 26:12.496
+407
+00:26:11.015 --> 00:26:12.496
 B, equal to 3.00%.
 
-26:12.496 --> 26:13.731
+408
+00:26:12.496 --> 00:26:13.731
 C, above 3.00%.
 
-26:14.351 --> 26:15.826
+409
+00:26:14.351 --> 00:26:15.826
 So what is it really asking?
 
-26:15.826 --> 26:18.775
+410
+00:26:15.826 --> 00:26:18.775
 What does bootstrapping give when the par curve is flat?
 
-26:19.395 --> 26:20.513
+411
+00:26:19.395 --> 00:26:20.513
 Where do we look?
 
-26:20.513 --> 26:21.303
+412
+00:26:20.513 --> 00:26:21.303
 Paragraph 7.
 
-26:21.923 --> 26:23.391
+413
+00:26:21.923 --> 00:26:23.391
 So, the numbers we need.
 
-26:24.011 --> 26:28.177
+414
+00:26:24.011 --> 00:26:28.177
 Par curve: flat at 3.00% at every maturity, from paragraph 7.
 
-26:29.347 --> 26:30.228
+415
+00:26:29.347 --> 00:26:30.228
 The formula.
 
-26:30.228 --> 26:32.943
+416
+00:26:30.228 --> 00:26:32.943
 Flat par curve: spot = par = forward.
 
-26:32.943 --> 26:35.511
+417
+00:26:32.943 --> 00:26:35.511
 And our numbers are right under it.
 
-26:36.131 --> 26:36.993
+418
+00:26:36.131 --> 00:26:36.993
 Your turn first.
 
-26:36.993 --> 26:41.088
+419
+00:26:36.993 --> 00:26:41.088
 Have a go with these numbers, then press play and we will check it together.
 
-26:44.208 --> 26:45.671
+420
+00:26:44.208 --> 00:26:45.671
 Right, here's how I'd work it.
 
-26:46.491 --> 26:49.365
+421
+00:26:46.491 --> 00:26:49.365
 First, Year 1: S 1 = 3.00%.
 
-26:49.985 --> 27:02.664
-Then, Year 2: (1 + S 2 ) squared = 103 ÷ (100 − 3 ÷ 1.03) = 103 ÷ 97.087379 =
+422
+00:26:49.985 --> 00:26:58.053
+Then, Year 2: (1 + S 2 ) squared = 103 ÷ (100 − 3
 
-27:02.664 --> 27:06.451
-1.0609, so S 2 = 3.00%.
+423
+00:26:58.053 --> 00:27:06.451
+÷ 1.03) = 103 ÷ 97.087379 = 1.0609, so S 2 = 3.00%.
 
-27:07.071 --> 27:12.252
+424
+00:27:07.071 --> 00:27:12.252
 And finally, every year repeats the same sum, so every spot rate is 3.00%.
 
-27:12.252 --> 27:12.672
+425
+00:27:12.252 --> 00:27:12.672
 Equal.
 
-27:13.842 --> 27:15.076
+426
+00:27:13.842 --> 00:27:15.076
 Which one would you pick?
 
-27:15.076 --> 27:16.704
+427
+00:27:15.076 --> 00:27:16.704
 Let us check each option in turn.
 
-27:18.524 --> 27:23.157
-A is incorrect because spot rates fall below par rates only when the par curve
+428
+00:27:18.524 --> 00:27:21.137
+A is incorrect because spot rates fall below
 
-27:23.157 --> 27:23.869
-slopes down.
+429
+00:27:21.137 --> 00:27:23.869
+par rates only when the par curve slopes down.
 
-27:24.489 --> 27:28.083
+430
+00:27:24.489 --> 00:27:28.083
 B is correct because when every par rate is 3.00%,
 
-27:28.083 --> 27:33.186
+431
+00:27:28.083 --> 00:27:33.186
 every cash flow is discounted at 3.00%, so each spot rate equals 3.00%.
 
-27:33.807 --> 27:38.780
-C is incorrect because spot rates rise above par rates only when the par curve
+432
+00:27:33.807 --> 00:27:36.612
+C is incorrect because spot rates rise above
 
-27:38.780 --> 27:39.418
-slopes up.
+433
+00:27:36.612 --> 00:27:39.418
+par rates only when the par curve slopes up.
 
-27:40.038 --> 27:41.342
+434
+00:27:40.038 --> 00:27:41.342
 So the answer is B.
 
-27:41.962 --> 27:46.884
-Remember it: Nothing to exaggerate: a flat par curve gives a flat spot curve and
+435
+00:27:41.962 --> 00:27:44.115
+Remember it: Nothing to exaggerate:
 
-27:46.884 --> 27:47.746
-flat forwards.
+436
+00:27:44.115 --> 00:27:47.746
+a flat par curve gives a flat spot curve and flat forwards.
 
-27:48.366 --> 27:50.177
+437
+00:27:48.366 --> 00:27:50.177
 Time: 20 seconds with the rule.
 
-27:50.797 --> 27:51.558
+438
+00:27:50.797 --> 00:27:51.558
 Still unsure?
 
-27:51.558 --> 27:55.188
+439
+00:27:51.558 --> 00:27:55.188
 Rewatch the Term Structure lesson on bootstrapping spot rates.
 
-27:56.958 --> 27:57.745
+440
+00:27:56.958 --> 00:27:57.745
 That's case 2.
 
-27:57.745 --> 27:59.598
+441
+00:27:57.745 --> 00:27:59.598
 Check your answers against these.
 
-28:00.218 --> 28:01.748
+442
+00:28:00.218 --> 00:28:01.748
 Here is what this case trained.
 
-28:03.918 --> 28:05.587
+443
+00:28:03.918 --> 00:28:05.587
 Case 3: Corrin Capital.
 
-28:05.587 --> 28:09.796
+444
+00:28:05.587 --> 00:28:09.796
 Questions 9 to 12, twelve points, 12 minutes at exam pace.
 
-28:10.416 --> 28:14.230
+445
+00:28:10.416 --> 00:28:14.230
 Same routine: questions first, then the case, 3 minutes a question.
 
-28:15.400 --> 28:16.338
+446
+00:28:15.400 --> 00:28:16.338
 Corrin Capital.
 
-28:16.338 --> 28:21.281
-The par curve has inverted, so bootstrapping now gives spot rates below the par
+447
+00:28:16.338 --> 00:28:18.027
+The par curve has inverted,
 
-28:21.281 --> 28:21.656
-rates.
+448
+00:28:18.027 --> 00:28:21.656
+so bootstrapping now gives spot rates below the par rates.
 
-28:21.656 --> 28:22.970
+449
+00:28:21.656 --> 00:28:22.970
 Watch the traps flip.
 
-28:23.590 --> 28:24.940
+450
+00:28:23.590 --> 00:28:24.940
 Read the whole case now.
 
-28:24.940 --> 28:27.642
+451
+00:28:24.940 --> 00:28:27.642
 Pause the video if you need longer on this page.
 
-28:30.312 --> 28:31.705
+452
+00:28:30.312 --> 00:28:31.705
 And the four questions.
 
-28:31.705 --> 28:35.099
+453
+00:28:31.705 --> 00:28:35.099
 Do them now, at exam pace: about 12 minutes for the set.
 
-28:36.269 --> 28:39.875
+454
+00:28:36.269 --> 00:28:39.875
 Here is the whole case and all four questions on one screen.
 
-28:39.875 --> 28:42.580
+455
+00:28:39.875 --> 00:28:42.580
 Pause the video now and do them at exam pace.
 
-28:42.580 --> 28:46.607
+456
+00:28:42.580 --> 00:28:46.607
 Write down your answers, and how sure you are, before you carry on.
 
-28:51.227 --> 28:51.499
+457
+00:28:51.227 --> 00:28:51.499
 Done?
 
-28:51.499 --> 28:55.090
+458
+00:28:51.499 --> 00:28:55.090
 Let's go through it together, the way you'd tackle it in the exam.
 
-28:56.560 --> 28:58.226
+459
+00:28:56.560 --> 00:28:58.226
 Let's read the case together.
 
-28:58.226 --> 29:01.844
+460
+00:28:58.226 --> 00:29:01.844
 As we go, I'll mark what matters, and which question it is for.
 
-29:02.864 --> 29:05.245
+461
+00:29:02.864 --> 00:29:05.245
 Paragraph 1: the par curve has inverted.
 
-29:05.245 --> 29:09.530
+462
+00:29:05.245 --> 00:29:09.530
 So the spot rates will come out below the par rates, and the traps flip.
 
-29:10.450 --> 29:12.802
+463
+00:29:10.450 --> 00:29:12.802
 Exhibit 1, government par rates.
 
-29:12.802 --> 29:16.255
+464
+00:29:12.802 --> 00:29:16.255
 We will need it for Questions 9, 10, 11 and 12.
 
-29:17.175 --> 29:22.357
+465
+00:29:17.175 --> 00:29:22.357
 Paragraph 3 says she bootstraps the 2-year and 3-year spot rates herself.
 
-29:22.357 --> 29:25.907
+466
+00:29:22.357 --> 00:29:25.907
 Questions 9 and 10, in that order, and 10 needs 9.
 
-29:26.827 --> 29:27.697
+467
+00:29:26.827 --> 00:29:27.697
 Paragraph 5.
 
-29:27.697 --> 29:31.107
+468
+00:29:27.697 --> 00:29:31.107
 Mark: lies below the par curve beyond one year.
 
-29:31.107 --> 29:32.849
+469
+00:29:31.107 --> 00:29:32.849
 That is for Question 11.
 
-29:33.769 --> 29:34.628
+470
+00:29:33.769 --> 00:29:34.628
 Paragraph 6.
 
-29:34.628 --> 29:36.920
+471
+00:29:34.628 --> 00:29:36.920
 Mark: below the 1-year par rate.
 
-29:36.920 --> 29:38.639
+472
+00:29:36.920 --> 00:29:38.639
 That is for Question 11.
 
-29:39.559 --> 29:44.565
+473
+00:29:39.559 --> 00:29:44.565
 Paragraph 7: Bond Q, a 7% coupon, valued at the 3-year par rate.
 
-29:44.565 --> 29:49.493
+474
+00:29:44.565 --> 00:29:49.493
 A par rate is the right yield only for a bond with that coupon.
 
-29:49.493 --> 29:50.979
+475
+00:29:49.493 --> 00:29:50.979
 That’s Question 12.
 
-29:51.899 --> 29:53.555
+476
+00:29:51.899 --> 00:29:53.555
 That is everything we need.
 
-29:53.555 --> 29:55.150
+477
+00:29:53.555 --> 00:29:55.150
 Now, question by question.
 
-29:56.720 --> 29:58.095
+478
+00:29:56.720 --> 00:29:58.095
 Question 9.
 
-29:58.095 --> 30:05.845
+479
+00:29:58.095 --> 00:30:05.845
 Using Exhibit 1, the 2-year spot rate is closest to: A, 4.38%.
 
-30:05.845 --> 30:06.970
+480
+00:30:05.845 --> 00:30:06.970
 B, 4.79%.
 
-30:06.970 --> 30:08.095
+481
+00:30:06.970 --> 00:30:08.095
 C, 4.80%.
 
-30:08.715 --> 30:10.420
+482
+00:30:08.715 --> 00:30:10.420
 So what is it really asking?
 
-30:10.420 --> 30:13.708
+483
+00:30:10.420 --> 00:30:13.708
 Bootstrap the 2-year spot rate on a falling par curve.
 
-30:14.328 --> 30:15.794
+484
+00:30:14.328 --> 00:30:15.794
 Where do we look?
 
-30:15.794 --> 30:20.881
+485
+00:30:15.794 --> 00:30:20.881
 Exhibit 1: the 1-year, 5.20%, and 2-year, 4.80%, par rates.
 
-30:21.501 --> 30:22.970
+486
+00:30:21.501 --> 00:30:22.970
 So, the numbers we need.
 
-30:23.590 --> 30:27.813
+487
+00:30:23.590 --> 00:30:27.813
 S 1 : 5.20%, the 1-year par rate, from Exhibit 1.
 
-30:28.433 --> 30:32.343
+488
+00:30:28.433 --> 00:30:32.343
 Coupon c: 4.8, the 2-year par rate, from Exhibit 1.
 
-30:33.513 --> 30:34.728
+489
+00:30:33.513 --> 00:30:34.728
 The formula.
 
-30:34.728 --> 30:40.399
+490
+00:30:34.728 --> 00:30:40.399
 (1 + S 2 ) squared = (100 + c) ÷ (100 − c ÷ (1 + S 1 )).
 
-30:40.399 --> 30:43.942
+491
+00:30:40.399 --> 00:30:43.942
 And our numbers are right under it.
 
-30:44.562 --> 30:45.424
+492
+00:30:44.562 --> 00:30:45.424
 Your turn first.
 
-30:45.424 --> 30:49.519
+493
+00:30:45.424 --> 00:30:49.519
 Have a go with these numbers, then press play and we will check it together.
 
-30:52.639 --> 30:54.103
+494
+00:30:52.639 --> 00:30:54.103
 Right, here's how I'd work it.
 
-30:54.923 --> 31:02.031
+495
+00:30:54.923 --> 00:31:02.031
 First, year-1 coupon: 4.8 ÷ 1.052 = 4.562738.
 
-31:02.031 --> 31:06.769
+496
+00:31:02.031 --> 00:31:06.769
 Left for the 104.80: 95.437262
 
-31:07.389 --> 31:16.357
+497
+00:31:07.389 --> 00:31:16.357
 Then, (1 + S 2 ) squared = 104.8 ÷ 95.437262 = 1.098104
 
-31:16.977 --> 31:26.165
+498
+00:31:16.977 --> 00:31:26.165
 And finally, S 2 = √1.098104 − 1 = 4.79%, just below the par rate this time.
 
-31:27.335 --> 31:28.569
+499
+00:31:27.335 --> 00:31:28.569
 Which one would you pick?
 
-31:28.569 --> 31:30.197
+500
+00:31:28.569 --> 00:31:30.197
 Let us check each option in turn.
 
-31:32.017 --> 31:40.736
-A is incorrect because 4.38% is the one-year forward rate one year from now,
+501
+00:31:32.017 --> 00:31:37.065
+A is incorrect because 4.38% is the one-year
 
-31:40.736 --> 31:43.145
-1.098104 ÷ 1.052 − 1.
+502
+00:31:37.065 --> 00:31:43.145
+forward rate one year from now, 1.098104 ÷ 1.052 − 1.
 
-31:43.765 --> 31:52.965
+503
+00:31:43.765 --> 00:31:52.965
 B is correct because stripping the year-1 coupon leaves 95.4373 for the 104.80,
 
-31:52.965 --> 31:58.904
+504
+00:31:52.965 --> 00:31:58.904
 and the square root of 104.8 ÷ 95.4373 gives 4.79%.
 
-31:59.524 --> 32:03.770
+505
+00:31:59.524 --> 00:32:03.770
 C is incorrect because 4.80% is the 2-year par rate.
 
-32:04.390 --> 32:05.694
+506
+00:32:04.390 --> 00:32:05.694
 So the answer is B.
 
-32:06.314 --> 32:08.726
+507
+00:32:06.314 --> 00:32:08.726
 Remember it: Same recipe on any curve.
 
-32:08.726 --> 32:11.138
+508
+00:32:08.726 --> 00:32:11.138
 Only the direction of the gap changes.
 
-32:11.758 --> 32:13.410
+509
+00:32:11.758 --> 00:32:13.410
 Time: about 90 seconds.
 
-32:15.180 --> 32:16.680
+510
+00:32:15.180 --> 00:32:16.680
 Question 10.
 
-32:16.680 --> 32:24.432
+511
+00:32:16.680 --> 00:32:24.432
 Using Exhibit 1, the 3-year spot rate is closest to: A, 4.48%.
 
-32:24.432 --> 32:25.557
+512
+00:32:24.432 --> 00:32:25.557
 B, 4.50%.
 
-32:25.557 --> 32:26.683
+513
+00:32:25.557 --> 00:32:26.683
 C, 4.68%.
 
-32:27.303 --> 32:29.086
+514
+00:32:27.303 --> 00:32:29.086
 So what is it really asking?
 
-32:29.086 --> 32:31.252
+515
+00:32:29.086 --> 00:32:31.252
 Climb to year 3 with S 1 and S 2 .
 
-32:31.872 --> 32:33.164
+516
+00:32:31.872 --> 00:32:33.164
 Where do we look?
 
-32:33.164 --> 32:39.323
+517
+00:32:33.164 --> 00:32:39.323
 Exhibit 1: the 3-year par rate, 4.50%, and your 2-year spot rate from Question 9.
 
-32:39.943 --> 32:41.412
+518
+00:32:39.943 --> 00:32:41.412
 So, the numbers we need.
 
-32:42.032 --> 32:45.028
+519
+00:32:42.032 --> 00:32:45.028
 S 1 : 5.20%, from Exhibit 1.
 
-32:45.648 --> 32:50.624
+520
+00:32:45.648 --> 00:32:50.624
 (1 + S 2 ) squared : 1.098104, from your answer to Question 9.
 
-32:51.244 --> 32:55.344
+521
+00:32:51.244 --> 00:32:55.344
 Coupon c: 4.5, the 3-year par rate, from Exhibit 1.
 
-32:56.514 --> 32:58.145
+522
+00:32:56.514 --> 00:32:58.145
 The formula.
 
-32:58.145 --> 33:08.339
+523
+00:32:58.145 --> 00:33:08.339
 (1 + S 3 ) cubed = 104.5 ÷ (100 − 4.5 ÷ 1.052 − 4.5 ÷ (1 + S 2 ) squared ).
 
-33:08.339 --> 33:13.096
+524
+00:33:08.339 --> 00:33:13.096
 And our numbers are right under it.
 
-33:13.716 --> 33:14.578
+525
+00:33:13.716 --> 00:33:14.578
 Your turn first.
 
-33:14.578 --> 33:18.672
+526
+00:33:14.578 --> 00:33:18.672
 Have a go with these numbers, then press play and we will check it together.
 
-33:21.792 --> 33:23.256
+527
+00:33:21.792 --> 00:33:23.256
 Right, here's how I'd work it.
 
-33:24.076 --> 33:36.802
+528
+00:33:24.076 --> 00:33:36.802
 First, coupons: 4.5 ÷ 1.052 = 4.2776 and 4.5 ÷ 1.098104 = 4.0980.
 
-33:36.802 --> 33:39.739
+529
+00:33:36.802 --> 00:33:39.739
 Left: 91.624459
 
-33:40.359 --> 33:49.794
+530
+00:33:40.359 --> 00:33:49.794
 Then, (1 + S 3 ) cubed = 104.5 ÷ 91.624459 = 1.140525
 
-33:50.414 --> 33:58.815
+531
+00:33:50.414 --> 00:33:58.815
 And finally, S 3 = 1.140525 to the power of one third − 1 = 4.48%
 
-33:59.985 --> 34:01.219
+532
+00:33:59.985 --> 00:34:01.219
 Which one would you pick?
 
-34:01.219 --> 34:02.847
+533
+00:34:01.219 --> 00:34:02.847
 Let us check each option in turn.
 
-34:04.667 --> 34:13.440
+534
+00:34:04.667 --> 00:34:13.440
 A is correct because the two earlier coupons leave 91.6245 for the 104.50,
 
-34:13.440 --> 34:19.250
+535
+00:34:13.440 --> 00:34:19.250
 and the cube root of 104.5 ÷ 91.6245 gives 4.48%.
 
-34:19.870 --> 34:24.298
+536
+00:34:19.870 --> 00:34:24.298
 B is incorrect because 4.50% is the 3-year par rate.
 
-34:24.918 --> 34:33.996
-C is incorrect because it divides by 3 instead of taking the cube root: (1.140525 −
+537
+00:34:24.918 --> 00:34:30.278
+C is incorrect because it divides by 3 instead of
 
-34:33.996 --> 34:35.637
-1) ÷ 3 = 4.68%.
+538
+00:34:30.278 --> 00:34:35.637
+taking the cube root: (1.140525 − 1) ÷ 3 = 4.68%.
 
-34:36.257 --> 34:37.516
+539
+00:34:36.257 --> 00:34:37.516
 So the answer is A.
 
-34:38.136 --> 34:40.097
+540
+00:34:38.136 --> 00:34:40.097
 Remember it: Root, not divide.
 
-34:40.097 --> 34:43.038
+541
+00:34:40.097 --> 00:34:43.038
 The divide-by-N answer is always on the list.
 
-34:43.658 --> 34:45.083
+542
+00:34:43.658 --> 00:34:45.083
 Time: about 2 minutes.
 
-34:45.703 --> 34:46.464
+543
+00:34:45.703 --> 00:34:46.464
 Still unsure?
 
-34:46.464 --> 34:50.094
+544
+00:34:46.464 --> 00:34:50.094
 Rewatch the Term Structure lesson on bootstrapping spot rates.
 
-34:51.864 --> 34:52.717
+545
+00:34:51.864 --> 00:34:52.717
 Question 11.
 
-34:52.717 --> 34:55.563
+546
+00:34:52.717 --> 00:34:55.563
 Which of Quayle’s statements is correct?
 
-34:55.563 --> 34:56.986
+547
+00:34:55.563 --> 00:34:56.986
 A, Statement 1 only.
 
-34:56.986 --> 34:58.409
+548
+00:34:56.986 --> 00:34:58.409
 B, Statement 2 only.
 
-34:58.409 --> 34:59.761
+549
+00:34:58.409 --> 00:34:59.761
 C, Both statements.
 
-35:00.381 --> 35:02.014
+550
+00:35:00.381 --> 00:35:02.014
 So what is it really asking?
 
-35:02.014 --> 35:05.337
+551
+00:35:02.014 --> 00:35:05.337
 Judge one statement about the shape and one about year 1.
 
-35:05.958 --> 35:07.103
+552
+00:35:05.958 --> 00:35:07.103
 Where do we look?
 
-35:07.103 --> 35:08.382
+553
+00:35:07.103 --> 00:35:08.382
 Paragraphs 5 and 6.
 
-35:09.002 --> 35:10.471
+554
+00:35:09.002 --> 00:35:10.471
 So, the numbers we need.
 
-35:11.091 --> 35:18.821
+555
+00:35:11.091 --> 00:35:18.821
 Spot rates: 5.20%, 4.79%, 4.48%, from Questions 9 and 10.
 
-35:19.441 --> 35:25.566
+556
+00:35:19.441 --> 00:35:25.566
 Par rates: 5.20%, 4.80%, 4.50%, from Exhibit 1.
 
-35:26.736 --> 35:27.607
+557
+00:35:26.736 --> 00:35:27.607
 The formula.
 
-35:27.607 --> 35:31.091
+558
+00:35:27.607 --> 00:35:31.091
 Falling par curve: spot below par, gap widening.
 
-35:31.091 --> 35:32.905
+559
+00:35:31.091 --> 00:35:32.905
 1-year spot = 1-year par.
 
-35:32.905 --> 35:35.446
+560
+00:35:32.905 --> 00:35:35.446
 And our numbers are right under it.
 
-35:36.066 --> 35:36.928
+561
+00:35:36.066 --> 00:35:36.928
 Your turn first.
 
-35:36.928 --> 35:41.022
+562
+00:35:36.928 --> 00:35:41.022
 Have a go with these numbers, then press play and we will check it together.
 
-35:44.142 --> 35:45.606
+563
+00:35:44.142 --> 00:35:45.606
 Right, here's how I'd work it.
 
-35:46.426 --> 35:53.170
+564
+00:35:46.426 --> 00:35:53.170
 First, Statement 1: 4.79% < 4.80% and 4.48% < 4.50%.
 
-35:53.170 --> 35:58.616
+565
+00:35:53.170 --> 00:35:58.616
 The spot curve falls, below the par curve.
 
-35:58.616 --> 35:59.654
+566
+00:35:58.616 --> 00:35:59.654
 Correct.
 
-36:00.274 --> 36:04.168
+567
+00:36:00.274 --> 00:36:04.168
 Then, Statement 2: a 1-year bond has one cash flow,
 
-36:04.168 --> 36:07.909
+568
+00:36:04.168 --> 00:36:07.909
 so its spot rate and par rate are the same 5.20%.
 
-36:07.909 --> 36:08.673
+569
+00:36:07.909 --> 00:36:08.673
 Incorrect.
 
-36:09.843 --> 36:11.077
+570
+00:36:09.843 --> 00:36:11.077
 Which one would you pick?
 
-36:11.077 --> 36:12.705
+571
+00:36:11.077 --> 00:36:12.705
 Let us check each option in turn.
 
-36:14.525 --> 36:19.584
-A is correct because on an inverted par curve the spot curve is inverted too and
+572
+00:36:14.525 --> 00:36:19.331
+A is correct because on an inverted par curve the spot curve is inverted too
 
-36:19.584 --> 36:24.389
-sits below it beyond year 1, while in year 1 the two rates are always equal.
+573
+00:36:19.331 --> 00:36:24.389
+and sits below it beyond year 1, while in year 1 the two rates are always equal.
 
-36:25.009 --> 36:29.651
+574
+00:36:25.009 --> 00:36:29.651
 B is incorrect because the 1-year spot rate equals the 1-year par rate.
 
-36:30.271 --> 36:32.806
+575
+00:36:30.271 --> 00:36:32.806
 C is incorrect because Statement 2 is wrong.
 
-36:33.426 --> 36:34.685
+576
+00:36:33.426 --> 00:36:34.685
 So the answer is A.
 
-36:35.305 --> 36:40.138
-Remember it: Year one is free, and spot exaggerates par: falling par means a
+577
+00:36:35.305 --> 00:36:38.866
+Remember it: Year one is free, and spot exaggerates par:
 
-36:40.138 --> 36:41.474
-steeper fall in spot.
+578
+00:36:38.866 --> 00:36:41.474
+falling par means a steeper fall in spot.
 
-36:42.094 --> 36:43.403
+579
+00:36:42.094 --> 00:36:43.403
 Time: about a minute.
 
-36:45.173 --> 36:45.996
+580
+00:36:45.173 --> 00:36:45.996
 Question 12.
 
-36:45.996 --> 36:49.976
+581
+00:36:45.996 --> 00:36:49.976
 Compared with its value using the bootstrapped spot rates,
 
-36:49.976 --> 36:53.819
+582
+00:36:49.976 --> 00:36:53.819
 Quayle’s value for Bond Q will most likely be: A, lower.
 
-36:53.819 --> 36:54.642
+583
+00:36:53.819 --> 00:36:54.642
 B, the same.
 
-36:54.642 --> 36:55.328
+584
+00:36:54.642 --> 00:36:55.328
 C, higher.
 
-36:55.948 --> 36:57.816
+585
+00:36:55.948 --> 00:36:57.816
 So what is it really asking?
 
-36:57.816 --> 37:03.019
-Does one flat rate (the par rate) over- or undervalue a high-coupon bond on an
+586
+00:36:57.816 --> 00:37:00.618
+Does one flat rate (the par rate) over- or
 
-37:03.019 --> 37:04.020
-inverted curve?
+587
+00:37:00.618 --> 00:37:04.020
+undervalue a high-coupon bond on an inverted curve?
 
-37:04.640 --> 37:06.138
+588
+00:37:04.640 --> 00:37:06.138
 Where do we look?
 
-37:06.138 --> 37:12.925
+589
+00:37:06.138 --> 00:37:12.925
 Paragraph 7: Bond Q is a 7% coupon, discounted at the 3-year par rate, 4.50%.
 
-37:13.545 --> 37:15.013
+590
+00:37:13.545 --> 00:37:15.013
 So, the numbers we need.
 
-37:15.633 --> 37:19.606
+591
+00:37:15.633 --> 00:37:19.606
 Bond Q coupon: 7 a year for 3 years, from paragraph 7.
 
-37:20.226 --> 37:27.911
+592
+00:37:20.226 --> 00:37:27.911
 Growth factors: 1.052, 1.098104, 1.140525, from Questions 9 and 10.
 
-37:28.531 --> 37:32.125
+593
+00:37:28.531 --> 00:37:32.125
 3-year par rate: 4.50%, from Exhibit 1.
 
-37:33.295 --> 37:33.848
+594
+00:37:33.295 --> 00:37:33.848
 The rule.
 
-37:33.848 --> 37:36.861
+595
+00:37:33.848 --> 00:37:36.861
 Right value: each cash flow at its own spot rate.
 
-37:36.861 --> 37:39.504
+596
+00:37:36.861 --> 00:37:39.504
 A higher discount rate gives a lower value.
 
-37:39.504 --> 37:41.656
+597
+00:37:39.504 --> 00:37:41.656
 And our numbers are right under it.
 
-37:42.276 --> 37:43.138
+598
+00:37:42.276 --> 00:37:43.138
 Your turn first.
 
-37:43.138 --> 37:47.233
+599
+00:37:43.138 --> 00:37:47.233
 Have a go with these numbers, then press play and we will check it together.
 
-37:50.353 --> 37:51.817
+600
+00:37:50.353 --> 00:37:51.817
 Right, here's how I'd work it.
 
-37:52.637 --> 38:07.363
+601
+00:37:52.637 --> 00:38:07.363
 First, spot rates: 7 ÷ 1.052 + 7 ÷ 1.098104 + 107 ÷ 1.140525 = 106.85
 
-38:07.983 --> 38:17.861
+602
+00:38:07.983 --> 00:38:17.861
 Then, quayle: N = 3, I/Y = 4.5, PMT = 7, FV = 100, CPT PV = 106.87
 
-38:19.031 --> 38:24.443
+603
+00:38:19.031 --> 00:38:24.443
 Why: Bond Q’s big coupons lean on the high early spot rates,
 
-38:24.443 --> 38:28.051
+604
+00:38:24.443 --> 00:38:28.051
 so its own yield is 4.510%, above 4.50%.
 
-38:28.051 --> 38:33.913
+605
+00:38:28.051 --> 00:38:33.913
 Discounting at 4.50% is too low a rate, so the value is too high.
 
-38:35.083 --> 38:36.317
+606
+00:38:35.083 --> 00:38:36.317
 Which one would you pick?
 
-38:36.317 --> 38:37.946
+607
+00:38:36.317 --> 00:38:37.946
 Let us check each option in turn.
 
-38:39.766 --> 38:43.923
+608
+00:38:39.766 --> 00:38:43.923
 A is incorrect because the par rate is lower than Bond Q’s own yield,
 
-38:43.923 --> 38:47.779
+609
+00:38:43.923 --> 00:38:47.779
 and a lower discount rate gives a higher value, not a lower one.
 
-38:48.399 --> 38:55.293
+610
+00:38:48.399 --> 00:38:55.293
 B is incorrect because only a bond with a 4.50% coupon is worth the same both ways.
 
-38:55.293 --> 39:00.359
+611
+00:38:55.293 --> 00:39:00.359
 Bond Q’s 7% coupon gives more weight to the high early rates.
 
-39:00.979 --> 39:09.834
+612
+00:39:00.979 --> 00:39:09.834
 C is correct because Bond Q’s yield (4.51%) is above the 4.50% par rate,
 
-39:09.834 --> 39:16.598
+613
+00:39:09.834 --> 00:39:16.598
 so discounting at 4.50% gives 106.87 instead of 106.85.
 
-39:17.218 --> 39:18.488
+614
+00:39:17.218 --> 00:39:18.488
 So the answer is C.
 
-39:19.108 --> 39:22.426
+615
+00:39:19.108 --> 00:39:22.426
 Remember it: One rate only fits the bond it came from.
 
-39:22.426 --> 39:24.761
+616
+00:39:22.426 --> 00:39:24.761
 Any other coupon needs the spot curve.
 
-39:25.381 --> 39:29.390
+617
+00:39:25.381 --> 00:39:29.390
 Time: about 90 seconds, or 20 seconds if you reason it out.
 
-39:30.010 --> 39:30.902
+618
+00:39:30.010 --> 00:39:30.902
 Still unsure?
 
-39:30.902 --> 39:35.429
+619
+00:39:30.902 --> 00:39:35.429
 Rewatch the Term Structure lesson on spot rates, forwards and YTM.
 
-39:37.199 --> 39:37.998
+620
+00:39:37.199 --> 00:39:37.998
 That's case 3.
 
-39:37.998 --> 39:39.882
+621
+00:39:37.998 --> 00:39:39.882
 Check your answers against these.
 
-39:40.502 --> 39:42.031
+622
+00:39:40.502 --> 00:39:42.031
 Here is what this case trained.
 
-39:44.201 --> 39:48.128
+623
+00:39:44.201 --> 00:39:48.128
 Year one is free: the 1-year spot rate is the 1-year par rate.
 
-39:48.128 --> 39:51.041
+624
+00:39:48.128 --> 00:39:51.041
 Then climb the ladder, one maturity at a time.
 
-39:51.661 --> 39:55.425
+625
+00:39:51.661 --> 00:39:55.425
 Strip the coupons, keep the last cash flow.
 
-39:55.425 --> 40:02.427
-(1 + S N ) to the power of N = (100 + c) ÷ (100 − value of the earlier coupons),
+626
+00:39:55.425 --> 00:39:59.714
+(1 + S N ) to the power of N = (100 + c) ÷ (100 −
 
-40:02.427 --> 40:04.090
-then the N-th root.
+627
+00:39:59.714 --> 00:40:04.090
+value of the earlier coupons), then the N-th root.
 
-40:04.710 --> 40:06.235
+628
+00:40:04.710 --> 00:40:06.235
 Spot exaggerates par.
 
-40:06.235 --> 40:08.341
+629
+00:40:06.235 --> 00:40:08.341
 Rising par curve: spot above.
 
-40:08.341 --> 40:09.794
+630
+00:40:08.341 --> 00:40:09.794
 Falling: spot below.
 
-40:09.794 --> 40:10.884
+631
+00:40:09.794 --> 00:40:10.884
 Flat: the same.
 
-40:11.504 --> 40:13.064
+632
+00:40:11.504 --> 00:40:13.064
 Keep the growth factors.
 
-40:13.064 --> 40:17.874
+633
+00:40:13.064 --> 00:40:17.874
 Zero prices, bond values and forward rates are then all one division away.
 
-40:18.494 --> 40:22.223
+634
+00:40:18.494 --> 00:40:22.223
 Next: LOS 3, forward rates and active management.

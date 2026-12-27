@@ -1,1423 +1,1889 @@
 WEBVTT
 
-00:00.120 --> 00:03.161
+1
+00:00:00.120 --> 00:00:03.161
 Term Structure, LOS 3: exam cases.
 
-00:03.781 --> 00:08.915
-The LOS: describe the assumptions concerning the evolution of spot rates in
+2
+00:00:03.781 --> 00:00:08.710
+The LOS: describe the assumptions concerning the evolution of spot rates
 
-00:08.915 --> 00:13.776
-relation to forward rates implicit in active bond portfolio management.
+3
+00:00:08.710 --> 00:00:13.776
+in relation to forward rates implicit in active bond portfolio management.
 
-00:14.396 --> 00:18.076
+4
+00:00:14.396 --> 00:00:18.076
 In plain words: forward rates are the market’s break-even.
 
-00:18.076 --> 00:21.947
+5
+00:00:18.076 --> 00:00:21.947
 If you think rates will come in below them, buy longer bonds.
 
-00:21.947 --> 00:23.279
+6
+00:00:21.947 --> 00:00:23.279
 If above, stay short.
 
-00:23.279 --> 00:26.895
+7
+00:00:23.279 --> 00:00:26.895
 And if they come true exactly, everything earns the same.
 
-00:27.515 --> 00:32.199
+8
+00:00:27.515 --> 00:00:32.199
 First, the toolkit: every formula and rule you need, with memory tricks.
 
-00:32.199 --> 00:36.948
+9
+00:00:32.199 --> 00:00:36.948
 Then 2 full exam cases, four questions each, laid out like the real exam.
 
-00:36.948 --> 00:41.827
+10
+00:00:36.948 --> 00:00:41.827
 Do each case at exam pace, then I'll show you how to tackle every question.
 
-00:43.797 --> 00:45.658
+11
+00:00:43.797 --> 00:00:45.658
 Forward rate from spot rates.
 
-00:45.658 --> 00:48.610
+12
+00:00:45.658 --> 00:00:48.610
 The one-year rate for year 3, locked in today.
 
-00:48.610 --> 00:51.947
+13
+00:00:48.610 --> 00:00:51.947
 Divide the growth factors, never subtract the rates.
 
-00:52.567 --> 00:54.034
+14
+00:00:52.567 --> 00:00:54.034
 Forward price of a zero.
 
-00:54.034 --> 00:58.067
+15
+00:00:54.034 --> 00:00:58.067
 The price the market locks in today for a bond you will buy later.
 
-00:58.067 --> 01:00.695
+16
+00:00:58.067 --> 00:01:00.695
 It is the forward rates written as a price.
 
-01:01.315 --> 01:03.650
+17
+00:01:01.315 --> 00:01:03.650
 Price in a year under your own forecast.
 
-01:03.650 --> 01:07.210
+18
+00:01:03.650 --> 00:01:07.210
 Replace the forward rates with the one-year rates you expect,
 
-01:07.210 --> 01:09.253
+19
+00:01:07.210 --> 00:01:09.253
 one for each year left on the bond.
 
-01:10.423 --> 01:12.036
+20
+00:01:10.423 --> 00:01:12.036
 One-year holding return.
 
-01:12.036 --> 01:17.008
+21
+00:01:12.036 --> 00:01:17.008
 Price you expect to sell at in a year, divided by the price you pay today.
 
-01:17.008 --> 01:20.434
+22
+00:01:17.008 --> 00:01:20.434
 A zero pays no coupon, so that is the whole return.
 
-01:21.054 --> 01:22.647
+23
+00:01:21.054 --> 00:01:22.647
 If the curve does not move.
 
-01:22.647 --> 01:26.068
+24
+00:01:22.647 --> 00:01:26.068
 In a year the bond is priced at today’s shorter spot rate,
 
-01:26.068 --> 01:28.899
+25
+00:01:26.068 --> 00:01:28.899
 so it earns the forward rate for its final year.
 
-01:30.069 --> 01:34.658
+26
+00:01:30.069 --> 00:01:34.658
 If future one-year rates turn out exactly equal to today’s forward rates,
 
-01:34.658 --> 01:39.373
+27
+00:01:34.658 --> 00:01:39.373
 every bond earns the 1-year spot rate over the year, whatever its maturity.
 
-01:39.373 --> 01:44.465
+28
+00:01:39.373 --> 00:01:44.465
 To remember it: Forwards come true, no free lunch: everyone earns the short rate.
 
-01:45.085 --> 01:48.244
+29
+00:01:45.085 --> 00:01:48.244
 If you expect future rates below the forward rates,
 
-01:48.244 --> 01:51.404
+30
+00:01:48.244 --> 00:01:51.404
 buy bonds with maturities longer than your horizon.
 
-01:51.404 --> 01:54.750
+31
+00:01:51.404 --> 00:01:54.750
 They will sell for more than the forward prices imply.
 
-01:54.750 --> 01:57.537
+32
+00:01:54.750 --> 00:01:57.537
 To remember it: Below the forwards, buy long.
 
-01:58.157 --> 02:01.345
+33
+00:01:58.157 --> 00:02:01.345
 If you expect future rates above the forward rates,
 
-02:01.345 --> 02:03.533
+34
+00:02:01.345 --> 00:02:03.533
 match your horizon (or go shorter).
 
-02:03.533 --> 02:07.096
+35
+00:02:03.533 --> 00:02:07.096
 Longer bonds would sell for less than the forwards imply.
 
-02:07.096 --> 02:10.034
+36
+00:02:07.096 --> 00:02:10.034
 To remember it: Above the forwards, stay short.
 
-02:10.654 --> 02:13.762
+37
+00:02:10.654 --> 00:02:13.762
 If the price you expect is above the forward price,
 
-02:13.762 --> 02:16.443
+38
+00:02:13.762 --> 00:02:16.443
 the forward contract is undervalued: buy it.
 
-02:16.443 --> 02:19.002
+39
+00:02:16.443 --> 00:02:19.002
 Below the forward price: it is overvalued.
 
-02:19.002 --> 02:23.754
+40
+00:02:19.002 --> 00:02:23.754
 To remember it: The forward price is the market’s forecast written as a price.
 
-02:23.754 --> 02:24.729
+41
+00:02:23.754 --> 00:02:24.729
 Beat it, buy it.
 
-02:25.899 --> 02:29.645
+42
+00:02:25.899 --> 00:02:29.645
 An unchanged curve is not the same as forwards coming true.
 
-02:29.645 --> 02:34.343
+43
+00:02:29.645 --> 00:02:34.343
 On an unchanged rising curve, longer bonds earn more than the 1-year rate.
 
-02:34.343 --> 02:37.263
+44
+00:02:34.343 --> 00:02:37.263
 On an unchanged falling curve, they earn less.
 
-02:37.263 --> 02:39.929
+45
+00:02:37.263 --> 00:02:39.929
 To remember it: Stable curve: you ride it.
 
-02:39.929 --> 02:43.485
+46
+00:02:39.929 --> 00:02:43.485
 Down a rising curve you gain; up a falling one you lose.
 
-02:44.105 --> 02:47.282
-Forward rates are break-even rates: at the forwards,
+47
+00:02:44.105 --> 00:02:46.243
+Forward rates are break-even rates:
 
-02:47.282 --> 02:49.360
-buying long and rolling short tie.
+48
+00:02:46.243 --> 00:02:49.360
+at the forwards, buying long and rolling short tie.
 
-02:49.360 --> 02:52.170
+49
+00:02:49.360 --> 00:02:52.170
 To remember it: The forwards are the tie line.
 
-02:52.170 --> 02:55.348
+50
+00:02:52.170 --> 00:02:55.348
 Your view is about which side of it rates will land.
 
-02:56.518 --> 03:01.840
-When it says “if future spot rates evolve as implied by forward rates”: Every bond
+51
+00:02:56.518 --> 00:03:00.088
+When it says “if future spot rates evolve as implied by
 
-03:01.840 --> 03:03.593
-earns the 1-year spot rate.
+52
+00:03:00.088 --> 00:03:03.593
+forward rates”: Every bond earns the 1-year spot rate.
 
-03:03.593 --> 03:04.566
+53
+00:03:03.593 --> 00:03:04.566
 No calculation.
 
-03:05.186 --> 03:09.425
-When it says “expects future spot rates to be lower than forward rates”: Buy
+54
+00:03:05.186 --> 00:03:08.309
+When it says “expects future spot rates to be lower than
 
-03:09.425 --> 03:11.377
-maturities longer than the horizon.
+55
+00:03:08.309 --> 00:03:11.377
+forward rates”: Buy maturities longer than the horizon.
 
-03:11.997 --> 03:16.020
+56
+00:03:11.997 --> 00:03:16.020
 When it says “expects … higher than forward rates”: Match the horizon.
 
-03:16.020 --> 03:18.490
+57
+00:03:16.020 --> 00:03:18.490
 Long bonds would lose against the forwards.
 
-03:19.110 --> 03:24.277
-When it says “the forward contract is most likely”: Compare your expected price
+58
+00:03:19.110 --> 00:03:22.446
+When it says “the forward contract is most likely”:
 
-03:24.277 --> 03:26.370
-with longer zero ÷ shorter zero.
+59
+00:03:22.446 --> 00:03:26.370
+Compare your expected price with longer zero ÷ shorter zero.
 
-03:26.990 --> 03:32.131
-When it says “if the yield curve remains unchanged”: Reprice in a year at today’s
+60
+00:03:26.990 --> 00:03:30.290
+When it says “if the yield curve remains unchanged”:
 
-03:32.131 --> 03:33.781
-shorter spot rate (LOS 4).
+61
+00:03:30.290 --> 00:03:33.781
+Reprice in a year at today’s shorter spot rate (LOS 4).
 
-03:34.401 --> 03:39.518
-When it says “return … if her forecast is correct”: Price in a year with her
+62
+00:03:34.401 --> 00:03:37.835
+When it says “return … if her forecast is correct”:
 
-03:39.518 --> 03:41.942
-one-year rates, ÷ today’s price − 1.
+63
+00:03:37.835 --> 00:03:41.942
+Price in a year with her one-year rates, ÷ today’s price − 1.
 
-03:43.112 --> 03:48.689
+64
+00:03:43.112 --> 00:03:48.689
 LOS 1: the “forwards come true, everyone earns the short rate” rule is the same one.
 
-03:48.689 --> 03:52.805
+65
+00:03:48.689 --> 00:03:52.805
 LOS 3 is about what to do when you disagree with the forwards.
 
-03:53.425 --> 03:58.033
-LOS 4 (rolling down the curve) is the unchanged-curve case in this video,
+66
+00:03:53.425 --> 00:03:56.771
+LOS 4 (rolling down the curve) is the unchanged-curve
 
-03:58.033 --> 03:59.422
-done for coupon bonds.
+67
+00:03:56.771 --> 00:03:59.422
+case in this video, done for coupon bonds.
 
-04:00.042 --> 04:04.940
-LOS 8 (term structure theories): pure expectations says forwards are unbiased
+68
+00:04:00.042 --> 00:04:02.078
+LOS 8 (term structure theories):
 
-04:04.940 --> 04:05.576
-forecasts.
+69
+00:04:02.078 --> 00:04:05.576
+pure expectations says forwards are unbiased forecasts.
 
-04:05.576 --> 04:08.693
+70
+00:04:05.576 --> 00:04:08.693
 Liquidity preference says they include a premium,
 
-04:08.693 --> 04:12.764
+71
+00:04:08.693 --> 00:04:12.764
 so the forwards overstate where rates are really expected to go.
 
-04:13.384 --> 04:19.660
+72
+00:04:13.384 --> 00:04:19.660
 Level I derivatives: a forward price is the spot price grown at the risk-free rate.
 
-04:19.660 --> 04:25.861
-Here, today’s 3-year zero × 1.03 gives the same forward price as dividing the zero
+73
+00:04:19.660 --> 00:04:22.836
+Here, today’s 3-year zero × 1.03 gives the
 
-04:25.861 --> 04:26.390
-prices.
+74
+00:04:22.836 --> 00:04:26.390
+same forward price as dividing the zero prices.
 
-04:27.010 --> 04:31.992
-Arbitrage-free valuation (FI4 LOS 3): the binomial tree spreads one-year rates
+75
+00:04:27.010 --> 00:04:30.523
+Arbitrage-free valuation (FI4 LOS 3): the binomial tree
 
-04:31.992 --> 04:37.230
-around the forwards, so a tree built from the curve still prices every bond at its
+76
+00:04:30.523 --> 00:04:34.292
+spreads one-year rates around the forwards, so a tree built
 
-04:37.230 --> 04:38.060
-market price.
+77
+00:04:34.292 --> 00:04:38.060
+from the curve still prices every bond at its market price.
 
-04:39.230 --> 04:41.727
+78
+00:04:39.230 --> 00:04:41.727
 Case 1: Westbrook Wealth Management.
 
-04:41.727 --> 04:45.681
+79
+00:04:41.727 --> 00:04:45.681
 Questions 1 to 4, twelve points, 12 minutes at exam pace.
 
-04:46.301 --> 04:49.268
+80
+00:04:46.301 --> 00:04:49.268
 Read the four questions first, so you know what to hunt for.
 
-04:49.888 --> 04:53.514
+81
+00:04:49.888 --> 00:04:53.514
 Then read the case once, marking the numbers each question needs.
 
-04:54.134 --> 04:56.036
+82
+00:04:54.134 --> 00:04:56.036
 Budget 3 minutes a question.
 
-04:56.036 --> 05:00.724
+83
+00:04:56.036 --> 00:05:00.724
 A long calculation can take 4; a concept question should take 1 or 2.
 
-05:01.344 --> 05:02.665
+84
+00:05:01.344 --> 00:05:02.665
 Stuck after 4 minutes?
 
-05:02.665 --> 05:04.708
+85
+00:05:02.665 --> 00:05:04.708
 Pick your best answer and move on.
 
-05:04.708 --> 05:07.050
+86
+00:05:04.708 --> 00:05:07.050
 There is no penalty for a wrong answer.
 
-05:08.220 --> 05:09.930
+87
+00:05:08.220 --> 00:05:09.930
 Westbrook Wealth Management.
 
-05:09.930 --> 05:14.754
-A manager with a one-year horizon thinks rates will come in below the forwards,
+88
+00:05:09.930 --> 00:05:13.350
+A manager with a one-year horizon thinks rates will come
 
-05:14.754 --> 05:16.586
-and has to decide what to buy.
+89
+00:05:13.350 --> 00:05:16.586
+in below the forwards, and has to decide what to buy.
 
-05:17.206 --> 05:18.557
+90
+00:05:17.206 --> 00:05:18.557
 Read the whole case now.
 
-05:18.557 --> 05:21.258
+91
+00:05:18.557 --> 00:05:21.258
 Pause the video if you need longer on this page.
 
-05:23.928 --> 05:25.322
+92
+00:05:23.928 --> 00:05:25.322
 And the four questions.
 
-05:25.322 --> 05:28.715
+93
+00:05:25.322 --> 00:05:28.715
 Do them now, at exam pace: about 12 minutes for the set.
 
-05:29.885 --> 05:33.491
+94
+00:05:29.885 --> 00:05:33.491
 Here is the whole case and all four questions on one screen.
 
-05:33.491 --> 05:36.196
+95
+00:05:33.491 --> 00:05:36.196
 Pause the video now and do them at exam pace.
 
-05:36.196 --> 05:40.223
+96
+00:05:36.196 --> 00:05:40.223
 Write down your answers, and how sure you are, before you carry on.
 
-05:44.843 --> 05:45.115
+97
+00:05:44.843 --> 00:05:45.115
 Done?
 
-05:45.115 --> 05:48.706
+98
+00:05:45.115 --> 00:05:48.706
 Let's go through it together, the way you'd tackle it in the exam.
 
-05:50.176 --> 05:51.842
+99
+00:05:50.176 --> 00:05:51.842
 Let's read the case together.
 
-05:51.842 --> 05:55.461
+100
+00:05:51.842 --> 00:05:55.461
 As we go, I'll mark what matters, and which question it is for.
 
-05:56.481 --> 06:00.495
+101
+00:05:56.481 --> 00:06:00.495
 Paragraph 1: the client needs the money back in exactly one year.
 
-06:00.495 --> 06:05.002
+102
+00:06:00.495 --> 00:06:05.002
 So the horizon is one year, and the 1-year rate is the benchmark to beat.
 
-06:05.922 --> 06:09.916
+103
+00:06:05.922 --> 00:06:09.916
 Exhibit 1 gives the spot rates and the forwards already worked out.
 
-06:09.916 --> 06:12.837
+104
+00:06:09.916 --> 00:06:12.837
 That saves time: we don’t need to calculate them.
 
-06:13.757 --> 06:17.757
+105
+00:06:13.757 --> 00:06:17.757
 Paragraph 3: her forecast, 3.80% and 4.20%,
 
-06:17.757 --> 06:21.572
+106
+00:06:17.757 --> 00:06:21.572
 is below the forwards of 4.20% and 4.80%.
 
-06:21.572 --> 06:24.735
+107
+00:06:21.572 --> 00:06:24.735
 Below the forwards means buy long.
 
-06:24.735 --> 06:28.828
+108
+00:06:24.735 --> 00:06:28.828
 That sentence answers Question 3 on its own.
 
-06:29.748 --> 06:30.577
+109
+00:06:29.748 --> 00:06:30.577
 Paragraph 4.
 
-06:30.577 --> 06:36.103
-Mark: forward contract to buy a 2-year zero in one year; and buy the 3-year zero
+110
+00:06:30.577 --> 00:06:34.445
+Mark: forward contract to buy a 2-year zero in one year;
 
-06:36.103 --> 06:37.968
-and sell it after one year.
+111
+00:06:34.445 --> 00:06:37.968
+and buy the 3-year zero and sell it after one year.
 
-06:37.968 --> 06:40.040
+112
+00:06:37.968 --> 00:06:40.040
 That is for Questions 1 and 3.
 
-06:40.960 --> 06:45.510
+113
+00:06:40.960 --> 00:06:45.510
 Paragraph 5: Ruiz asks what happens if the curve doesn’t move at all.
 
-06:45.510 --> 06:47.884
+114
+00:06:45.510 --> 00:06:47.884
 That’s the unchanged-curve scenario,
 
-06:47.884 --> 06:51.181
+115
+00:06:47.884 --> 00:06:51.181
 which is not the same as the forwards coming true.
 
-06:51.181 --> 06:51.906
+116
+00:06:51.181 --> 00:06:51.906
 Question 4.
 
-06:52.826 --> 06:54.482
+117
+00:06:52.826 --> 00:06:54.482
 That is everything we need.
 
-06:54.482 --> 06:56.077
+118
+00:06:54.482 --> 00:06:56.077
 Now, question by question.
 
-06:57.647 --> 06:58.855
+119
+00:06:57.647 --> 00:06:58.855
 Question 1.
 
-06:58.855 --> 07:03.683
+120
+00:06:58.855 --> 00:07:03.683
 The forward price, for delivery in one year,
 
-07:03.683 --> 07:09.500
+121
+00:07:03.683 --> 00:07:09.500
 of a 2-year zero-coupon bond is closest to: A, 91.57.
 
-07:09.500 --> 07:10.487
+122
+00:07:09.500 --> 00:07:10.487
 B, 92.46.
 
-07:10.487 --> 07:11.475
+123
+00:07:10.487 --> 00:07:11.475
 C, 93.17.
 
-07:12.095 --> 07:13.744
+124
+00:07:12.095 --> 00:07:13.744
 So what is it really asking?
 
-07:13.744 --> 07:17.925
+125
+00:07:13.744 --> 00:07:17.925
 Price today a 2-year zero bought in one year, using the market’s curve.
 
-07:18.545 --> 07:19.608
+126
+00:07:18.545 --> 00:07:19.608
 Where do we look?
 
-07:19.608 --> 07:24.798
+127
+00:07:19.608 --> 00:07:24.798
 Exhibit 1, the 1-year and 3-year spot rates, and paragraph 4: the forward contract.
 
-07:25.418 --> 07:26.886
+128
+00:07:25.418 --> 00:07:26.886
 So, the numbers we need.
 
-07:27.506 --> 07:30.454
+129
+00:07:27.506 --> 00:07:30.454
 3-year spot rate: 4.00%, from Exhibit 1.
 
-07:31.074 --> 07:34.085
+130
+00:07:31.074 --> 00:07:34.085
 1-year spot rate: 3.00%, from Exhibit 1.
 
-07:35.255 --> 07:36.211
+131
+00:07:35.255 --> 00:07:36.211
 The formula.
 
-07:36.211 --> 07:42.105
+132
+00:07:36.211 --> 00:07:42.105
 Forward price = price of the 3-year zero ÷ price of the 1-year zero × 100.
 
-07:42.105 --> 07:44.893
+133
+00:07:42.105 --> 00:07:44.893
 And our numbers are right under it.
 
-07:45.513 --> 07:46.375
+134
+00:07:45.513 --> 00:07:46.375
 Your turn first.
 
-07:46.375 --> 07:50.470
+135
+00:07:46.375 --> 00:07:50.470
 Have a go with these numbers, then press play and we will check it together.
 
-07:53.590 --> 07:55.054
+136
+00:07:53.590 --> 00:07:55.054
 Right, here's how I'd work it.
 
-07:55.874 --> 08:02.534
+137
+00:07:55.874 --> 00:08:02.534
 First, 3-year zero today: 100 ÷ 1.04 cubed = 88.8996
 
-08:03.154 --> 08:09.798
+138
+00:08:03.154 --> 00:08:09.798
 Then, 1-year zero today: 100 ÷ 1.03 = 97.0874
 
-08:10.418 --> 08:12.669
+139
+00:08:10.418 --> 00:08:12.669
 Then, divide: 91.57.
 
-08:12.669 --> 08:21.561
-Quicker still: dividing by the 1-year price is the same as multiplying by 1.03,
+140
+00:08:12.669 --> 00:08:18.860
+Quicker still: dividing by the 1-year price is the same
 
-08:21.561 --> 08:25.388
-so 88.8996 times 1.03 gives 91.57.
+141
+00:08:18.860 --> 00:08:25.388
+as multiplying by 1.03, so 88.8996 times 1.03 gives 91.57.
 
-08:26.558 --> 08:31.324
+142
+00:08:26.558 --> 00:08:31.324
 Check: 100 ÷ (1.0420 × 1.0480) = 91.57.
 
-08:31.324 --> 08:37.801
+143
+00:08:31.324 --> 00:08:37.801
 The forward price is the forward rates in price form.
 
-08:38.971 --> 08:40.205
+144
+00:08:38.971 --> 00:08:40.205
 Which one would you pick?
 
-08:40.205 --> 08:41.833
+145
+00:08:40.205 --> 00:08:41.833
 Let us check each option in turn.
 
-08:43.653 --> 08:51.573
-A is correct because buying the 3-year zero today is the same as buying the 1-year
+146
+00:08:43.653 --> 00:08:49.094
+A is correct because buying the 3-year zero today is the
 
-08:51.573 --> 08:59.686
-zero and agreeing to buy the 2-year zero in a year: 88.8996 ÷ 97.0874 × 100 = 91.57.
+147
+00:08:49.094 --> 00:08:54.341
+same as buying the 1-year zero and agreeing to buy the
 
-09:00.306 --> 09:06.076
-B is incorrect because 92.46 is what Achterberg expects the bond to be worth,
+148
+00:08:54.341 --> 00:08:59.686
+2-year zero in a year: 88.8996 ÷ 97.0874 × 100 = 91.57.
 
-09:06.076 --> 09:07.800
-using her own forecast.
+149
+00:09:00.306 --> 00:09:03.828
+B is incorrect because 92.46 is what Achterberg
 
-09:07.800 --> 09:10.947
+150
+00:09:03.828 --> 00:09:07.800
+expects the bond to be worth, using her own forecast.
+
+151
+00:09:07.800 --> 00:09:10.947
 The forward price uses the market’s rates.
 
-09:11.567 --> 09:18.860
-C is incorrect because 93.17 assumes the curve stays where it is: 100 ÷ 1.036
+152
+00:09:11.567 --> 00:09:15.356
+C is incorrect because 93.17 assumes the
 
-09:18.860 --> 09:19.713
-squared .
+153
+00:09:15.356 --> 00:09:19.713
+curve stays where it is: 100 ÷ 1.036 squared .
 
-09:19.713 --> 09:23.501
+154
+00:09:19.713 --> 00:09:23.501
 That is a scenario, not a forward price.
 
-09:24.121 --> 09:25.380
+155
+00:09:24.121 --> 00:09:25.380
 So the answer is A.
 
-09:26.000 --> 09:30.025
+156
+00:09:26.000 --> 00:09:30.025
 Remember it: Forward price = long zero ÷ short zero.
 
-09:30.025 --> 09:33.043
+157
+00:09:30.025 --> 00:09:33.043
 It is the market’s forecast, not yours.
 
-09:33.663 --> 09:34.972
+158
+00:09:33.663 --> 00:09:34.972
 Time: about a minute.
 
-09:35.592 --> 09:36.369
+159
+00:09:35.592 --> 00:09:36.369
 Still unsure?
 
-09:36.369 --> 09:40.733
+160
+00:09:36.369 --> 00:09:40.733
 Rewatch the Term Structure lesson on forward rates and active management.
 
-09:42.503 --> 09:43.457
+161
+00:09:42.503 --> 00:09:43.457
 Question 2.
 
-09:43.457 --> 09:46.580
-If Achterberg’s forecast is correct,
+162
+00:09:43.457 --> 00:09:48.141
+If Achterberg’s forecast is correct, the return on the
 
-09:46.580 --> 09:52.913
-the return on the 3-year zero over the next year is closest to: A, 3.00%.
+163
+00:09:48.141 --> 00:09:52.913
+3-year zero over the next year is closest to: A, 3.00%.
 
-09:52.913 --> 09:53.693
+164
+00:09:52.913 --> 00:09:53.693
 B, 4.00%.
 
-09:53.693 --> 09:54.474
+165
+00:09:53.693 --> 00:09:54.474
 C, 4.80%.
 
-09:55.094 --> 09:56.794
+166
+00:09:55.094 --> 00:09:56.794
 So what is it really asking?
 
-09:56.794 --> 10:00.741
-Price the 3-year zero in a year with her rates, not the forwards,
+167
+00:09:56.794 --> 00:09:59.648
+Price the 3-year zero in a year with her rates,
 
-10:00.741 --> 10:02.501
-and find the one-year return.
+168
+00:09:59.648 --> 00:10:02.501
+not the forwards, and find the one-year return.
 
-10:03.121 --> 10:04.557
+169
+00:10:03.121 --> 00:10:04.557
 Where do we look?
 
-10:04.557 --> 10:08.863
+170
+00:10:04.557 --> 00:10:08.863
 Paragraph 3: her one-year rates of 3.80% and 4.20%.
 
-10:08.863 --> 10:12.155
+171
+00:10:08.863 --> 00:10:12.155
 Exhibit 1 for today’s 3-year spot rate.
 
-10:12.775 --> 10:14.244
+172
+00:10:12.775 --> 00:10:14.244
 So, the numbers we need.
 
-10:14.864 --> 10:20.226
+173
+00:10:14.864 --> 00:10:20.226
 Her one-year rates: 3.80%, then 4.20%, from paragraph 3.
 
-10:20.846 --> 10:23.793
+174
+00:10:20.846 --> 00:10:23.793
 3-year spot rate: 4.00%, from Exhibit 1.
 
-10:24.963 --> 10:26.581
+175
+00:10:24.963 --> 00:10:26.581
 The formula.
 
-10:26.581 --> 10:30.355
+176
+00:10:26.581 --> 00:10:30.355
 P 1 = 100 ÷ (1.038 × 1.042).
 
-10:30.355 --> 10:33.455
+177
+00:10:30.355 --> 00:10:33.455
 Return = P 1 ÷ P 0 − 1.
 
-10:33.455 --> 10:38.173
+178
+00:10:33.455 --> 00:10:38.173
 And our numbers are right under it.
 
-10:38.793 --> 10:39.655
+179
+00:10:38.793 --> 00:10:39.655
 Your turn first.
 
-10:39.655 --> 10:43.750
+180
+00:10:39.655 --> 00:10:43.750
 Have a go with these numbers, then press play and we will check it together.
 
-10:46.870 --> 10:48.333
+181
+00:10:46.870 --> 00:10:48.333
 Right, here's how I'd work it.
 
-10:49.153 --> 10:56.129
+182
+00:10:49.153 --> 00:10:56.129
 First, Today: P 0 = 100 ÷ 1.04 cubed = 88.8996
 
-10:56.749 --> 11:01.289
+183
+00:10:56.749 --> 00:11:01.289
 Then, in a year it is a 2-year zero,
 
-11:01.289 --> 11:09.107
+184
+00:11:01.289 --> 00:11:09.107
 discounted at her rates: P 1 = 100 ÷ (1.038 × 1.042) = 92.4560
 
-11:09.727 --> 11:16.071
+185
+00:11:09.727 --> 00:11:16.071
 And finally, return: 92.4560 divided by 88.8996, minus one, is 4.00%.
 
-11:16.071 --> 11:20.760
+186
+00:11:16.071 --> 00:11:20.760
 That beats the 3% she would get on the 1-year zero.
 
-11:21.930 --> 11:23.164
+187
+00:11:21.930 --> 00:11:23.164
 Which one would you pick?
 
-11:23.164 --> 11:24.792
+188
+00:11:23.164 --> 00:11:24.792
 Let us check each option in turn.
 
-11:26.612 --> 11:31.730
-A is incorrect because 3.00% is what the 3-year zero earns only if the forward
+189
+00:11:26.612 --> 00:11:29.696
+A is incorrect because 3.00% is what the 3-year
 
-11:31.730 --> 11:32.780
-rates come true.
+190
+00:11:29.696 --> 00:11:32.780
+zero earns only if the forward rates come true.
 
-11:32.780 --> 11:35.273
+191
+00:11:32.780 --> 00:11:35.273
 Her rates are lower than the forwards.
 
-11:35.893 --> 11:42.047
-B is correct because her lower rates price the bond at 92.46 in a year,
+192
+00:11:35.893 --> 00:11:40.573
+B is correct because her lower rates price the bond at
 
-11:42.047 --> 11:45.427
-against 88.90 today: a return of 4.00%.
+193
+00:11:40.573 --> 00:11:45.427
+92.46 in a year, against 88.90 today: a return of 4.00%.
 
-11:46.047 --> 11:52.137
-C is incorrect because 4.80% is the return if the curve stays exactly where it is,
+194
+00:11:46.047 --> 00:11:50.577
+C is incorrect because 4.80% is the return if the curve stays
 
-11:52.137 --> 11:55.330
-Ruiz’s scenario, not Achterberg’s forecast.
+195
+00:11:50.577 --> 00:11:55.330
+exactly where it is, Ruiz’s scenario, not Achterberg’s forecast.
 
-11:55.950 --> 11:57.254
+196
+00:11:55.950 --> 00:11:57.254
 So the answer is B.
 
-11:57.874 --> 12:02.143
+197
+00:11:57.874 --> 00:12:02.143
 Remember it: Swap the forwards for your forecast, reprice, divide.
 
-12:02.143 --> 12:06.800
+198
+00:12:02.143 --> 00:12:06.800
 Lower rates than the forwards mean a higher price, so a return above 3%.
 
-12:07.420 --> 12:09.071
+199
+00:12:07.420 --> 00:12:09.071
 Time: about 90 seconds.
 
-12:10.841 --> 12:11.569
+200
+00:12:10.841 --> 00:12:11.569
 Question 3.
 
-12:11.569 --> 12:16.659
-Based on her forecast, Achterberg should most likely buy the: A, 1-year zero,
+201
+00:12:11.569 --> 00:12:15.601
+Based on her forecast, Achterberg should most likely buy the:
 
-12:16.659 --> 12:19.502
-because the forward rates will be realized.
+202
+00:12:15.601 --> 00:12:19.502
+A, 1-year zero, because the forward rates will be realized.
 
-12:19.502 --> 12:23.865
+203
+00:12:19.502 --> 00:12:23.865
 B, 1-year zero, because she expects rates above the forward rates.
 
-12:23.865 --> 12:28.228
+204
+00:12:23.865 --> 00:12:28.228
 C, 3-year zero, because she expects rates below the forward rates.
 
-12:28.848 --> 12:30.417
+205
+00:12:28.848 --> 00:12:30.417
 So what is it really asking?
 
-12:30.417 --> 12:34.060
+206
+00:12:30.417 --> 00:12:34.060
 Turn a view on rates against the forwards into a maturity choice.
 
-12:34.680 --> 12:35.758
+207
+00:12:34.680 --> 00:12:35.758
 Where do we look?
 
-12:35.758 --> 12:38.802
+208
+00:12:35.758 --> 00:12:38.802
 Paragraph 3: her forecast is below the forwards.
 
-12:38.802 --> 12:40.642
+209
+00:12:38.802 --> 00:12:40.642
 Paragraph 4: the two choices.
 
-12:41.262 --> 12:42.730
+210
+00:12:41.262 --> 00:12:42.730
 So, the numbers we need.
 
-12:43.350 --> 12:48.077
+211
+00:12:43.350 --> 00:12:48.077
 Her rates: 3.80% and 4.20%, from paragraph 3.
 
-12:48.697 --> 12:53.412
+212
+00:12:48.697 --> 00:12:53.412
 Forward rates: 4.20% and 4.80%, from Exhibit 1.
 
-12:54.582 --> 12:55.112
+213
+00:12:54.582 --> 00:12:55.112
 The rule.
 
-12:55.112 --> 12:56.819
+214
+00:12:55.112 --> 00:12:56.819
 Below the forwards: buy long.
 
-12:56.819 --> 12:58.643
+215
+00:12:56.819 --> 00:12:58.643
 Above the forwards: stay short.
 
-12:58.643 --> 13:00.703
+216
+00:12:58.643 --> 00:13:00.703
 And our numbers are right under it.
 
-13:01.323 --> 13:02.185
+217
+00:13:01.323 --> 00:13:02.185
 Your turn first.
 
-13:02.185 --> 13:06.280
+218
+00:13:02.185 --> 00:13:06.280
 Have a go with these numbers, then press play and we will check it together.
 
-13:09.400 --> 13:10.864
+219
+00:13:09.400 --> 00:13:10.864
 Right, here's how I'd work it.
 
-13:11.684 --> 13:19.513
+220
+00:13:11.684 --> 00:13:19.513
 First, Her rates (3.80%, 4.20%) are below the forwards (4.20%, 4.80%).
 
-13:20.133 --> 13:26.998
-Then, lower rates than the forwards mean the 3-year zero sells for more than the
+221
+00:13:20.133 --> 00:13:24.938
+Then, lower rates than the forwards mean the 3-year zero
 
-13:26.998 --> 13:30.001
-forward price: 92.46 against 91.57.
+222
+00:13:24.938 --> 00:13:30.001
+sells for more than the forward price: 92.46 against 91.57.
 
-13:30.621 --> 13:33.812
+223
+00:13:30.621 --> 00:13:33.812
 So the 3-year zero is expected to earn 4.00%,
 
-13:33.812 --> 13:36.577
+224
+00:13:33.812 --> 00:13:36.577
 more than the 3.00% on the 1-year zero.
 
-13:36.577 --> 13:37.995
+225
+00:13:36.577 --> 00:13:37.995
 Buy the 3-year zero.
 
-13:39.165 --> 13:40.398
+226
+00:13:39.165 --> 00:13:40.398
 Which one would you pick?
 
-13:40.398 --> 13:42.027
+227
+00:13:40.398 --> 00:13:42.027
 Let us check each option in turn.
 
-13:43.847 --> 13:48.153
+228
+00:13:43.847 --> 00:13:48.153
 A is incorrect because she does not believe the forwards will be realized.
 
-13:48.153 --> 13:52.750
+229
+00:13:48.153 --> 00:13:52.750
 If she did, both bonds would earn 3.00% and she would have no reason to choose.
 
-13:53.370 --> 13:57.778
+230
+00:13:53.370 --> 00:13:57.778
 B is incorrect because her forecast is below the forward rates, not above.
 
-13:58.398 --> 14:03.121
-C is correct because rates below the forwards push the 3-year zero’s price in a
+231
+00:13:58.398 --> 00:14:01.626
+C is correct because rates below the forwards push the
 
-14:03.121 --> 14:08.022
-year above the forward price, so going longer than the horizon earns more than the
+232
+00:14:01.626 --> 00:14:04.854
+3-year zero’s price in a year above the forward price,
 
-14:08.022 --> 14:08.740
-1-year rate.
+233
+00:14:04.854 --> 00:14:08.740
+so going longer than the horizon earns more than the 1-year rate.
 
-14:09.360 --> 14:10.630
+234
+00:14:09.360 --> 00:14:10.630
 So the answer is C.
 
-14:11.250 --> 14:13.647
+235
+00:14:11.250 --> 00:14:13.647
 Remember it: Below the forwards, buy long.
 
-14:13.647 --> 14:15.416
+236
+00:14:13.647 --> 00:14:15.416
 Above the forwards, stay short.
 
-14:16.036 --> 14:17.413
+237
+00:14:16.036 --> 00:14:17.413
 Time: 20 seconds.
 
-14:18.033 --> 14:18.811
+238
+00:14:18.033 --> 00:14:18.811
 Still unsure?
 
-14:18.811 --> 14:23.175
+239
+00:14:18.811 --> 00:14:23.175
 Rewatch the Term Structure lesson on forward rates and active management.
 
-14:24.945 --> 14:26.025
+240
+00:14:24.945 --> 00:14:26.025
 Question 4.
 
-14:26.025 --> 14:34.179
-In Ruiz’s scenario, the return on the 3-year zero over the next year is closest to:
+241
+00:14:26.025 --> 00:14:30.348
+In Ruiz’s scenario, the return on the 3-year
 
-14:34.179 --> 14:35.063
-A, 3.60%.
+242
+00:14:30.348 --> 00:14:35.063
+zero over the next year is closest to: A, 3.60%.
 
-14:35.063 --> 14:35.947
+243
+00:14:35.063 --> 00:14:35.947
 B, 4.00%.
 
-14:35.947 --> 14:36.831
+244
+00:14:35.947 --> 00:14:36.831
 C, 4.80%.
 
-14:37.451 --> 14:39.083
+245
+00:14:37.451 --> 00:14:39.083
 So what is it really asking?
 
-14:39.083 --> 14:43.104
+246
+00:14:39.083 --> 00:14:43.104
 Work out the return if the spot curve is the same in a year as today.
 
-14:43.724 --> 14:44.904
+247
+00:14:43.724 --> 00:14:44.904
 Where do we look?
 
-14:44.904 --> 14:46.917
+248
+00:14:44.904 --> 00:14:46.917
 Paragraph 5: Ruiz’s question.
 
-14:46.917 --> 14:49.970
+249
+00:14:46.917 --> 00:14:49.970
 Exhibit 1: the 2-year and 3-year spot rates.
 
-14:50.590 --> 14:52.058
+250
+00:14:50.590 --> 00:14:52.058
 So, the numbers we need.
 
-14:52.678 --> 14:56.304
+251
+00:14:52.678 --> 00:14:56.304
 2-year spot rate: 3.60%, from Exhibit 1.
 
-14:56.924 --> 14:59.871
+252
+00:14:56.924 --> 00:14:59.871
 3-year spot rate: 4.00%, from Exhibit 1.
 
-15:01.041 --> 15:02.042
+253
+00:15:01.041 --> 00:15:02.042
 The formula.
 
-15:02.042 --> 15:06.129
+254
+00:15:02.042 --> 00:15:06.129
 Unchanged curve: P 1 = 100 ÷ (1 + S 2 ) squared .
 
-15:06.129 --> 15:09.214
+255
+00:15:06.129 --> 00:15:09.214
 Return = the forward rate for year 3.
 
-15:09.214 --> 15:12.133
+256
+00:15:09.214 --> 00:15:12.133
 And our numbers are right under it.
 
-15:12.753 --> 15:13.615
+257
+00:15:12.753 --> 00:15:13.615
 Your turn first.
 
-15:13.615 --> 15:17.710
+258
+00:15:13.615 --> 00:15:17.710
 Have a go with these numbers, then press play and we will check it together.
 
-15:20.830 --> 15:22.294
+259
+00:15:20.830 --> 00:15:22.294
 Right, here's how I'd work it.
 
-15:23.114 --> 15:27.253
+260
+00:15:23.114 --> 00:15:27.253
 First, in a year the bond has 2 years left,
 
-15:27.253 --> 15:34.376
+261
+00:15:27.253 --> 00:15:34.376
 so it is priced at today’s 2-year spot rate: 100 ÷ 1.036 squared = 93.1709
 
-15:34.996 --> 15:42.896
+262
+00:15:34.996 --> 00:15:42.896
 Then, return = 93.1709 ÷ 88.8996 − 1 = 4.80%
 
-15:43.516 --> 15:47.342
+263
+00:15:43.516 --> 00:15:47.342
 That is exactly the forward rate for year 3 in Exhibit 1.
 
-15:47.342 --> 15:52.578
+264
+00:15:47.342 --> 00:15:52.578
 On an unchanged rising curve, a zero earns the forward rate for its last year.
 
-15:53.748 --> 15:54.982
+265
+00:15:53.748 --> 00:15:54.982
 Which one would you pick?
 
-15:54.982 --> 15:56.610
+266
+00:15:54.982 --> 00:15:56.610
 Let us check each option in turn.
 
-15:58.430 --> 16:04.247
-A is incorrect because 3.60% is the 2-year spot rate the bond is repriced at,
+267
+00:15:58.430 --> 00:16:01.981
+A is incorrect because 3.60% is the 2-year spot
 
-16:04.247 --> 16:05.380
-not the return.
+268
+00:16:01.981 --> 00:16:05.380
+rate the bond is repriced at, not the return.
 
-16:06.000 --> 16:10.917
-B is incorrect because 4.00% is the return under Achterberg’s forecast,
+269
+00:16:06.000 --> 00:16:09.324
+B is incorrect because 4.00% is the return under
 
-16:10.917 --> 16:12.925
-not under an unchanged curve.
+270
+00:16:09.324 --> 00:16:12.925
+Achterberg’s forecast, not under an unchanged curve.
 
-16:13.545 --> 16:22.792
-C is correct because the bond rolls down to the 2-year rate of 3.60%: 93.17 ÷ 88.90
+271
+00:16:13.545 --> 00:16:21.232
+C is correct because the bond rolls down to the 2-year rate of 3.60%:
 
-16:22.792 --> 16:28.140
-− 1 = 4.80%, the forward rate for its last year.
+272
+00:16:21.232 --> 00:16:28.140
+93.17 ÷ 88.90 − 1 = 4.80%, the forward rate for its last year.
 
-16:28.760 --> 16:30.030
+273
+00:16:28.760 --> 00:16:30.030
 So the answer is C.
 
-16:30.650 --> 16:33.300
+274
+00:16:30.650 --> 00:16:33.300
 Remember it: Unchanged curve: you ride it.
 
-16:33.300 --> 16:36.328
+275
+00:16:33.300 --> 00:16:36.328
 A zero earns the forward rate for its last year.
 
-16:36.948 --> 16:38.257
+276
+00:16:36.948 --> 00:16:38.257
 Time: about a minute.
 
-16:38.877 --> 16:39.640
+277
+00:16:38.877 --> 00:16:39.640
 Still unsure?
 
-16:39.640 --> 16:43.511
+278
+00:16:39.640 --> 00:16:43.511
 Rewatch the Term Structure lesson on rolling down the yield curve.
 
-16:45.281 --> 16:46.067
+279
+00:16:45.281 --> 00:16:46.067
 That's case 1.
 
-16:46.067 --> 16:47.921
+280
+00:16:46.067 --> 00:16:47.921
 Check your answers against these.
 
-16:48.541 --> 16:50.070
+281
+00:16:48.541 --> 00:16:50.070
 Here is what this case trained.
 
-16:52.240 --> 16:54.303
+282
+00:16:52.240 --> 00:16:54.303
 Case 2: Abernethy Insurance.
 
-16:54.303 --> 16:58.503
+283
+00:16:54.303 --> 00:16:58.503
 Questions 5 to 8, twelve points, 12 minutes at exam pace.
 
-16:59.123 --> 17:02.936
+284
+00:16:59.123 --> 00:17:02.936
 Same routine: questions first, then the case, 3 minutes a question.
 
-17:04.106 --> 17:05.385
+285
+00:17:04.106 --> 00:17:05.385
 Abernethy Insurance.
 
-17:05.385 --> 17:10.310
-The curve is inverted, an economist expects bigger rate cuts than the market,
+286
+00:17:05.385 --> 00:17:08.903
+The curve is inverted, an economist expects bigger rate
 
-17:10.310 --> 17:12.805
-and a forward contract is on the table.
+287
+00:17:08.903 --> 00:17:12.805
+cuts than the market, and a forward contract is on the table.
 
-17:13.425 --> 17:14.776
+288
+00:17:13.425 --> 00:17:14.776
 Read the whole case now.
 
-17:14.776 --> 17:17.477
+289
+00:17:14.776 --> 00:17:17.477
 Pause the video if you need longer on this page.
 
-17:20.147 --> 17:21.541
+290
+00:17:20.147 --> 00:17:21.541
 And the four questions.
 
-17:21.541 --> 17:24.934
+291
+00:17:21.541 --> 00:17:24.934
 Do them now, at exam pace: about 12 minutes for the set.
 
-17:26.104 --> 17:29.710
+292
+00:17:26.104 --> 00:17:29.710
 Here is the whole case and all four questions on one screen.
 
-17:29.710 --> 17:32.415
+293
+00:17:29.710 --> 00:17:32.415
 Pause the video now and do them at exam pace.
 
-17:32.415 --> 17:36.442
+294
+00:17:32.415 --> 00:17:36.442
 Write down your answers, and how sure you are, before you carry on.
 
-17:41.062 --> 17:41.334
+295
+00:17:41.062 --> 00:17:41.334
 Done?
 
-17:41.334 --> 17:44.925
+296
+00:17:41.334 --> 00:17:44.925
 Let's go through it together, the way you'd tackle it in the exam.
 
-17:46.395 --> 17:48.061
+297
+00:17:46.395 --> 00:17:48.061
 Let's read the case together.
 
-17:48.061 --> 17:51.680
+298
+00:17:48.061 --> 00:17:51.680
 As we go, I'll mark what matters, and which question it is for.
 
-17:52.700 --> 17:56.992
+299
+00:17:52.700 --> 00:17:56.992
 Paragraph 2: the curve is inverted, and the exhibit gives the forwards.
 
-17:56.992 --> 18:00.558
+300
+00:17:56.992 --> 00:18:00.558
 On an inverted curve the forwards sit below the spot rates.
 
-18:01.478 --> 18:05.952
+301
+00:18:01.478 --> 00:18:05.952
 Exhibit 1, government spot rates and implied one-year forward rates.
 
-18:05.952 --> 18:08.649
+302
+00:18:05.952 --> 00:18:08.649
 We will need it for Questions 5, 6 and 8.
 
-18:09.569 --> 18:15.431
+303
+00:18:09.569 --> 00:18:15.431
 Paragraph 3: the economist expects 3.00% then 2.80%, below the forwards.
 
-18:15.431 --> 18:17.874
+304
+00:18:15.431 --> 00:18:17.874
 That drives Questions 6 and 8.
 
-18:18.794 --> 18:19.661
+305
+00:18:18.794 --> 00:18:19.661
 Paragraph 4.
 
-18:19.661 --> 18:23.708
+306
+00:18:19.661 --> 00:18:23.708
 Mark: forward contract to buy a 2-year zero in one year.
 
-18:23.708 --> 18:25.370
+307
+00:18:23.708 --> 00:18:25.370
 That is for Question 6.
 
-18:26.290 --> 18:30.782
+308
+00:18:26.290 --> 00:18:30.782
 Statement 1 says buy longer bonds when you expect rates above the forwards.
 
-18:30.782 --> 18:34.255
+309
+00:18:30.782 --> 00:18:34.255
 That’s the wrong way round, and I’d mark it straight away.
 
-18:35.175 --> 18:39.587
+310
+00:18:35.175 --> 00:18:39.587
 Statement 2: if the forwards come true, every bond earns the 1-year rate.
 
-18:39.587 --> 18:41.400
+311
+00:18:39.587 --> 00:18:41.400
 That’s the no-free-lunch rule.
 
-18:42.320 --> 18:43.977
+312
+00:18:42.320 --> 00:18:43.977
 That is everything we need.
 
-18:43.977 --> 18:45.572
+313
+00:18:43.977 --> 00:18:45.572
 Now, question by question.
 
-18:47.142 --> 18:48.167
+314
+00:18:47.142 --> 00:18:48.167
 Question 5.
 
-18:48.167 --> 18:55.344
+315
+00:18:48.167 --> 00:18:55.344
 If future one-year rates evolve as implied by the forward rates in Exhibit 1,
 
-18:55.344 --> 19:02.149
+316
+00:18:55.344 --> 00:19:02.149
 the return on the 3-year zero over the next year is closest to: A, 3.70%.
 
-19:02.149 --> 19:02.988
+317
+00:19:02.149 --> 00:19:02.988
 B, 4.40%.
 
-19:02.988 --> 19:03.827
+318
+00:19:02.988 --> 00:19:03.827
 C, 3.60%.
 
-19:04.447 --> 19:05.962
+319
+00:19:04.447 --> 00:19:05.962
 So what is it really asking?
 
-19:05.962 --> 19:09.317
+320
+00:19:05.962 --> 00:19:09.317
 What does any bond earn over a year if the forwards come true?
 
-19:09.937 --> 19:10.975
+321
+00:19:09.937 --> 00:19:10.975
 Where do we look?
 
-19:10.975 --> 19:12.927
+322
+00:19:10.975 --> 00:19:12.927
 Exhibit 1: the 1-year spot rate.
 
-19:13.547 --> 19:15.016
+323
+00:19:13.547 --> 00:19:15.016
 So, the numbers we need.
 
-19:15.636 --> 19:19.141
+324
+00:19:15.636 --> 00:19:19.141
 1-year spot rate: 4.40%, from Exhibit 1.
 
-19:19.761 --> 19:24.710
+325
+00:19:19.761 --> 00:19:24.710
 Forward rates: 3.60% and 3.10%, from Exhibit 1.
 
-19:25.880 --> 19:26.702
+326
+00:19:25.880 --> 00:19:26.702
 The formula.
 
-19:26.702 --> 19:29.580
+327
+00:19:26.702 --> 00:19:29.580
 Forwards realized: one-year return = S 1 .
 
-19:29.580 --> 19:31.977
+328
+00:19:29.580 --> 00:19:31.977
 And our numbers are right under it.
 
-19:32.597 --> 19:33.459
+329
+00:19:32.597 --> 00:19:33.459
 Your turn first.
 
-19:33.459 --> 19:37.554
+330
+00:19:33.459 --> 00:19:37.554
 Have a go with these numbers, then press play and we will check it together.
 
-19:40.674 --> 19:42.137
+331
+00:19:40.674 --> 00:19:42.137
 Right, here's how I'd work it.
 
-19:42.957 --> 19:49.520
+332
+00:19:42.957 --> 00:19:49.520
 First, Today: 100 ÷ 1.037 cubed = 89.6734
 
-19:50.140 --> 19:59.325
+333
+00:19:50.140 --> 00:19:59.325
 Then, in a year, at the forwards: 100 ÷ (1.0360 × 1.0310) = 93.6190
 
-19:59.945 --> 20:09.011
-And finally, return = 93.6190 ÷ 89.6734 − 1 = 4.40%, the 1-year spot rate,
+334
+00:19:59.945 --> 00:20:06.316
+And finally, return = 93.6190 ÷ 89.6734 − 1 = 4.40%,
 
-20:09.011 --> 20:12.197
-even on an inverted curve.
+335
+00:20:06.316 --> 00:20:12.197
+the 1-year spot rate, even on an inverted curve.
 
-20:13.367 --> 20:14.600
+336
+00:20:13.367 --> 00:20:14.600
 Which one would you pick?
 
-20:14.600 --> 20:16.229
+337
+00:20:14.600 --> 00:20:16.229
 Let us check each option in turn.
 
-20:18.049 --> 20:22.019
+338
+00:20:18.049 --> 00:20:22.019
 A is incorrect because 3.70% is the 3-year spot rate,
 
-20:22.019 --> 20:26.065
+339
+00:20:22.019 --> 00:20:26.065
 which the bond earns only if held for all three years.
 
-20:26.685 --> 20:29.553
-B is correct because when the forwards come true,
+340
+00:20:26.685 --> 00:20:30.520
+B is correct because when the forwards come true, every bond earns
 
-20:29.553 --> 20:32.597
-every bond earns the 1-year spot rate over the year,
+341
+00:20:30.520 --> 00:20:34.470
+the 1-year spot rate over the year, whatever the shape of the curve.
 
-20:32.597 --> 20:34.470
-whatever the shape of the curve.
+342
+00:20:35.090 --> 00:20:38.552
+C is incorrect because 3.60% is the forward rate
 
-20:35.090 --> 20:39.634
-C is incorrect because 3.60% is the forward rate for next year,
+343
+00:20:38.552 --> 00:20:41.798
+for next year, not the return over this year.
 
-20:39.634 --> 20:41.798
-not the return over this year.
-
-20:42.418 --> 20:43.722
+344
+00:20:42.418 --> 00:20:43.722
 So the answer is B.
 
-20:44.342 --> 20:47.905
+345
+00:20:44.342 --> 00:20:47.905
 Remember it: Forwards come true, no free lunch, on any curve.
 
-20:48.525 --> 20:50.337
+346
+00:20:48.525 --> 00:20:50.337
 Time: 20 seconds with the rule.
 
-20:52.107 --> 20:52.881
+347
+00:20:52.107 --> 00:20:52.881
 Question 6.
 
-20:52.881 --> 20:58.724
-Based on Nakamura’s forecast, the forward contract described in paragraph 4 is most
+348
+00:20:52.881 --> 00:20:57.316
+Based on Nakamura’s forecast, the forward contract described in
 
-20:58.724 --> 21:02.174
-likely: A, undervalued, so Adebayo should buy it.
+349
+00:20:57.316 --> 00:21:02.174
+paragraph 4 is most likely: A, undervalued, so Adebayo should buy it.
 
-21:02.174 --> 21:03.370
+350
+00:21:02.174 --> 00:21:03.370
 B, fairly valued.
 
-21:03.370 --> 21:06.468
+351
+00:21:03.370 --> 00:21:06.468
 C, overvalued, so Adebayo should not buy it.
 
-21:07.088 --> 21:08.764
+352
+00:21:07.088 --> 00:21:08.764
 So what is it really asking?
 
-21:08.764 --> 21:12.596
+353
+00:21:08.764 --> 00:21:12.596
 Compare the price Nakamura’s rates imply with the forward price.
 
-21:13.216 --> 21:14.319
+354
+00:21:13.216 --> 00:21:14.319
 Where do we look?
 
-21:14.319 --> 21:17.955
+355
+00:21:14.319 --> 00:21:17.955
 Paragraph 3 for her rates, paragraph 4 for the contract,
 
-21:17.955 --> 21:19.902
+356
+00:21:17.955 --> 00:21:19.902
 Exhibit 1 for the zero prices.
 
-21:20.522 --> 21:21.991
+357
+00:21:20.522 --> 00:21:21.991
 So, the numbers we need.
 
-21:22.611 --> 21:29.017
+358
+00:21:22.611 --> 00:21:29.017
 Spot rates S 1 and S 3 : 4.40% and 3.70%, from Exhibit 1.
 
-21:29.637 --> 21:33.852
+359
+00:21:29.637 --> 00:21:33.852
 Her rates: 3.00%, then 2.80%, from paragraph 3.
 
-21:35.022 --> 21:35.943
+360
+00:21:35.022 --> 00:21:35.943
 The formula.
 
-21:35.943 --> 21:41.617
+361
+00:21:35.943 --> 00:21:41.617
 Forward price = price of the 3-year zero ÷ price of the 1-year zero × 100.
 
-21:41.617 --> 21:45.605
+362
+00:21:41.617 --> 00:21:45.605
 Her price above the forward price: undervalued, buy.
 
-21:45.605 --> 21:48.289
+363
+00:21:45.605 --> 00:21:48.289
 And our numbers are right under it.
 
-21:48.909 --> 21:49.771
+364
+00:21:48.909 --> 00:21:49.771
 Your turn first.
 
-21:49.771 --> 21:53.866
+365
+00:21:49.771 --> 00:21:53.866
 Have a go with these numbers, then press play and we will check it together.
 
-21:56.986 --> 21:58.449
+366
+00:21:56.986 --> 00:21:58.449
 Right, here's how I'd work it.
 
-21:59.269 --> 22:08.848
+367
+00:21:59.269 --> 00:22:08.848
 First, forward price = 89.6734 ÷ 95.7854 × 100 = 93.62
 
-22:09.468 --> 22:17.925
+368
+00:22:09.468 --> 00:22:17.925
 Then, Her price in a year: 100 ÷ (1.03 × 1.028) = 94.44
 
-22:19.095 --> 22:26.831
-And finally, 94.44 > 93.62: she expects to get a bond worth more than she agrees to
+369
+00:22:19.095 --> 00:22:23.010
+And finally, 94.44 > 93.62: she expects to
 
-22:26.831 --> 22:27.204
-pay.
+370
+00:22:23.010 --> 00:22:27.204
+get a bond worth more than she agrees to pay.
 
-22:27.204 --> 22:28.789
+371
+00:22:27.204 --> 00:22:28.789
 Undervalued, buy.
 
-22:29.959 --> 22:31.192
+372
+00:22:29.959 --> 00:22:31.192
 Which one would you pick?
 
-22:31.192 --> 22:32.821
+373
+00:22:31.192 --> 00:22:32.821
 Let us check each option in turn.
 
-22:34.641 --> 22:38.712
-A is correct because her rates are below the forwards,
+374
+00:22:34.641 --> 00:22:40.108
+A is correct because her rates are below the forwards, so she expects the
 
-22:38.712 --> 22:43.161
-so she expects the 2-year zero to be worth 94.44 in a year,
+375
+00:22:40.108 --> 00:22:45.725
+2-year zero to be worth 94.44 in a year, more than the 93.62 forward price.
 
-22:43.161 --> 22:45.725
-more than the 93.62 forward price.
+376
+00:22:46.345 --> 00:22:49.761
+B is incorrect because the contract is fairly valued only
 
-22:46.345 --> 22:51.199
-B is incorrect because the contract is fairly valued only for someone who expects
+377
+00:22:49.761 --> 00:22:53.057
+for someone who expects the forward rates to come true.
 
-22:51.199 --> 22:53.057
-the forward rates to come true.
+378
+00:22:53.677 --> 00:22:57.190
+C is incorrect because it has the comparison backwards:
 
-22:53.677 --> 22:58.851
-C is incorrect because it has the comparison backwards: a forward price below the
+379
+00:22:57.190 --> 00:23:02.555
+a forward price below the expected price means the contract is cheap, not expensive.
 
-22:58.851 --> 23:02.555
-expected price means the contract is cheap, not expensive.
-
-23:03.175 --> 23:04.434
+380
+00:23:03.175 --> 00:23:04.434
 So the answer is A.
 
-23:05.054 --> 23:09.107
+381
+00:23:05.054 --> 00:23:09.107
 Remember it: The forward price is the market’s forecast as a price.
 
-23:09.107 --> 23:10.075
+382
+00:23:09.107 --> 00:23:10.075
 Beat it, buy it.
 
-23:10.695 --> 23:12.347
+383
+00:23:10.695 --> 00:23:12.347
 Time: about 90 seconds.
 
-23:12.967 --> 23:13.744
+384
+00:23:12.967 --> 00:23:13.744
 Still unsure?
 
-23:13.744 --> 23:18.108
+385
+00:23:13.744 --> 00:23:18.108
 Rewatch the Term Structure lesson on forward rates and active management.
 
-23:19.878 --> 23:20.705
+386
+00:23:19.878 --> 00:23:20.705
 Question 7.
 
-23:20.705 --> 23:23.788
+387
+00:23:20.705 --> 00:23:23.788
 Which of Adebayo’s statements is correct?
 
-23:23.788 --> 23:25.291
+388
+00:23:23.788 --> 00:23:25.291
 A, Statement 1 only.
 
-23:25.291 --> 23:26.795
+389
+00:23:25.291 --> 00:23:26.795
 B, Statement 2 only.
 
-23:26.795 --> 23:28.224
+390
+00:23:26.795 --> 00:23:28.224
 C, Both statements.
 
-23:28.844 --> 23:30.531
+391
+00:23:28.844 --> 00:23:30.531
 So what is it really asking?
 
-23:30.531 --> 23:34.930
+392
+00:23:30.531 --> 00:23:34.930
 Judge one statement about strategy and one about forwards being realized.
 
-23:35.550 --> 23:36.663
+393
+00:23:35.550 --> 00:23:36.663
 Where do we look?
 
-23:36.663 --> 23:37.907
+394
+00:23:36.663 --> 00:23:37.907
 Paragraphs 6 and 7.
 
-23:38.527 --> 23:39.996
+395
+00:23:38.527 --> 00:23:39.996
 So, the numbers we need.
 
-23:40.616 --> 23:43.062
+396
+00:23:40.616 --> 00:23:43.062
 Horizon: one year, from paragraph 1.
 
-23:43.682 --> 23:47.187
+397
+00:23:43.682 --> 00:23:47.187
 1-year spot rate: 4.40%, from Exhibit 1.
 
-23:48.357 --> 23:48.928
+398
+00:23:48.357 --> 00:23:48.928
 The rule.
 
-23:48.928 --> 23:50.894
+399
+00:23:48.928 --> 00:23:50.894
 Above the forwards: stay short.
 
-23:50.894 --> 23:53.368
+400
+00:23:50.894 --> 00:23:53.368
 Forwards realized: everyone earns S 1 .
 
-23:53.368 --> 23:55.588
+401
+00:23:53.368 --> 00:23:55.588
 And our numbers are right under it.
 
-23:56.208 --> 23:57.070
+402
+00:23:56.208 --> 00:23:57.070
 Your turn first.
 
-23:57.070 --> 24:01.164
+403
+00:23:57.070 --> 00:24:01.164
 Have a go with these numbers, then press play and we will check it together.
 
-24:04.284 --> 24:05.748
+404
+00:24:04.284 --> 00:24:05.748
 Right, here's how I'd work it.
 
-24:06.568 --> 24:11.951
-First, Statement 1: rates above the forwards mean long bonds sell for less than the
+405
+00:24:06.568 --> 00:24:09.746
+First, Statement 1: rates above the forwards mean
 
-24:11.951 --> 24:13.313
-forward prices imply.
+406
+00:24:09.746 --> 00:24:13.313
+long bonds sell for less than the forward prices imply.
 
-24:13.313 --> 24:16.101
+407
+00:24:13.313 --> 00:24:16.101
 He should match his horizon, not go longer.
 
-24:16.101 --> 24:16.750
+408
+00:24:16.101 --> 00:24:16.750
 Incorrect.
 
-24:17.370 --> 24:23.350
-Then, Statement 2: if the forwards come true, every bond earns the 1-year rate,
+409
+00:24:17.370 --> 00:24:20.777
+Then, Statement 2: if the forwards come true,
 
-24:23.350 --> 24:23.805
-4.40%.
+410
+00:24:20.777 --> 00:24:23.805
+every bond earns the 1-year rate, 4.40%.
 
-24:23.805 --> 24:24.410
+411
+00:24:23.805 --> 00:24:24.410
 Correct.
 
-24:25.580 --> 24:26.814
+412
+00:24:25.580 --> 00:24:26.814
 Which one would you pick?
 
-24:26.814 --> 24:28.442
+413
+00:24:26.814 --> 00:24:28.442
 Let us check each option in turn.
 
-24:30.262 --> 24:35.103
-A is incorrect because Statement 1 has the strategy backwards: expecting rates
+414
+00:24:30.262 --> 00:24:34.110
+A is incorrect because Statement 1 has the strategy backwards:
 
-24:35.103 --> 24:37.895
-above the forwards is a reason to stay short.
+415
+00:24:34.110 --> 00:24:37.895
+expecting rates above the forwards is a reason to stay short.
 
-24:38.515 --> 24:41.006
-B is correct because Statement 1 is wrong,
+416
+00:24:38.515 --> 00:24:42.816
+B is correct because Statement 1 is wrong, while Statement 2 restates the
 
-24:41.006 --> 24:45.870
-while Statement 2 restates the rule that every bond earns the 1-year rate when the
+417
+00:24:42.816 --> 00:24:47.175
+rule that every bond earns the 1-year rate when the forwards are realized.
 
-24:45.870 --> 24:47.175
-forwards are realized.
-
-24:47.795 --> 24:50.310
+418
+00:24:47.795 --> 00:24:50.310
 C is incorrect because Statement 1 is wrong.
 
-24:50.930 --> 24:52.234
+419
+00:24:50.930 --> 00:24:52.234
 So the answer is B.
 
-24:52.854 --> 24:55.395
+420
+00:24:52.854 --> 00:24:55.395
 Remember it: Below the forwards, buy long.
 
-24:55.395 --> 24:56.485
+421
+00:24:55.395 --> 00:24:56.485
 Above, stay short.
 
-24:57.105 --> 24:58.414
+422
+00:24:57.105 --> 00:24:58.414
 Time: about a minute.
 
-25:00.184 --> 25:01.345
+423
+00:25:00.184 --> 00:25:01.345
 Question 8.
 
-25:01.345 --> 25:04.936
-If Nakamura’s forecast is correct,
+424
+00:25:01.345 --> 00:25:06.836
+If Nakamura’s forecast is correct, the return on the
 
-25:04.936 --> 25:12.644
-the return on the 3-year zero over the next year is closest to: A, 4.40%.
+425
+00:25:06.836 --> 00:25:12.644
+3-year zero over the next year is closest to: A, 4.40%.
 
-25:12.644 --> 25:13.595
+426
+00:25:12.644 --> 00:25:13.595
 B, 5.11%.
 
-25:13.595 --> 25:14.545
+427
+00:25:13.595 --> 00:25:14.545
 C, 5.32%.
 
-25:15.165 --> 25:16.854
+428
+00:25:15.165 --> 00:25:16.854
 So what is it really asking?
 
-25:16.854 --> 25:21.376
+429
+00:25:16.854 --> 00:25:21.376
 Reprice the 3-year zero in a year with her two rates, then find the return.
 
-25:21.996 --> 25:23.301
+430
+00:25:21.996 --> 00:25:23.301
 Where do we look?
 
-25:23.301 --> 25:28.060
+431
+00:25:23.301 --> 00:25:28.060
 Paragraph 3: 3.00% for next year and 2.80% for the year after.
 
-25:28.060 --> 25:30.517
+432
+00:25:28.060 --> 00:25:30.517
 Exhibit 1: the 3-year spot rate.
 
-25:31.137 --> 25:32.605
+433
+00:25:31.137 --> 00:25:32.605
 So, the numbers we need.
 
-25:33.225 --> 25:37.440
+434
+00:25:33.225 --> 00:25:37.440
 Her rates: 3.00%, then 2.80%, from paragraph 3.
 
-25:38.060 --> 25:41.674
+435
+00:25:38.060 --> 00:25:41.674
 3-year spot rate: 3.70%, from Exhibit 1.
 
-25:42.844 --> 25:44.452
+436
+00:25:42.844 --> 00:25:44.452
 The formula.
 
-25:44.452 --> 25:48.069
+437
+00:25:44.452 --> 00:25:48.069
 P 1 = 100 ÷ (1.03 × 1.028).
 
-25:48.069 --> 25:51.151
+438
+00:25:48.069 --> 00:25:51.151
 Return = P 1 ÷ P 0 − 1.
 
-25:51.151 --> 25:55.840
+439
+00:25:51.151 --> 00:25:55.840
 And our numbers are right under it.
 
-25:56.460 --> 25:57.322
+440
+00:25:56.460 --> 00:25:57.322
 Your turn first.
 
-25:57.322 --> 26:01.417
+441
+00:25:57.322 --> 00:26:01.417
 Have a go with these numbers, then press play and we will check it together.
 
-26:04.537 --> 26:06.000
+442
+00:26:04.537 --> 00:26:06.000
 Right, here's how I'd work it.
 
-26:06.820 --> 26:10.480
+443
+00:26:06.820 --> 00:26:10.480
 First, Today: 89.6734.
 
-26:10.480 --> 26:17.301
+444
+00:26:10.480 --> 00:26:17.301
 In a year: 100 ÷ (1.03 × 1.028) = 94.4430
 
-26:17.921 --> 26:26.588
+445
+00:26:17.921 --> 00:26:26.588
 Then, return = 94.4430 ÷ 89.6734 − 1 = 5.32%
 
-26:27.208 --> 26:31.989
-That beats the 4.40% on the 1-year zero, even though the curve is inverted,
+446
+00:26:27.208 --> 00:26:30.778
+That beats the 4.40% on the 1-year zero, even though the
 
-26:31.989 --> 26:34.603
-because her rates are below the forwards.
+447
+00:26:30.778 --> 00:26:34.603
+curve is inverted, because her rates are below the forwards.
 
-26:35.773 --> 26:37.006
+448
+00:26:35.773 --> 00:26:37.006
 Which one would you pick?
 
-26:37.006 --> 26:38.635
+449
+00:26:37.006 --> 00:26:38.635
 Let us check each option in turn.
 
-26:40.455 --> 26:45.954
+450
+00:26:40.455 --> 00:26:45.954
 A is incorrect because 4.40% is the return only if the forwards come true.
 
-26:46.574 --> 26:55.634
-B is incorrect because it uses 3.00% for both years: 100 ÷ 1.03 squared gives 94.26
+451
+00:26:46.574 --> 00:26:52.250
+B is incorrect because it uses 3.00% for both years:
 
-26:55.634 --> 26:57.708
-and a 5.11% return.
+452
+00:26:52.250 --> 00:26:57.708
+100 ÷ 1.03 squared gives 94.26 and a 5.11% return.
 
-26:57.708 --> 27:01.311
+453
+00:26:57.708 --> 00:27:01.311
 The second year should use 2.80%.
 
-27:01.931 --> 27:10.514
-C is correct because her rates give a price of 94.44 in a year against 89.67 today,
+454
+00:27:01.931 --> 00:27:07.308
+C is correct because her rates give a price of 94.44
 
-27:10.514 --> 27:12.376
-a return of 5.32%.
+455
+00:27:07.308 --> 00:27:12.376
+in a year against 89.67 today, a return of 5.32%.
 
-27:12.996 --> 27:14.266
+456
+00:27:12.996 --> 00:27:14.266
 So the answer is C.
 
-27:14.886 --> 27:19.129
+457
+00:27:14.886 --> 00:27:19.129
 Remember it: One forecast rate for each year left on the bond, in order.
 
-27:19.749 --> 27:21.400
+458
+00:27:19.749 --> 00:27:21.400
 Time: about 90 seconds.
 
-27:23.170 --> 27:23.957
+459
+00:27:23.170 --> 00:27:23.957
 That's case 2.
 
-27:23.957 --> 27:25.811
+460
+00:27:23.957 --> 00:27:25.811
 Check your answers against these.
 
-27:26.431 --> 27:27.960
+461
+00:27:26.431 --> 00:27:27.960
 Here is what this case trained.
 
-27:30.130 --> 27:31.880
+462
+00:27:30.130 --> 00:27:31.880
 Forwards are the break-even.
 
-27:31.880 --> 27:35.129
+463
+00:27:31.880 --> 00:27:35.129
 If they come true, every bond earns the 1-year rate.
 
-27:35.749 --> 27:37.575
+464
+00:27:35.749 --> 00:27:37.575
 Below the forwards, buy long.
 
-27:37.575 --> 27:38.708
+465
+00:27:37.575 --> 00:27:38.708
 Above, stay short.
 
-27:38.708 --> 27:43.117
+466
+00:27:38.708 --> 00:27:43.117
 Your view only matters relative to the forwards, not to today’s rates.
 
-27:43.737 --> 27:46.839
+467
+00:27:43.737 --> 00:27:46.839
 A forward price is the market’s forecast as a price.
 
-27:46.839 --> 27:51.432
+468
+00:27:46.839 --> 00:27:51.432
 Expect a higher price than the forward price, and the forward is undervalued.
 
-27:52.052 --> 27:54.628
+469
+00:27:52.052 --> 00:27:54.628
 Unchanged curve is a different scenario.
 
-27:54.628 --> 27:59.715
-A zero then earns the forward rate for its last year: more than S 1 on a rising
+470
+00:27:54.628 --> 00:27:58.041
+A zero then earns the forward rate for its last year:
 
-27:59.715 --> 28:01.583
-curve, less on a falling one.
+471
+00:27:58.041 --> 00:28:01.583
+more than S 1 on a rising curve, less on a falling one.
 
-28:02.203 --> 28:05.248
+472
+00:28:02.203 --> 00:28:05.248
 Next: LOS 4, rolling down the yield curve.

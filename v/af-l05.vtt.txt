@@ -1,214 +1,285 @@
 WEBVTT
 
-00:00.120 --> 00:03.227
+1
+00:00:00.120 --> 00:00:03.227
 Backward induction is how you value a bond in a tree.
 
-00:03.227 --> 00:08.093
-You can't start today, because today's value depends on what the bond is worth next
+2
+00:00:03.227 --> 00:00:06.744
+You can't start today, because today's value depends on what
 
-00:08.093 --> 00:10.496
-year, and that depends on the year after.
+3
+00:00:06.744 --> 00:00:10.496
+the bond is worth next year, and that depends on the year after.
 
-00:11.116 --> 00:14.950
-So you start at maturity, where you know exactly what the bond pays,
+4
+00:00:11.116 --> 00:00:13.823
+So you start at maturity, where you know exactly
 
-00:14.950 --> 00:16.811
-and step back one year at a time.
+5
+00:00:13.823 --> 00:00:16.811
+what the bond pays, and step back one year at a time.
 
-00:17.231 --> 00:20.634
+6
+00:00:17.231 --> 00:00:20.634
 It's like planning a journey backwards from the time you need to arrive.
 
-00:22.004 --> 00:26.629
-At every node, the bond's value is the average of what it could be worth one year
+7
+00:00:22.004 --> 00:00:26.344
+At every node, the bond's value is the average of what it could be worth one
 
-00:26.629 --> 00:30.569
-later, plus the coupon paid then, all discounted at that node's rate.
+8
+00:00:26.344 --> 00:00:30.569
+year later, plus the coupon paid then, all discounted at that node's rate.
 
-00:31.189 --> 00:36.599
-V H and V L are the values at the two nodes this one leads to: one if rates go up,
+9
+00:00:31.189 --> 00:00:35.232
+V H and V L are the values at the two nodes this one leads to:
 
-00:36.599 --> 00:38.183
-and one if they go down.
+10
+00:00:35.232 --> 00:00:38.101
+one if rates go up, and one if they go down.
 
-00:38.803 --> 00:41.458
+11
+00:00:38.721 --> 00:00:41.375
 C is the coupon paid at those nodes' date.
 
-00:41.458 --> 00:43.607
+12
+00:00:41.375 --> 00:00:43.524
 Both branches get the same coupon.
 
-00:44.227 --> 00:47.574
+13
+00:00:44.144 --> 00:00:47.492
 And r is the rate at this node, the one you're standing on.
 
-00:47.574 --> 00:49.673
+14
+00:00:47.492 --> 00:00:49.591
 Not the rate one column to the right.
 
-00:50.293 --> 00:52.940
-Since both branches get the same coupon,
+15
+00:00:50.211 --> 00:00:54.394
+Since both branches get the same coupon, on the calculator it's:
 
-00:52.940 --> 00:58.102
-on the calculator it's: the two values added, divided by two, plus the coupon,
+16
+00:00:54.394 --> 00:00:57.924
+the two values added, divided by two, plus the coupon,
 
-00:58.102 --> 01:00.815
+17
+00:00:57.924 --> 00:01:00.604
 equals, then divide by one plus the rate.
 
-01:02.185 --> 01:06.121
+18
+00:01:01.974 --> 00:01:05.911
 Here's Nadia's three-year four percent government bond in her tree.
 
-01:06.121 --> 01:09.294
-Its cash flows are four at year one, four at year two,
+19
+00:01:05.911 --> 00:01:08.026
+Its cash flows are four at year one,
 
-01:09.294 --> 01:11.467
-and a hundred and four at year three.
+20
+00:01:08.026 --> 00:01:11.257
+four at year two, and a hundred and four at year three.
 
-01:12.087 --> 01:13.794
+21
+00:01:11.877 --> 00:01:13.588
 Step one: the year-two nodes.
 
-01:13.794 --> 01:17.500
+22
+00:01:13.588 --> 00:01:17.303
 There's one payment left, a hundred and four, due a year later.
 
-01:17.500 --> 01:19.500
+23
+00:01:17.303 --> 00:01:19.309
 Discount it at each year-two rate.
 
-01:20.120 --> 01:24.433
+24
+00:01:19.929 --> 00:01:24.199
 At the top: a hundred and four over one point oh five three six six eight.
 
-01:24.433 --> 01:26.647
+25
+00:01:24.199 --> 00:01:26.391
 Ninety-eight point seven oh two eight.
 
-01:27.267 --> 01:30.053
+26
+00:01:27.011 --> 00:01:29.815
 In the middle: a hundred point oh two three two.
 
-01:30.053 --> 01:33.302
+27
+00:01:29.815 --> 00:01:33.085
 At the bottom: a hundred and one point oh two four four.
 
-01:33.922 --> 01:38.306
-On the calculator, store each one as you go: memories one, two and three,
+28
+00:01:33.705 --> 00:01:36.292
+On the calculator, store each one as you go:
 
-01:38.306 --> 01:39.147
-top to bottom.
+29
+00:01:36.292 --> 00:01:38.821
+memories one, two and three, top to bottom.
 
-01:39.767 --> 01:41.627
+30
+00:01:39.441 --> 00:01:41.305
 Step two: the year-one nodes.
 
-01:41.627 --> 01:44.001
+31
+00:01:41.305 --> 00:01:43.685
 Each one leads to two year-two nodes.
 
-01:44.001 --> 01:47.336
+32
+00:01:43.685 --> 00:01:47.028
 Average those, add the four coupon paid at year two,
 
-01:47.336 --> 01:49.389
+33
+00:01:47.028 --> 00:01:49.086
 and divide by the year-one rate.
 
-01:50.009 --> 01:55.081
-The upper node: the average of ninety-eight point seven oh two eight and a hundred
+34
+00:01:49.706 --> 00:01:54.179
+The upper node: the average of ninety-eight point seven oh two eight and
 
-01:55.081 --> 01:58.792
-point oh two three two is ninety-nine point three six three.
+35
+00:01:54.179 --> 00:01:58.528
+a hundred point oh two three two is ninety-nine point three six three.
 
-01:58.792 --> 02:02.256
+36
+00:01:58.528 --> 00:02:02.007
 Add four, divide by one point oh three four six six two.
 
-02:02.256 --> 02:04.421
+37
+00:02:02.007 --> 00:02:04.182
 Ninety-nine point nine oh oh three.
 
-02:05.040 --> 02:09.034
-The lower node: a hundred point five two three eight, plus four,
+38
+00:02:04.802 --> 00:02:08.102
+The lower node: a hundred point five two three eight,
 
-02:09.034 --> 02:11.717
-over one point oh two five six seven eight.
+39
+00:02:08.102 --> 00:02:11.465
+plus four, over one point oh two five six seven eight.
 
-02:11.717 --> 02:14.089
+40
+00:02:11.465 --> 00:02:13.831
 A hundred and one point nine oh seven.
 
-02:14.709 --> 02:15.895
+41
+00:02:14.451 --> 00:02:15.621
 Step three: today.
 
-02:15.895 --> 02:20.508
-Average the two year-one values, add the four coupon paid at year one,
+42
+00:02:15.621 --> 00:02:18.999
+Average the two year-one values, add the four coupon
 
-02:20.508 --> 02:22.551
-and divide by one point oh two.
+43
+00:02:18.999 --> 00:02:22.182
+paid at year one, and divide by one point oh two.
 
-02:23.171 --> 02:25.601
+44
+00:02:22.802 --> 00:02:25.232
 A hundred and two point eight four six seven.
 
-02:26.221 --> 02:29.856
+45
+00:02:25.852 --> 00:02:29.487
 Exactly the same as the spot-rate value in the second video.
 
-02:29.856 --> 02:33.672
+46
+00:02:29.487 --> 00:02:33.304
 That's not a coincidence, and it's the point of the next video.
 
-02:35.042 --> 02:36.608
+47
+00:02:34.674 --> 00:02:36.218
 Two things to keep straight.
 
-02:36.608 --> 02:41.024
-The value at a node doesn't include the coupon paid at that node: it gets added
+48
+00:02:36.218 --> 00:02:39.804
+The value at a node doesn't include the coupon paid at that node:
 
-02:41.024 --> 02:43.149
-when you step back to the node before.
+49
+00:02:39.804 --> 00:02:42.673
+it gets added when you step back to the node before.
 
-02:43.769 --> 02:45.748
+50
+00:02:43.293 --> 00:02:45.273
 And high rates sit with low values.
 
-02:45.748 --> 02:49.990
+51
+00:02:45.273 --> 00:02:49.515
 The top of the tree, with the highest rates, is where the bond is cheapest.
 
-02:50.410 --> 02:51.800
+52
+00:02:49.935 --> 00:02:51.302
 And three classic slips.
 
-02:51.800 --> 02:54.579
+53
+00:02:51.302 --> 00:02:54.037
 Forgetting to add the coupon when you step back.
 
-02:54.579 --> 02:58.806
+54
+00:02:54.037 --> 00:02:58.195
 Adding the coupon twice at the final nodes: it's a hundred and four once.
 
-02:58.806 --> 03:03.670
+55
+00:02:58.195 --> 00:03:02.981
 And discounting with the wrong rate: always the rate at the node you're standing on.
 
-03:05.040 --> 03:05.661
+56
+00:03:04.351 --> 00:03:04.971
 Your turn.
 
-03:05.661 --> 03:08.143
+57
+00:03:04.971 --> 00:03:07.454
 A tree has one and a half percent today,
 
-03:08.143 --> 03:11.618
+58
+00:03:07.454 --> 00:03:10.929
 and three percent and two point two percent at year one.
 
-03:11.618 --> 03:14.597
+59
+00:03:10.929 --> 00:03:13.908
 Value a two-year five percent annual bond in it.
 
-03:27.737 --> 03:32.774
-At year one, a hundred and five divided by each rate: a hundred and one point nine
+60
+00:03:27.048 --> 00:03:31.368
+At year one, a hundred and five divided by each rate: a hundred and one
 
-03:32.774 --> 03:36.890
-four one seven, and a hundred and two point seven three nine seven.
+61
+00:03:31.368 --> 00:03:36.113
+point nine four one seven, and a hundred and two point seven three nine seven.
 
-03:37.510 --> 03:42.381
+62
+00:03:36.733 --> 00:03:41.605
 Average them, add the five coupon, and divide by one point oh one five.
 
-03:42.381 --> 03:44.851
+63
+00:03:41.605 --> 00:03:44.075
 A hundred and five point seven five.
 
-03:46.221 --> 03:46.752
+64
+00:03:45.445 --> 00:03:45.975
 To recap.
 
-03:46.752 --> 03:50.996
+65
+00:03:45.975 --> 00:03:50.219
 Backward induction starts at maturity and steps back one year at a time.
 
-03:51.616 --> 03:55.235
-At each node, average the next two values, add the coupon,
+66
+00:03:50.839 --> 00:03:53.460
+At each node, average the next two values,
 
-03:55.235 --> 03:57.731
-and divide by one plus that node's rate.
+67
+00:03:53.460 --> 00:03:56.954
+add the coupon, and divide by one plus that node's rate.
 
-03:58.351 --> 04:02.045
+68
+00:03:57.574 --> 00:04:01.268
 Store the values as you go, so you can recall them for the next column.
 
-04:02.665 --> 04:07.055
-Nadia's bond comes out at a hundred and two point eight four six seven,
+69
+00:04:01.888 --> 00:04:04.924
+Nadia's bond comes out at a hundred and two point
 
-04:07.055 --> 04:08.725
-the same as the spot rates.
+70
+00:04:04.924 --> 00:04:07.961
+eight four six seven, the same as the spot rates.
 
-04:08.725 --> 04:12.497
+71
+00:04:07.961 --> 00:04:11.740
 Next up: why they agree, and when you actually need the tree.
