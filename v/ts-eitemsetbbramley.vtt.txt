@@ -1,0 +1,681 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.586
+This is item set B, the second case in the end-of-chapter questions.
+
+2
+00:00:04.586 --> 00:00:06.622
+Four more exam-style questions.
+
+3
+00:00:07.242 --> 00:00:08.563
+Same format as before.
+
+4
+00:00:08.563 --> 00:00:11.806
+Read the question, with everything you need on screen.
+
+5
+00:00:12.426 --> 00:00:14.442
+Then it's your turn, with a countdown.
+
+6
+00:00:14.442 --> 00:00:15.769
+Pause if you want longer.
+
+7
+00:00:16.389 --> 00:00:19.794
+Then we work it through, and look at why the wrong answers are wrong.
+
+8
+00:00:21.164 --> 00:00:22.173
+Here's the case.
+
+9
+00:00:22.173 --> 00:00:26.398
+Asha Banerjee is the fixed income analyst at Bramley Pension Trust,
+
+10
+00:00:26.398 --> 00:00:29.803
+and its bond portfolio is worth eighty million pounds.
+
+11
+00:00:30.423 --> 00:00:35.284
+Exhibit two shows government bond yields and swap rates at two, five and ten years.
+
+12
+00:00:35.904 --> 00:00:39.394
+Exhibit three shows the portfolio's key rate durations:
+
+13
+00:00:39.394 --> 00:00:43.773
+one point one at two years, two point four at five, and three at ten.
+
+14
+00:00:43.773 --> 00:00:47.834
+Together they add up to an effective duration of six and a half.
+
+15
+00:00:48.454 --> 00:00:51.717
+She notes that the three-month Libor O I S spread has
+
+16
+00:00:51.717 --> 00:00:55.349
+widened from twelve basis points to forty-eight in a month.
+
+17
+00:00:55.969 --> 00:00:59.465
+And her economics team expects the central bank to raise
+
+18
+00:00:59.465 --> 00:01:03.273
+its policy rate by a hundred basis points over the next year,
+
+19
+00:01:03.273 --> 00:01:06.581
+while long-term inflation expectations stay anchored.
+
+20
+00:01:07.951 --> 00:01:08.990
+Question five.
+
+21
+00:01:08.990 --> 00:01:14.033
+The five-year swap spread is closest to: A, twenty-one basis points.
+
+22
+00:01:14.033 --> 00:01:15.071
+B, twenty-six.
+
+23
+00:01:15.071 --> 00:01:16.406
+Or C, thirty-five.
+
+24
+00:01:16.406 --> 00:01:18.408
+Exhibit two is on the left.
+
+25
+00:01:19.028 --> 00:01:21.104
+First, what type of question is this?
+
+26
+00:01:21.104 --> 00:01:22.058
+Name the pattern.
+
+27
+00:01:27.198 --> 00:01:30.385
+Now solve it, and say how sure you are: one, two or three.
+
+28
+00:01:42.175 --> 00:01:44.721
+A swap spread is the swap rate minus the
+
+29
+00:01:44.721 --> 00:01:47.522
+government bond yield, at the same maturity.
+
+30
+00:01:48.142 --> 00:01:52.856
+So for five years, take the five-year swap rate, three point eight one percent,
+
+31
+00:01:52.856 --> 00:01:56.854
+and subtract the five-year government yield, three point five five.
+
+32
+00:01:57.474 --> 00:02:01.447
+That's nought point two six percent, or twenty-six basis points.
+
+33
+00:02:01.447 --> 00:02:02.440
+The answer is B.
+
+34
+00:02:03.060 --> 00:02:05.999
+In plain English, it's the extra the market charges
+
+35
+00:02:05.999 --> 00:02:09.054
+for lending to banks, over lending to the government.
+
+36
+00:02:10.424 --> 00:02:13.205
+A, twenty-one, is the two-year swap spread.
+
+37
+00:02:13.205 --> 00:02:14.951
+Right idea, wrong maturity.
+
+38
+00:02:15.571 --> 00:02:20.617
+B is the five-year swap rate minus the five-year government yield, so it's right.
+
+39
+00:02:21.237 --> 00:02:25.737
+C, thirty-five, takes the ten-year government yield minus the five-year one.
+
+40
+00:02:25.737 --> 00:02:28.756
+That's two government yields, which tells you about
+
+41
+00:02:28.756 --> 00:02:32.012
+the slope of the government curve, not the swap spread.
+
+42
+00:02:32.632 --> 00:02:33.202
+The rule.
+
+43
+00:02:33.202 --> 00:02:37.132
+Swap rate minus government yield, always at the same maturity.
+
+44
+00:02:37.752 --> 00:02:38.550
+On your list.
+
+45
+00:02:39.920 --> 00:02:40.775
+Question six.
+
+46
+00:02:40.775 --> 00:02:44.128
+The three-month Libor O I S spread has widened from
+
+47
+00:02:44.128 --> 00:02:47.745
+twelve basis points to forty-eight over the past month.
+
+48
+00:02:47.745 --> 00:02:50.704
+This most likely signals: A, higher perceived
+
+49
+00:02:50.704 --> 00:02:53.860
+credit and liquidity risk in the banking system.
+
+50
+00:02:53.860 --> 00:02:57.476
+B, that markets expect the central bank to raise rates.
+
+51
+00:02:57.476 --> 00:02:59.909
+Or C, a shortage of government bonds.
+
+52
+00:03:00.529 --> 00:03:02.032
+What type of question is it?
+
+53
+00:03:07.172 --> 00:03:07.941
+Now solve it.
+
+54
+00:03:07.941 --> 00:03:08.947
+How sure are you?
+
+55
+00:03:20.737 --> 00:03:22.932
+Think about what's inside each rate.
+
+56
+00:03:22.932 --> 00:03:27.260
+O I S tracks where markets expect the central bank's policy rate to go.
+
+57
+00:03:27.260 --> 00:03:28.907
+There's no bank risk in it.
+
+58
+00:03:29.527 --> 00:03:32.438
+Libor is what banks charge each other to borrow.
+
+59
+00:03:32.438 --> 00:03:36.137
+That's the same expected policy rate, plus extra for the risk
+
+60
+00:03:36.137 --> 00:03:40.019
+that the other bank doesn't pay you back, or that cash dries up.
+
+61
+00:03:40.639 --> 00:03:45.616
+So when you take one from the other, the expected policy rate cancels out.
+
+62
+00:03:45.616 --> 00:03:49.449
+Libor minus O I S is just the orange part, the bank risk.
+
+63
+00:03:50.070 --> 00:03:52.749
+If markets expected rate hikes, the blue part of
+
+64
+00:03:52.749 --> 00:03:55.763
+both would rise together, and the gap wouldn't change.
+
+65
+00:03:56.383 --> 00:04:01.432
+So a jump from twelve to forty-eight basis points means the orange part has grown.
+
+66
+00:04:01.432 --> 00:04:03.280
+Banks look riskier to lend to.
+
+67
+00:04:03.280 --> 00:04:04.265
+The answer is A.
+
+68
+00:04:04.265 --> 00:04:07.345
+You saw this in the two thousand and eight crisis,
+
+69
+00:04:07.345 --> 00:04:11.224
+when this spread blew out as banks stopped trusting each other.
+
+70
+00:04:12.594 --> 00:04:13.774
+So the answer is A.
+
+71
+00:04:13.774 --> 00:04:17.936
+The gap strips out rate expectations, and what's left is bank risk.
+
+72
+00:04:18.556 --> 00:04:20.152
+B is the classic trap.
+
+73
+00:04:20.152 --> 00:04:25.231
+Expected hikes push up both Libor and O I S, so the gap doesn't widen.
+
+74
+00:04:25.851 --> 00:04:26.193
+And C.
+
+75
+00:04:26.193 --> 00:04:28.417
+Neither rate is a government bond rate,
+
+76
+00:04:28.417 --> 00:04:31.610
+so a shortage of government bonds wouldn't show up here.
+
+77
+00:04:31.610 --> 00:04:33.948
+It would show up in swap spreads instead.
+
+78
+00:04:34.568 --> 00:04:35.156
+The rule.
+
+79
+00:04:35.156 --> 00:04:40.579
+Libor minus O I S measures stress in the banking system, not where rates are going.
+
+80
+00:04:41.199 --> 00:04:41.950
+On the list.
+
+81
+00:04:43.320 --> 00:04:44.302
+Question seven.
+
+82
+00:04:44.302 --> 00:04:47.246
+The portfolio is worth eighty million pounds.
+
+83
+00:04:47.246 --> 00:04:50.844
+If the ten-year rate rises by twenty-five basis points,
+
+84
+00:04:50.844 --> 00:04:55.031
+and all other rates stay the same, the change in the portfolio's
+
+85
+00:04:55.031 --> 00:04:59.611
+value is closest to: A, minus four hundred and eighty thousand pounds.
+
+86
+00:04:59.611 --> 00:05:01.573
+B, minus six hundred thousand.
+
+87
+00:05:01.573 --> 00:05:03.929
+Or C, minus one point three million.
+
+88
+00:05:03.929 --> 00:05:05.826
+Exhibit three is on the left.
+
+89
+00:05:06.446 --> 00:05:07.948
+What type of question is it?
+
+90
+00:05:13.088 --> 00:05:13.858
+Now solve it.
+
+91
+00:05:13.858 --> 00:05:14.863
+How sure are you?
+
+92
+00:05:26.653 --> 00:05:30.583
+A key rate duration tells you how much the portfolio's value moves
+
+93
+00:05:30.583 --> 00:05:34.513
+when one point on the curve moves, with all the others held still.
+
+94
+00:05:35.133 --> 00:05:35.685
+Step one.
+
+95
+00:05:35.685 --> 00:05:36.726
+Which rate moved?
+
+96
+00:05:36.726 --> 00:05:37.829
+Only the ten-year.
+
+97
+00:05:37.829 --> 00:05:40.280
+The two and five-year rates didn't move,
+
+98
+00:05:40.280 --> 00:05:43.098
+so their key rate durations don't matter here.
+
+99
+00:05:43.718 --> 00:05:44.343
+Step two.
+
+100
+00:05:44.343 --> 00:05:47.260
+Use the ten-year key rate duration, three.
+
+101
+00:05:47.260 --> 00:05:50.664
+Minus three, times nought point two five percent,
+
+102
+00:05:50.664 --> 00:05:53.511
+is minus nought point seven five percent.
+
+103
+00:05:54.131 --> 00:05:54.872
+Step three.
+
+104
+00:05:54.872 --> 00:05:56.353
+Turn that into pounds.
+
+105
+00:05:56.353 --> 00:05:59.518
+Minus nought point seven five percent of eighty
+
+106
+00:05:59.518 --> 00:06:03.019
+million pounds is minus six hundred thousand pounds.
+
+107
+00:06:03.019 --> 00:06:04.097
+The answer is B.
+
+108
+00:06:04.717 --> 00:06:07.947
+So remember what a key rate duration is: how much the
+
+109
+00:06:07.947 --> 00:06:11.848
+portfolio moves when one rate moves, with the others held still.
+
+110
+00:06:13.218 --> 00:06:16.578
+A uses the five-year key rate duration, two point four.
+
+111
+00:06:16.578 --> 00:06:18.776
+That's the wrong point on the curve.
+
+112
+00:06:19.396 --> 00:06:21.427
+B uses the ten-year, so it's right.
+
+113
+00:06:22.047 --> 00:06:24.247
+C uses the total, six point five.
+
+114
+00:06:24.247 --> 00:06:27.112
+That would be the answer if every rate rose
+
+115
+00:06:27.112 --> 00:06:30.578
+twenty-five basis points together, a parallel shift.
+
+116
+00:06:30.578 --> 00:06:32.177
+But only one rate moved.
+
+117
+00:06:32.797 --> 00:06:33.381
+The rule.
+
+118
+00:06:33.381 --> 00:06:36.301
+If one rate moves, use its key rate duration.
+
+119
+00:06:36.301 --> 00:06:38.961
+If they all move together, use the total.
+
+120
+00:06:39.581 --> 00:06:40.332
+On the list.
+
+121
+00:06:41.702 --> 00:06:42.683
+Question eight.
+
+122
+00:06:42.683 --> 00:06:46.346
+The economics team expects the central bank to raise its
+
+123
+00:06:46.346 --> 00:06:50.074
+policy rate by a hundred basis points over the next year,
+
+124
+00:06:50.074 --> 00:06:53.541
+while long-term inflation expectations stay anchored.
+
+125
+00:06:53.541 --> 00:06:56.550
+Based on that, the yield curve change Banerjee
+
+126
+00:06:56.550 --> 00:06:59.755
+should most likely expect is: A, bear flattening.
+
+127
+00:06:59.755 --> 00:07:00.998
+B, bear steepening.
+
+128
+00:07:00.998 --> 00:07:02.437
+Or C, bull flattening.
+
+129
+00:07:03.057 --> 00:07:04.559
+What type of question is it?
+
+130
+00:07:09.699 --> 00:07:10.468
+Now solve it.
+
+131
+00:07:10.468 --> 00:07:11.474
+How sure are you?
+
+132
+00:07:23.264 --> 00:07:26.436
+For any curve question, ask two things, in order.
+
+133
+00:07:26.436 --> 00:07:28.702
+First, are yields going up or down?
+
+134
+00:07:28.702 --> 00:07:32.327
+Rate hikes push yields up, which means bond prices fall.
+
+135
+00:07:32.327 --> 00:07:33.556
+That's called bear.
+
+136
+00:07:33.556 --> 00:07:35.887
+So C, which is bull, is already out.
+
+137
+00:07:36.507 --> 00:07:39.086
+Second, which end of the curve moves more?
+
+138
+00:07:39.086 --> 00:07:41.603
+Policy rate hikes hit the short end hard.
+
+139
+00:07:41.603 --> 00:07:44.735
+But with long-term inflation expectations anchored,
+
+140
+00:07:44.735 --> 00:07:46.761
+the long end stays fairly steady.
+
+141
+00:07:47.381 --> 00:07:50.950
+So the short end rises a lot and the long end rises a little.
+
+142
+00:07:50.950 --> 00:07:53.993
+The gap between them narrows, and that's flattening.
+
+143
+00:07:54.613 --> 00:07:57.079
+Put them together, and it's a bear flattening.
+
+144
+00:07:57.079 --> 00:07:57.936
+The answer is A.
+
+145
+00:07:59.306 --> 00:08:01.447
+So the answer is A, bear flattening.
+
+146
+00:08:02.067 --> 00:08:05.428
+B, bear steepening, is when the long end rises more.
+
+147
+00:08:05.428 --> 00:08:08.014
+That usually comes from inflation fears,
+
+148
+00:08:08.014 --> 00:08:11.310
+or the government issuing lots of long-dated bonds.
+
+149
+00:08:11.310 --> 00:08:12.991
+Neither is happening here.
+
+150
+00:08:13.611 --> 00:08:16.389
+C, bull flattening, would need yields to fall.
+
+151
+00:08:16.389 --> 00:08:17.839
+Rate hikes push them up.
+
+152
+00:08:18.459 --> 00:08:19.017
+The rule.
+
+153
+00:08:19.017 --> 00:08:20.320
+Bear means yields up.
+
+154
+00:08:20.320 --> 00:08:21.746
+Bull means yields down.
+
+155
+00:08:21.746 --> 00:08:24.599
+Steepening or flattening is about what happens
+
+156
+00:08:24.599 --> 00:08:27.204
+to the gap between the long and short end.
+
+157
+00:08:27.824 --> 00:08:29.479
+And that's the last one on your list.
+
+158
+00:08:30.849 --> 00:08:33.042
+So, four things item set B tested.
+
+159
+00:08:33.662 --> 00:08:33.912
+One.
+
+160
+00:08:33.912 --> 00:08:36.414
+A swap spread is the swap rate minus the
+
+161
+00:08:36.414 --> 00:08:39.292
+government yield, always at the same maturity.
+
+162
+00:08:39.912 --> 00:08:40.187
+Two.
+
+163
+00:08:40.187 --> 00:08:44.047
+Libor minus O I S measures stress in the banking system.
+
+164
+00:08:44.047 --> 00:08:47.769
+Expected hikes lift both legs, so they don't widen it.
+
+165
+00:08:48.389 --> 00:08:48.786
+Three.
+
+166
+00:08:48.786 --> 00:08:51.764
+If one rate moves, use its key rate duration.
+
+167
+00:08:51.764 --> 00:08:54.345
+The total is only for a parallel shift.
+
+168
+00:08:54.965 --> 00:08:55.519
+And four.
+
+169
+00:08:55.519 --> 00:09:00.081
+For curve moves, decide bear or bull first, then steepening or flattening.
+
+170
+00:09:00.081 --> 00:09:01.868
+Next up, the short questions.

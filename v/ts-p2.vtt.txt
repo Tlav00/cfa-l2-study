@@ -1,0 +1,577 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.526
+Practice two is an item set, the way CFA Level Two sets questions:
+
+2
+00:00:04.526 --> 00:00:07.397
+a short case, then several questions on it.
+
+3
+00:00:08.017 --> 00:00:09.100
+Here's the case.
+
+4
+00:00:09.100 --> 00:00:13.973
+Priya Nair runs a euro government bond portfolio at Harbourline Capital.
+
+5
+00:00:13.973 --> 00:00:18.913
+Her investment horizon is one year, and all the bonds pay annual coupons.
+
+6
+00:00:19.533 --> 00:00:23.041
+Exhibit one shows the par yields: two percent for one year,
+
+7
+00:00:23.041 --> 00:00:25.420
+and two point six percent for two years.
+
+8
+00:00:26.040 --> 00:00:30.445
+Her colleague, Tom Varga, makes a statement that comes up in question three.
+
+9
+00:00:30.445 --> 00:00:32.995
+And Nair has a view: she expects next year's
+
+10
+00:00:32.995 --> 00:00:35.545
+one-year rate to be two point eight percent.
+
+11
+00:00:36.165 --> 00:00:38.650
+The case stays on the left the whole time.
+
+12
+00:00:38.650 --> 00:00:40.957
+Your answers build up along the bottom,
+
+13
+00:00:40.957 --> 00:00:43.855
+and when a later question uses one, it lights up.
+
+14
+00:00:43.855 --> 00:00:45.985
+So there are no numbers to remember.
+
+15
+00:00:46.605 --> 00:00:47.960
+Same routine as before.
+
+16
+00:00:47.960 --> 00:00:52.028
+Name the pattern, solve it, say how sure you are, and learn the trap.
+
+17
+00:00:52.028 --> 00:00:53.914
+There are fewer hints this time.
+
+18
+00:00:55.284 --> 00:00:56.196
+Question one.
+
+19
+00:00:56.196 --> 00:01:00.125
+Using exhibit one, the two-year spot rate is closest to:
+
+20
+00:01:00.125 --> 00:01:02.230
+A, two point three oh percent.
+
+21
+00:01:02.230 --> 00:01:03.703
+B, two point six one.
+
+22
+00:01:03.703 --> 00:01:05.528
+Or C, three point two two.
+
+23
+00:01:06.148 --> 00:01:08.223
+First, what type of question is this?
+
+24
+00:01:08.223 --> 00:01:09.177
+Name the pattern.
+
+25
+00:01:14.317 --> 00:01:17.504
+Now solve it, and say how sure you are: one, two or three.
+
+26
+00:01:33.294 --> 00:01:35.193
+This is the bootstrap pattern.
+
+27
+00:01:35.193 --> 00:01:38.358
+You're given par yields and asked for a spot rate.
+
+28
+00:01:38.358 --> 00:01:42.092
+The key idea is that a par bond is worth exactly a hundred.
+
+29
+00:01:42.712 --> 00:01:43.277
+Step one.
+
+30
+00:01:43.277 --> 00:01:46.169
+The one-year discount factor is one divided by
+
+31
+00:01:46.169 --> 00:01:49.311
+one point oh two: nought point nine eight oh four.
+
+32
+00:01:49.931 --> 00:01:50.504
+Step two.
+
+33
+00:01:50.504 --> 00:01:53.303
+The two-year par bond pays two pounds sixty,
+
+34
+00:01:53.303 --> 00:01:56.483
+then a hundred and two sixty, and costs a hundred.
+
+35
+00:01:57.103 --> 00:02:00.165
+The coupon is worth two sixty times nought point
+
+36
+00:02:00.165 --> 00:02:02.972
+nine eight oh four, which is two fifty-five.
+
+37
+00:02:02.972 --> 00:02:08.267
+So ninety-seven forty-five of the price belongs to the final hundred and two sixty.
+
+38
+00:02:08.887 --> 00:02:09.610
+Step three.
+
+39
+00:02:09.610 --> 00:02:12.768
+Ninety-seven forty-five divided by a hundred and
+
+40
+00:02:12.768 --> 00:02:15.860
+two sixty is nought point nine four nine eight.
+
+41
+00:02:15.860 --> 00:02:19.545
+Turn that into a rate, using a half power for two years,
+
+42
+00:02:19.545 --> 00:02:22.045
+and you get two point six one percent.
+
+43
+00:02:22.045 --> 00:02:23.098
+The answer is B.
+
+44
+00:02:23.718 --> 00:02:26.637
+A is the simple average of the two par yields.
+
+45
+00:02:26.637 --> 00:02:29.429
+C is the trap of mixing up spot and forward:
+
+46
+00:02:29.429 --> 00:02:33.935
+three point two two is the forward rate for year two, which comes next.
+
+47
+00:02:34.555 --> 00:02:36.177
+That goes on your list of answers.
+
+48
+00:02:37.547 --> 00:02:38.463
+Question two.
+
+49
+00:02:38.463 --> 00:02:42.551
+The one-year forward rate one year from now is closest to:
+
+50
+00:02:42.551 --> 00:02:44.596
+A, two point six one percent.
+
+51
+00:02:44.596 --> 00:02:46.146
+B, three point two oh.
+
+52
+00:02:46.146 --> 00:02:47.979
+Or C, three point two two.
+
+53
+00:02:48.599 --> 00:02:50.101
+What type of question is it?
+
+54
+00:02:55.241 --> 00:02:56.010
+Now solve it.
+
+55
+00:02:56.010 --> 00:02:57.016
+How sure are you?
+
+56
+00:03:10.806 --> 00:03:12.883
+This is the spots to forward pattern.
+
+57
+00:03:12.883 --> 00:03:17.203
+And the first thing to check is that you're using spot rates, not par yields.
+
+58
+00:03:17.823 --> 00:03:20.815
+Bootstrapping the par yields gives spot rates of two
+
+59
+00:03:20.815 --> 00:03:24.151
+percent for one year, and two point six one for two years.
+
+60
+00:03:24.771 --> 00:03:27.695
+Two years at two point six one has to match
+
+61
+00:03:27.695 --> 00:03:30.551
+one year at two percent, then the forward.
+
+62
+00:03:30.551 --> 00:03:35.923
+So one plus f is one point oh two six one squared, divided by one point oh two.
+
+63
+00:03:35.923 --> 00:03:41.091
+That's one point oh three two two, a forward of three point two two percent.
+
+64
+00:03:41.091 --> 00:03:42.179
+The answer is C.
+
+65
+00:03:42.799 --> 00:03:46.508
+You can also do it with the discount factors: nought point nine
+
+66
+00:03:46.508 --> 00:03:50.630
+eight oh four divided by nought point nine four nine eight, minus one.
+
+67
+00:03:50.630 --> 00:03:51.336
+Same answer.
+
+68
+00:03:51.956 --> 00:03:54.694
+A is the two-year spot rate, not the forward.
+
+69
+00:03:54.694 --> 00:03:55.911
+B is the sneaky one.
+
+70
+00:03:55.911 --> 00:04:00.474
+It's the right sum, but done with par yields, so it comes out a little low.
+
+71
+00:04:01.094 --> 00:04:02.245
+On the list it goes.
+
+72
+00:04:03.615 --> 00:04:04.537
+Question three.
+
+73
+00:04:04.537 --> 00:04:08.224
+Tom Varga says: if the spot curve stays exactly where it is,
+
+74
+00:04:08.224 --> 00:04:12.833
+the two-year bond and the one-year bond will earn the same one-year return.
+
+75
+00:04:12.833 --> 00:04:15.353
+Tom is most likely: A, wrong, because the
+
+76
+00:04:15.353 --> 00:04:18.426
+two-year bond rolls down the curve and earns more.
+
+77
+00:04:18.426 --> 00:04:21.991
+B, right, because forward rates predict future spot rates.
+
+78
+00:04:21.991 --> 00:04:26.354
+Or C, wrong, because the two-year bond's price falls, so it earns less.
+
+79
+00:04:26.974 --> 00:04:28.477
+What type of question is it?
+
+80
+00:04:33.617 --> 00:04:34.386
+Now solve it.
+
+81
+00:04:34.386 --> 00:04:35.392
+How sure are you?
+
+82
+00:04:47.182 --> 00:04:48.984
+This is the roll-down pattern.
+
+83
+00:04:48.984 --> 00:04:51.987
+The clue is the curve staying exactly where it is.
+
+84
+00:04:51.987 --> 00:04:55.650
+Next year, you price the bond at the shorter maturity's rate.
+
+85
+00:04:56.270 --> 00:04:56.806
+Step one.
+
+86
+00:04:56.806 --> 00:05:00.736
+Buy the two-year zero today for nought point nine four nine eight,
+
+87
+00:05:00.736 --> 00:05:03.653
+which is its two point six one percent spot rate.
+
+88
+00:05:04.273 --> 00:05:04.810
+Step two.
+
+89
+00:05:04.810 --> 00:05:06.899
+A year later, it's a one-year bond.
+
+90
+00:05:06.899 --> 00:05:10.121
+The curve hasn't moved, so it's priced at the one-year
+
+91
+00:05:10.121 --> 00:05:13.284
+rate of two percent: nought point nine eight oh four.
+
+92
+00:05:13.904 --> 00:05:14.595
+Step three.
+
+93
+00:05:14.595 --> 00:05:17.424
+The return is nought point nine eight oh four
+
+94
+00:05:17.424 --> 00:05:20.568
+over nought point nine four nine eight, minus one.
+
+95
+00:05:20.568 --> 00:05:25.032
+Three point two two percent, against two percent for the one-year bond.
+
+96
+00:05:25.032 --> 00:05:28.302
+Its yield fell as it got shorter, so its price rose.
+
+97
+00:05:28.302 --> 00:05:30.439
+Tom is wrong, and the answer is A.
+
+98
+00:05:31.059 --> 00:05:32.618
+B mixes up two scenarios.
+
+99
+00:05:32.618 --> 00:05:36.984
+The returns would be equal if the curve moved up to the forward rates.
+
+100
+00:05:36.984 --> 00:05:38.231
+Not if it stays put.
+
+101
+00:05:38.231 --> 00:05:42.971
+C has the direction wrong: rolling down an upward curve pushes the price up.
+
+102
+00:05:43.591 --> 00:05:44.342
+On the list.
+
+103
+00:05:45.712 --> 00:05:46.694
+Question four.
+
+104
+00:05:46.694 --> 00:05:51.536
+Nair expects next year's one-year rate to be two point eight percent.
+
+105
+00:05:51.536 --> 00:05:54.482
+Compared with rolling over one-year bonds,
+
+106
+00:05:54.482 --> 00:05:58.482
+buying the two-year bond is expected to: A, underperform.
+
+107
+00:05:58.482 --> 00:05:59.885
+B, perform the same.
+
+108
+00:05:59.885 --> 00:06:01.078
+Or C, outperform.
+
+109
+00:06:01.698 --> 00:06:03.200
+What type of question is it?
+
+110
+00:06:08.340 --> 00:06:09.109
+Now solve it.
+
+111
+00:06:09.109 --> 00:06:10.115
+How sure are you?
+
+112
+00:06:21.905 --> 00:06:24.170
+This is the view versus forward pattern.
+
+113
+00:06:24.170 --> 00:06:27.908
+Whenever someone expects a rate, compare it with the forward rate,
+
+114
+00:06:27.908 --> 00:06:30.626
+because the forward is what's already priced in.
+
+115
+00:06:31.246 --> 00:06:34.619
+The forward for next year is three point two two percent.
+
+116
+00:06:34.619 --> 00:06:36.335
+Nair expects two point eight.
+
+117
+00:06:36.335 --> 00:06:37.815
+That's below the forward.
+
+118
+00:06:38.435 --> 00:06:42.281
+Lower rates than priced in means higher bond prices than priced in.
+
+119
+00:06:42.281 --> 00:06:44.462
+So the two-year bond should do better.
+
+120
+00:06:45.082 --> 00:06:46.135
+Here's the check.
+
+121
+00:06:46.135 --> 00:06:49.727
+In a year, the two-year bond would be worth one divided by
+
+122
+00:06:49.727 --> 00:06:53.320
+one point oh two eight: nought point nine seven two eight.
+
+123
+00:06:53.320 --> 00:06:56.169
+That's a return of two point four two percent,
+
+124
+00:06:56.169 --> 00:06:58.894
+which beats the one-year bond's two percent.
+
+125
+00:06:58.894 --> 00:06:59.885
+The answer is C.
+
+126
+00:07:00.505 --> 00:07:02.103
+A gets the direction wrong.
+
+127
+00:07:02.103 --> 00:07:06.304
+It would only be right if she expected rates above three point two two.
+
+128
+00:07:06.304 --> 00:07:11.037
+B is the no-view answer: it's only true if her view matched the forward exactly.
+
+129
+00:07:11.657 --> 00:07:13.312
+And that's the last one on your list.
+
+130
+00:07:14.682 --> 00:07:17.404
+Here's how the four answers chained together.
+
+131
+00:07:17.404 --> 00:07:20.428
+The spot rate from question one fed the forward in
+
+132
+00:07:20.428 --> 00:07:23.392
+question two and the roll-down in question three.
+
+133
+00:07:23.392 --> 00:07:27.445
+And the forward was the yardstick for Nair's view in question four.
+
+134
+00:07:28.065 --> 00:07:28.827
+Recall drill.
+
+135
+00:07:28.827 --> 00:07:29.941
+I'll read each cue.
+
+136
+00:07:29.941 --> 00:07:32.696
+Say the pattern and the tool before it appears.
+
+137
+00:07:33.316 --> 00:07:35.956
+Par yields, and a question about a spot rate.
+
+138
+00:07:39.796 --> 00:07:41.590
+A forward rate one year from now.
+
+139
+00:07:45.430 --> 00:07:47.374
+The curve stays exactly where it is.
+
+140
+00:07:51.214 --> 00:07:53.534
+Someone expects a rate to be a certain level.
+
+141
+00:07:57.374 --> 00:07:59.987
+Notice the forward rate turned up in three
+
+142
+00:07:59.987 --> 00:08:02.848
+of the four questions, in different disguises.
+
+143
+00:08:02.848 --> 00:08:05.026
+That's very typical of an item set.
+
+144
+00:08:05.026 --> 00:08:07.389
+Next, practice three, which is harder.

@@ -224,19 +224,20 @@ ${tops.filter((t) => studyTopic === "all" || t.id === studyTopic).map((t) => `<s
   }, modRow2 = function(m) {
     const built = !!m.videos, p = built ? modProgress2(m) : null, qb = built ? (m.practice || []).find((x) => x.kind === "qbank") : null, best = qb ? bestPct2(qb.key) : null;
     return `<a class="mrow" href="#m-${esc(m.id)}"><span><span class="n">${esc(m.name)}</span><br><span class="small mute">${m.los.length} LOS${m.week ? " \xB7 week of " + esc(fmtShort(m.week)) : ""}${built ? ` \xB7 ${p.done}/${p.total} videos` : ""}${best != null ? ` \xB7 QBank best ${best}%` : ""}</span></span>
-  <span class="row" style="gap:6px;justify-content:flex-end">${STAT(m)}${built ? '<span class="tag acc">Full set</span>' : m.links ? '<span class="tag">Materials</span>' : '<span class="tag">To build</span>'}</span>
+  <span class="row" style="gap:6px;justify-content:flex-end">${STAT(m)}${built ? '<span class="tag acc">Full set</span>' : ethSets(m) ? '<span class="tag">Practice sets</span>' : '<span class="tag">To build</span>'}</span>
   ${built ? `<span class="x bar" aria-hidden="true"><i style="width:${p.total ? Math.round(100 * p.done / p.total) : 0}%"></i></span>` : ""}</a>`;
   }, moduleView2 = function(id) {
     const m = MOD[id];
     if (!m) return home2();
     const built = !!m.videos;
-    const tab = modTab[id] || (built ? "videos" : "los");
-    const tabs = built ? [["videos", "Videos"], ["practice", "Practice"], ["formulas", "Formulas"], ["los", "LOS and notes"]] : [["los", "LOS"]];
+    const es = ethSets(m);
+    const tab = modTab[id] || (built ? "videos" : es ? "practice" : "los");
+    const tabs = built ? [["videos", "Videos"], ["practice", "Practice"], ["formulas", "Formulas"], ["los", "LOS and notes"]] : es ? [["practice", "Practice sets"], ["los", "LOS"]] : [["los", "LOS"]];
     V.innerHTML = `<style>.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 22px;border-bottom:1px solid var(--line);padding-bottom:12px}.vcat{margin:0 0 26px}.vi .s{display:flex;gap:10px;align-items:center}.vi .bar{flex:1;max-width:160px}.tick{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);flex:none;display:grid;place-items:center;font-size:13px;font-weight:800}.tick.on{background:var(--acc);border-color:var(--acc);color:#fff}.los li{margin:0 0 10px}</style>
 <div style="padding:26px 0 0"><p class="small"><a href="#study">Curriculum</a> \xB7 ${esc(topicName(m.topic))}</p><h1>${esc(m.short || m.name)}</h1>
 <p class="mute">${esc(m.name)} \xB7 ${m.los.length} LOS${m.week ? " \xB7 week of " + esc(fmtShort(m.week)) : ""} ${STAT(m)}</p>
-${built ? "" : `<div class="card" style="margin:18px 0"><h3>Build this module</h3><p>Copy this prompt into a new chat with Claude. It asks for the same full set as Fixed Income, then tells Claude to add it all to this site.</p><button class="btn solid" data-prompt="${esc(m.id)}">Copy the prompt</button></div>`}
-${m.links ? `<div class="row" style="margin:14px 0">${m.links.map((l) => `<a class="btn sm" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join("")}</div>` : ""}
+${built ? "" : es ? `<div class="card" style="margin:18px 0"><h3>Videos</h3><p class="small">Not made for Ethics yet. When you want them, copy this prompt into a new chat with Claude and they land here, next to the sets.</p><button class="btn sm" data-prompt="${esc(m.id)}">Copy the prompt</button></div>` : `<div class="card" style="margin:18px 0"><h3>Build this module</h3><p>Copy this prompt into a new chat with Claude. It asks for the same full set as Fixed Income, then tells Claude to add it all to this site.</p><button class="btn solid" data-prompt="${esc(m.id)}">Copy the prompt</button></div>`}
+
 <div class="tabs" role="tablist">${tabs.map(([k, n]) => `<button class="chip${tab === k ? " on" : ""}" role="tab" aria-selected="${tab === k}" data-tab="${k}">${n}</button>`).join("")}</div></div>
 <div id="tabbody"></div>`;
     $$("[data-tab]").forEach((b) => b.addEventListener("click", () => {
@@ -250,9 +251,10 @@ ${m.links ? `<div class="row" style="margin:14px 0">${m.links.map((l) => `<a cla
         body.innerHTML = videoLists2(m);
       });
     } else if (tab === "practice") {
-      body.innerHTML = practiceList2(m.practice);
+      const pl = () => es && !built ? `<p class="small mute" style="margin:0 0 12px">Every Ethics set mixes the Standards, so the same sets show on each Ethics module.</p>${practiceList2(C.ethics)}` : practiceList2(m.practice);
+      body.innerHTML = pl();
       onData2(() => {
-        body.innerHTML = practiceList2(m.practice);
+        body.innerHTML = pl();
       });
     } else if (tab === "formulas") renderFormulas(body, m.id, "");
     else body.innerHTML = losList2(m);
@@ -419,7 +421,7 @@ ${m.links ? `<div class="row" style="margin:14px 0">${m.links.map((l) => `<a cla
     V.innerHTML = `<div style="padding:28px 0 10px"><h1>Practice</h1><p class="mute">QBanks in the official item-set layout, item sets with highlighting, and drills. Answers save as you go; scores save when you submit, on every device.</p></div>
 <div class="grid" style="align-items:start">${built.map((m) => `<section class="card"><h3>${esc(m.short)}</h3>${practiceList2(m.practice)}</section>`).join("")}
 <section class="card"><h3>Mixed Fixed Income</h3>${practiceList2(C.mixed.map((x) => __spreadValues({}, x)))}</section>
-${C.modules.filter((m) => m.topic === "ethics" && m.links).slice(0, 1).map((m) => `<section class="card"><h3>Ethics</h3><p class="small mute">Made in your Ethics chat. They open in their own pages and keep their own answers.</p><div class="list">${m.links.map((l) => `<a class="item" href="${esc(l.url)}" target="_blank" rel="noopener"><span class="t sp">${esc(l.title)}</span><span class="s">Opens \u2197</span></a>`).join("")}</div></section>`).join("")}
+${(C.ethics || []).length ? `<section class="card"><h3>Ethics</h3>${practiceList2(C.ethics)}</section>` : ""}
 </div>
 <section style="margin:34px 0"><div class="row"><h2 class="sp">Your attempts</h2>${all.some((a) => !a.logged) ? '<a class="btn sm" href="#tracker">Copy new scores for your tracker</a>' : ""}</div>
 ${all.length ? `<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>QBank</th><th>Score</th><th>By item set</th><th></th></tr></thead><tbody>${all.slice(0, 60).map((a) => `<tr><td>${esc(fmtShort(isoOf(new Date(a.t))))}</td><td>${esc(a.title)}</td><td><b>${a.c}/${a.n}</b> (${Math.round(100 * a.c / a.n)}%)</td><td class="small">${(a.sets || []).map((s) => `${esc(s.name)} ${s.c}/${s.n}`).join(" \xB7 ")}</td><td>${a.summary ? `<button class="chip" data-copy="${esc(Object.keys(S.attempts).find((k) => S.attempts[k] === a))}">Copy for Claude</button>` : ""}</td></tr>`).join("")}</tbody></table></div>` : '<p class="mute">No attempts yet. Submit a QBank and it appears here.</p>'}</section>
@@ -536,7 +538,7 @@ ${moveSection2()}`;
   }, logModule2 = function(a) {
     const p = KEY2PAGE[a.key];
     const m = p && MOD[p.mod];
-    return m ? `${topicName(m.topic)} \xB7 ${m.name}` : `Fixed Income \xB7 ${a.title}`;
+    return m ? `${topicName(m.topic)} \xB7 ${m.name}` : p && p.eth ? `Ethics \xB7 ${a.title}` : `Fixed Income \xB7 ${a.title}`;
   }, trackerBody2 = function(t) {
     const k = t.kpi || {}, due = reviewsDue2();
     const weeks = (t.weeks || []).filter((w) => w.wk <= addDays(today(), 28)).slice(-10);
@@ -786,6 +788,7 @@ ${m.los.map((l, i) => `${i + 1}. ${l.charAt(0).toUpperCase() + l.slice(1)}`).joi
   addEventListener("hashchange", route2);
   let studyTopic = "all";
   const modTab = {};
+  const ethSets = (m) => m.topic === "ethics" && (C.ethics || []).length > 0;
   async function loadWhole(vp, id) {
     const msg = $("#vmsg");
     try {
@@ -1027,6 +1030,12 @@ ${secs.length ? secs.map((s) => `<section style="margin:0 0 26px"><h2>${esc(s.ti
     });
     (C.mixed || []).forEach((p) => {
       p.mod = "";
+      PAGE[p.id] = p;
+      if (p.key) KEY2PAGE[p.key] = p;
+    });
+    (C.ethics || []).forEach((p) => {
+      p.mod = "";
+      p.eth = true;
       PAGE[p.id] = p;
       if (p.key) KEY2PAGE[p.key] = p;
     });

@@ -1,0 +1,833 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.956
+These are the end-of-chapter questions for Term Structure.
+
+2
+00:00:03.956 --> 00:00:08.454
+This video covers item set A: four exam-style questions on one case.
+
+3
+00:00:09.074 --> 00:00:10.910
+Here's how each question works.
+
+4
+00:00:10.910 --> 00:00:11.799
+First, read it.
+
+5
+00:00:11.799 --> 00:00:16.717
+Everything you need is on screen, so there's nothing to remember from other videos.
+
+6
+00:00:17.337 --> 00:00:18.476
+Then it's your turn.
+
+7
+00:00:18.476 --> 00:00:22.179
+A countdown runs, and you can pause the video if you want longer.
+
+8
+00:00:22.799 --> 00:00:27.425
+Then we work it through, step by step, and look at why the wrong answers are wrong.
+
+9
+00:00:27.425 --> 00:00:30.601
+In the exam, you'd have about three minutes per question.
+
+10
+00:00:31.971 --> 00:00:33.075
+Here's the case.
+
+11
+00:00:33.075 --> 00:00:37.079
+Chidi Okafor manages a sterling government bond portfolio,
+
+12
+00:00:37.079 --> 00:00:39.494
+with a one-year investment horizon.
+
+13
+00:00:39.494 --> 00:00:41.772
+All the bonds pay annual coupons.
+
+14
+00:00:42.392 --> 00:00:45.008
+He's looking at the par curve in exhibit one.
+
+15
+00:00:45.008 --> 00:00:48.438
+Three percent for one year, three point four for two years,
+
+16
+00:00:48.438 --> 00:00:50.299
+and three point seven for three.
+
+17
+00:00:50.919 --> 00:00:55.671
+A par yield is just the coupon that makes a bond price at exactly a hundred.
+
+18
+00:00:56.291 --> 00:01:01.324
+His junior analyst, Mei Lin, makes two statements, which come up in question three.
+
+19
+00:01:01.324 --> 00:01:02.657
+And Okafor has a view.
+
+20
+00:01:02.657 --> 00:01:07.265
+He thinks the Bank of England will cut rates faster than the market expects.
+
+21
+00:01:07.885 --> 00:01:09.797
+The whole case stays on the left.
+
+22
+00:01:09.797 --> 00:01:13.968
+Your answers build up along the bottom, so later questions can use them.
+
+23
+00:01:15.338 --> 00:01:16.265
+Question one.
+
+24
+00:01:16.265 --> 00:01:21.467
+The three-year spot rate is closest to: A, three point six seven percent.
+
+25
+00:01:21.467 --> 00:01:23.177
+B, three point seven oh.
+
+26
+00:01:23.177 --> 00:01:25.173
+Or C, three point seven two.
+
+27
+00:01:25.173 --> 00:01:27.097
+Exhibit one is on the left.
+
+28
+00:01:27.717 --> 00:01:29.792
+First, what type of question is this?
+
+29
+00:01:29.792 --> 00:01:30.746
+Name the pattern.
+
+30
+00:01:35.886 --> 00:01:39.073
+Now solve it, and say how sure you are: one, two or three.
+
+31
+00:01:50.863 --> 00:01:53.759
+Let's build the spot rates one year at a time.
+
+32
+00:01:53.759 --> 00:01:55.585
+This is called bootstrapping.
+
+33
+00:01:55.585 --> 00:01:59.300
+The key idea is that a par bond is worth exactly a hundred.
+
+34
+00:01:59.300 --> 00:02:02.070
+So if you value the coupons you already can,
+
+35
+00:02:02.070 --> 00:02:05.092
+whatever's left must belong to the last payment.
+
+36
+00:02:05.712 --> 00:02:07.523
+Step one, the one-year rate.
+
+37
+00:02:07.523 --> 00:02:11.533
+A one-year bond is a single payment, so its discount factor is
+
+38
+00:02:11.533 --> 00:02:15.866
+one divided by one point oh three: nought point nine seven oh nine.
+
+39
+00:02:15.866 --> 00:02:20.653
+In plain terms, a pound in a year is worth about ninety-seven pence today.
+
+40
+00:02:21.273 --> 00:02:22.962
+Step two, the two-year bond.
+
+41
+00:02:22.962 --> 00:02:25.797
+It pays a three pound forty coupon in year one,
+
+42
+00:02:25.797 --> 00:02:30.262
+then a hundred and three pounds forty in year two, and it costs a hundred.
+
+43
+00:02:30.882 --> 00:02:33.395
+We already have year one's discount factor,
+
+44
+00:02:33.395 --> 00:02:37.661
+so the coupon is worth three forty times nought point nine seven oh nine.
+
+45
+00:02:37.661 --> 00:02:38.830
+Three pounds thirty.
+
+46
+00:02:39.450 --> 00:02:42.308
+That leaves ninety-six pounds seventy of the price
+
+47
+00:02:42.308 --> 00:02:45.223
+for the final payment of a hundred and three forty.
+
+48
+00:02:45.843 --> 00:02:49.610
+So the two-year discount factor is ninety-six seventy divided
+
+49
+00:02:49.610 --> 00:02:53.500
+by a hundred and three forty: nought point nine three five two.
+
+50
+00:02:53.500 --> 00:02:57.205
+That's a two-year spot rate of three point four one percent.
+
+51
+00:02:58.575 --> 00:02:59.264
+Step three.
+
+52
+00:02:59.264 --> 00:03:02.644
+The three-year bond pays three seventy, three seventy,
+
+53
+00:03:02.644 --> 00:03:06.525
+then a hundred and three seventy, and it also costs a hundred.
+
+54
+00:03:07.145 --> 00:03:11.238
+Value the two coupons with the discount factors we already have.
+
+55
+00:03:11.238 --> 00:03:15.842
+Three seventy times nought point nine seven oh nine is three fifty-nine.
+
+56
+00:03:15.842 --> 00:03:20.446
+Three seventy times nought point nine three five two is three forty-six.
+
+57
+00:03:21.066 --> 00:03:23.797
+Together, they're worth seven pounds oh five.
+
+58
+00:03:23.797 --> 00:03:26.527
+So ninety-two pounds ninety-five of the price
+
+59
+00:03:26.527 --> 00:03:29.379
+belongs to the final hundred and three seventy.
+
+60
+00:03:29.999 --> 00:03:34.394
+Divide, and the three-year discount factor is nought point eight nine six three.
+
+61
+00:03:35.014 --> 00:03:35.638
+Step four.
+
+62
+00:03:35.638 --> 00:03:37.010
+Turn that into a rate.
+
+63
+00:03:37.010 --> 00:03:40.066
+One divided by nought point eight nine six three,
+
+64
+00:03:40.066 --> 00:03:42.249
+to the power of a third, minus one.
+
+65
+00:03:42.249 --> 00:03:46.989
+The power of a third is there because the growth is spread over three years.
+
+66
+00:03:47.609 --> 00:03:50.219
+It comes to three point seven two percent.
+
+67
+00:03:50.219 --> 00:03:51.400
+So the answer is C.
+
+68
+00:03:52.770 --> 00:03:54.158
+So why not the others?
+
+69
+00:03:54.158 --> 00:03:57.250
+A, three point six seven, is below the par yield.
+
+70
+00:03:57.250 --> 00:04:00.152
+On an upward-sloping curve, the spot rate sits
+
+71
+00:04:00.152 --> 00:04:03.117
+above the par yield, so A is on the wrong side.
+
+72
+00:04:03.737 --> 00:04:05.948
+B is the three-year par yield itself.
+
+73
+00:04:05.948 --> 00:04:08.636
+It's there to catch anyone who thinks the par
+
+74
+00:04:08.636 --> 00:04:11.205
+yield and the spot rate are the same thing.
+
+75
+00:04:11.825 --> 00:04:13.611
+And C is the bootstrapped answer.
+
+76
+00:04:14.231 --> 00:04:16.880
+Here's a quick check you can use in the exam.
+
+77
+00:04:16.880 --> 00:04:21.235
+On an upward-sloping curve, the spot rate is a little above the par yield.
+
+78
+00:04:21.235 --> 00:04:23.883
+If your answer isn't, something's gone wrong.
+
+79
+00:04:24.503 --> 00:04:26.992
+The spot rates go on your list of answers.
+
+80
+00:04:26.992 --> 00:04:28.414
+Question two needs them.
+
+81
+00:04:29.784 --> 00:04:30.669
+Question two.
+
+82
+00:04:30.669 --> 00:04:33.935
+The one-year forward rate starting in two years,
+
+83
+00:04:33.935 --> 00:04:38.154
+called f two, is closest to: A, three point eight two percent.
+
+84
+00:04:38.154 --> 00:04:39.719
+B, four point three oh.
+
+85
+00:04:39.719 --> 00:04:41.624
+Or C, four point three four.
+
+86
+00:04:42.244 --> 00:04:43.746
+What type of question is it?
+
+87
+00:04:48.886 --> 00:04:49.656
+Now solve it.
+
+88
+00:04:49.656 --> 00:04:50.662
+How sure are you?
+
+89
+00:05:02.452 --> 00:05:05.094
+First, you need spot rates, not par yields.
+
+90
+00:05:05.094 --> 00:05:09.211
+Bootstrapping the par yields in exhibit one gives these spot rates:
+
+91
+00:05:09.211 --> 00:05:13.082
+three percent for one year, three point four one for two years,
+
+92
+00:05:13.082 --> 00:05:15.294
+and three point seven two for three.
+
+93
+00:05:15.914 --> 00:05:16.917
+Now the key idea.
+
+94
+00:05:16.917 --> 00:05:19.571
+There are two ways to invest for three years,
+
+95
+00:05:19.571 --> 00:05:22.047
+and they have to end up in the same place.
+
+96
+00:05:22.667 --> 00:05:25.951
+Either lock in the three-year spot rate for the whole three years.
+
+97
+00:05:26.571 --> 00:05:29.504
+Or lock in the two-year spot rate for two years,
+
+98
+00:05:29.504 --> 00:05:32.987
+then invest for one more year at the forward rate, f two.
+
+99
+00:05:32.987 --> 00:05:35.369
+f two is the rate for year three alone.
+
+100
+00:05:35.369 --> 00:05:38.974
+The two in its name tells you it starts in two years' time.
+
+101
+00:05:39.594 --> 00:05:44.043
+If those two routes didn't end up the same, you could make free money.
+
+102
+00:05:44.043 --> 00:05:45.187
+So set them equal.
+
+103
+00:05:45.187 --> 00:05:48.429
+One point oh three seven two cubed equals one point
+
+104
+00:05:48.429 --> 00:05:51.479
+oh three four one squared, times one plus f two.
+
+105
+00:05:52.099 --> 00:05:52.590
+Divide.
+
+106
+00:05:52.590 --> 00:05:55.818
+One point one one five eight over one point oh
+
+107
+00:05:55.818 --> 00:05:59.045
+six nine four is one point oh four three four.
+
+108
+00:05:59.045 --> 00:06:03.465
+So f two is four point three four percent, and the answer is C.
+
+109
+00:06:04.835 --> 00:06:06.909
+A, three point eight two, is f one.
+
+110
+00:06:06.909 --> 00:06:10.109
+That's the forward for year two, starting in one year.
+
+111
+00:06:10.109 --> 00:06:12.183
+Right method, wrong starting point.
+
+112
+00:06:12.803 --> 00:06:17.911
+B, four point three oh, is the same sum done with par yields instead of spot rates.
+
+113
+00:06:17.911 --> 00:06:21.849
+It's close to the right answer, which is exactly why it's there.
+
+114
+00:06:22.469 --> 00:06:24.577
+C uses the spot rates, so it's right.
+
+115
+00:06:25.197 --> 00:06:25.719
+The rule.
+
+116
+00:06:25.719 --> 00:06:29.030
+The number in the name tells you when the forward starts.
+
+117
+00:06:29.030 --> 00:06:32.747
+And forwards are always built from spot rates, never par yields.
+
+118
+00:06:33.367 --> 00:06:34.518
+On the list it goes.
+
+119
+00:06:35.888 --> 00:06:36.878
+Question three.
+
+120
+00:06:36.878 --> 00:06:39.319
+Which of Lin's statements is correct?
+
+121
+00:06:39.319 --> 00:06:40.242
+Statement one.
+
+122
+00:06:40.242 --> 00:06:44.927
+If future spot rates turn out exactly as today's forward rates predict,
+
+123
+00:06:44.927 --> 00:06:50.336
+every bond in the portfolio earns the same one-year return, whatever its maturity.
+
+124
+00:06:50.956 --> 00:06:51.729
+Statement two.
+
+125
+00:06:51.729 --> 00:06:54.323
+Because the curve slopes upward, the three-year
+
+126
+00:06:54.323 --> 00:06:57.082
+par yield is higher than the three-year spot rate.
+
+127
+00:06:57.702 --> 00:06:59.243
+A, statement one only.
+
+128
+00:06:59.243 --> 00:07:00.783
+B, statement two only.
+
+129
+00:07:00.783 --> 00:07:02.324
+Or C, both statements.
+
+130
+00:07:02.324 --> 00:07:04.775
+Pause the video if you want longer.
+
+131
+00:07:16.565 --> 00:07:18.576
+Let's check statement one first.
+
+132
+00:07:18.576 --> 00:07:22.976
+It says that if future rates turn out exactly as the forwards predict,
+
+133
+00:07:22.976 --> 00:07:25.616
+every bond earns the same one-year return.
+
+134
+00:07:26.236 --> 00:07:28.027
+Here's the way to think about it.
+
+135
+00:07:28.027 --> 00:07:30.632
+Forward rates are the market's break-even rates.
+
+136
+00:07:31.252 --> 00:07:35.978
+A one-year bond simply earns its yield, three percent, and matures at a hundred.
+
+137
+00:07:36.598 --> 00:07:39.266
+A longer bond starts with a higher yield.
+
+138
+00:07:39.266 --> 00:07:42.324
+But if rates then rise exactly to the forwards,
+
+139
+00:07:42.324 --> 00:07:47.334
+its price falls over the year, by just enough to cancel out that extra yield.
+
+140
+00:07:47.334 --> 00:07:49.351
+So it also earns three percent.
+
+141
+00:07:49.971 --> 00:07:51.672
+So statement one is correct.
+
+142
+00:07:51.672 --> 00:07:55.865
+If the forwards come true, there's no extra return from going longer.
+
+143
+00:07:57.235 --> 00:07:58.255
+Now statement two.
+
+144
+00:07:58.255 --> 00:08:00.807
+It says that because the curve slopes upward,
+
+145
+00:08:00.807 --> 00:08:04.493
+the three-year par yield is higher than the three-year spot rate.
+
+146
+00:08:05.113 --> 00:08:06.534
+Here are the spot rates.
+
+147
+00:08:06.534 --> 00:08:10.263
+Three percent, three point four one, and three point seven two.
+
+148
+00:08:10.263 --> 00:08:13.696
+And here's the three-year par yield, three point seven oh.
+
+149
+00:08:14.316 --> 00:08:18.615
+A par bond's yield is a blend of the spot rates for each of its cash flows.
+
+150
+00:08:18.615 --> 00:08:21.424
+Its first two coupons are discounted at the lower
+
+151
+00:08:21.424 --> 00:08:24.462
+one and two-year rates, and they pull the blend down.
+
+152
+00:08:25.082 --> 00:08:29.465
+So on an upward curve, the par yield sits a little below the spot rate.
+
+153
+00:08:29.465 --> 00:08:32.613
+Three point seven oh against three point seven two.
+
+154
+00:08:32.613 --> 00:08:35.144
+Statement two has it the wrong way round.
+
+155
+00:08:36.514 --> 00:08:38.884
+So the answer is A, statement one only.
+
+156
+00:08:39.504 --> 00:08:43.596
+B and C both need statement two to be true, and it's the wrong way round.
+
+157
+00:08:44.216 --> 00:08:45.667
+Here's the rule to keep.
+
+158
+00:08:45.667 --> 00:08:49.597
+On an upward-sloping curve, the par yield is below the spot rate.
+
+159
+00:08:49.597 --> 00:08:52.016
+On a downward-sloping curve, it's above.
+
+160
+00:08:52.636 --> 00:08:53.387
+On the list.
+
+161
+00:08:54.757 --> 00:08:55.663
+Question four.
+
+162
+00:08:55.663 --> 00:09:00.581
+Okafor expects future one-year rates to come in below today's forward rates.
+
+163
+00:09:00.581 --> 00:09:04.011
+Given that view, his most appropriate strategy is to:
+
+164
+00:09:04.011 --> 00:09:07.377
+A, hold one-year bonds and roll them over each year.
+
+165
+00:09:07.377 --> 00:09:11.389
+B, buy bonds with maturities longer than his one-year horizon.
+
+166
+00:09:11.389 --> 00:09:13.784
+Or C, match the benchmark's duration,
+
+167
+00:09:13.784 --> 00:09:17.731
+because forward rates are unbiased forecasts of future rates.
+
+168
+00:09:18.351 --> 00:09:19.854
+What type of question is it?
+
+169
+00:09:24.994 --> 00:09:25.763
+Now solve it.
+
+170
+00:09:25.763 --> 00:09:26.769
+How sure are you?
+
+171
+00:09:38.559 --> 00:09:40.869
+The trick with every strategy question is
+
+172
+00:09:40.869 --> 00:09:43.292
+to compare the view with the forward rates.
+
+173
+00:09:43.292 --> 00:09:46.391
+The forwards are what the market has already priced in.
+
+174
+00:09:47.011 --> 00:09:49.604
+Okafor thinks rates will come in lower than that.
+
+175
+00:09:50.224 --> 00:09:52.986
+If rates turn out lower than the market priced in,
+
+176
+00:09:52.986 --> 00:09:55.527
+bond prices turn out higher than it priced in.
+
+177
+00:09:56.147 --> 00:09:59.600
+So a longer bond would end the year worth more than the
+
+178
+00:09:59.600 --> 00:10:03.052
+forwards imply, and beat simply rolling one-year bonds.
+
+179
+00:10:03.052 --> 00:10:05.375
+A one-year bond can't gain from this.
+
+180
+00:10:05.375 --> 00:10:07.195
+It just matures at a hundred.
+
+181
+00:10:07.815 --> 00:10:11.050
+So Okafor should buy bonds longer than his horizon.
+
+182
+00:10:11.050 --> 00:10:12.065
+The answer is B.
+
+183
+00:10:13.435 --> 00:10:14.524
+Why not the others?
+
+184
+00:10:14.524 --> 00:10:17.964
+A is what you'd do if you expected rates above the forwards.
+
+185
+00:10:17.964 --> 00:10:20.086
+That's the opposite of Okafor's view.
+
+186
+00:10:20.706 --> 00:10:21.600
+B is right.
+
+187
+00:10:22.820 --> 00:10:25.166
+C is what you'd do with no view at all,
+
+188
+00:10:25.166 --> 00:10:28.353
+if you believed the forwards were unbiased forecasts.
+
+189
+00:10:28.353 --> 00:10:30.939
+But Okafor has a view, so he should use it.
+
+190
+00:10:31.559 --> 00:10:32.079
+The rule.
+
+191
+00:10:32.079 --> 00:10:34.739
+If your view is below the forwards, go longer.
+
+192
+00:10:34.739 --> 00:10:36.763
+If it's above, stay short and roll.
+
+193
+00:10:37.383 --> 00:10:39.037
+And that's the last one on your list.
+
+194
+00:10:40.407 --> 00:10:42.478
+So, four things item set A tested.
+
+195
+00:10:43.098 --> 00:10:43.355
+One.
+
+196
+00:10:43.355 --> 00:10:45.221
+Bootstrap one year at a time.
+
+197
+00:10:45.221 --> 00:10:49.082
+A par bond is worth a hundred, so value the coupons you can,
+
+198
+00:10:49.082 --> 00:10:51.720
+and the rest belongs to the last payment.
+
+199
+00:10:52.340 --> 00:10:52.573
+Two.
+
+200
+00:10:52.573 --> 00:10:55.363
+Forwards come from spot rates, never par yields.
+
+201
+00:10:55.363 --> 00:10:58.386
+And the number in the name tells you when it starts.
+
+202
+00:10:59.006 --> 00:10:59.356
+Three.
+
+203
+00:10:59.356 --> 00:11:02.681
+On an upward curve, the par yield is below the spot rate.
+
+204
+00:11:03.301 --> 00:11:03.905
+And four.
+
+205
+00:11:03.905 --> 00:11:06.253
+Compare the view with the forwards.
+
+206
+00:11:06.253 --> 00:11:07.729
+Below them, go longer.
+
+207
+00:11:07.729 --> 00:11:09.271
+Above them, roll short.
+
+208
+00:11:09.271 --> 00:11:10.613
+Next up, item set B.

@@ -1,0 +1,525 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.529
+These are the short questions from the end of the chapter, nine to sixteen.
+
+2
+00:00:04.529 --> 00:00:09.349
+No case: each one stands on its own, and most test the facts you have to remember.
+
+3
+00:00:09.969 --> 00:00:12.159
+If you know the fact, they take a minute.
+
+4
+00:00:12.159 --> 00:00:13.922
+If you don't, they eat your time.
+
+5
+00:00:13.922 --> 00:00:15.578
+So they're worth learning cold.
+
+6
+00:00:16.198 --> 00:00:17.015
+Same routine.
+
+7
+00:00:17.015 --> 00:00:20.095
+Read it, pick A, B or C, then we work through why
+
+8
+00:00:20.095 --> 00:00:23.300
+the right answer is right and the others are wrong.
+
+9
+00:00:24.670 --> 00:00:25.697
+Question nine.
+
+10
+00:00:25.697 --> 00:00:29.364
+A credit event on a standard C D S is declared by:
+
+11
+00:00:29.364 --> 00:00:33.105
+A, the rating agencies, once the issuer is rated D.
+
+12
+00:00:33.105 --> 00:00:36.478
+B, a simple majority of the protection buyers.
+
+13
+00:00:36.478 --> 00:00:40.952
+Or C, I S D A's Determinations Committee, by a supermajority.
+
+14
+00:00:48.742 --> 00:00:49.792
+The answer is C.
+
+15
+00:00:49.792 --> 00:00:52.614
+I S D A's Determinations Committee decides.
+
+16
+00:00:52.614 --> 00:00:57.667
+It has fifteen voting members, ten sell-side dealers and five buy-side firms,
+
+17
+00:00:57.667 --> 00:01:02.130
+and it needs twelve of the fifteen: an eighty percent supermajority.
+
+18
+00:01:02.750 --> 00:01:03.169
+Not A.
+
+19
+00:01:03.169 --> 00:01:06.449
+Ratings never trigger a C D S, even a D rating.
+
+20
+00:01:07.069 --> 00:01:07.636
+And not B.
+
+21
+00:01:07.636 --> 00:01:11.260
+Protection buyers would always vote yes, so it isn't their call.
+
+22
+00:01:11.880 --> 00:01:14.423
+Remember: ten plus five, and you need twelve.
+
+23
+00:01:15.793 --> 00:01:16.730
+Question ten.
+
+24
+00:01:16.730 --> 00:01:22.711
+Rexford Holdings splits into two companies, and its bonds are divided between them.
+
+25
+00:01:22.711 --> 00:01:27.827
+For C D S on Rexford, this is best described as: A, a succession event.
+
+26
+00:01:27.827 --> 00:01:29.124
+B, a credit event.
+
+27
+00:01:29.124 --> 00:01:30.709
+Or C, a restructuring.
+
+28
+00:01:38.499 --> 00:01:41.027
+The answer is A, a succession event.
+
+29
+00:01:41.027 --> 00:01:44.819
+A split, merger or takeover changes who owes the debt.
+
+30
+00:01:44.819 --> 00:01:48.751
+The Determinations Committee then decides which company,
+
+31
+00:01:48.751 --> 00:01:50.927
+or companies, the C D S covers.
+
+32
+00:01:51.547 --> 00:01:51.917
+Not B.
+
+33
+00:01:51.917 --> 00:01:54.940
+Nobody has defaulted, so it isn't a credit event.
+
+34
+00:01:55.560 --> 00:01:56.122
+And not C.
+
+35
+00:01:56.122 --> 00:01:59.045
+The bonds' terms haven't been forced on the holders.
+
+36
+00:01:59.665 --> 00:02:01.661
+Who owes it has changed: succession.
+
+37
+00:02:01.661 --> 00:02:03.158
+Couldn't pay: credit event.
+
+38
+00:02:04.528 --> 00:02:05.634
+Question eleven.
+
+39
+00:02:05.634 --> 00:02:10.470
+All else equal, an increase in the default correlation among the names
+
+40
+00:02:10.470 --> 00:02:15.029
+in an index most likely makes protection on the index: A, cheaper.
+
+41
+00:02:15.029 --> 00:02:16.273
+B, more expensive.
+
+42
+00:02:16.273 --> 00:02:18.207
+Or C, no different in price.
+
+43
+00:02:24.997 --> 00:02:26.010
+The answer is B.
+
+44
+00:02:26.010 --> 00:02:30.567
+The curriculum's rule is simple: the higher the correlation of defaults,
+
+45
+00:02:30.567 --> 00:02:33.668
+the more it costs to buy protection on the index.
+
+46
+00:02:33.668 --> 00:02:37.276
+Defaults that come in clusters can't be diversified away.
+
+47
+00:02:37.896 --> 00:02:39.451
+A has it the wrong way round.
+
+48
+00:02:40.071 --> 00:02:42.878
+And C ignores it, but the curriculum calls
+
+49
+00:02:42.878 --> 00:02:46.286
+correlation a key driver of an index C D S's value.
+
+50
+00:02:46.906 --> 00:02:48.719
+Defaults in clusters cost more.
+
+51
+00:02:50.089 --> 00:02:51.225
+Question twelve.
+
+52
+00:02:51.225 --> 00:02:54.986
+A company has a constant hazard rate of four percent.
+
+53
+00:02:54.986 --> 00:03:00.522
+The probability that it defaults in year three is closest to: A, four percent.
+
+54
+00:03:00.522 --> 00:03:03.006
+B, eleven point five three percent.
+
+55
+00:03:03.006 --> 00:03:04.922
+Or C, three point six nine.
+
+56
+00:03:16.712 --> 00:03:17.691
+The answer is C.
+
+57
+00:03:17.691 --> 00:03:21.363
+To default in year three, it must survive years one and two:
+
+58
+00:03:21.363 --> 00:03:25.095
+nought point nine six squared, nought point nine two one six.
+
+59
+00:03:25.095 --> 00:03:28.094
+Times four percent: three point six nine percent.
+
+60
+00:03:28.714 --> 00:03:32.911
+A is the hazard rate itself, which assumes the company got to year three.
+
+61
+00:03:33.531 --> 00:03:37.266
+B is the chance of defaulting at any point in the three years:
+
+62
+00:03:37.266 --> 00:03:39.555
+one minus nought point nine six cubed.
+
+63
+00:03:40.175 --> 00:03:45.078
+Default in year t is h, times one minus h, to the power t minus one.
+
+64
+00:03:46.448 --> 00:03:47.680
+Question thirteen.
+
+65
+00:03:47.680 --> 00:03:51.377
+A company has a hazard rate of two and a half percent,
+
+66
+00:03:51.377 --> 00:03:55.005
+and an expected recovery rate of thirty-five percent.
+
+67
+00:03:55.005 --> 00:03:59.524
+Its C D S spread is approximately: A, one point six three percent.
+
+68
+00:03:59.524 --> 00:04:01.440
+B, nought point eight eight.
+
+69
+00:04:01.440 --> 00:04:02.878
+Or C, two point five.
+
+70
+00:04:12.668 --> 00:04:13.703
+The answer is A.
+
+71
+00:04:13.703 --> 00:04:17.776
+The spread is roughly the hazard rate times one minus recovery.
+
+72
+00:04:17.776 --> 00:04:22.237
+Two and a half percent times sixty-five percent: one point six three.
+
+73
+00:04:22.857 --> 00:04:27.452
+B multiplies by the recovery rate, what you get back, instead of what you lose.
+
+74
+00:04:28.072 --> 00:04:31.882
+And C is the hazard rate itself, as if nothing were recovered.
+
+75
+00:04:32.502 --> 00:04:33.771
+Chance times loss.
+
+76
+00:04:35.141 --> 00:04:36.351
+Question fourteen.
+
+77
+00:04:36.351 --> 00:04:39.845
+An investor expects Ashcombe Brands to be taken over
+
+78
+00:04:39.845 --> 00:04:43.272
+in a leveraged buyout, funded mostly with new debt.
+
+79
+00:04:43.272 --> 00:04:48.446
+The most appropriate trade is to: A, buy Ashcombe shares and sell protection.
+
+80
+00:04:48.446 --> 00:04:51.268
+B, buy Ashcombe shares and buy protection.
+
+81
+00:04:51.268 --> 00:04:54.427
+Or C, short Ashcombe shares and buy protection.
+
+82
+00:05:04.217 --> 00:05:05.266
+The answer is B.
+
+83
+00:05:05.266 --> 00:05:10.450
+In a leveraged buyout, shareholders get a takeover premium, so the shares rise.
+
+84
+00:05:10.450 --> 00:05:15.043
+And the company takes on lots of new debt, so its C D S spread widens.
+
+85
+00:05:15.043 --> 00:05:18.586
+Buy the shares and buy protection, and both legs gain.
+
+86
+00:05:19.206 --> 00:05:22.718
+A sells protection, which loses money as the spread widens.
+
+87
+00:05:23.338 --> 00:05:27.778
+And C shorts the shares, which loses as the takeover premium lifts them.
+
+88
+00:05:28.398 --> 00:05:29.809
+Shares up, credit down.
+
+89
+00:05:31.179 --> 00:05:32.313
+Question fifteen.
+
+90
+00:05:32.313 --> 00:05:35.584
+After a credit event, the three bonds that can be
+
+91
+00:05:35.584 --> 00:05:39.455
+delivered trade at thirty-eight, forty-one and forty-four.
+
+92
+00:05:39.455 --> 00:05:42.925
+The cash payout on a C D S with a ten million dollar
+
+93
+00:05:42.925 --> 00:05:46.262
+notional is closest to: A, five point six million.
+
+94
+00:05:46.262 --> 00:05:48.064
+B, five point nine million.
+
+95
+00:05:48.064 --> 00:05:49.933
+Or C, six point two million.
+
+96
+00:05:59.723 --> 00:06:00.717
+The answer is C.
+
+97
+00:06:00.717 --> 00:06:04.754
+The buyer delivers the cheapest bond, so the cheapest-to-deliver,
+
+98
+00:06:04.754 --> 00:06:07.238
+at thirty-eight, sets the recovery rate.
+
+99
+00:06:07.238 --> 00:06:09.598
+The payout ratio is sixty-two percent,
+
+100
+00:06:09.598 --> 00:06:12.516
+so the payout is six point two million dollars.
+
+101
+00:06:13.136 --> 00:06:15.532
+A uses the dearest bond, at forty-four.
+
+102
+00:06:16.152 --> 00:06:18.426
+And B uses the middle one, at forty-one.
+
+103
+00:06:19.046 --> 00:06:20.857
+The cheapest bond sets the payout.
+
+104
+00:06:22.227 --> 00:06:23.358
+Question sixteen.
+
+105
+00:06:23.358 --> 00:06:27.148
+A high-yield C D S has a standard coupon of five percent,
+
+106
+00:06:27.148 --> 00:06:30.008
+a credit spread of three point six percent,
+
+107
+00:06:30.008 --> 00:06:32.735
+and an effective spread duration of four.
+
+108
+00:06:32.735 --> 00:06:34.929
+Which statement is most accurate?
+
+109
+00:06:34.929 --> 00:06:39.585
+A, the seller pays an upfront premium of about five point six percent,
+
+110
+00:06:39.585 --> 00:06:43.043
+and the price is about a hundred and five point six.
+
+111
+00:06:43.043 --> 00:06:46.169
+B, the buyer pays about five point six percent,
+
+112
+00:06:46.169 --> 00:06:49.228
+and the price is about ninety-four point four.
+
+113
+00:06:49.228 --> 00:06:52.553
+Or C, the buyer pays about one point four percent,
+
+114
+00:06:52.553 --> 00:06:55.612
+and the price is about ninety-eight point six.
+
+115
+00:07:09.402 --> 00:07:10.472
+The answer is A.
+
+116
+00:07:10.472 --> 00:07:15.284
+Three point six minus five, times four, is minus five point six percent.
+
+117
+00:07:15.284 --> 00:07:18.425
+The minus sign means the seller pays the buyer,
+
+118
+00:07:18.425 --> 00:07:22.769
+because the five percent coupon is more than protection is worth.
+
+119
+00:07:22.769 --> 00:07:25.777
+So the price is a hundred and five point six.
+
+120
+00:07:26.397 --> 00:07:28.186
+B has the direction backwards.
+
+121
+00:07:28.806 --> 00:07:33.544
+And C forgot the duration: one point four is only one year's worth of the gap.
+
+122
+00:07:34.164 --> 00:07:38.517
+Spread below the coupon: the seller pays, and the price is above a hundred.
+
+123
+00:07:38.517 --> 00:07:40.723
+That's the end of the short questions.
+
+124
+00:07:42.093 --> 00:07:43.895
+To recap the short questions.
+
+125
+00:07:43.895 --> 00:07:46.630
+The Determinations Committee, ten plus five,
+
+126
+00:07:46.630 --> 00:07:50.670
+needs twelve votes, and splits and mergers are succession events.
+
+127
+00:07:51.290 --> 00:07:54.788
+Higher default correlation makes index protection dearer.
+
+128
+00:07:55.408 --> 00:07:58.930
+The spread is roughly hazard times one minus recovery.
+
+129
+00:07:58.930 --> 00:08:02.323
+And for an L B O, buy the shares and buy protection.
+
+130
+00:08:02.943 --> 00:08:06.797
+And if the spread is below the coupon, the seller pays upfront.
+
+131
+00:08:06.797 --> 00:08:10.528
+Next up, the practice videos, with new cases and new numbers.

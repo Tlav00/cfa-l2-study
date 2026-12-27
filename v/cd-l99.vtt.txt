@@ -1,0 +1,433 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.499
+This video is all about the calculator.
+
+2
+00:00:02.499 --> 00:00:05.793
+Here's a B A two Plus, the one you'll use in the exam.
+
+3
+00:00:05.793 --> 00:00:09.208
+We'll go through every key you need for C D S questions,
+
+4
+00:00:09.208 --> 00:00:12.746
+and press them in order, so you can follow along on yours.
+
+5
+00:00:13.366 --> 00:00:15.087
+We'll cover five things.
+
+6
+00:00:15.087 --> 00:00:16.019
+The keyboard.
+
+7
+00:00:16.019 --> 00:00:19.604
+Whether your calculator is in A O S or chain mode,
+
+8
+00:00:19.604 --> 00:00:22.615
+which matters a lot for one C D S formula.
+
+9
+00:00:22.615 --> 00:00:25.411
+Survival, default and discount factors.
+
+10
+00:00:25.411 --> 00:00:27.633
+Both legs of a C D S in one go.
+
+11
+00:00:27.633 --> 00:00:30.573
+And the upfront payment, price and gains.
+
+12
+00:00:31.943 --> 00:00:33.185
+First, the keyboard.
+
+13
+00:00:33.185 --> 00:00:35.609
+Every key has a main job printed on it,
+
+14
+00:00:35.609 --> 00:00:38.654
+and many have a second job printed in gold above.
+
+15
+00:00:38.654 --> 00:00:42.570
+To use the gold one, press second first, then the key under it.
+
+16
+00:00:42.570 --> 00:00:46.050
+So second, then the decimal point key, gives you format.
+
+17
+00:00:46.670 --> 00:00:49.402
+These are the keys you'll need for C D S.
+
+18
+00:00:49.402 --> 00:00:54.134
+Y to the x, x squared, and one over x, for powers and discount factors.
+
+19
+00:00:54.754 --> 00:00:59.091
+C F, N P V, compute, the down arrow and enter, for the two legs.
+
+20
+00:00:59.711 --> 00:01:01.912
+Brackets, for the upfront payment.
+
+21
+00:01:01.912 --> 00:01:05.601
+The sign key, to flip a number from positive to negative.
+
+22
+00:01:05.601 --> 00:01:08.125
+And store and recall, to keep a result.
+
+23
+00:01:09.495 --> 00:01:11.980
+Now the setting that catches people out.
+
+24
+00:01:11.980 --> 00:01:15.645
+Your calculator works in one of two modes: chain, or A O S.
+
+25
+00:01:15.645 --> 00:01:18.875
+And the same key presses can give different answers.
+
+26
+00:01:19.494 --> 00:01:21.818
+Take the upfront shortcut for Ferrand:
+
+27
+00:01:21.818 --> 00:01:24.754
+two point four, minus one, times four point six.
+
+28
+00:01:24.754 --> 00:01:26.894
+In chain mode, the factory setting,
+
+29
+00:01:26.894 --> 00:01:30.257
+the calculator works left to right like a till receipt.
+
+30
+00:01:30.257 --> 00:01:33.682
+It finishes each step as soon as you press the next key.
+
+31
+00:01:33.682 --> 00:01:36.495
+So two point four minus one is one point four,
+
+32
+00:01:36.495 --> 00:01:39.675
+then times four point six gives six point four four.
+
+33
+00:01:39.675 --> 00:01:40.470
+That's right.
+
+34
+00:01:41.090 --> 00:01:44.880
+In A O S mode, it follows the rules of maths, like Excel.
+
+35
+00:01:44.880 --> 00:01:47.140
+It multiplies before it subtracts.
+
+36
+00:01:47.140 --> 00:01:50.931
+So it does one times four point six first, then two point
+
+37
+00:01:50.931 --> 00:01:54.854
+four minus four point six, which gives minus two point two.
+
+38
+00:01:54.854 --> 00:01:56.782
+That's wrong for the upfront.
+
+39
+00:01:57.402 --> 00:02:00.648
+The upfront formula needs the subtraction done first.
+
+40
+00:02:00.648 --> 00:02:01.872
+So the mode matters.
+
+41
+00:02:03.242 --> 00:02:05.854
+So how do you know which mode you're in?
+
+42
+00:02:05.854 --> 00:02:07.225
+Press second, format.
+
+43
+00:02:07.225 --> 00:02:09.575
+The screen shows the decimal places.
+
+44
+00:02:09.575 --> 00:02:13.688
+Then press down four times, and the screen says A O S or C H N.
+
+45
+00:02:14.308 --> 00:02:16.140
+To swap it, press second, set.
+
+46
+00:02:16.140 --> 00:02:17.849
+Then second, quit, to leave.
+
+47
+00:02:18.469 --> 00:02:22.155
+But here's the fix that works in either mode: brackets.
+
+48
+00:02:22.155 --> 00:02:24.836
+Open bracket, two point four, minus one,
+
+49
+00:02:24.836 --> 00:02:27.784
+close bracket, times four point six, equals.
+
+50
+00:02:27.784 --> 00:02:30.063
+Six point four four in both modes.
+
+51
+00:02:30.683 --> 00:02:33.936
+My suggestion: keep A O S, which works like Excel,
+
+52
+00:02:33.936 --> 00:02:38.099
+and always put brackets round a subtraction you want done first.
+
+53
+00:02:38.099 --> 00:02:42.653
+That's the same set-up as the Credit Analysis Models calculator video.
+
+54
+00:02:44.023 --> 00:02:45.432
+Now the calculations.
+
+55
+00:02:45.432 --> 00:02:48.990
+For Penrose Energy, the hazard rate is three percent.
+
+56
+00:02:48.990 --> 00:02:53.553
+To survive three years: point nine seven, y to the x, three, equals.
+
+57
+00:02:53.553 --> 00:02:55.701
+Nought point nine one two seven.
+
+58
+00:02:56.321 --> 00:03:00.735
+To default in year three, survive two years, then times three percent.
+
+59
+00:03:00.735 --> 00:03:04.393
+Point nine seven, x squared, times point oh three, equals.
+
+60
+00:03:04.393 --> 00:03:06.285
+Nought point oh two eight two.
+
+61
+00:03:06.905 --> 00:03:10.544
+And the three-year discount factor: one point oh three,
+
+62
+00:03:10.544 --> 00:03:14.513
+y to the x, three, equals gives one point oh nine two seven.
+
+63
+00:03:14.513 --> 00:03:17.689
+Then one over x: nought point nine one five one.
+
+64
+00:03:18.309 --> 00:03:21.226
+X squared is just a shortcut for to the power two.
+
+65
+00:03:21.226 --> 00:03:24.785
+And each result stays on the screen, ready for the next step.
+
+66
+00:03:26.155 --> 00:03:28.615
+Now both legs of the Penrose C D S.
+
+67
+00:03:28.615 --> 00:03:33.326
+Open the cash flow worksheet and clear it: C F, second, clear work.
+
+68
+00:03:33.946 --> 00:03:36.681
+Nothing happens today, so zero, enter.
+
+69
+00:03:36.681 --> 00:03:39.128
+Then down, one point eight, enter.
+
+70
+00:03:39.128 --> 00:03:42.295
+Down, down, one point seven four six, enter.
+
+71
+00:03:42.295 --> 00:03:45.750
+Down, down, one point six nine three six, enter.
+
+72
+00:03:45.750 --> 00:03:47.981
+Those are the expected payouts.
+
+73
+00:03:48.602 --> 00:03:51.070
+N P V, three, enter, down, compute.
+
+74
+00:03:51.070 --> 00:03:54.667
+Four point nine four three two: the protection leg.
+
+75
+00:03:54.667 --> 00:03:56.290
+Store it in memory one.
+
+76
+00:03:56.910 --> 00:03:59.372
+Do the same with the expected coupons,
+
+77
+00:03:59.372 --> 00:04:03.391
+and N P V gives two point six six three nine: the premium leg.
+
+78
+00:04:04.011 --> 00:04:07.290
+Then recall one, minus two point six six three nine,
+
+79
+00:04:07.290 --> 00:04:09.686
+equals: two point two seven nine four.
+
+80
+00:04:09.686 --> 00:04:12.145
+That's the upfront payment per hundred.
+
+81
+00:04:13.515 --> 00:04:14.572
+Three quick ones.
+
+82
+00:04:14.572 --> 00:04:18.300
+With Ferrand's upfront of six point four four on the screen,
+
+83
+00:04:18.300 --> 00:04:22.774
+press the sign key, plus a hundred, equals: ninety-three point five six.
+
+84
+00:04:22.774 --> 00:04:23.830
+That's the price.
+
+85
+00:04:24.450 --> 00:04:27.450
+The buyer's gain when Ferrand's spread widened:
+
+86
+00:04:27.450 --> 00:04:32.237
+point seven times four point three times ten million, divided by a hundred.
+
+87
+00:04:32.237 --> 00:04:34.216
+Three hundred and one thousand.
+
+88
+00:04:34.836 --> 00:04:38.049
+And Brennan's index payout: fifty million divided
+
+89
+00:04:38.049 --> 00:04:41.196
+by a hundred and twenty-five, times point seven.
+
+90
+00:04:41.196 --> 00:04:43.294
+Two hundred and eighty thousand.
+
+91
+00:04:43.914 --> 00:04:48.418
+These only use times and divide, so both modes give the same answer.
+
+92
+00:04:48.418 --> 00:04:53.517
+Brackets only matter when you mix a minus or a plus with a times or a divide.
+
+93
+00:04:54.887 --> 00:04:57.138
+Your turn, on your own calculator.
+
+94
+00:04:57.138 --> 00:05:00.777
+One: the upfront for a spread of one point six percent,
+
+95
+00:05:00.777 --> 00:05:04.484
+a one percent coupon and a duration of four point seven.
+
+96
+00:05:04.484 --> 00:05:09.844
+Two: the chance of surviving three years at a two and a half percent hazard rate.
+
+97
+00:05:20.984 --> 00:05:23.970
+One: open bracket, one point six minus one,
+
+98
+00:05:23.970 --> 00:05:28.067
+close bracket, times four point seven: two point eight two.
+
+99
+00:05:28.067 --> 00:05:30.775
+Two: point nine seven five, y to the x,
+
+100
+00:05:30.775 --> 00:05:33.970
+three, equals: nought point nine two six nine.
+
+101
+00:05:35.340 --> 00:05:38.971
+To recap: y to the x for survival and discount factors.
+
+102
+00:05:38.971 --> 00:05:42.998
+X squared, then times the hazard rate, for default in a year.
+
+103
+00:05:42.998 --> 00:05:45.507
+The cash flow worksheet for both legs.
+
+104
+00:05:45.507 --> 00:05:47.158
+Brackets for the upfront.
+
+105
+00:05:47.158 --> 00:05:48.940
+The sign key for the price.
+
+106
+00:05:48.940 --> 00:05:52.175
+And plain times and divide for gains and payouts.
+
+107
+00:05:52.795 --> 00:05:55.783
+And check your calculator's mode before the exam.
+
+108
+00:05:55.783 --> 00:05:58.100
+Next up, the end-of-chapter questions.

@@ -1,0 +1,349 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.887
+Learning outcome four is about using C D S.
+
+2
+00:00:02.887 --> 00:00:04.753
+The simplest use is to hedge.
+
+3
+00:00:04.753 --> 00:00:08.807
+A bank has lent twenty-five million pounds to Dunmore Shipping.
+
+4
+00:00:08.807 --> 00:00:12.217
+It buys twenty-five million of protection on Dunmore.
+
+5
+00:00:12.217 --> 00:00:15.306
+If Dunmore defaults, the payout covers the loss,
+
+6
+00:00:15.306 --> 00:00:18.910
+and the bank keeps the loan and the client relationship.
+
+7
+00:00:19.530 --> 00:00:21.616
+The opposite is to add exposure.
+
+8
+00:00:21.616 --> 00:00:24.746
+An insurer wants Dunmore's credit risk but can't
+
+9
+00:00:24.746 --> 00:00:27.810
+find its bonds, so it sells protection instead.
+
+10
+00:00:27.810 --> 00:00:32.570
+It gets the same exposure as owning the bond, without paying cash for it.
+
+11
+00:00:32.570 --> 00:00:36.352
+That's why selling protection is called unfunded exposure.
+
+12
+00:00:36.972 --> 00:00:40.654
+And for a view on the level of spreads: if you expect spreads
+
+13
+00:00:40.654 --> 00:00:43.973
+in general to widen, buy protection, often on an index.
+
+14
+00:00:43.973 --> 00:00:46.327
+If you expect them to tighten, sell it.
+
+15
+00:00:47.697 --> 00:00:50.129
+A real example of what can go wrong.
+
+16
+00:00:50.129 --> 00:00:53.642
+In twenty twelve, a JPMorgan trading desk in London,
+
+17
+00:00:53.642 --> 00:00:58.641
+nicknamed the London Whale, built up huge positions in credit index C D S.
+
+18
+00:00:58.641 --> 00:01:03.776
+When the market moved against them, the bank lost about six billion dollars.
+
+19
+00:01:03.776 --> 00:01:07.357
+The same tool that hedges can also be a very big bet.
+
+20
+00:01:08.727 --> 00:01:13.203
+A long/short trade buys protection on one name and sells it on another.
+
+21
+00:01:13.203 --> 00:01:17.993
+Say you expect Rowan Airlines' credit to get worse relative to Selby Rail's.
+
+22
+00:01:17.993 --> 00:01:21.398
+Buy protection on Rowan, and sell protection on Selby.
+
+23
+00:01:22.018 --> 00:01:23.661
+It works with indexes too.
+
+24
+00:01:23.661 --> 00:01:27.327
+If you expect a recession to hit weaker borrowers hardest,
+
+25
+00:01:27.327 --> 00:01:29.665
+buy protection on a high-yield index,
+
+26
+00:01:29.665 --> 00:01:32.762
+and sell protection on an investment-grade index.
+
+27
+00:01:33.382 --> 00:01:36.156
+Either way, you profit from the relative move,
+
+28
+00:01:36.156 --> 00:01:39.352
+and a general move in the market largely cancels out.
+
+29
+00:01:39.352 --> 00:01:42.909
+The rule: buy protection on the one you expect to do worse.
+
+30
+00:01:44.279 --> 00:01:46.937
+A curve trade buys protection at one maturity
+
+31
+00:01:46.937 --> 00:01:49.655
+and sells it at another, on the same borrower.
+
+32
+00:01:49.655 --> 00:01:52.490
+You're betting on the shape of its credit curve.
+
+33
+00:01:53.110 --> 00:01:56.384
+Say you think the borrower is fine for the next year,
+
+34
+00:01:56.384 --> 00:01:59.287
+but a tougher regulation arrives in five years.
+
+35
+00:01:59.287 --> 00:02:02.128
+Long-term risk will rise more than short-term,
+
+36
+00:02:02.128 --> 00:02:06.081
+so the curve steepens: long spreads rise relative to short ones.
+
+37
+00:02:06.701 --> 00:02:09.926
+So buy long-dated protection, which gains as long
+
+38
+00:02:09.926 --> 00:02:12.954
+spreads rise, and sell short-dated protection.
+
+39
+00:02:13.574 --> 00:02:17.238
+It's called a steepener, because that's what you want the curve to do.
+
+40
+00:02:17.238 --> 00:02:20.588
+The rule is: buy protection where you think the risk is heading.
+
+41
+00:02:21.958 --> 00:02:23.722
+The opposite is a flattener.
+
+42
+00:02:23.722 --> 00:02:28.636
+Say a big loan falls due next year, but the business is sound in the long run.
+
+43
+00:02:28.636 --> 00:02:31.723
+Short-term risk rises more, so short spreads rise
+
+44
+00:02:31.723 --> 00:02:34.621
+relative to long ones, and the curve flattens.
+
+45
+00:02:35.241 --> 00:02:39.087
+So buy short-dated protection and sell long-dated protection.
+
+46
+00:02:39.087 --> 00:02:42.113
+Again, buy protection where the risk is heading.
+
+47
+00:02:43.483 --> 00:02:45.008
+Let's put numbers on it.
+
+48
+00:02:45.008 --> 00:02:48.822
+A hedge fund buys ten million dollars of ten-year protection
+
+49
+00:02:48.822 --> 00:02:52.508
+on Penrose Energy, with a duration of eight, and sells ten
+
+50
+00:02:52.508 --> 00:02:56.703
+million of two-year protection, with a duration of one point nine.
+
+51
+00:02:56.703 --> 00:03:02.041
+Then the ten-year spread widens by forty-five basis points, and the two-year by ten.
+
+52
+00:03:02.661 --> 00:03:05.179
+The ten-year leg was bought, so it gains:
+
+53
+00:03:05.179 --> 00:03:09.048
+nought point four five percent, times eight, times ten million.
+
+54
+00:03:09.048 --> 00:03:11.565
+Three hundred and sixty thousand dollars.
+
+55
+00:03:12.185 --> 00:03:14.696
+The two-year leg was sold, so it loses:
+
+56
+00:03:14.696 --> 00:03:18.944
+nought point one percent, times one point nine, times ten million.
+
+57
+00:03:18.944 --> 00:03:20.103
+Nineteen thousand.
+
+58
+00:03:20.723 --> 00:03:24.435
+Net, a gain of three hundred and forty-one thousand dollars.
+
+59
+00:03:24.435 --> 00:03:27.033
+The curve steepened, as the fund expected.
+
+60
+00:03:27.653 --> 00:03:31.755
+The rule for every leg: one you bought gains when its spread widens.
+
+61
+00:03:31.755 --> 00:03:32.901
+One you sold loses.
+
+62
+00:03:34.271 --> 00:03:36.136
+One thing that's good to know.
+
+63
+00:03:36.136 --> 00:03:39.308
+With equal notionals, this trade would gain even if
+
+64
+00:03:39.308 --> 00:03:42.604
+both spreads widened by the same twenty basis points.
+
+65
+00:03:42.604 --> 00:03:45.838
+Point two percent, times eight minus one point nine,
+
+66
+00:03:45.838 --> 00:03:49.134
+times ten million: a hundred and twenty-two thousand.
+
+67
+00:03:49.134 --> 00:03:52.616
+That's because the ten-year leg has the longer duration.
+
+68
+00:03:53.236 --> 00:03:57.642
+So equal notionals are partly a bet on spreads rising in general.
+
+69
+00:03:57.642 --> 00:04:02.726
+To bet only on the shape, size the legs so notional times duration matches.
+
+70
+00:04:02.726 --> 00:04:06.657
+Here, sell about forty-two million of two-year protection.
+
+71
+00:04:08.027 --> 00:04:08.640
+Your turn.
+
+72
+00:04:08.640 --> 00:04:11.458
+You buy five million of seven-year protection,
+
+73
+00:04:11.458 --> 00:04:15.011
+with a duration of six point two, and sell five million of
+
+74
+00:04:15.011 --> 00:04:18.565
+three-year protection, with a duration of two point eight.
+
+75
+00:04:18.565 --> 00:04:23.527
+The seven-year spread widens thirty basis points, and the three-year widens five.
+
+76
+00:04:23.527 --> 00:04:24.814
+What's your net gain?
+
+77
+00:04:33.954 --> 00:04:38.070
+The seven-year leg was bought, so it gains ninety-three thousand.
+
+78
+00:04:38.070 --> 00:04:41.616
+The three-year leg was sold, so it loses seven thousand.
+
+79
+00:04:41.616 --> 00:04:43.706
+Net, eighty-six thousand dollars.
+
+80
+00:04:45.076 --> 00:04:45.649
+To recap.
+
+81
+00:04:45.649 --> 00:04:47.240
+To hedge, buy protection.
+
+82
+00:04:47.240 --> 00:04:48.831
+To add exposure, sell it.
+
+83
+00:04:49.451 --> 00:04:53.642
+In a long/short trade, buy protection on the name you expect to do worse.
+
+84
+00:04:54.262 --> 00:04:57.942
+A steepener buys long-dated protection and sells short-dated.
+
+85
+00:04:57.942 --> 00:04:59.691
+A flattener does the reverse.
+
+86
+00:05:00.311 --> 00:05:06.142
+And each leg gains or loses the change in spread, times duration, times notional.
+
+87
+00:05:06.142 --> 00:05:11.973
+Next up, learning outcome five: trading the gaps between bonds, shares and C D S.
