@@ -1,0 +1,685 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.503
+This is the first end-of-chapter video for Term Structure.
+
+2
+00:00:03.503 --> 00:00:06.827
+It puts every formula and every fact you need to remember
+
+3
+00:00:06.827 --> 00:00:10.035
+in one place, so you can write them into your notebook.
+
+4
+00:00:10.655 --> 00:00:12.279
+First, eight formula cards.
+
+5
+00:00:12.279 --> 00:00:16.489
+Each one says what the letters mean, gives you a trick to remember it,
+
+6
+00:00:16.489 --> 00:00:19.316
+and works one example with the calculator keys.
+
+7
+00:00:19.316 --> 00:00:22.804
+Most use one curve: spot rates of three, three and a half,
+
+8
+00:00:22.804 --> 00:00:26.292
+and three point nine percent for one, two and three years.
+
+9
+00:00:26.912 --> 00:00:31.252
+Then the facts that aren't calculations, learning outcome by learning outcome.
+
+10
+00:00:31.252 --> 00:00:35.369
+In this reading, the theories and the curve moves are where most marks go.
+
+11
+00:00:35.989 --> 00:00:39.059
+After each card there's a short pause to write it down.
+
+12
+00:00:39.059 --> 00:00:41.739
+Pause the video for longer whenever you need to.
+
+13
+00:00:43.109 --> 00:00:43.738
+Card one.
+
+14
+00:00:43.738 --> 00:00:45.974
+Discount factors and spot rates.
+
+15
+00:00:45.974 --> 00:00:48.349
+The n-year discount factor is one,
+
+16
+00:00:48.349 --> 00:00:52.331
+divided by one plus the n-year spot rate, to the power n.
+
+17
+00:00:52.331 --> 00:00:56.663
+And going back, the spot rate is one over the discount factor,
+
+18
+00:00:56.663 --> 00:00:59.108
+to the power one over n, minus one.
+
+19
+00:00:59.728 --> 00:01:05.089
+S n is the n-year spot rate, which is just the yield on a zero-coupon bond.
+
+20
+00:01:05.089 --> 00:01:08.377
+P n is the price today of one paid in n years.
+
+21
+00:01:08.997 --> 00:01:12.396
+The trick: to price any bond, multiply each cash flow by
+
+22
+00:01:12.396 --> 00:01:15.734
+the discount factor for its own date, then add them up.
+
+23
+00:01:16.354 --> 00:01:16.904
+Example.
+
+24
+00:01:16.904 --> 00:01:19.653
+Three years at three point nine percent:
+
+25
+00:01:19.653 --> 00:01:22.951
+one point oh three nine, cubed, then one over x.
+
+26
+00:01:22.951 --> 00:01:25.150
+Nought point eight nine one six.
+
+27
+00:01:32.940 --> 00:01:33.511
+Card two.
+
+28
+00:01:33.511 --> 00:01:34.399
+Forward rates.
+
+29
+00:01:34.399 --> 00:01:39.602
+One plus the one-year forward starting in year n is one plus the longer spot rate,
+
+30
+00:01:39.602 --> 00:01:44.044
+to its power, divided by one plus the shorter spot rate, to its power.
+
+31
+00:01:44.044 --> 00:01:48.358
+The forward price is the later discount factor over the earlier one.
+
+32
+00:01:48.358 --> 00:01:51.530
+And for a longer forward, the power is its length.
+
+33
+00:01:52.150 --> 00:01:57.687
+F n is the one-year rate starting in n years, so f two is the two-year one-year.
+
+34
+00:01:57.687 --> 00:02:02.254
+Capital F n is the price agreed today for a zero bought in year n.
+
+35
+00:02:02.874 --> 00:02:06.081
+The trick: the long growth, divided by the short growth,
+
+36
+00:02:06.081 --> 00:02:07.742
+leaves the growth in the gap.
+
+37
+00:02:07.742 --> 00:02:10.834
+And a two-year forward needs a square root at the end.
+
+38
+00:02:11.454 --> 00:02:11.978
+Example.
+
+39
+00:02:11.978 --> 00:02:17.079
+On that curve, the two-year one-year forward is one point oh three nine cubed,
+
+40
+00:02:17.079 --> 00:02:22.115
+over one point oh three five squared, minus one: four point seven oh percent.
+
+41
+00:02:22.115 --> 00:02:26.497
+And the one-year two-year forward is four point three five percent.
+
+42
+00:02:34.287 --> 00:02:35.005
+Card three.
+
+43
+00:02:35.005 --> 00:02:39.181
+The par rate, which is also the swap rate, is one minus the last
+
+44
+00:02:39.181 --> 00:02:43.357
+discount factor, divided by the sum of all the discount factors.
+
+45
+00:02:43.357 --> 00:02:48.120
+And to bootstrap, the next discount factor is one, minus the coupon times
+
+46
+00:02:48.120 --> 00:02:52.948
+the discount factors you already have, all divided by one plus the coupon.
+
+47
+00:02:53.568 --> 00:02:58.850
+C n is the n-year par rate: the coupon that prices a bond at exactly a hundred.
+
+48
+00:02:59.470 --> 00:03:02.951
+The trick: work up from one year, one maturity at a time.
+
+49
+00:03:02.951 --> 00:03:07.409
+And on a rising curve, the forward is above the spot, which is above par.
+
+50
+00:03:08.029 --> 00:03:12.213
+Example: with par rates of two percent for one year and two and a half
+
+51
+00:03:12.213 --> 00:03:16.994
+for two years, the two-year discount factor is nought point nine five one seven,
+
+52
+00:03:16.994 --> 00:03:20.341
+so the two-year spot rate is two point five one percent.
+
+53
+00:03:28.131 --> 00:03:29.362
+Card four, returns.
+
+54
+00:03:29.362 --> 00:03:32.471
+If the curve doesn't change, an n-year zero held
+
+55
+00:03:32.471 --> 00:03:35.515
+for a year earns the forward for its last year.
+
+56
+00:03:35.515 --> 00:03:40.373
+If the forwards come true instead, every bond earns the one-year spot rate.
+
+57
+00:03:40.993 --> 00:03:45.723
+And a bond's realised return only equals its yield to maturity if you hold
+
+58
+00:03:45.723 --> 00:03:50.580
+it to maturity, reinvest every coupon at that yield, and there's no default.
+
+59
+00:03:51.200 --> 00:03:54.931
+The trick: if you expect rates to come in below the forwards,
+
+60
+00:03:54.931 --> 00:03:57.072
+buy bonds longer than your horizon.
+
+61
+00:03:57.072 --> 00:03:59.886
+If you expect them above, stay short and roll.
+
+62
+00:04:00.506 --> 00:04:04.700
+Example: on the same curve, if it doesn't change, a three-year zero
+
+63
+00:04:04.700 --> 00:04:09.083
+rolls down to a two-year price, and earns four point seven oh percent.
+
+64
+00:04:09.083 --> 00:04:11.399
+That's the two-year one-year forward.
+
+65
+00:04:19.189 --> 00:04:19.842
+Card five.
+
+66
+00:04:19.842 --> 00:04:23.761
+The swap spread is the swap rate minus the government yield.
+
+67
+00:04:23.761 --> 00:04:27.093
+The I-spread is a bond's yield minus the swap rate.
+
+68
+00:04:27.093 --> 00:04:31.339
+The TED spread is a three-month bank rate minus the T-bill yield.
+
+69
+00:04:31.339 --> 00:04:35.846
+And Libor O I S is a bank rate minus the overnight indexed swap rate.
+
+70
+00:04:36.466 --> 00:04:38.152
+Always the same maturity.
+
+71
+00:04:38.152 --> 00:04:43.208
+And O I S tracks the expected policy rate, so it has almost no credit risk.
+
+72
+00:04:43.828 --> 00:04:47.685
+The trick: the TED spread catches a flight into T-bills.
+
+73
+00:04:47.685 --> 00:04:52.023
+Libor O I S isolates bank credit and liquidity risk on its own.
+
+74
+00:04:52.643 --> 00:04:56.226
+Example: a three-year swap rate of three point eight eight
+
+75
+00:04:56.226 --> 00:04:59.809
+percent against a three point seven two percent government
+
+76
+00:04:59.809 --> 00:05:03.083
+yield is a swap spread of about sixteen basis points.
+
+77
+00:05:03.083 --> 00:05:06.048
+A corporate bond yielding five point one percent
+
+78
+00:05:06.048 --> 00:05:09.136
+has an I-spread of about a hundred and twenty-two.
+
+79
+00:05:16.926 --> 00:05:17.541
+Card six.
+
+80
+00:05:17.541 --> 00:05:18.840
+Key rate durations.
+
+81
+00:05:18.840 --> 00:05:21.849
+The percentage price change is minus the sum
+
+82
+00:05:21.849 --> 00:05:25.130
+of each key rate duration times its rate's move.
+
+83
+00:05:25.130 --> 00:05:29.232
+And the key rate durations add up to the effective duration.
+
+84
+00:05:29.852 --> 00:05:32.949
+Each key rate duration is the price change for a
+
+85
+00:05:32.949 --> 00:05:36.046
+hundred basis point move in that one rate alone.
+
+86
+00:05:36.666 --> 00:05:40.379
+The trick: go rate by rate, minus K R D times the move.
+
+87
+00:05:40.379 --> 00:05:44.903
+For a parallel move, you get the same answer as effective duration.
+
+88
+00:05:45.523 --> 00:05:50.510
+Example: key rate durations of point five at two years and three at ten years.
+
+89
+00:05:50.510 --> 00:05:54.090
+The two-year falls twenty and the ten-year rises thirty.
+
+90
+00:05:54.090 --> 00:05:57.095
+Minus, nought point five times minus point two,
+
+91
+00:05:57.095 --> 00:06:01.123
+plus three times point three: minus nought point eight percent.
+
+92
+00:06:08.913 --> 00:06:09.722
+Card seven.
+
+93
+00:06:09.722 --> 00:06:15.385
+A bond's price volatility is roughly its duration times its yield volatility.
+
+94
+00:06:15.385 --> 00:06:18.621
+And breakeven inflation is the nominal yield
+
+95
+00:06:18.621 --> 00:06:21.710
+minus the real yield at the same maturity.
+
+96
+00:06:22.330 --> 00:06:25.807
+The real yield is the yield on the inflation-linked bond.
+
+97
+00:06:26.427 --> 00:06:31.071
+The trick: short yields move the most, but long bond prices move the most.
+
+98
+00:06:31.071 --> 00:06:36.030
+And if you expect inflation above the breakeven, buy the inflation-linked bond.
+
+99
+00:06:36.650 --> 00:06:40.809
+Example: a ten-year bond with duration eight point five and yield
+
+100
+00:06:40.809 --> 00:06:45.096
+volatility of point eight percent has price volatility of about six
+
+101
+00:06:45.096 --> 00:06:49.384
+point eight percent, against two point oh nine for a two-year bond.
+
+102
+00:06:49.384 --> 00:06:52.903
+And a nominal yield of four point six with a real yield
+
+103
+00:06:52.903 --> 00:06:56.615
+of two point one is a breakeven of two point five percent.
+
+104
+00:07:04.405 --> 00:07:05.122
+Card eight.
+
+105
+00:07:05.122 --> 00:07:09.880
+To make a curve trade duration-neutral, the second notional is the first,
+
+106
+00:07:09.880 --> 00:07:13.790
+times the first leg's duration, divided by the second leg's.
+
+107
+00:07:14.410 --> 00:07:17.706
+D one and D two are the durations of the two legs.
+
+108
+00:07:18.326 --> 00:07:21.599
+The trick: match notional times duration on each side.
+
+109
+00:07:21.599 --> 00:07:26.691
+Then a parallel move cancels out, and you're only betting on the shape of the curve.
+
+110
+00:07:27.311 --> 00:07:31.309
+Example: to offset ten million of ten-year bonds with a duration
+
+111
+00:07:31.309 --> 00:07:34.871
+of eight point five, using two-year bonds with a duration
+
+112
+00:07:34.871 --> 00:07:38.557
+of one point nine, you need forty-four point seven million.
+
+113
+00:07:46.347 --> 00:07:47.213
+Now the facts.
+
+114
+00:07:47.213 --> 00:07:49.071
+Learning outcomes one to four.
+
+115
+00:07:49.071 --> 00:07:53.342
+On a rising curve, the forward is above the spot, which is above par.
+
+116
+00:07:53.342 --> 00:07:56.066
+On a falling curve it's the other way round.
+
+117
+00:07:56.686 --> 00:08:00.106
+A bond's realised return only equals its yield if you
+
+118
+00:08:00.106 --> 00:08:03.914
+hold it to maturity and reinvest the coupons at that yield.
+
+119
+00:08:04.533 --> 00:08:07.999
+If the forwards come true, every bond earns the one-year rate,
+
+120
+00:08:07.999 --> 00:08:10.459
+and there's nothing to gain from going long.
+
+121
+00:08:11.079 --> 00:08:14.127
+If you expect rates to come in below the forwards,
+
+122
+00:08:14.127 --> 00:08:16.261
+buy bonds longer than your horizon.
+
+123
+00:08:16.261 --> 00:08:19.798
+If you expect them above, buy shorter bonds and roll them.
+
+124
+00:08:20.418 --> 00:08:24.555
+And rolling down the curve works on a stable, upward-sloping curve.
+
+125
+00:08:24.555 --> 00:08:27.642
+The risk is that rates rise or the curve flattens.
+
+126
+00:08:37.432 --> 00:08:39.415
+Learning outcomes five to seven.
+
+127
+00:08:39.415 --> 00:08:41.957
+The swap curve reflects bank credit risk,
+
+128
+00:08:41.957 --> 00:08:46.172
+has quotes at many maturities, and isn't tied to any one government.
+
+129
+00:08:46.792 --> 00:08:50.468
+A swap rate is a par rate, worked out from discount factors.
+
+130
+00:08:50.468 --> 00:08:54.512
+At the start, the fixed leg is worth the same as the floating leg.
+
+131
+00:08:55.132 --> 00:08:58.784
+The swap spread is the swap rate minus the government yield,
+
+132
+00:08:58.784 --> 00:09:02.132
+and the I-spread is a bond's yield minus the swap rate.
+
+133
+00:09:02.132 --> 00:09:04.202
+Swap spreads can even be negative.
+
+134
+00:09:04.822 --> 00:09:09.265
+The TED spread widens when investors fear for the banks, or rush into T-bills.
+
+135
+00:09:09.885 --> 00:09:14.522
+And the Libor O I S spread isolates bank credit and liquidity risk,
+
+136
+00:09:14.522 --> 00:09:17.290
+because O I S has almost no credit risk.
+
+137
+00:09:27.080 --> 00:09:29.803
+Learning outcome eight, the five theories.
+
+138
+00:09:29.803 --> 00:09:33.045
+Unbiased, or pure, expectations: forward rates are
+
+139
+00:09:33.045 --> 00:09:36.158
+the expected future spot rates, with no premium.
+
+140
+00:09:36.778 --> 00:09:39.425
+Local expectations: only over short holding
+
+141
+00:09:39.425 --> 00:09:42.380
+periods does every bond earn the risk-free rate.
+
+142
+00:09:43.000 --> 00:09:45.997
+Liquidity preference: forward rates are expected
+
+143
+00:09:45.997 --> 00:09:49.181
+spot rates plus a premium that grows with maturity.
+
+144
+00:09:49.181 --> 00:09:52.240
+So an upward slope doesn't prove rates will rise.
+
+145
+00:09:52.860 --> 00:09:57.255
+Segmented markets: each maturity is set by its own supply and demand,
+
+146
+00:09:57.255 --> 00:09:59.803
+and investors never leave their segment.
+
+147
+00:10:00.423 --> 00:10:03.519
+Preferred habitat: investors prefer a maturity,
+
+148
+00:10:03.519 --> 00:10:05.956
+but will move for enough extra yield.
+
+149
+00:10:05.956 --> 00:10:07.999
+Its premium can be either sign.
+
+150
+00:10:17.789 --> 00:10:20.100
+And learning outcomes nine to eleven.
+
+151
+00:10:20.100 --> 00:10:25.286
+The three curve factors are level, steepness and curvature, and level matters most.
+
+152
+00:10:25.906 --> 00:10:28.521
+With the same duration, a barbell beats a
+
+153
+00:10:28.521 --> 00:10:31.647
+bullet if the curve flattens or the middle rises.
+
+154
+00:10:31.647 --> 00:10:35.218
+A bullet wins if the curve steepens or the middle falls.
+
+155
+00:10:35.838 --> 00:10:37.710
+Short yields are more volatile,
+
+156
+00:10:37.710 --> 00:10:41.334
+but long bond prices are more volatile, because of duration.
+
+157
+00:10:41.954 --> 00:10:44.710
+Monetary policy moves the short end.
+
+158
+00:10:44.710 --> 00:10:49.993
+Inflation expectations, bond supply and Q E or Q T move the long end.
+
+159
+00:10:50.613 --> 00:10:53.362
+Bear means yields up, bull means yields down.
+
+160
+00:10:53.362 --> 00:10:56.782
+Steepening or flattening tells you which end moved more.
+
+161
+00:10:56.782 --> 00:11:00.813
+Hiking usually gives a bear flattening, cutting a bull steepening.
+
+162
+00:11:10.603 --> 00:11:11.521
+How to use this.
+
+163
+00:11:11.521 --> 00:11:14.388
+Write each card on half a page: the formula boxed,
+
+164
+00:11:14.388 --> 00:11:16.911
+then the letters, the trick and the example.
+
+165
+00:11:16.911 --> 00:11:19.950
+Put the trick in a different colour, so it jumps out.
+
+166
+00:11:20.570 --> 00:11:24.238
+Then cover the formula and write it from memory, two days running.
+
+167
+00:11:24.858 --> 00:11:28.302
+Say the theories and the curve moves out loud on the train,
+
+168
+00:11:28.302 --> 00:11:30.521
+then try the must-remember drill page.
+
+169
+00:11:31.141 --> 00:11:34.113
+And then do the item sets in the next videos.
+
+170
+00:11:34.113 --> 00:11:37.481
+Every question there uses something on these cards.
+
+171
+00:11:37.481 --> 00:11:40.453
+Next up, item set A, Okafor Asset Management.

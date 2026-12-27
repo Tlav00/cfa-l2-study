@@ -48,3 +48,14 @@ cr-x03
 cr-x04
 cr-x05
 cr-x06
+cr-x07
+cr-x08
+cr-xm
+ts-e0
+ts-eshortquestions15to19
+ts-eshortquestions9to14
+ts-x06
+ts-x07
+ts-x08
+ts-x09
+ts-x10

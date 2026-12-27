@@ -1,0 +1,2289 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.010
+Term Structure, LOS 9: exam cases.
+
+2
+00:00:03.630 --> 00:00:07.005
+The LOS: explain how a bond’s exposure to each of the
+
+3
+00:00:07.005 --> 00:00:10.508
+factors driving the yield curve can be measured and how
+
+4
+00:00:10.508 --> 00:00:14.074
+these exposures can be used to manage yield curve risks.
+
+5
+00:00:14.694 --> 00:00:17.543
+In plain words: the curve moves in three ways:
+
+6
+00:00:17.543 --> 00:00:20.640
+up or down, steeper or flatter, more or less bent.
+
+7
+00:00:20.640 --> 00:00:24.976
+Key rate durations tell you how much each part of the curve hurts you,
+
+8
+00:00:24.976 --> 00:00:28.321
+so you can see and hedge exactly where your risk sits.
+
+9
+00:00:28.941 --> 00:00:33.640
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+10
+00:00:33.640 --> 00:00:38.404
+Then 3 full exam cases, four questions each, laid out like the real exam.
+
+11
+00:00:38.404 --> 00:00:43.298
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+12
+00:00:45.268 --> 00:00:47.655
+Price change from key rate durations.
+
+13
+00:00:47.655 --> 00:00:50.623
+Multiply each key rate duration by the move at
+
+14
+00:00:50.623 --> 00:00:53.590
+that maturity, add them up, and flip the sign.
+
+15
+00:00:53.590 --> 00:00:56.364
+Rates in percent give an answer in percent.
+
+16
+00:00:56.984 --> 00:01:00.092
+Key rate durations add up to effective duration.
+
+17
+00:01:00.092 --> 00:01:02.941
+So a parallel shift is just the special case
+
+18
+00:01:02.941 --> 00:01:05.920
+where every key rate moves by the same amount.
+
+19
+00:01:06.540 --> 00:01:07.489
+Parallel shift.
+
+20
+00:01:07.489 --> 00:01:09.261
+The level factor on its own.
+
+21
+00:01:10.431 --> 00:01:12.362
+Size of a key rate hedge.
+
+22
+00:01:12.362 --> 00:01:17.613
+Match the money exposure at one maturity: value × KRD on both sides.
+
+23
+00:01:18.783 --> 00:01:22.624
+Three factors drive the curve: level (all rates move together),
+
+24
+00:01:22.624 --> 00:01:25.916
+steepness (short and long ends move apart or together)
+
+25
+00:01:25.916 --> 00:01:28.964
+and curvature (the middle moves against the ends).
+
+26
+00:01:28.964 --> 00:01:31.159
+Level explains most of the movement.
+
+27
+00:01:31.159 --> 00:01:35.366
+To remember it: Shift, twist, butterfly: level, steepness, curvature.
+
+28
+00:01:35.986 --> 00:01:39.314
+A key rate duration measures the price sensitivity to
+
+29
+00:01:39.314 --> 00:01:42.580
+one maturity’s rate, with all the others held fixed.
+
+30
+00:01:42.580 --> 00:01:45.218
+To remember it: Push one slider at a time.
+
+31
+00:01:45.838 --> 00:01:50.557
+Two portfolios with the same effective duration have the same exposure to a
+
+32
+00:01:50.557 --> 00:01:55.653
+parallel shift, but can have very different exposures to steepness and curvature.
+
+33
+00:01:55.653 --> 00:01:58.484
+To remember it: Same total, different spread.
+
+34
+00:01:59.104 --> 00:02:01.787
+A bullet is concentrated in one maturity.
+
+35
+00:02:01.787 --> 00:02:04.209
+A barbell holds short and long bonds.
+
+36
+00:02:04.209 --> 00:02:08.398
+Each gains most where its duration sits and rates fall the most.
+
+37
+00:02:08.398 --> 00:02:12.456
+To remember it: You win where your duration is and rates fall.
+
+38
+00:02:13.626 --> 00:02:18.389
+A zero-coupon bond has a key rate duration only at its own maturity.
+
+39
+00:02:18.389 --> 00:02:21.471
+To remember it: One cash flow, one key rate.
+
+40
+00:02:22.091 --> 00:02:26.978
+To hedge one part of the curve, use an instrument whose duration sits at that part.
+
+41
+00:02:26.978 --> 00:02:29.451
+To remember it: Hedge where the risk sits.
+
+42
+00:02:30.621 --> 00:02:35.236
+When it says “the portfolio’s effective duration”: Add up the key rate durations.
+
+43
+00:02:35.856 --> 00:02:39.848
+When it says “the change in value for this shift” with
+
+44
+00:02:39.848 --> 00:02:43.692
+different moves: −Σ KRD × move, and watch the signs.
+
+45
+00:02:44.312 --> 00:02:49.390
+When it says “which portfolio performs better if the curve flattens”: Work out both.
+
+46
+00:02:49.390 --> 00:02:51.808
+Same duration does not mean same result.
+
+47
+00:02:52.428 --> 00:02:55.398
+When it says “the portfolio is most exposed to”:
+
+48
+00:02:55.398 --> 00:02:58.306
+The biggest key rate duration, per basis point.
+
+49
+00:02:58.926 --> 00:03:03.404
+When it says “the value of bonds to sell to hedge
+
+50
+00:03:03.404 --> 00:03:08.340
+the 10-year exposure”: Value × KRD 10 ÷ hedge KRD 10 .
+
+51
+00:03:09.510 --> 00:03:15.796
+Credit (FI2 refresher on duration): % change ≈ −duration × change in yield.
+
+52
+00:03:15.796 --> 00:03:20.489
+Key rate durations are that same idea split by maturity.
+
+53
+00:03:21.109 --> 00:03:24.551
+Arbitrage-free valuation (FI4): effective duration
+
+54
+00:03:24.551 --> 00:03:27.855
+comes from shifting the whole curve in the tree.
+
+55
+00:03:27.855 --> 00:03:30.952
+A key rate duration shifts just one maturity.
+
+56
+00:03:31.572 --> 00:03:36.337
+LOS 4: the roll down depends on the steepness factor, so a flattening hurts it.
+
+57
+00:03:36.957 --> 00:03:40.829
+LOS 10: short rates are usually more volatile than long rates,
+
+58
+00:03:40.829 --> 00:03:43.578
+so moves at the short end tend to be bigger.
+
+59
+00:03:44.198 --> 00:03:48.491
+LOS 11: a view on growth or inflation becomes a view on level,
+
+60
+00:03:48.491 --> 00:03:53.962
+steepness and curvature, and key rate durations turn that view into a position.
+
+61
+00:03:55.132 --> 00:03:57.459
+Case 1: Yardley Investment Trust.
+
+62
+00:03:57.459 --> 00:04:01.476
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+63
+00:04:02.096 --> 00:04:05.063
+Read the four questions first, so you know what to hunt for.
+
+64
+00:04:05.683 --> 00:04:09.309
+Then read the case once, marking the numbers each question needs.
+
+65
+00:04:09.929 --> 00:04:11.832
+Budget 3 minutes a question.
+
+66
+00:04:11.832 --> 00:04:16.520
+A long calculation can take 4; a concept question should take 1 or 2.
+
+67
+00:04:17.140 --> 00:04:18.461
+Stuck after 4 minutes?
+
+68
+00:04:18.461 --> 00:04:20.503
+Pick your best answer and move on.
+
+69
+00:04:20.503 --> 00:04:22.846
+There is no penalty for a wrong answer.
+
+70
+00:04:24.016 --> 00:04:25.602
+Yardley Investment Trust.
+
+71
+00:04:25.602 --> 00:04:29.534
+A risk manager with four key rate durations, a parallel shift,
+
+72
+00:04:29.534 --> 00:04:34.037
+a steepening, and a board member who wants to know where the risk sits.
+
+73
+00:04:34.657 --> 00:04:36.008
+Read the whole case now.
+
+74
+00:04:36.008 --> 00:04:38.709
+Pause the video if you need longer on this page.
+
+75
+00:04:41.379 --> 00:04:42.773
+And the four questions.
+
+76
+00:04:42.773 --> 00:04:46.166
+Do them now, at exam pace: about 12 minutes for the set.
+
+77
+00:04:47.336 --> 00:04:50.942
+Here is the whole case and all four questions on one screen.
+
+78
+00:04:50.942 --> 00:04:53.647
+Pause the video now and do them at exam pace.
+
+79
+00:04:53.647 --> 00:04:57.674
+Write down your answers, and how sure you are, before you carry on.
+
+80
+00:05:02.294 --> 00:05:02.566
+Done?
+
+81
+00:05:02.566 --> 00:05:06.157
+Let's go through it together, the way you'd tackle it in the exam.
+
+82
+00:05:07.627 --> 00:05:09.293
+Let's read the case together.
+
+83
+00:05:09.293 --> 00:05:12.912
+As we go, I'll mark what matters, and which question it is for.
+
+84
+00:05:13.932 --> 00:05:16.191
+Exhibit 1: four key rate durations.
+
+85
+00:05:16.191 --> 00:05:19.289
+Add them up and you have the effective duration.
+
+86
+00:05:20.209 --> 00:05:21.128
+Paragraph 3.
+
+87
+00:05:21.128 --> 00:05:24.267
+Mark: the portfolio’s effective duration;
+
+88
+00:05:24.267 --> 00:05:28.248
+and a parallel rise of 25 basis points in all rates.
+
+89
+00:05:28.248 --> 00:05:30.544
+That is for Questions 1 and 2.
+
+90
+00:05:31.464 --> 00:05:36.264
+Paragraph 4: a different move at each maturity, including a fall at 2 years.
+
+91
+00:05:36.264 --> 00:05:37.275
+Watch the signs.
+
+92
+00:05:38.195 --> 00:05:39.095
+Paragraph 5.
+
+93
+00:05:39.095 --> 00:05:43.069
+Mark: most sensitive to, basis point for basis point.
+
+94
+00:05:43.069 --> 00:05:44.793
+That is for Question 4.
+
+95
+00:05:45.713 --> 00:05:47.370
+That is everything we need.
+
+96
+00:05:47.370 --> 00:05:48.965
+Now, question by question.
+
+97
+00:05:50.535 --> 00:05:51.689
+Question 1.
+
+98
+00:05:51.689 --> 00:05:57.777
+The portfolio’s effective duration is closest to: A, 1.80.
+
+99
+00:05:57.777 --> 00:05:58.616
+B, 3.40.
+
+100
+00:05:58.616 --> 00:05:59.456
+C, 7.20.
+
+101
+00:06:00.076 --> 00:06:01.819
+So what is it really asking?
+
+102
+00:06:01.819 --> 00:06:05.305
+Turn the key rate durations into one effective duration.
+
+103
+00:06:05.925 --> 00:06:07.010
+Where do we look?
+
+104
+00:06:07.010 --> 00:06:09.498
+Exhibit 1: all four key rate durations.
+
+105
+00:06:10.118 --> 00:06:11.587
+So, the numbers we need.
+
+106
+00:06:12.207 --> 00:06:18.627
+KRDs: 0.70, 1.90, 3.40, 1.20, from Exhibit 1.
+
+107
+00:06:19.797 --> 00:06:21.302
+The formula.
+
+108
+00:06:21.302 --> 00:06:28.075
+Effective duration = KRD 2 + KRD 5 + KRD 10 + KRD 30 .
+
+109
+00:06:28.075 --> 00:06:32.466
+And our numbers are right under it.
+
+110
+00:06:33.086 --> 00:06:33.948
+Your turn first.
+
+111
+00:06:33.948 --> 00:06:38.042
+Have a go with these numbers, then press play and we will check it together.
+
+112
+00:06:41.162 --> 00:06:42.626
+Right, here's how I'd work it.
+
+113
+00:06:43.446 --> 00:06:49.680
+0.70 + 1.90 + 3.40 + 1.20 = 7.20
+
+114
+00:06:50.850 --> 00:06:52.084
+Which one would you pick?
+
+115
+00:06:52.084 --> 00:06:53.712
+Let us check each option in turn.
+
+116
+00:06:55.532 --> 00:07:00.397
+A is incorrect because 1.80 is the average of the four key rate durations.
+
+117
+00:07:00.397 --> 00:07:02.698
+They add up; they are not averaged.
+
+118
+00:07:03.318 --> 00:07:06.703
+B is incorrect because 3.40 is only the 10-year
+
+119
+00:07:06.703 --> 00:07:09.728
+key rate duration, the largest single one.
+
+120
+00:07:10.348 --> 00:07:16.080
+C is correct because the key rate durations add up to
+
+121
+00:07:16.080 --> 00:07:22.244
+the effective duration: 0.70 + 1.90 + 3.40 + 1.20 = 7.20.
+
+122
+00:07:22.864 --> 00:07:24.134
+So the answer is C.
+
+123
+00:07:24.754 --> 00:07:28.496
+Remember it: Push every slider together and you get the
+
+124
+00:07:28.496 --> 00:07:32.374
+parallel shift, so the KRDs add up to effective duration.
+
+125
+00:07:32.994 --> 00:07:34.444
+Time: 15 seconds.
+
+126
+00:07:36.214 --> 00:07:37.522
+Question 2.
+
+127
+00:07:37.522 --> 00:07:41.923
+If all rates rise by 25 basis points,
+
+128
+00:07:41.923 --> 00:07:49.178
+the change in the portfolio’s value is closest to: A, −0.85%.
+
+129
+00:07:49.178 --> 00:07:50.367
+B, −1.80%.
+
+130
+00:07:50.367 --> 00:07:51.557
+C, +1.80%.
+
+131
+00:07:52.177 --> 00:07:54.226
+So what is it really asking?
+
+132
+00:07:54.226 --> 00:07:57.812
+Level factor only: every rate up 25 basis points.
+
+133
+00:07:58.432 --> 00:07:59.641
+Where do we look?
+
+134
+00:07:59.641 --> 00:08:03.054
+Paragraph 3: a parallel rise of 25 basis points.
+
+135
+00:08:03.054 --> 00:08:05.897
+Your effective duration from Question 1.
+
+136
+00:08:06.517 --> 00:08:07.986
+So, the numbers we need.
+
+137
+00:08:08.606 --> 00:08:12.014
+Effective duration: 7.20, from Question 1.
+
+138
+00:08:12.634 --> 00:08:19.360
+Parallel move: +25 bp = +0.25%, from paragraph 3.
+
+139
+00:08:20.530 --> 00:08:21.487
+The formula.
+
+140
+00:08:21.487 --> 00:08:25.395
+% change ≈ −effective duration × change in rates.
+
+141
+00:08:25.395 --> 00:08:28.186
+And our numbers are right under it.
+
+142
+00:08:28.806 --> 00:08:29.668
+Your turn first.
+
+143
+00:08:29.668 --> 00:08:33.763
+Have a go with these numbers, then press play and we will check it together.
+
+144
+00:08:36.883 --> 00:08:38.346
+Right, here's how I'd work it.
+
+145
+00:08:39.166 --> 00:08:45.419
+First, −7.20 × 0.25% = −1.80%
+
+146
+00:08:46.039 --> 00:08:55.221
+Same answer key by key: −(0.70 + 1.90 + 3.40 + 1.20) × 0.25%.
+
+147
+00:08:56.391 --> 00:08:57.625
+Which one would you pick?
+
+148
+00:08:57.625 --> 00:08:59.253
+Let us check each option in turn.
+
+149
+00:09:01.073 --> 00:09:09.805
+A is incorrect because −0.85% uses only the 10-year key rate duration: 3.40 × 0.25%.
+
+150
+00:09:09.805 --> 00:09:13.652
+Every rate moves in a parallel shift.
+
+151
+00:09:14.272 --> 00:09:20.407
+B is correct because a parallel rise moves every key rate,
+
+152
+00:09:20.407 --> 00:09:27.177
+so the whole effective duration applies: −7.20 × 0.25% = −1.80%.
+
+153
+00:09:27.797 --> 00:09:33.173
+C is incorrect because rising rates lower bond prices, so the sign must be negative.
+
+154
+00:09:33.793 --> 00:09:35.097
+So the answer is B.
+
+155
+00:09:35.717 --> 00:09:38.136
+Remember it: Rates up, prices down.
+
+156
+00:09:38.136 --> 00:09:41.592
+A parallel shift uses the full effective duration.
+
+157
+00:09:42.212 --> 00:09:43.589
+Time: 20 seconds.
+
+158
+00:09:45.359 --> 00:09:46.673
+Question 3.
+
+159
+00:09:46.673 --> 00:09:50.732
+In Tremaine’s steepening scenario,
+
+160
+00:09:50.732 --> 00:09:58.015
+the change in the portfolio’s value is closest to: A, −0.67%.
+
+161
+00:09:58.015 --> 00:09:59.208
+B, −0.37%.
+
+162
+00:09:59.208 --> 00:10:00.402
+C, +0.67%.
+
+163
+00:10:01.022 --> 00:10:02.580
+So what is it really asking?
+
+164
+00:10:02.580 --> 00:10:04.805
+Apply a different move at each key rate.
+
+165
+00:10:05.425 --> 00:10:06.530
+Where do we look?
+
+166
+00:10:06.530 --> 00:10:08.349
+Paragraph 4: the four moves.
+
+167
+00:10:08.349 --> 00:10:10.883
+Exhibit 1: the four key rate durations.
+
+168
+00:10:11.503 --> 00:10:12.972
+So, the numbers we need.
+
+169
+00:10:13.592 --> 00:10:24.745
+Moves: 2-year −0.20%, 5-year 0, 10-year +0.15%, 30-year +0.25%, from paragraph 4.
+
+170
+00:10:25.365 --> 00:10:31.785
+KRDs: 0.70, 1.90, 3.40, 1.20, from Exhibit 1.
+
+171
+00:10:32.955 --> 00:10:34.806
+The formula.
+
+172
+00:10:34.806 --> 00:10:46.689
+% change ≈ −(KRD 2 × Δr 2 + KRD 5 × Δr 5 + KRD 10 × Δr 10 + KRD 30 × Δr 30 ).
+
+173
+00:10:46.689 --> 00:10:52.091
+And our numbers are right under it.
+
+174
+00:10:52.711 --> 00:10:53.573
+Your turn first.
+
+175
+00:10:53.573 --> 00:10:57.667
+Have a go with these numbers, then press play and we will check it together.
+
+176
+00:11:00.787 --> 00:11:02.251
+Right, here's how I'd work it.
+
+177
+00:11:03.071 --> 00:11:09.858
+First, 2-year: 0.70 × (−0.20%) = −0.14.
+
+178
+00:11:09.858 --> 00:11:13.338
+5-year: 1.90 × 0 = 0
+
+179
+00:11:13.958 --> 00:11:20.523
+Then, 10-year: 3.40 × 0.15% = 0.51.
+
+180
+00:11:20.523 --> 00:11:25.774
+30-year: 1.20 × 0.25% = 0.30
+
+181
+00:11:26.394 --> 00:11:31.578
+Add them: minus 0.14, plus 0.51, plus 0.30 is 0.67.
+
+182
+00:11:31.578 --> 00:11:35.745
+Flip the sign: the portfolio loses 0.67%.
+
+183
+00:11:35.745 --> 00:11:41.945
+The 2-year fall helps a little, the long-end rises hurt more.
+
+184
+00:11:43.115 --> 00:11:44.349
+Which one would you pick?
+
+185
+00:11:44.349 --> 00:11:45.977
+Let us check each option in turn.
+
+186
+00:11:47.797 --> 00:11:55.249
+A is correct because the falling 2-year rate adds 0.14% and the rising
+
+187
+00:11:55.249 --> 00:12:03.233
+10-year and 30-year rates take off 0.51% and 0.30%: a net change of −0.67%.
+
+188
+00:12:03.853 --> 00:12:14.154
+B is incorrect because it leaves out the 30-year move: −(−0.14 + 0.51) = −0.37%.
+
+189
+00:12:14.774 --> 00:12:18.553
+C is incorrect because it has the sign the wrong way round.
+
+190
+00:12:18.553 --> 00:12:22.331
+Long rates rose, and that is where most of the duration is.
+
+191
+00:12:22.951 --> 00:12:24.210
+So the answer is A.
+
+192
+00:12:24.830 --> 00:12:27.620
+Remember it: Each key rate gets its own move.
+
+193
+00:12:27.620 --> 00:12:29.915
+Keep the signs: a falling rate helps.
+
+194
+00:12:30.535 --> 00:12:31.844
+Time: about a minute.
+
+195
+00:12:32.464 --> 00:12:33.277
+Still unsure?
+
+196
+00:12:33.277 --> 00:12:37.405
+Rewatch the Term Structure lesson on yield curve factor exposures.
+
+197
+00:12:39.175 --> 00:12:40.021
+Question 4.
+
+198
+00:12:40.021 --> 00:12:44.714
+The portfolio is most sensitive, basis point for basis point,
+
+199
+00:12:44.714 --> 00:12:47.483
+to a change in the: A, 30-year rate.
+
+200
+00:12:47.483 --> 00:12:48.637
+B, 5-year rate.
+
+201
+00:12:48.637 --> 00:12:49.868
+C, 10-year rate.
+
+202
+00:12:50.488 --> 00:12:52.118
+So what is it really asking?
+
+203
+00:12:52.118 --> 00:12:54.970
+Which single key rate hurts most per basis point?
+
+204
+00:12:55.590 --> 00:12:56.619
+Where do we look?
+
+205
+00:12:56.619 --> 00:12:59.101
+Exhibit 1: the biggest key rate duration.
+
+206
+00:12:59.721 --> 00:13:01.189
+So, the numbers we need.
+
+207
+00:13:01.809 --> 00:13:06.620
+Largest KRD: 3.40 at 10 years, from Exhibit 1.
+
+208
+00:13:07.790 --> 00:13:08.710
+The formula.
+
+209
+00:13:08.710 --> 00:13:12.313
+Biggest KRD = biggest exposure per basis point.
+
+210
+00:13:12.313 --> 00:13:14.997
+And our numbers are right under it.
+
+211
+00:13:15.617 --> 00:13:16.479
+Your turn first.
+
+212
+00:13:16.479 --> 00:13:20.573
+Have a go with these numbers, then press play and we will check it together.
+
+213
+00:13:23.693 --> 00:13:25.157
+Right, here's how I'd work it.
+
+214
+00:13:25.977 --> 00:13:31.650
+First, per basis point, the loss is the key rate duration × 0.01%.
+
+215
+00:13:32.270 --> 00:13:36.400
+Then, the biggest key rate duration is 3.40, at 10 years.
+
+216
+00:13:36.400 --> 00:13:37.342
+10-year rate.
+
+217
+00:13:38.512 --> 00:13:39.746
+Which one would you pick?
+
+218
+00:13:39.746 --> 00:13:41.374
+Let us check each option in turn.
+
+219
+00:13:43.194 --> 00:13:46.148
+A is incorrect because the 30-year key rate
+
+220
+00:13:46.148 --> 00:13:48.966
+duration is 1.20, well below the 10-year.
+
+221
+00:13:49.586 --> 00:13:54.315
+B is incorrect because the 5-year key rate duration is 1.90.
+
+222
+00:13:54.935 --> 00:14:00.262
+C is correct because the 10-year key rate duration of 3.40 is the largest,
+
+223
+00:14:00.262 --> 00:14:04.077
+so a 1 basis point move there changes the value most.
+
+224
+00:14:04.697 --> 00:14:05.967
+So the answer is C.
+
+225
+00:14:06.587 --> 00:14:09.485
+Remember it: Push one slider at a time.
+
+226
+00:14:09.485 --> 00:14:12.903
+The biggest KRD is the slider that hurts most.
+
+227
+00:14:13.523 --> 00:14:14.847
+Time: 10 seconds.
+
+228
+00:14:16.617 --> 00:14:17.403
+That's case 1.
+
+229
+00:14:17.403 --> 00:14:19.257
+Check your answers against these.
+
+230
+00:14:19.877 --> 00:14:21.407
+Here is what this case trained.
+
+231
+00:14:23.577 --> 00:14:25.979
+Case 2: Sinclair Asset Management.
+
+232
+00:14:25.979 --> 00:14:30.007
+Questions 5 to 8, twelve points, 12 minutes at exam pace.
+
+233
+00:14:30.627 --> 00:14:34.441
+Same routine: questions first, then the case, 3 minutes a question.
+
+234
+00:14:35.611 --> 00:14:37.241
+Sinclair Asset Management.
+
+235
+00:14:37.241 --> 00:14:40.126
+A bullet and a barbell with the same duration,
+
+236
+00:14:40.126 --> 00:14:43.637
+a flattening and a bend, and two very different results.
+
+237
+00:14:44.257 --> 00:14:45.608
+Read the whole case now.
+
+238
+00:14:45.608 --> 00:14:48.309
+Pause the video if you need longer on this page.
+
+239
+00:14:50.979 --> 00:14:52.373
+And the four questions.
+
+240
+00:14:52.373 --> 00:14:55.766
+Do them now, at exam pace: about 12 minutes for the set.
+
+241
+00:14:56.936 --> 00:15:00.542
+Here is the whole case and all four questions on one screen.
+
+242
+00:15:00.542 --> 00:15:03.247
+Pause the video now and do them at exam pace.
+
+243
+00:15:03.247 --> 00:15:07.274
+Write down your answers, and how sure you are, before you carry on.
+
+244
+00:15:11.894 --> 00:15:12.166
+Done?
+
+245
+00:15:12.166 --> 00:15:15.757
+Let's go through it together, the way you'd tackle it in the exam.
+
+246
+00:15:17.227 --> 00:15:18.893
+Let's read the case together.
+
+247
+00:15:18.893 --> 00:15:22.512
+As we go, I'll mark what matters, and which question it is for.
+
+248
+00:15:23.532 --> 00:15:25.802
+Paragraph 1: a bullet and a barbell.
+
+249
+00:15:25.802 --> 00:15:29.270
+They have the same effective duration, so they’d behave
+
+250
+00:15:29.270 --> 00:15:32.863
+the same in a parallel shift, but not in these scenarios.
+
+251
+00:15:33.783 --> 00:15:35.921
+Exhibit 1, key rate durations.
+
+252
+00:15:35.921 --> 00:15:38.842
+We will need it for Questions 5, 6 and 7.
+
+253
+00:15:39.762 --> 00:15:42.479
+Paragraph 3: Scenario 1 is a flattening.
+
+254
+00:15:42.479 --> 00:15:44.652
+Short rates up, long rates down.
+
+255
+00:15:45.572 --> 00:15:48.245
+Paragraph 4: Scenario 2 bends the curve.
+
+256
+00:15:48.245 --> 00:15:52.789
+The middle falls and the ends rise, so whoever owns the middle wins.
+
+257
+00:15:53.709 --> 00:15:54.548
+Paragraph 6.
+
+258
+00:15:54.548 --> 00:15:58.186
+Mark: also hedges them against changes in the slope.
+
+259
+00:15:58.186 --> 00:15:59.795
+That is for Question 8.
+
+260
+00:16:00.715 --> 00:16:01.587
+Paragraph 7.
+
+261
+00:16:01.587 --> 00:16:04.787
+Mark: the same exposure to a parallel shift.
+
+262
+00:16:04.787 --> 00:16:06.460
+That is for Question 8.
+
+263
+00:16:07.380 --> 00:16:09.036
+That is everything we need.
+
+264
+00:16:09.036 --> 00:16:10.631
+Now, question by question.
+
+265
+00:16:12.201 --> 00:16:13.599
+Question 5.
+
+266
+00:16:13.599 --> 00:16:23.636
+In Scenario 1, the change in the value of Portfolio U is closest to: A, −0.50%.
+
+267
+00:16:23.636 --> 00:16:24.907
+B, −0.22%.
+
+268
+00:16:24.907 --> 00:16:26.177
+C, +0.50%.
+
+269
+00:16:26.797 --> 00:16:28.481
+So what is it really asking?
+
+270
+00:16:28.481 --> 00:16:32.451
+Apply Scenario 1’s three moves to the bullet’s key rate durations.
+
+271
+00:16:33.071 --> 00:16:34.142
+Where do we look?
+
+272
+00:16:34.142 --> 00:16:37.482
+Paragraph 3 for the moves, Exhibit 1 for Portfolio U.
+
+273
+00:16:38.102 --> 00:16:39.571
+So, the numbers we need.
+
+274
+00:16:40.191 --> 00:16:49.974
+Scenario 1 moves: 2-year +0.30%, 5-year +0.10%, 10-year −0.10%, from paragraph 3.
+
+275
+00:16:50.594 --> 00:16:57.077
+Portfolio U KRDs: 0.2, 4.6, 0.2, from Exhibit 1.
+
+276
+00:16:58.247 --> 00:16:59.991
+The formula.
+
+277
+00:16:59.991 --> 00:17:08.713
+% change ≈ −(KRD 2 × Δr 2 + KRD 5 × Δr 5 + KRD 10 × Δr 10 ).
+
+278
+00:17:08.713 --> 00:17:13.802
+And our numbers are right under it.
+
+279
+00:17:14.422 --> 00:17:15.284
+Your turn first.
+
+280
+00:17:15.284 --> 00:17:19.378
+Have a go with these numbers, then press play and we will check it together.
+
+281
+00:17:22.498 --> 00:17:23.962
+Right, here's how I'd work it.
+
+282
+00:17:24.782 --> 00:17:38.243
+First, 0.2 × 0.30 = 0.06; 4.6 × 0.10 = 0.46; 0.2 × (−0.10) = −0.02
+
+283
+00:17:38.863 --> 00:17:43.931
+Then, sum = 0.50, so the change is −0.50%
+
+284
+00:17:45.101 --> 00:17:46.335
+Which one would you pick?
+
+285
+00:17:46.335 --> 00:17:47.963
+Let us check each option in turn.
+
+286
+00:17:49.783 --> 00:17:56.501
+A is correct because the bullet’s big 5-year exposure takes
+
+287
+00:17:56.501 --> 00:18:02.876
+the 10 basis point rise: −(0.06 + 0.46 − 0.02) = −0.50%.
+
+288
+00:18:03.496 --> 00:18:10.378
+B is incorrect because -0.22% is Portfolio V’s change, the barbell, not the bullet.
+
+289
+00:18:10.998 --> 00:18:14.423
+C is incorrect because rates rose at the 5-year point,
+
+290
+00:18:14.423 --> 00:18:17.721
+where the bullet’s duration sits, so it loses value.
+
+291
+00:18:18.341 --> 00:18:19.600
+So the answer is A.
+
+292
+00:18:20.220 --> 00:18:23.973
+Remember it: You win where your duration is and rates fall.
+
+293
+00:18:23.973 --> 00:18:27.408
+The bullet’s duration is at 5 years, where rates rose.
+
+294
+00:18:28.028 --> 00:18:29.336
+Time: about a minute.
+
+295
+00:18:31.106 --> 00:18:32.502
+Question 6.
+
+296
+00:18:32.502 --> 00:18:42.525
+In Scenario 1, the change in the value of Portfolio V is closest to: A, −0.50%.
+
+297
+00:18:42.525 --> 00:18:43.793
+B, −0.22%.
+
+298
+00:18:43.793 --> 00:18:45.062
+C, +0.22%.
+
+299
+00:18:45.682 --> 00:18:47.374
+So what is it really asking?
+
+300
+00:18:47.374 --> 00:18:50.094
+Same moves, the barbell’s key rate durations.
+
+301
+00:18:50.714 --> 00:18:51.781
+Where do we look?
+
+302
+00:18:51.781 --> 00:18:55.105
+Paragraph 3 for the moves, Exhibit 1 for Portfolio V.
+
+303
+00:18:55.725 --> 00:18:57.194
+So, the numbers we need.
+
+304
+00:18:57.814 --> 00:19:07.597
+Scenario 1 moves: 2-year +0.30%, 5-year +0.10%, 10-year −0.10%, from paragraph 3.
+
+305
+00:19:08.217 --> 00:19:14.104
+Portfolio V KRDs: 1.6, 0.4, 3.0, from Exhibit 1.
+
+306
+00:19:15.274 --> 00:19:17.019
+The formula.
+
+307
+00:19:17.019 --> 00:19:25.741
+% change ≈ −(KRD 2 × Δr 2 + KRD 5 × Δr 5 + KRD 10 × Δr 10 ).
+
+308
+00:19:25.741 --> 00:19:30.829
+And our numbers are right under it.
+
+309
+00:19:31.449 --> 00:19:32.311
+Your turn first.
+
+310
+00:19:32.311 --> 00:19:36.406
+Have a go with these numbers, then press play and we will check it together.
+
+311
+00:19:39.526 --> 00:19:40.989
+Right, here's how I'd work it.
+
+312
+00:19:41.809 --> 00:19:54.272
+First, 1.6 × 0.30 = 0.48; 0.4 × 0.10 = 0.04; 3.0 × (−0.10) = −0.30
+
+313
+00:19:54.892 --> 00:20:00.092
+Then, sum = 0.22, so the change is −0.22%
+
+314
+00:20:00.712 --> 00:20:06.217
+And finally, the barbell loses less: its long bonds gain as the 10-year rate falls.
+
+315
+00:20:07.387 --> 00:20:08.621
+Which one would you pick?
+
+316
+00:20:08.621 --> 00:20:10.249
+Let us check each option in turn.
+
+317
+00:20:12.069 --> 00:20:17.116
+A is incorrect because −0.50% is Portfolio U’s change.
+
+318
+00:20:17.736 --> 00:20:24.200
+B is correct because the short end hurts (−0.48% and
+
+319
+00:20:24.200 --> 00:20:30.911
+−0.04%) but the long end helps (+0.30%): a net −0.22%.
+
+320
+00:20:31.531 --> 00:20:34.030
+C is incorrect because it flips the sign:
+
+321
+00:20:34.030 --> 00:20:36.650
+the 2-year rise outweighs the 10-year fall.
+
+322
+00:20:37.270 --> 00:20:38.574
+So the answer is B.
+
+323
+00:20:39.194 --> 00:20:41.636
+Remember it: Same total, different spread.
+
+324
+00:20:41.636 --> 00:20:44.253
+The barbell’s long end cushions a flattening.
+
+325
+00:20:44.873 --> 00:20:46.182
+Time: about a minute.
+
+326
+00:20:46.802 --> 00:20:47.615
+Still unsure?
+
+327
+00:20:47.615 --> 00:20:51.743
+Rewatch the Term Structure lesson on yield curve factor exposures.
+
+328
+00:20:53.514 --> 00:20:54.266
+Question 7.
+
+329
+00:20:54.266 --> 00:20:58.096
+In Scenario 2, which portfolio performs better, and why?
+
+330
+00:20:58.096 --> 00:21:02.885
+A, Portfolio U, because its duration is concentrated where rates fall.
+
+331
+00:21:02.885 --> 00:21:06.784
+B, Portfolio V, because it has more duration at the ends.
+
+332
+00:21:06.784 --> 00:21:10.751
+C, Neither, because both have the same effective duration.
+
+333
+00:21:11.371 --> 00:21:13.015
+So what is it really asking?
+
+334
+00:21:13.015 --> 00:21:16.011
+Work out both portfolios in the bend, then compare.
+
+335
+00:21:16.631 --> 00:21:17.698
+Where do we look?
+
+336
+00:21:17.698 --> 00:21:21.278
+Paragraph 4 for the moves, Exhibit 1 for both portfolios.
+
+337
+00:21:21.898 --> 00:21:23.367
+So, the numbers we need.
+
+338
+00:21:23.987 --> 00:21:34.536
+Scenario 2 moves: 2-year +0.15%, 5-year −0.20%, 10-year +0.15%, from paragraph 4.
+
+339
+00:21:35.156 --> 00:21:43.835
+KRDs U and V: 0.2, 4.6, 0.2 and 1.6, 0.4, 3.0, from Exhibit 1.
+
+340
+00:21:45.005 --> 00:21:46.154
+The formula.
+
+341
+00:21:46.154 --> 00:21:50.463
+% change ≈ −Σ KRD × move, for each portfolio.
+
+342
+00:21:50.463 --> 00:21:53.813
+And our numbers are right under it.
+
+343
+00:21:54.433 --> 00:21:55.295
+Your turn first.
+
+344
+00:21:55.295 --> 00:21:59.390
+Have a go with these numbers, then press play and we will check it together.
+
+345
+00:22:02.510 --> 00:22:03.974
+Right, here's how I'd work it.
+
+346
+00:22:04.794 --> 00:22:13.216
+First, U: −(0.2 × 0.15 + 4.6 × (−0.20) +
+
+347
+00:22:13.216 --> 00:22:22.482
+0.2 × 0.15) = −(0.03 − 0.92 + 0.03) = +0.86%
+
+348
+00:22:23.102 --> 00:22:40.945
+Then, V: −(1.6 × 0.15 + 0.4 × (−0.20) + 3.0 × 0.15) = −(0.24 − 0.08 + 0.45) = −0.61%
+
+349
+00:22:41.565 --> 00:22:47.007
+And finally, the bullet wins: its duration sits at 5 years, the only rate that fell.
+
+350
+00:22:48.177 --> 00:22:49.411
+Which one would you pick?
+
+351
+00:22:49.411 --> 00:22:51.039
+Let us check each option in turn.
+
+352
+00:22:52.859 --> 00:22:58.650
+A is correct because the 5-year rate fell and the bullet’s duration
+
+353
+00:22:58.650 --> 00:23:03.922
+is concentrated there: +0.86% against −0.61% for the barbell.
+
+354
+00:23:04.542 --> 00:23:09.338
+B is incorrect because the ends are where rates rose, so more duration there hurts.
+
+355
+00:23:09.958 --> 00:23:13.120
+C is incorrect because equal effective durations
+
+356
+00:23:13.120 --> 00:23:16.019
+only give equal results in a parallel shift.
+
+357
+00:23:16.639 --> 00:23:17.898
+So the answer is A.
+
+358
+00:23:18.518 --> 00:23:21.902
+Remember it: You win where your duration is and rates fall.
+
+359
+00:23:22.522 --> 00:23:24.173
+Time: about 90 seconds.
+
+360
+00:23:25.943 --> 00:23:26.714
+Question 8.
+
+361
+00:23:26.714 --> 00:23:30.006
+Which of the assistant’s statements is correct?
+
+362
+00:23:30.006 --> 00:23:31.407
+A, Statement 1 only.
+
+363
+00:23:31.407 --> 00:23:32.808
+B, Statement 2 only.
+
+364
+00:23:32.808 --> 00:23:34.139
+C, Both statements.
+
+365
+00:23:34.759 --> 00:23:36.438
+So what is it really asking?
+
+366
+00:23:36.438 --> 00:23:40.455
+Judge one statement about slope risk and one about parallel shifts.
+
+367
+00:23:41.075 --> 00:23:42.188
+Where do we look?
+
+368
+00:23:42.188 --> 00:23:43.432
+Paragraphs 6 and 7.
+
+369
+00:23:44.052 --> 00:23:45.521
+So, the numbers we need.
+
+370
+00:23:46.141 --> 00:23:53.849
+Scenario 1 results: −0.50% and −0.22%, from Questions 5 and 6.
+
+371
+00:23:54.469 --> 00:23:57.600
+Effective durations: 5.0 and 5.0, from Exhibit 1.
+
+372
+00:23:58.770 --> 00:23:59.280
+The rule.
+
+373
+00:23:59.280 --> 00:24:00.924
+Same total, different spread.
+
+374
+00:24:00.924 --> 00:24:02.908
+And our numbers are right under it.
+
+375
+00:24:03.528 --> 00:24:04.390
+Your turn first.
+
+376
+00:24:04.390 --> 00:24:08.484
+Have a go with these numbers, then press play and we will check it together.
+
+377
+00:24:11.604 --> 00:24:13.068
+Right, here's how I'd work it.
+
+378
+00:24:13.888 --> 00:24:18.079
+First, Statement 1: Scenario 1 gave −0.50%
+
+379
+00:24:18.079 --> 00:24:22.470
+and −0.22% from the same effective duration.
+
+380
+00:24:22.470 --> 00:24:24.965
+Slope risk is not hedged.
+
+381
+00:24:24.965 --> 00:24:25.963
+Incorrect.
+
+382
+00:24:26.583 --> 00:24:29.757
+Then, Statement 2: in a parallel shift every key
+
+383
+00:24:29.757 --> 00:24:33.262
+rate moves the same, so only the total, 5.0, matters.
+
+384
+00:24:33.262 --> 00:24:33.791
+Correct.
+
+385
+00:24:34.961 --> 00:24:36.195
+Which one would you pick?
+
+386
+00:24:36.195 --> 00:24:37.823
+Let us check each option in turn.
+
+387
+00:24:39.643 --> 00:24:42.282
+A is incorrect because Statement 1 is wrong:
+
+388
+00:24:42.282 --> 00:24:46.120
+the flattening in Scenario 1 hit the two portfolios differently.
+
+389
+00:24:46.740 --> 00:24:50.373
+B is correct because equal effective durations give equal
+
+390
+00:24:50.373 --> 00:24:54.260
+exposure to a parallel shift but say nothing about the slope.
+
+391
+00:24:54.880 --> 00:24:57.395
+C is incorrect because Statement 1 is wrong.
+
+392
+00:24:58.015 --> 00:24:59.319
+So the answer is B.
+
+393
+00:24:59.939 --> 00:25:02.285
+Remember it: Same total, different spread.
+
+394
+00:25:02.905 --> 00:25:04.214
+Time: about a minute.
+
+395
+00:25:05.984 --> 00:25:06.771
+That's case 2.
+
+396
+00:25:06.771 --> 00:25:08.625
+Check your answers against these.
+
+397
+00:25:09.245 --> 00:25:10.774
+Here is what this case trained.
+
+398
+00:25:12.944 --> 00:25:14.947
+Case 3: Langford Endowment.
+
+399
+00:25:14.947 --> 00:25:19.248
+Questions 9 to 12, twelve points, 12 minutes at exam pace.
+
+400
+00:25:19.868 --> 00:25:23.682
+Same routine: questions first, then the case, 3 minutes a question.
+
+401
+00:25:24.852 --> 00:25:26.020
+Langford Endowment.
+
+402
+00:25:26.020 --> 00:25:28.479
+A committee worried about 10-year rates,
+
+403
+00:25:28.479 --> 00:25:31.431
+a hedge to size, and what is left once it is on.
+
+404
+00:25:32.051 --> 00:25:33.402
+Read the whole case now.
+
+405
+00:25:33.402 --> 00:25:36.103
+Pause the video if you need longer on this page.
+
+406
+00:25:38.773 --> 00:25:40.167
+And the four questions.
+
+407
+00:25:40.167 --> 00:25:43.560
+Do them now, at exam pace: about 12 minutes for the set.
+
+408
+00:25:44.730 --> 00:25:48.336
+Here is the whole case and all four questions on one screen.
+
+409
+00:25:48.336 --> 00:25:51.041
+Pause the video now and do them at exam pace.
+
+410
+00:25:51.041 --> 00:25:55.068
+Write down your answers, and how sure you are, before you carry on.
+
+411
+00:25:59.688 --> 00:25:59.960
+Done?
+
+412
+00:25:59.960 --> 00:26:03.551
+Let's go through it together, the way you'd tackle it in the exam.
+
+413
+00:26:05.021 --> 00:26:06.687
+Let's read the case together.
+
+414
+00:26:06.687 --> 00:26:10.306
+As we go, I'll mark what matters, and which question it is for.
+
+415
+00:26:11.326 --> 00:26:12.449
+Paragraph 1.
+
+416
+00:26:12.449 --> 00:26:14.227
+Mark: £150 million.
+
+417
+00:26:14.227 --> 00:26:16.473
+That is for Question 10.
+
+418
+00:26:17.393 --> 00:26:20.466
+Paragraph 2: hedge only the 10-year exposure.
+
+419
+00:26:20.466 --> 00:26:24.223
+So we use the 10-year key rate duration, not the total.
+
+420
+00:26:25.143 --> 00:26:27.332
+Exhibit 1, key rate durations.
+
+421
+00:26:27.332 --> 00:26:30.543
+We will need it for Questions 10, 11 and 12.
+
+422
+00:26:31.463 --> 00:26:35.436
+Paragraph 3: the hedge bond only has duration at 10 years.
+
+423
+00:26:35.436 --> 00:26:38.039
+That answers Question 9 straight away.
+
+424
+00:26:38.959 --> 00:26:39.854
+Paragraph 5.
+
+425
+00:26:39.854 --> 00:26:41.570
+Mark: almost no effect.
+
+426
+00:26:41.570 --> 00:26:43.360
+That is for Question 12.
+
+427
+00:26:44.280 --> 00:26:45.158
+Paragraph 6.
+
+428
+00:26:45.158 --> 00:26:49.912
+Mark: largest remaining key rate exposure is at the 5-year point.
+
+429
+00:26:49.912 --> 00:26:51.667
+That is for Question 12.
+
+430
+00:26:52.587 --> 00:26:54.244
+That is everything we need.
+
+431
+00:26:54.244 --> 00:26:55.839
+Now, question by question.
+
+432
+00:26:57.409 --> 00:26:58.458
+Question 9.
+
+433
+00:26:58.458 --> 00:27:04.753
+If only the 2-year rate rises by 50 basis points, the price of the
+
+434
+00:27:04.753 --> 00:27:11.429
+10-year government bond used as the hedge changes by about: A, −4.00%.
+
+435
+00:27:11.429 --> 00:27:12.383
+B, −0.55%.
+
+436
+00:27:12.383 --> 00:27:13.242
+C, 0.00%.
+
+437
+00:27:13.862 --> 00:27:15.587
+So what is it really asking?
+
+438
+00:27:15.587 --> 00:27:19.902
+How does a bond with exposure only at 10 years react to a 2-year move?
+
+439
+00:27:20.522 --> 00:27:21.582
+Where do we look?
+
+440
+00:27:21.582 --> 00:27:24.636
+Paragraph 3: the hedge bond’s key rate durations.
+
+441
+00:27:25.256 --> 00:27:26.724
+So, the numbers we need.
+
+442
+00:27:27.344 --> 00:27:33.011
+Hedge bond KRDs: 8.0 at 10 years, about 0 elsewhere, from paragraph 3.
+
+443
+00:27:33.631 --> 00:27:37.554
+Move: 2-year rate +0.50%, from the question.
+
+444
+00:27:38.724 --> 00:27:40.017
+The formula.
+
+445
+00:27:40.017 --> 00:27:42.819
+% change ≈ −KRD 2 × Δr 2 .
+
+446
+00:27:42.819 --> 00:27:46.592
+And our numbers are right under it.
+
+447
+00:27:47.212 --> 00:27:48.074
+Your turn first.
+
+448
+00:27:48.074 --> 00:27:52.168
+Have a go with these numbers, then press play and we will check it together.
+
+449
+00:27:55.288 --> 00:27:56.752
+Right, here's how I'd work it.
+
+450
+00:27:57.572 --> 00:28:01.773
+First, the hedge bond’s 2-year key rate duration is close to zero.
+
+451
+00:28:02.393 --> 00:28:04.734
+Then, −0 × 0.50% = 0.00%.
+
+452
+00:28:04.734 --> 00:28:10.916
+A move at a key rate where it has no duration leaves it unchanged.
+
+453
+00:28:12.086 --> 00:28:13.319
+Which one would you pick?
+
+454
+00:28:13.319 --> 00:28:14.948
+Let us check each option in turn.
+
+455
+00:28:16.768 --> 00:28:21.128
+A is incorrect because −4.00% applies its 10-year
+
+456
+00:28:21.128 --> 00:28:25.398
+key rate duration to a 2-year move: 8.0 × 0.50%.
+
+457
+00:28:26.018 --> 00:28:32.150
+B is incorrect because −0.55% uses the portfolio’s 2-year
+
+458
+00:28:32.150 --> 00:28:37.959
+key rate duration, 1.10 × 0.50%, not the hedge bond’s.
+
+459
+00:28:38.579 --> 00:28:42.263
+C is correct because the hedge bond has almost no exposure to
+
+460
+00:28:42.263 --> 00:28:45.886
+the 2-year rate, so a move there leaves its price unchanged.
+
+461
+00:28:46.506 --> 00:28:47.776
+So the answer is C.
+
+462
+00:28:48.396 --> 00:28:53.665
+Remember it: Push one slider at a time: no duration at that slider, no price change.
+
+463
+00:28:54.285 --> 00:28:55.735
+Time: 15 seconds.
+
+464
+00:28:57.505 --> 00:28:58.743
+Question 10.
+
+465
+00:28:58.743 --> 00:29:05.660
+The value of 10-year government bonds Merriman should sell to hedge
+
+466
+00:29:05.660 --> 00:29:12.370
+the portfolio’s 10-year exposure is closest to: A, £52.5 million.
+
+467
+00:29:12.370 --> 00:29:14.228
+B, £127.5 million.
+
+468
+00:29:14.228 --> 00:29:16.086
+C, £428.6 million.
+
+469
+00:29:16.706 --> 00:29:18.265
+So what is it really asking?
+
+470
+00:29:18.265 --> 00:29:20.826
+Match the money exposure at the 10-year point.
+
+471
+00:29:21.446 --> 00:29:23.249
+Where do we look?
+
+472
+00:29:23.249 --> 00:29:27.174
+Paragraph 1, £150 million, Exhibit 1,
+
+473
+00:29:27.174 --> 00:29:32.372
+10-year KRD 2.80, and paragraph 3, hedge KRD 8.0.
+
+474
+00:29:32.992 --> 00:29:34.460
+So, the numbers we need.
+
+475
+00:29:35.080 --> 00:29:39.560
+Portfolio value: £150 million, from paragraph 1.
+
+476
+00:29:40.180 --> 00:29:44.424
+Portfolio KRD 10 : 2.80, from Exhibit 1.
+
+477
+00:29:45.044 --> 00:29:48.481
+Hedge KRD 10 : 8.0, from paragraph 3.
+
+478
+00:29:49.651 --> 00:29:50.844
+The formula.
+
+479
+00:29:50.844 --> 00:29:57.603
+Value of hedge = portfolio value × portfolio KRD 10 ÷ hedge KRD 10 .
+
+480
+00:29:57.603 --> 00:30:01.083
+And our numbers are right under it.
+
+481
+00:30:01.703 --> 00:30:02.565
+Your turn first.
+
+482
+00:30:02.565 --> 00:30:06.659
+Have a go with these numbers, then press play and we will check it together.
+
+483
+00:30:09.779 --> 00:30:11.243
+Right, here's how I'd work it.
+
+484
+00:30:12.063 --> 00:30:20.106
+First, Portfolio exposure at 10 years: £150m × 2.80 = 420
+
+485
+00:30:20.726 --> 00:30:27.282
+Then, hedge = 420 ÷ 8.0 = £52.5 million
+
+486
+00:30:28.452 --> 00:30:29.685
+Which one would you pick?
+
+487
+00:30:29.685 --> 00:30:31.314
+Let us check each option in turn.
+
+488
+00:30:33.134 --> 00:30:39.258
+A is correct because £150 million × 2.80 ÷ 8.0 = £52.5
+
+489
+00:30:39.258 --> 00:30:45.155
+million of hedge bonds matches the 10-year exposure.
+
+490
+00:30:45.775 --> 00:30:52.343
+B is incorrect because £127.5 million uses the whole effective duration,
+
+491
+00:30:52.343 --> 00:30:56.631
+6.80, instead of the 10-year key rate duration.
+
+492
+00:30:57.251 --> 00:31:03.206
+C is incorrect because £428.6 million turns the
+
+493
+00:31:03.206 --> 00:31:08.908
+ratio upside down: £150 million × 8.0 ÷ 2.80.
+
+494
+00:31:09.528 --> 00:31:10.787
+So the answer is A.
+
+495
+00:31:11.407 --> 00:31:16.248
+Remember it: Value × KRD on both sides, at the same key rate.
+
+496
+00:31:16.868 --> 00:31:18.536
+Time: 45 seconds.
+
+497
+00:31:19.156 --> 00:31:19.969
+Still unsure?
+
+498
+00:31:19.969 --> 00:31:24.097
+Rewatch the Term Structure lesson on yield curve factor exposures.
+
+499
+00:31:25.867 --> 00:31:26.837
+Question 11.
+
+500
+00:31:26.837 --> 00:31:32.898
+After the hedge, the portfolio’s effective duration is closest to: A, 0.00.
+
+501
+00:31:32.898 --> 00:31:33.545
+B, 4.00.
+
+502
+00:31:33.545 --> 00:31:34.192
+C, 6.80.
+
+503
+00:31:34.812 --> 00:31:36.470
+So what is it really asking?
+
+504
+00:31:36.470 --> 00:31:39.550
+Take the 10-year key rate duration out of the total.
+
+505
+00:31:40.170 --> 00:31:41.223
+Where do we look?
+
+506
+00:31:41.223 --> 00:31:43.638
+Exhibit 1: the four key rate durations.
+
+507
+00:31:44.258 --> 00:31:45.727
+So, the numbers we need.
+
+508
+00:31:46.347 --> 00:31:52.575
+KRDs: 1.10, 2.30, 2.80, 0.60, from Exhibit 1.
+
+509
+00:31:53.195 --> 00:31:57.255
+Removed by the hedge: the 2.80 at 10 years, from Question 10.
+
+510
+00:31:58.425 --> 00:31:59.224
+The formula.
+
+511
+00:31:59.224 --> 00:32:02.620
+Effective duration = sum of the key rate durations.
+
+512
+00:32:02.620 --> 00:32:04.950
+And our numbers are right under it.
+
+513
+00:32:05.570 --> 00:32:06.432
+Your turn first.
+
+514
+00:32:06.432 --> 00:32:10.527
+Have a go with these numbers, then press play and we will check it together.
+
+515
+00:32:13.647 --> 00:32:15.111
+Right, here's how I'd work it.
+
+516
+00:32:15.931 --> 00:32:23.227
+First, before the hedge: 1.10 + 2.30 + 2.80 + 0.60 = 6.80
+
+517
+00:32:23.847 --> 00:32:28.502
+Then, the hedge removes the 10-year exposure, 2.80, and nothing else.
+
+518
+00:32:29.122 --> 00:32:33.341
+And finally, after: 6.80 − 2.80 = 4.00
+
+519
+00:32:34.511 --> 00:32:35.745
+Which one would you pick?
+
+520
+00:32:35.745 --> 00:32:37.373
+Let us check each option in turn.
+
+521
+00:32:39.193 --> 00:32:43.745
+A is incorrect because the hedge only removes the 10-year exposure,
+
+522
+00:32:43.745 --> 00:32:46.395
+not the exposures at 2, 5 and 30 years.
+
+523
+00:32:47.015 --> 00:32:55.065
+B is correct because the remaining key rate durations are 1.10 + 2.30 + 0.60 = 4.00.
+
+524
+00:32:55.685 --> 00:33:00.530
+C is incorrect because 6.80 is the effective duration before the hedge.
+
+525
+00:33:01.150 --> 00:33:02.454
+So the answer is B.
+
+526
+00:33:03.074 --> 00:33:06.598
+Remember it: Hedge where the risk sits, and only that risk goes.
+
+527
+00:33:07.218 --> 00:33:08.596
+Time: 20 seconds.
+
+528
+00:33:10.366 --> 00:33:11.232
+Question 12.
+
+529
+00:33:11.232 --> 00:33:14.263
+Which of Merriman’s statements is correct?
+
+530
+00:33:14.263 --> 00:33:15.706
+A, Statement 1 only.
+
+531
+00:33:15.706 --> 00:33:17.149
+B, Statement 2 only.
+
+532
+00:33:17.149 --> 00:33:18.520
+C, Both statements.
+
+533
+00:33:19.140 --> 00:33:20.740
+So what is it really asking?
+
+534
+00:33:20.740 --> 00:33:23.940
+Judge two statements about what the hedge leaves behind.
+
+535
+00:33:24.560 --> 00:33:25.664
+Where do we look?
+
+536
+00:33:25.664 --> 00:33:27.874
+Paragraphs 5 and 6, and Exhibit 1.
+
+537
+00:33:28.494 --> 00:33:29.962
+So, the numbers we need.
+
+538
+00:33:30.582 --> 00:33:38.005
+Remaining KRDs: 1.10, 2.30, 0.60, from Exhibit 1 and Question 11.
+
+539
+00:33:39.175 --> 00:33:40.063
+The rule.
+
+540
+00:33:40.063 --> 00:33:45.491
+Remaining KRDs: 2-year 1.10, 5-year 2.30, 30-year 0.60.
+
+541
+00:33:45.491 --> 00:33:48.945
+And our numbers are right under it.
+
+542
+00:33:49.565 --> 00:33:50.427
+Your turn first.
+
+543
+00:33:50.427 --> 00:33:54.522
+Have a go with these numbers, then press play and we will check it together.
+
+544
+00:33:57.642 --> 00:33:59.105
+Right, here's how I'd work it.
+
+545
+00:33:59.925 --> 00:34:04.260
+First, Statement 1: the 10-year key rate duration has been hedged
+
+546
+00:34:04.260 --> 00:34:08.394
+to about zero, so a 10-year move alone barely moves the value.
+
+547
+00:34:08.394 --> 00:34:08.928
+Correct.
+
+548
+00:34:09.548 --> 00:34:16.845
+Then, Statement 2: of 1.10, 2.30 and 0.60, the largest is 2.30 at 5 years.
+
+549
+00:34:16.845 --> 00:34:17.633
+Correct.
+
+550
+00:34:18.803 --> 00:34:20.037
+Which one would you pick?
+
+551
+00:34:20.037 --> 00:34:21.665
+Let us check each option in turn.
+
+552
+00:34:23.485 --> 00:34:26.468
+A is incorrect because Statement 2 is also correct.
+
+553
+00:34:27.088 --> 00:34:30.172
+B is incorrect because Statement 1 is also correct.
+
+554
+00:34:30.792 --> 00:34:34.611
+C is correct because the 10-year exposure is gone and
+
+555
+00:34:34.611 --> 00:34:38.502
+the largest key rate duration left is 2.30 at 5 years.
+
+556
+00:34:39.122 --> 00:34:40.392
+So the answer is C.
+
+557
+00:34:41.012 --> 00:34:44.370
+Remember it: Hedge where the risk sits, then check what is left.
+
+558
+00:34:44.990 --> 00:34:46.299
+Time: about a minute.
+
+559
+00:34:48.069 --> 00:34:48.868
+That's case 3.
+
+560
+00:34:48.868 --> 00:34:50.751
+Check your answers against these.
+
+561
+00:34:51.371 --> 00:34:52.901
+Here is what this case trained.
+
+562
+00:34:55.071 --> 00:34:56.637
+Shift, twist, butterfly.
+
+563
+00:34:56.637 --> 00:34:58.661
+Level, steepness and curvature.
+
+564
+00:34:58.661 --> 00:35:00.814
+Level explains most of the moves.
+
+565
+00:35:01.434 --> 00:35:03.136
+Push one slider at a time.
+
+566
+00:35:03.136 --> 00:35:06.538
+A key rate duration is the exposure to one maturity,
+
+567
+00:35:06.538 --> 00:35:09.025
+and they add up to effective duration.
+
+568
+00:35:09.645 --> 00:35:11.466
+Same total, different spread.
+
+569
+00:35:11.466 --> 00:35:15.675
+Equal durations hedge a parallel shift, not a flattening or a bend.
+
+570
+00:35:16.295 --> 00:35:18.930
+Hedge where the risk sits.
+
+571
+00:35:18.930 --> 00:35:23.592
+Value × KRD ÷ hedge KRD, at the same key rate.
+
+572
+00:35:24.212 --> 00:35:28.112
+Next: LOS 10, the term structure of yield volatility.

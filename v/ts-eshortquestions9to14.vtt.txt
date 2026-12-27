@@ -1,0 +1,557 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.910
+These are the short questions from the end of the chapter, numbers nine to fourteen.
+
+2
+00:00:04.910 --> 00:00:06.393
+There's no case this time.
+
+3
+00:00:06.393 --> 00:00:10.841
+Each question stands on its own, and every number you need is in the question.
+
+4
+00:00:11.461 --> 00:00:12.252
+Same routine.
+
+5
+00:00:12.252 --> 00:00:12.739
+Read it.
+
+6
+00:00:12.739 --> 00:00:16.510
+Then it's your turn: say your answer out loud, or jot it down.
+
+7
+00:00:16.510 --> 00:00:19.187
+Then we work it through, with the reasoning.
+
+8
+00:00:20.557 --> 00:00:21.396
+Question nine.
+
+9
+00:00:21.396 --> 00:00:25.830
+In one line each, say what a spot rate, a forward rate and a par rate are.
+
+10
+00:00:37.620 --> 00:00:40.779
+A spot rate is today's rate for money locked away
+
+11
+00:00:40.779 --> 00:00:44.196
+for exactly n years, with nothing paid until the end.
+
+12
+00:00:44.196 --> 00:00:47.420
+Think of a fixed-term savings bond you open today.
+
+13
+00:00:48.040 --> 00:00:52.260
+A forward rate is a rate agreed today, for a loan that starts later.
+
+14
+00:00:52.260 --> 00:00:56.417
+Like fixing today the rate on a savings bond you'll open next year.
+
+15
+00:00:57.037 --> 00:01:01.509
+And a par rate is the coupon that makes a bond's price exactly a hundred.
+
+16
+00:01:01.509 --> 00:01:04.939
+The bond sells for exactly what it pays back at the end.
+
+17
+00:01:06.309 --> 00:01:08.263
+Here's how the three fit together.
+
+18
+00:01:08.263 --> 00:01:10.619
+Spot rates are what you price bonds with:
+
+19
+00:01:10.619 --> 00:01:13.148
+each cash flow at the rate for its own year.
+
+20
+00:01:13.768 --> 00:01:17.893
+Forward rates come from spot rates, and they're what you compare your own view with.
+
+21
+00:01:18.513 --> 00:01:20.926
+And par rates are a blend of the spot rates.
+
+22
+00:01:20.926 --> 00:01:23.120
+They're how the curve is usually quoted.
+
+23
+00:01:23.740 --> 00:01:26.891
+The exam likes to test the link between par and spot.
+
+24
+00:01:26.891 --> 00:01:29.389
+They're only equal when the curve is flat.
+
+25
+00:01:29.389 --> 00:01:33.373
+On an upward curve, the par rate sits a little below the spot rate.
+
+26
+00:01:34.743 --> 00:01:35.575
+Question ten.
+
+27
+00:01:35.575 --> 00:01:39.544
+Spot rates are three percent, three point four one percent and
+
+28
+00:01:39.544 --> 00:01:43.385
+three point seven two percent, for one, two and three years.
+
+29
+00:01:43.385 --> 00:01:47.098
+Price a three-year bond with a five percent annual coupon.
+
+30
+00:02:00.888 --> 00:02:01.440
+Step one.
+
+31
+00:02:01.440 --> 00:02:04.631
+Write out the cash flows, per hundred of face value.
+
+32
+00:02:04.631 --> 00:02:09.050
+A five pound coupon in year one, another in year two, and in year three,
+
+33
+00:02:09.050 --> 00:02:12.610
+the last coupon plus the hundred back: a hundred and five.
+
+34
+00:02:13.230 --> 00:02:13.770
+Step two.
+
+35
+00:02:13.770 --> 00:02:17.253
+Discount each cash flow at the spot rate for its own year.
+
+36
+00:02:17.253 --> 00:02:19.415
+That's the whole idea of spot rates.
+
+37
+00:02:20.035 --> 00:02:20.637
+Year one.
+
+38
+00:02:20.637 --> 00:02:24.313
+Five divided by one point oh three is four eighty-five.
+
+39
+00:02:24.933 --> 00:02:25.502
+Year two.
+
+40
+00:02:25.502 --> 00:02:30.054
+Five divided by one point oh three four one squared is four sixty-eight.
+
+41
+00:02:30.674 --> 00:02:31.389
+Year three.
+
+42
+00:02:31.389 --> 00:02:36.849
+A hundred and five divided by one point oh three seven two cubed is ninety-four ten.
+
+43
+00:02:37.469 --> 00:02:41.155
+Add them up, and the price is a hundred and three pounds sixty-three.
+
+44
+00:02:41.775 --> 00:02:45.565
+It's above a hundred because the five percent coupon is higher
+
+45
+00:02:45.565 --> 00:02:49.722
+than every one of the spot rates, so investors pay a premium for it.
+
+46
+00:02:49.722 --> 00:02:52.779
+If you check the answer key, it says a hundred and
+
+47
+00:02:52.779 --> 00:02:55.836
+three sixty-four, because it used unrounded rates.
+
+48
+00:02:55.836 --> 00:02:56.569
+Same answer.
+
+49
+00:02:57.939 --> 00:02:58.933
+Question eleven.
+
+50
+00:02:58.933 --> 00:03:02.722
+You buy a two-year zero-coupon bond at the two-year spot rate
+
+51
+00:03:02.722 --> 00:03:06.449
+of three point four one percent, and sell it after one year.
+
+52
+00:03:06.449 --> 00:03:10.673
+The curve hasn't moved, so the one-year rate is still three percent.
+
+53
+00:03:10.673 --> 00:03:14.710
+What return do you earn, and why is it higher than three percent?
+
+54
+00:03:28.500 --> 00:03:29.085
+Step one.
+
+55
+00:03:29.085 --> 00:03:34.086
+You buy the bond at a hundred divided by one point oh three four one squared.
+
+56
+00:03:34.086 --> 00:03:36.294
+That's ninety-three five one four.
+
+57
+00:03:36.914 --> 00:03:37.480
+Step two.
+
+58
+00:03:37.480 --> 00:03:41.502
+A year later, it has one year left, so it's now a one-year bond.
+
+59
+00:03:41.502 --> 00:03:46.341
+The curve hasn't moved, so it's priced at the one-year rate of three percent:
+
+60
+00:03:46.341 --> 00:03:50.677
+a hundred divided by one point oh three, ninety-seven oh eight seven.
+
+61
+00:03:51.297 --> 00:03:51.990
+Step three.
+
+62
+00:03:51.990 --> 00:03:54.636
+Your return is ninety-seven oh eight seven
+
+63
+00:03:54.636 --> 00:03:57.723
+divided by ninety-three five one four, minus one.
+
+64
+00:03:57.723 --> 00:03:59.613
+Three point eight two percent.
+
+65
+00:03:59.613 --> 00:04:01.817
+One tip: don't round in the middle.
+
+66
+00:04:01.817 --> 00:04:05.786
+If you round the prices first, you get three point eight three.
+
+67
+00:04:06.406 --> 00:04:08.500
+So why is it more than three percent?
+
+68
+00:04:08.500 --> 00:04:09.519
+Look at the curve.
+
+69
+00:04:09.519 --> 00:04:12.631
+When you bought it, the bond sat at the two-year point,
+
+70
+00:04:12.631 --> 00:04:14.328
+yielding three point four one.
+
+71
+00:04:14.949 --> 00:04:19.977
+A year later it's a one-year bond, so it slides down the curve to three percent.
+
+72
+00:04:19.977 --> 00:04:23.873
+Its yield has fallen, and when a yield falls, the price rises.
+
+73
+00:04:23.873 --> 00:04:27.142
+That price rise is extra return on top of the yield.
+
+74
+00:04:27.762 --> 00:04:29.895
+This is called rolling down the curve.
+
+75
+00:04:29.895 --> 00:04:32.983
+It only works if the curve slopes upward and stays put.
+
+76
+00:04:34.353 --> 00:04:35.411
+Question twelve.
+
+77
+00:04:35.411 --> 00:04:37.922
+True or false, with a one-line reason.
+
+78
+00:04:37.922 --> 00:04:41.491
+On an upward-sloping curve, the yield to maturity of a
+
+79
+00:04:41.491 --> 00:04:45.258
+three-year coupon bond is above the three-year spot rate.
+
+80
+00:04:57.048 --> 00:04:58.318
+The answer is false.
+
+81
+00:04:58.318 --> 00:05:02.125
+The yield to maturity is one single rate that gives the same
+
+82
+00:05:02.125 --> 00:05:05.743
+price as discounting each cash flow at its own spot rate.
+
+83
+00:05:05.743 --> 00:05:08.281
+So it's a blend of all three spot rates.
+
+84
+00:05:08.901 --> 00:05:13.653
+The coupons in years one and two are discounted at the lower one and two-year rates.
+
+85
+00:05:13.653 --> 00:05:16.538
+They pull the blend below the three-year spot rate.
+
+86
+00:05:17.158 --> 00:05:19.535
+Here's an example with simple numbers.
+
+87
+00:05:19.535 --> 00:05:22.162
+Spot rates of two, three and four percent,
+
+88
+00:05:22.162 --> 00:05:25.228
+and a three-year bond with a five percent coupon.
+
+89
+00:05:25.228 --> 00:05:28.231
+Its price comes to a hundred and two ninety-six.
+
+90
+00:05:28.851 --> 00:05:32.924
+The single rate that gives that price is three point nine three percent.
+
+91
+00:05:32.924 --> 00:05:35.979
+That's below the three-year spot rate of four percent.
+
+92
+00:05:36.599 --> 00:05:40.064
+It's like an average mark, when your last exam was your best.
+
+93
+00:05:40.064 --> 00:05:41.882
+The average sits below the best.
+
+94
+00:05:42.502 --> 00:05:43.090
+So, false.
+
+95
+00:05:43.090 --> 00:05:47.678
+On an upward curve, the yield to maturity sits below the three-year spot rate.
+
+96
+00:05:49.048 --> 00:05:50.082
+Question thirteen.
+
+97
+00:05:50.082 --> 00:05:53.644
+Give two reasons banks and dealers price loans and derivatives
+
+98
+00:05:53.644 --> 00:05:56.688
+off the swap curve, rather than the government curve.
+
+99
+00:06:08.478 --> 00:06:09.848
+Any two of these three.
+
+100
+00:06:09.848 --> 00:06:13.721
+First, the swap curve reflects what banks actually pay to borrow.
+
+101
+00:06:13.721 --> 00:06:17.117
+Swap rates carry bank credit risk, so they're much closer
+
+102
+00:06:17.117 --> 00:06:20.512
+to the cost of funding a loan than government yields are.
+
+103
+00:06:21.132 --> 00:06:25.460
+Second, it exists at every maturity, and it trades in huge volume.
+
+104
+00:06:25.460 --> 00:06:28.869
+So there's always a clean, liquid rate to price off.
+
+105
+00:06:29.489 --> 00:06:33.030
+Third, it isn't distorted the way government yields can be,
+
+106
+00:06:33.030 --> 00:06:37.890
+by how many bonds the government issues, by tax rules, or by central bank buying.
+
+107
+00:06:38.510 --> 00:06:39.452
+Think of a shop.
+
+108
+00:06:39.452 --> 00:06:44.398
+It prices off what its stock costs it, not what a rival with cheaper suppliers pays.
+
+109
+00:06:45.018 --> 00:06:47.502
+And watch for this trap: an answer saying
+
+110
+00:06:47.502 --> 00:06:50.412
+banks use the swap curve because it's risk-free.
+
+111
+00:06:50.412 --> 00:06:50.957
+It isn't.
+
+112
+00:06:50.957 --> 00:06:52.654
+It carries bank credit risk.
+
+113
+00:06:54.024 --> 00:06:55.070
+Question fourteen.
+
+114
+00:06:55.070 --> 00:06:58.730
+The five-year swap spread moves from ten basis points to forty.
+
+115
+00:06:58.730 --> 00:07:01.171
+Give two things this could be telling you.
+
+116
+00:07:12.961 --> 00:07:17.468
+Start with what a swap spread is: the swap rate minus the government yield.
+
+117
+00:07:17.468 --> 00:07:19.752
+So the gap can widen from either side.
+
+118
+00:07:20.372 --> 00:07:21.737
+The swap rate can rise.
+
+119
+00:07:21.737 --> 00:07:25.297
+Swap rates carry bank credit risk, so if banks look riskier,
+
+120
+00:07:25.297 --> 00:07:27.671
+the market wants more to deal with them.
+
+121
+00:07:28.291 --> 00:07:30.328
+Or the government yield can fall.
+
+122
+00:07:30.328 --> 00:07:33.476
+If investors rush into government bonds for safety,
+
+123
+00:07:33.476 --> 00:07:38.415
+or the central bank is buying them, their prices go up and their yields go down.
+
+124
+00:07:39.035 --> 00:07:43.257
+So from ten to forty basis points could mean banks look riskier,
+
+125
+00:07:43.257 --> 00:07:47.150
+or government bonds are in short supply or in heavy demand.
+
+126
+00:07:47.150 --> 00:07:48.997
+Either one is a good answer.
+
+127
+00:07:50.367 --> 00:07:52.325
+So, four things to keep from these.
+
+128
+00:07:52.945 --> 00:07:53.199
+One.
+
+129
+00:07:53.199 --> 00:07:56.059
+Spot rates price bonds, forwards start later,
+
+130
+00:07:56.059 --> 00:07:58.856
+and the par rate gives a price of a hundred.
+
+131
+00:07:59.476 --> 00:07:59.722
+Two.
+
+132
+00:07:59.722 --> 00:08:03.536
+To price a bond, discount each cash flow at its own spot rate.
+
+133
+00:08:04.156 --> 00:08:04.525
+Three.
+
+134
+00:08:04.525 --> 00:08:07.914
+Rolling down an upward curve earns more than the yield,
+
+135
+00:08:07.914 --> 00:08:10.933
+because the price rises as the bond gets shorter.
+
+136
+00:08:11.553 --> 00:08:12.126
+And four.
+
+137
+00:08:12.126 --> 00:08:16.139
+The swap curve reflects what banks pay, and a wider swap spread
+
+138
+00:08:16.139 --> 00:08:19.897
+means riskier banks, or strong demand for government bonds.
+
+139
+00:08:19.897 --> 00:08:22.381
+Next up, questions fifteen to nineteen.

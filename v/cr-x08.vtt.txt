@@ -1,0 +1,1741 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.651
+Credit Analysis Models, LOS 8: exam cases.
+
+2
+00:00:04.271 --> 00:00:07.529
+The LOS: compare the credit analysis required for
+
+3
+00:00:07.529 --> 00:00:11.386
+securitized debt to the credit analysis of corporate debt.
+
+4
+00:00:12.006 --> 00:00:17.334
+In plain words: a corporate bond is paid by a business, so you analyse the business.
+
+5
+00:00:17.334 --> 00:00:22.599
+A securitised bond is paid by a ring-fenced pool of loans, so you analyse the pool,
+
+6
+00:00:22.599 --> 00:00:26.849
+the servicer and the structure that decides who takes losses first.
+
+7
+00:00:27.469 --> 00:00:32.153
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+8
+00:00:32.153 --> 00:00:36.902
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+9
+00:00:36.902 --> 00:00:41.781
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+10
+00:00:43.751 --> 00:00:44.597
+The waterfall.
+
+11
+00:00:44.597 --> 00:00:48.952
+Losses climb from the bottom: equity first, then mezzanine, then senior.
+
+12
+00:00:49.572 --> 00:00:50.407
+Excess spread.
+
+13
+00:00:50.407 --> 00:00:53.986
+A cushion paid out of income, before losses reach the notes.
+
+14
+00:00:54.606 --> 00:00:56.526
+Overcollateralisation.
+
+15
+00:00:56.526 --> 00:01:02.022
+A pool of 104 against notes of 100 is 4% overcollateralisation.
+
+16
+00:01:03.192 --> 00:01:05.691
+A corporate bond is paid by a business;
+
+17
+00:01:05.691 --> 00:01:08.832
+a securitised bond is paid by a ring-fenced pool.
+
+18
+00:01:08.832 --> 00:01:13.766
+So for securitised debt you analyse the pool, the servicer and the structure.
+
+19
+00:01:13.766 --> 00:01:16.522
+To remember it: Who is actually paying you?
+
+20
+00:01:17.142 --> 00:01:20.881
+Cash flows from the top down; losses hit from the bottom up.
+
+21
+00:01:20.881 --> 00:01:23.437
+To remember it: Cash falls, losses climb.
+
+22
+00:01:24.057 --> 00:01:29.776
+Granular pools of thousands of small, similar loans are analysed statistically.
+
+23
+00:01:29.776 --> 00:01:34.408
+Concentrated pools of a few big loans are analysed loan by loan.
+
+24
+00:01:34.408 --> 00:01:37.232
+To remember it: Many small: statistics.
+
+25
+00:01:37.232 --> 00:01:38.824
+Few big: loan by loan.
+
+26
+00:01:39.444 --> 00:01:41.258
+A static pool just pays down.
+
+27
+00:01:41.258 --> 00:01:43.760
+A revolving pool keeps adding new loans,
+
+28
+00:01:43.760 --> 00:01:46.637
+so the rules for what can be added matter too.
+
+29
+00:01:46.637 --> 00:01:49.764
+To remember it: Revolving: check what can come in.
+
+30
+00:01:50.934 --> 00:01:53.870
+Internal credit enhancement: subordination,
+
+31
+00:01:53.870 --> 00:01:57.832
+overcollateralisation, reserve accounts and excess spread.
+
+32
+00:01:57.832 --> 00:02:01.451
+External: guarantees or insurance from a third party.
+
+33
+00:02:01.451 --> 00:02:07.120
+To remember it: SORE: Subordination, Overcollateralisation, Reserve, Excess spread.
+
+34
+00:02:07.740 --> 00:02:11.499
+The SPE has no staff, so a servicer collects the payments.
+
+35
+00:02:11.499 --> 00:02:15.128
+If the servicer fails, cash can stop reaching the notes.
+
+36
+00:02:15.128 --> 00:02:17.331
+Corporate bonds have no such risk.
+
+37
+00:02:17.331 --> 00:02:20.960
+To remember it: The pool still needs someone to collect.
+
+38
+00:02:22.130 --> 00:02:27.223
+When it says “the pool is most appropriately analysed by”: Granular: statistics.
+
+39
+00:02:27.223 --> 00:02:28.941
+Concentrated: loan by loan.
+
+40
+00:02:29.561 --> 00:02:33.916
+When it says “the loss on the mezzanine tranche”: Run the losses up from the bottom.
+
+41
+00:02:34.536 --> 00:02:38.704
+When it says “best described as”: Interest surplus: excess spread.
+
+42
+00:02:38.704 --> 00:02:40.093
+Principal surplus: OC.
+
+43
+00:02:40.093 --> 00:02:41.609
+Cash set aside: reserve.
+
+44
+00:02:42.229 --> 00:02:45.139
+When it says “if the originator went bankrupt”:
+
+45
+00:02:45.139 --> 00:02:47.678
+The SPE is ring-fenced: the pool is safe.
+
+46
+00:02:48.298 --> 00:02:50.894
+When it says “compared with a corporate bond”:
+
+47
+00:02:50.894 --> 00:02:53.209
+No going concern; tranches lose in order.
+
+48
+00:02:53.829 --> 00:02:56.460
+When it says “a pool that adds new balances”:
+
+49
+00:02:56.460 --> 00:02:58.740
+Revolving: check the eligibility rules.
+
+50
+00:02:59.910 --> 00:03:02.503
+Level I Fixed Income: securitisation,
+
+51
+00:03:02.503 --> 00:03:06.287
+tranches and credit enhancement all come from Level I.
+
+52
+00:03:06.287 --> 00:03:08.950
+This LOS is the credit analyst’s view.
+
+53
+00:03:09.570 --> 00:03:13.776
+LOS 1: each loan in the pool still has a PD and an LGD.
+
+54
+00:03:13.776 --> 00:03:17.599
+The structure decides who bears the expected loss.
+
+55
+00:03:18.219 --> 00:03:21.595
+LOS 2: a tranche’s rating comes from the pool and its
+
+56
+00:03:21.595 --> 00:03:25.352
+credit enhancement, not from the originating bank’s rating.
+
+57
+00:03:25.972 --> 00:03:30.707
+LOS 7: like a spread curve, a tranche stack is a way of slicing the same
+
+58
+00:03:30.707 --> 00:03:35.772
+credit risk; the senior slice is safest only while everything below it holds.
+
+59
+00:03:36.942 --> 00:03:39.489
+Case 1: Calderwood Auto Receivables.
+
+60
+00:03:39.489 --> 00:03:43.523
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+61
+00:03:44.143 --> 00:03:47.110
+Read the four questions first, so you know what to hunt for.
+
+62
+00:03:47.730 --> 00:03:51.356
+Then read the case once, marking the numbers each question needs.
+
+63
+00:03:51.976 --> 00:03:53.878
+Budget 3 minutes a question.
+
+64
+00:03:53.878 --> 00:03:58.566
+A long calculation can take 4; a concept question should take 1 or 2.
+
+65
+00:03:59.186 --> 00:04:00.508
+Stuck after 4 minutes?
+
+66
+00:04:00.508 --> 00:04:02.550
+Pick your best answer and move on.
+
+67
+00:04:02.550 --> 00:04:04.892
+There is no penalty for a wrong answer.
+
+68
+00:04:06.062 --> 00:04:07.786
+Calderwood Auto Receivables.
+
+69
+00:04:07.786 --> 00:04:11.048
+Forty-eight thousand car loans in a ring-fenced pool,
+
+70
+00:04:11.048 --> 00:04:15.233
+three classes of notes, four kinds of protection, and a stress test.
+
+71
+00:04:15.853 --> 00:04:17.203
+Read the whole case now.
+
+72
+00:04:17.203 --> 00:04:19.905
+Pause the video if you need longer on this page.
+
+73
+00:04:22.575 --> 00:04:23.968
+And the four questions.
+
+74
+00:04:23.968 --> 00:04:27.361
+Do them now, at exam pace: about 12 minutes for the set.
+
+75
+00:04:28.531 --> 00:04:32.138
+Here is the whole case and all four questions on one screen.
+
+76
+00:04:32.138 --> 00:04:34.842
+Pause the video now and do them at exam pace.
+
+77
+00:04:34.842 --> 00:04:38.869
+Write down your answers, and how sure you are, before you carry on.
+
+78
+00:04:43.489 --> 00:04:43.762
+Done?
+
+79
+00:04:43.762 --> 00:04:47.353
+Let's go through it together, the way you'd tackle it in the exam.
+
+80
+00:04:48.823 --> 00:04:50.489
+Let's read the case together.
+
+81
+00:04:50.489 --> 00:04:54.107
+As we go, I'll mark what matters, and which question it is for.
+
+82
+00:04:55.127 --> 00:05:01.111
+Paragraph 1: forty-eight thousand car loans, sold to an SPE, and no new loans added.
+
+83
+00:05:01.111 --> 00:05:02.536
+Granular and static.
+
+84
+00:05:03.456 --> 00:05:07.737
+Exhibit 1, calderwood Auto Receivables 2026-1 note classes.
+
+85
+00:05:07.737 --> 00:05:09.986
+We will need it for Question 1.
+
+86
+00:05:10.906 --> 00:05:14.419
+Paragraph 3: three kinds of protection.
+
+87
+00:05:14.419 --> 00:05:20.364
+104% is principal, the rate gap is interest, and the 1.5% is cash.
+
+88
+00:05:21.284 --> 00:05:22.108
+Paragraph 4.
+
+89
+00:05:22.108 --> 00:05:24.577
+Mark: collects the monthly payments.
+
+90
+00:05:24.577 --> 00:05:26.155
+That is for Question 4.
+
+91
+00:05:27.075 --> 00:05:30.151
+Paragraph 5: a 12% loss reaching the notes.
+
+92
+00:05:30.151 --> 00:05:32.368
+That is the waterfall question.
+
+93
+00:05:33.288 --> 00:05:34.092
+Paragraph 7.
+
+94
+00:05:34.092 --> 00:05:37.174
+Mark: would lose their claim on the loan pool.
+
+95
+00:05:37.174 --> 00:05:38.715
+That is for Question 4.
+
+96
+00:05:39.635 --> 00:05:40.477
+Paragraph 8.
+
+97
+00:05:40.477 --> 00:05:42.721
+Mark: servicer stops collecting.
+
+98
+00:05:42.721 --> 00:05:44.334
+That is for Question 4.
+
+99
+00:05:45.254 --> 00:05:46.911
+That is everything we need.
+
+100
+00:05:46.911 --> 00:05:48.506
+Now, question by question.
+
+101
+00:05:50.076 --> 00:05:50.994
+Question 1.
+
+102
+00:05:50.994 --> 00:05:55.671
+In Penmaen’s stress test, the loss on the Class B notes,
+
+103
+00:05:55.671 --> 00:06:00.431
+as a percentage of their principal, is closest to: A, 4%.
+
+104
+00:06:00.431 --> 00:06:01.015
+B, 12%.
+
+105
+00:06:01.015 --> 00:06:01.600
+C, 40%.
+
+106
+00:06:02.220 --> 00:06:03.802
+So what is it really asking?
+
+107
+00:06:03.802 --> 00:06:06.515
+Run the losses up the waterfall from the bottom.
+
+108
+00:06:07.135 --> 00:06:08.153
+Where do we look?
+
+109
+00:06:08.153 --> 00:06:11.267
+Paragraph 5 for the loss, Exhibit 1 for the classes.
+
+110
+00:06:11.887 --> 00:06:13.356
+So, the numbers we need.
+
+111
+00:06:13.976 --> 00:06:17.469
+Loss reaching the notes: 12%, from paragraph 5.
+
+112
+00:06:18.089 --> 00:06:22.394
+Class C and Class B: 8% and 10%, from Exhibit 1.
+
+113
+00:06:23.564 --> 00:06:24.453
+The formula.
+
+114
+00:06:24.453 --> 00:06:28.085
+Losses hit from the bottom up: C, then B, then A.
+
+115
+00:06:28.085 --> 00:06:31.717
+Tranche loss % = loss reaching it ÷ tranche size.
+
+116
+00:06:31.717 --> 00:06:34.312
+And our numbers are right under it.
+
+117
+00:06:34.932 --> 00:06:35.794
+Your turn first.
+
+118
+00:06:35.794 --> 00:06:39.888
+Have a go with these numbers, then press play and we will check it together.
+
+119
+00:06:43.008 --> 00:06:44.472
+Right, here's how I'd work it.
+
+120
+00:06:45.292 --> 00:06:50.645
+First, class C is 8% of the notes: it takes the first 8% and is wiped out.
+
+121
+00:06:51.265 --> 00:06:58.555
+Then, the other 4% hits Class B: 4% ÷ 10% = 40% of its principal.
+
+122
+00:06:59.175 --> 00:07:01.310
+And finally, class A loses nothing.
+
+123
+00:07:02.480 --> 00:07:03.714
+Which one would you pick?
+
+124
+00:07:03.714 --> 00:07:05.343
+Let us check each option in turn.
+
+125
+00:07:07.163 --> 00:07:10.731
+A is incorrect because 4% is the loss reaching Class
+
+126
+00:07:10.731 --> 00:07:14.368
+B as a share of all the notes, not of Class B itself.
+
+127
+00:07:14.988 --> 00:07:18.373
+B is incorrect because 12% is the total loss.
+
+128
+00:07:18.373 --> 00:07:21.833
+Class B only takes what is left after Class C.
+
+129
+00:07:22.453 --> 00:07:26.699
+C is correct because Class C absorbs the first 8%,
+
+130
+00:07:26.699 --> 00:07:30.521
+and the remaining 4% is 40% of Class B’s 10%.
+
+131
+00:07:31.141 --> 00:07:32.411
+So the answer is C.
+
+132
+00:07:33.031 --> 00:07:35.359
+Remember it: Cash falls, losses climb.
+
+133
+00:07:35.979 --> 00:07:37.288
+Time: about a minute.
+
+134
+00:07:39.058 --> 00:07:39.831
+Question 2.
+
+135
+00:07:39.831 --> 00:07:43.836
+The Calderwood pool is most appropriately analysed by: A,
+
+136
+00:07:43.836 --> 00:07:48.193
+assessing each loan individually, as for a corporate borrower.
+
+137
+00:07:48.193 --> 00:07:53.954
+B, statistical analysis of historical delinquency and loss rates on similar loans.
+
+138
+00:07:53.954 --> 00:07:57.960
+C, analysing the financial statements of Calderwood Bank.
+
+139
+00:07:58.580 --> 00:08:00.469
+So what is it really asking?
+
+140
+00:08:00.469 --> 00:08:03.639
+How do you analyse 48,000 small, similar loans?
+
+141
+00:08:04.259 --> 00:08:05.345
+Where do we look?
+
+142
+00:08:05.345 --> 00:08:06.112
+Paragraph 1.
+
+143
+00:08:06.732 --> 00:08:08.200
+So, the numbers we need.
+
+144
+00:08:08.820 --> 00:08:12.287
+Pool: 48,000 car loans, from paragraph 1.
+
+145
+00:08:13.457 --> 00:08:14.031
+The rule.
+
+146
+00:08:14.031 --> 00:08:15.497
+Many small: statistics.
+
+147
+00:08:15.497 --> 00:08:16.899
+Few big: loan by loan.
+
+148
+00:08:16.899 --> 00:08:19.131
+And our numbers are right under it.
+
+149
+00:08:19.751 --> 00:08:20.613
+Your turn first.
+
+150
+00:08:20.613 --> 00:08:24.707
+Have a go with these numbers, then press play and we will check it together.
+
+151
+00:08:27.827 --> 00:08:29.291
+Right, here's how I'd work it.
+
+152
+00:08:30.111 --> 00:08:34.205
+First, no single car loan matters in a pool of 48,000.
+
+153
+00:08:34.825 --> 00:08:39.641
+So you use the history of similar loans: delinquencies, defaults and losses.
+
+154
+00:08:39.641 --> 00:08:40.401
+Statistical.
+
+155
+00:08:41.571 --> 00:08:42.805
+Which one would you pick?
+
+156
+00:08:42.805 --> 00:08:44.433
+Let us check each option in turn.
+
+157
+00:08:46.253 --> 00:08:50.686
+A is incorrect because loan-by-loan analysis suits a small,
+
+158
+00:08:50.686 --> 00:08:53.842
+concentrated pool, not 48,000 small loans.
+
+159
+00:08:54.462 --> 00:08:58.364
+B is correct because a granular pool behaves like a portfolio,
+
+160
+00:08:58.364 --> 00:09:02.140
+so history on similar loans tells you how it should perform.
+
+161
+00:09:02.760 --> 00:09:05.952
+C is incorrect because the notes are paid from the pool,
+
+162
+00:09:05.952 --> 00:09:07.547
+not from the bank’s profits.
+
+163
+00:09:08.167 --> 00:09:09.471
+So the answer is B.
+
+164
+00:09:10.091 --> 00:09:12.449
+Remember it: Many small: statistics.
+
+165
+00:09:12.449 --> 00:09:13.890
+Few big: loan by loan.
+
+166
+00:09:14.510 --> 00:09:15.888
+Time: 20 seconds.
+
+167
+00:09:17.658 --> 00:09:18.533
+Question 3.
+
+168
+00:09:18.533 --> 00:09:23.786
+The difference between the 7.90% average rate on the loans and the
+
+169
+00:09:23.786 --> 00:09:29.595
+5.10% average coupon on the notes is best described as: A, excess spread.
+
+170
+00:09:29.595 --> 00:09:31.585
+B, overcollateralisation.
+
+171
+00:09:31.585 --> 00:09:33.256
+C, a reserve account.
+
+172
+00:09:33.876 --> 00:09:35.441
+So what is it really asking?
+
+173
+00:09:35.441 --> 00:09:38.572
+Which kind of credit enhancement is an interest surplus?
+
+174
+00:09:39.192 --> 00:09:40.266
+Where do we look?
+
+175
+00:09:40.266 --> 00:09:41.024
+Paragraph 3.
+
+176
+00:09:41.644 --> 00:09:43.113
+So, the numbers we need.
+
+177
+00:09:43.733 --> 00:09:49.956
+Loan rate and note coupon: 7.90% and 5.10%, from paragraph 3.
+
+178
+00:09:50.576 --> 00:09:54.419
+Pool vs notes: 104%, from paragraph 3.
+
+179
+00:09:55.039 --> 00:09:58.819
+Reserve: 1.5% of the notes, from paragraph 3.
+
+180
+00:09:59.989 --> 00:10:00.830
+The formula.
+
+181
+00:10:00.830 --> 00:10:03.633
+Excess spread = loan rate − note coupon.
+
+182
+00:10:03.633 --> 00:10:06.086
+And our numbers are right under it.
+
+183
+00:10:06.706 --> 00:10:07.568
+Your turn first.
+
+184
+00:10:07.568 --> 00:10:11.662
+Have a go with these numbers, then press play and we will check it together.
+
+185
+00:10:14.782 --> 00:10:16.246
+Right, here's how I'd work it.
+
+186
+00:10:17.066 --> 00:10:23.236
+First, the pool earns more interest than the notes need:
+
+187
+00:10:23.236 --> 00:10:26.431
+7.90% − 5.10% = 2.80% a year.
+
+188
+00:10:27.051 --> 00:10:31.308
+That surplus absorbs losses first: excess spread.
+
+189
+00:10:31.308 --> 00:10:37.562
+The 104% is overcollateralisation; the 1.5% cash is the reserve account.
+
+190
+00:10:38.732 --> 00:10:39.966
+Which one would you pick?
+
+191
+00:10:39.966 --> 00:10:41.594
+Let us check each option in turn.
+
+192
+00:10:43.414 --> 00:10:46.224
+A is correct because the pool earns more interest
+
+193
+00:10:46.224 --> 00:10:49.378
+than the notes pay, and that surplus can absorb losses.
+
+194
+00:10:49.998 --> 00:10:53.463
+B is incorrect because overcollateralisation is
+
+195
+00:10:53.463 --> 00:10:57.223
+the pool’s principal exceeding the notes: the 104%.
+
+196
+00:10:57.843 --> 00:11:00.994
+C is incorrect because the reserve account
+
+197
+00:11:00.994 --> 00:11:04.221
+is the cash set aside at closing: the 1.5%.
+
+198
+00:11:04.841 --> 00:11:06.100
+So the answer is A.
+
+199
+00:11:06.720 --> 00:11:11.604
+Remember it: SORE: Subordination, Overcollateralisation, Reserve, Excess spread.
+
+200
+00:11:12.224 --> 00:11:13.602
+Time: 20 seconds.
+
+201
+00:11:15.372 --> 00:11:16.172
+Question 4.
+
+202
+00:11:16.172 --> 00:11:19.152
+Which of Penmaen’s statements is correct?
+
+203
+00:11:19.152 --> 00:11:20.606
+A, Statement 1 only.
+
+204
+00:11:20.606 --> 00:11:22.059
+B, Statement 2 only.
+
+205
+00:11:22.059 --> 00:11:23.441
+C, Both statements.
+
+206
+00:11:24.061 --> 00:11:25.762
+So what is it really asking?
+
+207
+00:11:25.762 --> 00:11:27.890
+Is the pool safe if the bank fails?
+
+208
+00:11:27.890 --> 00:11:29.653
+And does servicer risk exist?
+
+209
+00:11:30.272 --> 00:11:31.396
+Where do we look?
+
+210
+00:11:31.396 --> 00:11:34.304
+Paragraphs 7 and 8, with paragraphs 1 and 4.
+
+211
+00:11:34.924 --> 00:11:36.528
+So, what we need from the case.
+
+212
+00:11:37.148 --> 00:11:40.700
+Statement 1: bank bankrupt, claim lost, from paragraph 7.
+
+213
+00:11:41.320 --> 00:11:44.138
+Statement 2: servicer risk, from paragraph 8.
+
+214
+00:11:44.758 --> 00:11:48.235
+Structure: loans sold to an SPE, from paragraph 1.
+
+215
+00:11:49.405 --> 00:11:49.971
+The rule.
+
+216
+00:11:49.971 --> 00:11:53.813
+The SPE is ring-fenced; the servicer still collects the cash.
+
+217
+00:11:53.813 --> 00:11:56.017
+And our numbers are right under it.
+
+218
+00:11:56.637 --> 00:11:57.499
+Your turn first.
+
+219
+00:11:57.499 --> 00:12:01.593
+Have a go with these numbers, then press play and we will check it together.
+
+220
+00:12:04.713 --> 00:12:06.177
+Right, here's how I'd work it.
+
+221
+00:12:06.997 --> 00:12:09.760
+First, Statement 1: the loans were sold to
+
+222
+00:12:09.760 --> 00:12:12.522
+a separate SPE, ring-fenced from the bank.
+
+223
+00:12:12.522 --> 00:12:15.022
+Its bankruptcy does not take the pool.
+
+224
+00:12:15.022 --> 00:12:15.680
+Incorrect.
+
+225
+00:12:16.300 --> 00:12:19.051
+Then, Statement 2: the SPE has no staff.
+
+226
+00:12:19.051 --> 00:12:24.555
+If the servicer fails, cash can stop reaching the notes even when borrowers pay.
+
+227
+00:12:24.555 --> 00:12:25.105
+Correct.
+
+228
+00:12:26.275 --> 00:12:27.509
+Which one would you pick?
+
+229
+00:12:27.509 --> 00:12:29.137
+Let us check each option in turn.
+
+230
+00:12:30.957 --> 00:12:33.746
+A is incorrect because Statement 1 is wrong:
+
+231
+00:12:33.746 --> 00:12:38.120
+the SPE is bankruptcy-remote, so the pool stays with the noteholders.
+
+232
+00:12:38.740 --> 00:12:42.106
+B is correct because the pool is ring-fenced from the bank,
+
+233
+00:12:42.106 --> 00:12:46.270
+but the notes still depend on a servicer to collect and pass on the cash.
+
+234
+00:12:46.890 --> 00:12:49.405
+C is incorrect because Statement 1 is wrong.
+
+235
+00:12:50.025 --> 00:12:51.329
+So the answer is B.
+
+236
+00:12:51.949 --> 00:12:54.533
+Remember it: The pool still needs someone to collect.
+
+237
+00:12:55.153 --> 00:12:56.512
+Time: 30 seconds.
+
+238
+00:12:57.132 --> 00:12:57.972
+Still unsure?
+
+239
+00:12:57.972 --> 00:13:02.105
+Rewatch the Credit lesson on securitised debt vs corporate debt.
+
+240
+00:13:03.875 --> 00:13:04.662
+That's case 1.
+
+241
+00:13:04.662 --> 00:13:06.516
+Check your answers against these.
+
+242
+00:13:07.136 --> 00:13:08.665
+Here is what this case trained.
+
+243
+00:13:10.835 --> 00:13:13.811
+Case 2: Oakhurst Commercial Mortgage Trust.
+
+244
+00:13:13.811 --> 00:13:17.755
+Questions 5 to 8, twelve points, 12 minutes at exam pace.
+
+245
+00:13:18.375 --> 00:13:22.188
+Same routine: questions first, then the case, 3 minutes a question.
+
+246
+00:13:23.358 --> 00:13:25.598
+Oakhurst Commercial Mortgage Trust.
+
+247
+00:13:25.598 --> 00:13:30.526
+Nine big office loans against a property company that owns similar buildings,
+
+248
+00:13:30.526 --> 00:13:33.917
+a severe stress test, and two more deals to classify.
+
+249
+00:13:34.537 --> 00:13:35.888
+Read the whole case now.
+
+250
+00:13:35.888 --> 00:13:38.589
+Pause the video if you need longer on this page.
+
+251
+00:13:41.259 --> 00:13:42.653
+And the four questions.
+
+252
+00:13:42.653 --> 00:13:46.046
+Do them now, at exam pace: about 12 minutes for the set.
+
+253
+00:13:47.216 --> 00:13:50.822
+Here is the whole case and all four questions on one screen.
+
+254
+00:13:50.822 --> 00:13:53.527
+Pause the video now and do them at exam pace.
+
+255
+00:13:53.527 --> 00:13:57.554
+Write down your answers, and how sure you are, before you carry on.
+
+256
+00:14:02.174 --> 00:14:02.446
+Done?
+
+257
+00:14:02.446 --> 00:14:06.037
+Let's go through it together, the way you'd tackle it in the exam.
+
+258
+00:14:07.507 --> 00:14:09.173
+Let's read the case together.
+
+259
+00:14:09.173 --> 00:14:12.792
+As we go, I'll mark what matters, and which question it is for.
+
+260
+00:14:13.812 --> 00:14:15.987
+Paragraph 1 is for Question 7.
+
+261
+00:14:16.907 --> 00:14:21.186
+Paragraph 2: nine big loans, one of them 18% of the pool.
+
+262
+00:14:21.186 --> 00:14:22.161
+Concentrated.
+
+263
+00:14:23.081 --> 00:14:24.990
+Exhibit 1, oakhurst tranches.
+
+264
+00:14:24.990 --> 00:14:27.030
+We will need it for Question 6.
+
+265
+00:14:27.950 --> 00:14:30.709
+Paragraph 3: Elmswell is a going concern.
+
+266
+00:14:30.709 --> 00:14:33.332
+It can raise money and change strategy.
+
+267
+00:14:34.252 --> 00:14:35.267
+Paragraph 4.
+
+268
+00:14:35.267 --> 00:14:38.056
+Mark: loses 34% of its principal.
+
+269
+00:14:38.056 --> 00:14:40.000
+That is for Question 6.
+
+270
+00:14:40.920 --> 00:14:44.673
+Paragraph 5: one revolving pool and one single project.
+
+271
+00:14:44.673 --> 00:14:46.515
+Two very different animals.
+
+272
+00:14:47.435 --> 00:14:49.757
+Paragraph 7 is for Question 8.
+
+273
+00:14:50.677 --> 00:14:51.539
+Paragraph 8.
+
+274
+00:14:51.539 --> 00:14:53.981
+Mark: best analysed statistically.
+
+275
+00:14:53.981 --> 00:14:55.632
+That is for Question 8.
+
+276
+00:14:56.552 --> 00:14:58.209
+That is everything we need.
+
+277
+00:14:58.209 --> 00:14:59.804
+Now, question by question.
+
+278
+00:15:01.374 --> 00:15:02.111
+Question 5.
+
+279
+00:15:02.111 --> 00:15:06.869
+Marwick’s analysis of the Oakhurst pool should most likely focus on: A,
+
+280
+00:15:06.869 --> 00:15:11.828
+statistical analysis of historical default and loss rates across the pool.
+
+281
+00:15:11.828 --> 00:15:15.380
+B, the credit rating of the bank that made the loans.
+
+282
+00:15:15.380 --> 00:15:20.808
+C, detailed analysis of each loan and its building, much like a corporate credit.
+
+283
+00:15:21.428 --> 00:15:23.303
+So what is it really asking?
+
+284
+00:15:23.303 --> 00:15:24.308
+Nine big loans.
+
+285
+00:15:24.308 --> 00:15:26.183
+Statistics, or loan by loan?
+
+286
+00:15:26.803 --> 00:15:27.843
+Where do we look?
+
+287
+00:15:27.843 --> 00:15:28.576
+Paragraph 2.
+
+288
+00:15:29.196 --> 00:15:30.665
+So, the numbers we need.
+
+289
+00:15:31.285 --> 00:15:35.622
+Pool: nine large loans, largest 18%, from paragraph 2.
+
+290
+00:15:36.792 --> 00:15:37.365
+The rule.
+
+291
+00:15:37.365 --> 00:15:38.831
+Many small: statistics.
+
+292
+00:15:38.831 --> 00:15:40.234
+Few big: loan by loan.
+
+293
+00:15:40.234 --> 00:15:42.465
+And our numbers are right under it.
+
+294
+00:15:43.085 --> 00:15:43.947
+Your turn first.
+
+295
+00:15:43.947 --> 00:15:48.042
+Have a go with these numbers, then press play and we will check it together.
+
+296
+00:15:51.162 --> 00:15:52.625
+Right, here's how I'd work it.
+
+297
+00:15:53.445 --> 00:15:58.990
+First, nine loans, the largest 18% of the pool: one default moves the whole pool.
+
+298
+00:15:59.610 --> 00:16:02.244
+So each loan, and the building behind it,
+
+299
+00:16:02.244 --> 00:16:05.649
+is analysed in detail: tenants, rents, loan-to-value.
+
+300
+00:16:05.649 --> 00:16:06.484
+Loan by loan.
+
+301
+00:16:07.654 --> 00:16:08.888
+Which one would you pick?
+
+302
+00:16:08.888 --> 00:16:10.516
+Let us check each option in turn.
+
+303
+00:16:12.336 --> 00:16:17.043
+A is incorrect because statistics need thousands of small, similar loans.
+
+304
+00:16:17.043 --> 00:16:20.138
+With nine loans, one default changes everything.
+
+305
+00:16:20.758 --> 00:16:24.271
+B is incorrect because the loans now belong to the trust;
+
+306
+00:16:24.271 --> 00:16:27.537
+the originating bank’s rating does not pay the notes.
+
+307
+00:16:28.157 --> 00:16:32.023
+C is correct because a concentrated pool is only as good as
+
+308
+00:16:32.023 --> 00:16:36.021
+its few big loans, so each is analysed almost like a company.
+
+309
+00:16:36.641 --> 00:16:37.911
+So the answer is C.
+
+310
+00:16:38.531 --> 00:16:40.889
+Remember it: Many small: statistics.
+
+311
+00:16:40.889 --> 00:16:42.330
+Few big: loan by loan.
+
+312
+00:16:42.950 --> 00:16:44.327
+Time: 20 seconds.
+
+313
+00:16:46.097 --> 00:16:47.038
+Question 6.
+
+314
+00:16:47.038 --> 00:16:52.851
+In Marwick’s severe stress scenario, the loss on the senior tranche,
+
+315
+00:16:52.851 --> 00:16:57.810
+as a percentage of its principal, is closest to: A, 0.00%.
+
+316
+00:16:57.810 --> 00:16:58.579
+B, 4.00%.
+
+317
+00:16:58.579 --> 00:16:59.348
+C, 5.71%.
+
+318
+00:16:59.968 --> 00:17:01.651
+So what is it really asking?
+
+319
+00:17:01.651 --> 00:17:04.717
+Do losses get all the way up to the senior tranche?
+
+320
+00:17:04.717 --> 00:17:05.859
+If so, by how much?
+
+321
+00:17:06.479 --> 00:17:07.587
+Where do we look?
+
+322
+00:17:07.587 --> 00:17:09.282
+Paragraph 4 and Exhibit 1.
+
+323
+00:17:09.902 --> 00:17:11.370
+So, the numbers we need.
+
+324
+00:17:11.990 --> 00:17:14.975
+Pool loss: 34%, from paragraph 4.
+
+325
+00:17:15.595 --> 00:17:21.161
+Junior, mezzanine, senior: 12%, 18%, 70%, from Exhibit 1.
+
+326
+00:17:22.331 --> 00:17:23.221
+The formula.
+
+327
+00:17:23.221 --> 00:17:26.856
+Tranche loss % = loss reaching it ÷ tranche size.
+
+328
+00:17:26.856 --> 00:17:29.452
+And our numbers are right under it.
+
+329
+00:17:30.072 --> 00:17:30.934
+Your turn first.
+
+330
+00:17:30.934 --> 00:17:35.029
+Have a go with these numbers, then press play and we will check it together.
+
+331
+00:17:38.149 --> 00:17:39.613
+Right, here's how I'd work it.
+
+332
+00:17:40.433 --> 00:17:47.302
+First, junior (12%) and mezzanine (18%) absorb the first 30%: both are wiped out.
+
+333
+00:17:47.922 --> 00:17:56.043
+Then, the last 4% hits the senior tranche: 4% ÷ 70% = 5.71%.
+
+334
+00:17:57.213 --> 00:17:58.447
+Which one would you pick?
+
+335
+00:17:58.447 --> 00:18:00.075
+Let us check each option in turn.
+
+336
+00:18:01.895 --> 00:18:04.923
+A is incorrect because subordination protects
+
+337
+00:18:04.923 --> 00:18:07.884
+the senior tranche only up to 30% of losses.
+
+338
+00:18:08.504 --> 00:18:11.566
+B is incorrect because 4% is the loss as a share
+
+339
+00:18:11.566 --> 00:18:14.438
+of the whole pool, not of the senior tranche.
+
+340
+00:18:15.058 --> 00:18:19.199
+C is correct because the 4% left after the junior and
+
+341
+00:18:19.199 --> 00:18:24.200
+mezzanine tranches are wiped out is 5.71% of the senior tranche.
+
+342
+00:18:24.820 --> 00:18:26.091
+So the answer is C.
+
+343
+00:18:26.711 --> 00:18:30.690
+Remember it: Senior is safe only until everything below it is gone.
+
+344
+00:18:31.310 --> 00:18:32.619
+Time: about a minute.
+
+345
+00:18:34.389 --> 00:18:35.075
+Question 7.
+
+346
+00:18:35.075 --> 00:18:39.563
+Compared with Elmswell’s senior unsecured bonds, Oakhurst’s senior notes
+
+347
+00:18:39.563 --> 00:18:43.616
+differ most in that they: A, are paid from a fixed pool of loans,
+
+348
+00:18:43.616 --> 00:18:48.230
+not by an operating business that can raise new money and change strategy.
+
+349
+00:18:48.230 --> 00:18:53.467
+B, cannot lose money, because the junior and mezzanine tranches absorb losses first.
+
+350
+00:18:53.467 --> 00:18:58.641
+C, default together with the other tranches, as all of a company’s senior bonds do.
+
+351
+00:18:59.261 --> 00:19:00.864
+So what is it really asking?
+
+352
+00:19:00.864 --> 00:19:04.068
+What is different about who pays, and how losses arrive?
+
+353
+00:19:04.688 --> 00:19:05.721
+Where do we look?
+
+354
+00:19:05.721 --> 00:19:08.759
+Paragraphs 1 and 3, and your answer to Question 6.
+
+355
+00:19:09.379 --> 00:19:10.847
+So, the numbers we need.
+
+356
+00:19:11.467 --> 00:19:16.155
+Elmswell: can raise equity, sell buildings, change strategy, from paragraph 3.
+
+357
+00:19:16.775 --> 00:19:21.306
+Senior loss in stress: 5.71%, from Question 6.
+
+358
+00:19:22.476 --> 00:19:23.050
+The rule.
+
+359
+00:19:23.050 --> 00:19:26.366
+A company is a going concern; a pool just pays down.
+
+360
+00:19:26.366 --> 00:19:28.597
+And our numbers are right under it.
+
+361
+00:19:29.217 --> 00:19:30.079
+Your turn first.
+
+362
+00:19:30.079 --> 00:19:34.174
+Have a go with these numbers, then press play and we will check it together.
+
+363
+00:19:37.294 --> 00:19:38.758
+Right, here's how I'd work it.
+
+364
+00:19:39.578 --> 00:19:41.748
+First, elmswell is a going concern:
+
+365
+00:19:41.748 --> 00:19:45.034
+it can raise equity, sell buildings, change strategy.
+
+366
+00:19:45.034 --> 00:19:47.142
+Its senior bonds default together.
+
+367
+00:19:47.762 --> 00:19:51.525
+Then, the trust is a fixed pool with no business of its own,
+
+368
+00:19:51.525 --> 00:19:54.849
+and its tranches take losses one at a time, in order.
+
+369
+00:19:54.849 --> 00:19:55.413
+Answer A.
+
+370
+00:19:56.583 --> 00:19:57.817
+Which one would you pick?
+
+371
+00:19:57.817 --> 00:19:59.445
+Let us check each option in turn.
+
+372
+00:20:01.265 --> 00:20:05.066
+A is correct because the trust has no business to fall back on:
+
+373
+00:20:05.066 --> 00:20:09.470
+it is paid only from its loans, while Elmswell can raise money and adapt.
+
+374
+00:20:10.090 --> 00:20:13.770
+B is incorrect because Question 6 shows the senior notes
+
+375
+00:20:13.770 --> 00:20:17.253
+can lose money once the tranches below are wiped out.
+
+376
+00:20:17.873 --> 00:20:21.235
+C is incorrect because tranches take losses in order.
+
+377
+00:20:21.235 --> 00:20:24.598
+It is a company’s senior bonds that default together.
+
+378
+00:20:25.218 --> 00:20:26.477
+So the answer is A.
+
+379
+00:20:27.097 --> 00:20:29.229
+Remember it: Who is actually paying you?
+
+380
+00:20:29.849 --> 00:20:31.208
+Time: 30 seconds.
+
+381
+00:20:32.978 --> 00:20:33.758
+Question 8.
+
+382
+00:20:33.758 --> 00:20:36.668
+Which of Marwick’s statements is correct?
+
+383
+00:20:36.668 --> 00:20:38.087
+A, Statement 1 only.
+
+384
+00:20:38.087 --> 00:20:39.506
+B, Statement 2 only.
+
+385
+00:20:39.506 --> 00:20:40.854
+C, Both statements.
+
+386
+00:20:41.474 --> 00:20:43.230
+So what is it really asking?
+
+387
+00:20:43.230 --> 00:20:46.052
+A revolving pool, and a single-asset project.
+
+388
+00:20:46.052 --> 00:20:47.368
+How is each analysed?
+
+389
+00:20:47.988 --> 00:20:49.207
+Where do we look?
+
+390
+00:20:49.207 --> 00:20:50.785
+Paragraphs 5, 7 and 8.
+
+391
+00:20:51.405 --> 00:20:52.874
+So, the numbers we need.
+
+392
+00:20:53.494 --> 00:20:57.922
+Credit card deal: adds new balances for 3 years, from paragraph 5.
+
+393
+00:20:58.542 --> 00:21:03.010
+Solar project: one asset, ring-fenced SPV, from paragraph 5.
+
+394
+00:21:04.180 --> 00:21:04.768
+The rule.
+
+395
+00:21:04.768 --> 00:21:06.988
+Revolving: check what can come in.
+
+396
+00:21:06.988 --> 00:21:09.274
+Single asset: analyse it in detail.
+
+397
+00:21:09.274 --> 00:21:11.560
+And our numbers are right under it.
+
+398
+00:21:12.180 --> 00:21:13.042
+Your turn first.
+
+399
+00:21:13.042 --> 00:21:17.137
+Have a go with these numbers, then press play and we will check it together.
+
+400
+00:21:20.257 --> 00:21:21.720
+Right, here's how I'd work it.
+
+401
+00:21:22.540 --> 00:21:26.558
+First, Statement 1: a revolving pool keeps adding balances,
+
+402
+00:21:26.558 --> 00:21:28.737
+so the eligibility rules matter.
+
+403
+00:21:28.737 --> 00:21:29.282
+Correct.
+
+404
+00:21:29.902 --> 00:21:34.693
+Then, Statement 2: one solar farm is the most concentrated pool there is.
+
+405
+00:21:34.693 --> 00:21:39.943
+If you have worked on project finance, you will know it gets analysed in detail,
+
+406
+00:21:39.943 --> 00:21:43.552
+like a company: construction, operations, the offtaker.
+
+407
+00:21:43.552 --> 00:21:45.389
+So Statement 2 is incorrect.
+
+408
+00:21:46.559 --> 00:21:47.793
+Which one would you pick?
+
+409
+00:21:47.793 --> 00:21:49.422
+Let us check each option in turn.
+
+410
+00:21:51.242 --> 00:21:55.681
+A is correct because a revolving pool changes over time, while a single
+
+411
+00:21:55.681 --> 00:22:00.620
+project has a securitisation-like structure but needs corporate-style analysis.
+
+412
+00:22:01.240 --> 00:22:04.033
+B is incorrect because Statement 2 is wrong:
+
+413
+00:22:04.033 --> 00:22:07.080
+a single asset cannot be analysed statistically.
+
+414
+00:22:07.700 --> 00:22:10.235
+C is incorrect because Statement 2 is wrong.
+
+415
+00:22:10.855 --> 00:22:12.114
+So the answer is A.
+
+416
+00:22:12.734 --> 00:22:15.134
+Remember it: Project finance SPV:
+
+417
+00:22:15.134 --> 00:22:18.842
+securitisation structure, corporate-style analysis.
+
+418
+00:22:19.462 --> 00:22:20.771
+Time: about a minute.
+
+419
+00:22:21.391 --> 00:22:22.231
+Still unsure?
+
+420
+00:22:22.231 --> 00:22:26.364
+Rewatch the Credit lesson on securitised debt vs corporate debt.
+
+421
+00:22:28.134 --> 00:22:28.921
+That's case 2.
+
+422
+00:22:28.921 --> 00:22:30.774
+Check your answers against these.
+
+423
+00:22:31.394 --> 00:22:32.924
+Here is what this case trained.
+
+424
+00:22:35.094 --> 00:22:35.889
+Who pays you?
+
+425
+00:22:35.889 --> 00:22:37.969
+A business, or a ring-fenced pool.
+
+426
+00:22:37.969 --> 00:22:41.822
+For securitised debt: the pool, the servicer and the structure.
+
+427
+00:22:42.442 --> 00:22:43.999
+Cash falls, losses climb.
+
+428
+00:22:43.999 --> 00:22:46.366
+Run losses up from the bottom tranche.
+
+429
+00:22:46.986 --> 00:22:48.582
+Many small: statistics.
+
+430
+00:22:48.582 --> 00:22:50.109
+Few big: loan by loan.
+
+431
+00:22:50.109 --> 00:22:53.856
+A single project is the most concentrated pool of all.
+
+432
+00:22:54.476 --> 00:22:58.812
+SORE: Subordination, Overcollateralisation, Reserve, Excess spread.
+
+433
+00:22:58.812 --> 00:23:02.307
+Plus servicer risk, which corporate bonds do not have.
+
+434
+00:23:02.927 --> 00:23:05.002
+That is all eight Credit LOS.
+
+435
+00:23:05.002 --> 00:23:07.506
+Next: the Credit end-of-topic exam.

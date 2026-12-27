@@ -1,0 +1,509 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.638
+These are the last five short questions, fifteen to nineteen.
+
+2
+00:00:03.638 --> 00:00:07.733
+Each one stands on its own, with every number you need in the question.
+
+3
+00:00:07.733 --> 00:00:10.444
+Read it, have your go, then we work it through.
+
+4
+00:00:11.814 --> 00:00:12.866
+Question fifteen.
+
+5
+00:00:12.866 --> 00:00:16.640
+In two sentences, how do the pure expectations theory and the
+
+6
+00:00:16.640 --> 00:00:20.971
+liquidity preference theory differ in what they say a forward rate is?
+
+7
+00:00:32.761 --> 00:00:36.433
+The question is whether there's a premium hidden inside the forward rate.
+
+8
+00:00:37.053 --> 00:00:39.311
+Under pure expectations, there isn't.
+
+9
+00:00:39.311 --> 00:00:43.034
+The forward rate is simply the market's expected future rate.
+
+10
+00:00:43.034 --> 00:00:43.827
+Nothing else.
+
+11
+00:00:44.447 --> 00:00:49.274
+Under liquidity preference, the forward is the expected future rate plus a premium,
+
+12
+00:00:49.274 --> 00:00:53.577
+because investors want paying extra for locking their money up for longer.
+
+13
+00:00:54.197 --> 00:00:56.738
+So under liquidity preference, forward rates
+
+14
+00:00:56.738 --> 00:00:59.511
+overstate where rates are really expected to go.
+
+15
+00:01:00.131 --> 00:01:02.978
+As a quick illustration, say a forward rate is
+
+16
+00:01:02.978 --> 00:01:06.134
+four percent and the premium is nought point three.
+
+17
+00:01:06.134 --> 00:01:09.539
+Pure expectations says the market expects four percent.
+
+18
+00:01:09.539 --> 00:01:12.943
+Liquidity preference says it expects three point seven.
+
+19
+00:01:14.313 --> 00:01:16.634
+So your two sentences could be these.
+
+20
+00:01:16.634 --> 00:01:19.520
+Under pure expectations, a forward rate is the
+
+21
+00:01:19.520 --> 00:01:22.783
+market's expected future spot rate, with no premium.
+
+22
+00:01:22.783 --> 00:01:26.862
+Under liquidity preference, it's the expected rate plus a premium
+
+23
+00:01:26.862 --> 00:01:30.689
+for lending for longer, so forwards overstate expected rates.
+
+24
+00:01:31.309 --> 00:01:34.358
+Think of lending your car for a month rather than a day.
+
+25
+00:01:34.358 --> 00:01:38.114
+You'd want a bit extra for the time it's tied up, and the extra risk.
+
+26
+00:01:38.734 --> 00:01:39.874
+And the exam angle.
+
+27
+00:01:39.874 --> 00:01:43.113
+An upward-sloping curve doesn't prove rates will rise.
+
+28
+00:01:43.113 --> 00:01:47.792
+Under liquidity preference, some or all of that slope can just be the premium.
+
+29
+00:01:49.162 --> 00:01:50.241
+Question sixteen.
+
+30
+00:01:50.241 --> 00:01:54.048
+Under the preferred habitat theory, why might a pension fund
+
+31
+00:01:54.048 --> 00:01:57.728
+that prefers thirty-year bonds buy ten-year bonds instead?
+
+32
+00:02:09.518 --> 00:02:13.412
+Under preferred habitat, investors have a favourite maturity.
+
+33
+00:02:13.412 --> 00:02:15.901
+A pension fund likes thirty-year bonds,
+
+34
+00:02:15.901 --> 00:02:19.156
+because they match its long-dated pension payments.
+
+35
+00:02:19.156 --> 00:02:20.177
+That's its home.
+
+36
+00:02:20.797 --> 00:02:22.758
+But it's a favourite, not a rule.
+
+37
+00:02:22.758 --> 00:02:25.847
+The fund will move away from it if it's paid enough.
+
+38
+00:02:25.847 --> 00:02:28.521
+So if ten-year bonds offer enough extra yield
+
+39
+00:02:28.521 --> 00:02:31.254
+compared with thirty-year bonds, it buys them.
+
+40
+00:02:31.874 --> 00:02:34.043
+Compare that with segmented markets.
+
+41
+00:02:34.043 --> 00:02:36.875
+There, the fund would never move, at any price.
+
+42
+00:02:36.875 --> 00:02:39.286
+That's how the exam tells the two apart.
+
+43
+00:02:39.906 --> 00:02:41.672
+Think of a favourite supermarket.
+
+44
+00:02:41.672 --> 00:02:45.740
+You always go there, but a big enough discount elsewhere gets you to switch.
+
+45
+00:02:47.110 --> 00:02:48.283
+Question seventeen.
+
+46
+00:02:48.283 --> 00:02:52.669
+A twenty million pound portfolio has key rate durations of nought point
+
+47
+00:02:52.669 --> 00:02:57.054
+five at two years, one point five at five years, and four at ten years.
+
+48
+00:02:57.054 --> 00:02:59.772
+The two-year rate falls twenty basis points,
+
+49
+00:02:59.772 --> 00:03:03.355
+the five-year doesn't move, and the ten-year rises thirty.
+
+50
+00:03:03.355 --> 00:03:07.184
+What's the change in value, and what's this curve move called?
+
+51
+00:03:22.974 --> 00:03:25.445
+Work through it one key rate at a time.
+
+52
+00:03:25.445 --> 00:03:28.485
+For each one, the percentage change is minus the
+
+53
+00:03:28.485 --> 00:03:31.589
+key rate duration, times the change in that rate.
+
+54
+00:03:32.209 --> 00:03:32.778
+Two-year.
+
+55
+00:03:32.778 --> 00:03:36.890
+Minus nought point five, times minus nought point two oh percent,
+
+56
+00:03:36.890 --> 00:03:39.167
+is plus nought point one oh percent.
+
+57
+00:03:39.167 --> 00:03:42.900
+On twenty million pounds, that's a gain of twenty thousand.
+
+58
+00:03:43.520 --> 00:03:44.636
+Watch the signs.
+
+59
+00:03:44.636 --> 00:03:46.939
+The rate fell, so the value rose.
+
+60
+00:03:46.939 --> 00:03:48.753
+Minus times minus is plus.
+
+61
+00:03:49.373 --> 00:03:49.926
+Five-year.
+
+62
+00:03:49.926 --> 00:03:52.191
+The rate didn't move, so nothing happens.
+
+63
+00:03:52.811 --> 00:03:53.398
+Ten-year.
+
+64
+00:03:53.398 --> 00:03:56.849
+Minus four, times plus nought point three oh percent,
+
+65
+00:03:56.849 --> 00:03:59.063
+is minus one point two oh percent.
+
+66
+00:03:59.063 --> 00:04:02.645
+That's a loss of two hundred and forty thousand pounds.
+
+67
+00:04:03.265 --> 00:04:03.970
+Add them up.
+
+68
+00:04:03.970 --> 00:04:07.028
+Twenty thousand minus two hundred and forty thousand
+
+69
+00:04:07.028 --> 00:04:10.085
+is a loss of two hundred and twenty thousand pounds.
+
+70
+00:04:10.705 --> 00:04:11.820
+And the curve move.
+
+71
+00:04:11.820 --> 00:04:16.630
+The short end went down and the long end went up, so the gap between them widened.
+
+72
+00:04:16.630 --> 00:04:17.803
+That's a steepening.
+
+73
+00:04:17.803 --> 00:04:20.736
+Because the two ends moved in opposite directions,
+
+74
+00:04:20.736 --> 00:04:22.790
+you'll also hear it called a twist.
+
+75
+00:04:24.160 --> 00:04:25.266
+Question eighteen.
+
+76
+00:04:25.266 --> 00:04:29.260
+Short-term yields usually move around more than long-term yields.
+
+77
+00:04:29.260 --> 00:04:31.656
+So why is a ten-year bond's price still
+
+78
+00:04:31.656 --> 00:04:34.421
+usually more volatile than a two-year bond's?
+
+79
+00:04:46.211 --> 00:04:49.362
+The key is that a bond's price change is roughly
+
+80
+00:04:49.362 --> 00:04:52.250
+its duration, times the change in its yield.
+
+81
+00:04:52.250 --> 00:04:54.022
+Duration is the multiplier.
+
+82
+00:04:54.642 --> 00:04:58.668
+Take a two-year bond with a duration of about one point nine.
+
+83
+00:04:58.668 --> 00:05:02.496
+Its yield moves around more, say one point one oh percent.
+
+84
+00:05:02.496 --> 00:05:05.400
+Its price moves about two point one percent.
+
+85
+00:05:06.020 --> 00:05:09.809
+Now a ten-year bond, with a duration of about eight and a half.
+
+86
+00:05:09.809 --> 00:05:12.998
+Its yield moves less, say nought point eight percent.
+
+87
+00:05:12.998 --> 00:05:17.389
+But eight and a half times nought point eight is six point eight percent.
+
+88
+00:05:17.389 --> 00:05:19.193
+More than three times as much.
+
+89
+00:05:19.193 --> 00:05:21.058
+These are illustrative numbers.
+
+90
+00:05:21.678 --> 00:05:25.866
+So the ten-year's much bigger duration outweighs its smaller yield moves.
+
+91
+00:05:26.486 --> 00:05:27.792
+It's like a long lever.
+
+92
+00:05:27.792 --> 00:05:31.084
+A small push at one end swings the other end much further.
+
+93
+00:05:32.454 --> 00:05:33.571
+Question nineteen.
+
+94
+00:05:33.571 --> 00:05:36.177
+The government announces a big increase in
+
+95
+00:05:36.177 --> 00:05:38.970
+long-dated bond issuance to fund its deficit.
+
+96
+00:05:38.970 --> 00:05:41.390
+Which part of the curve is hit hardest,
+
+97
+00:05:41.390 --> 00:05:44.555
+which way does it move, and what's the move called?
+
+98
+00:05:56.345 --> 00:05:57.008
+Three parts.
+
+99
+00:05:57.008 --> 00:05:59.164
+Which part of the curve is hit hardest?
+
+100
+00:05:59.164 --> 00:06:02.924
+The long end, because that's where all the new bonds are being sold.
+
+101
+00:06:03.544 --> 00:06:05.026
+Which way does it move?
+
+102
+00:06:05.026 --> 00:06:05.219
+Up.
+
+103
+00:06:05.219 --> 00:06:07.795
+There's a lot more supply of long bonds,
+
+104
+00:06:07.795 --> 00:06:11.080
+so investors want a higher yield to take it all on.
+
+105
+00:06:11.080 --> 00:06:12.690
+Prices fall, yields rise.
+
+106
+00:06:13.310 --> 00:06:14.580
+And what's it called?
+
+107
+00:06:14.580 --> 00:06:16.515
+Yields are rising, so it's bear.
+
+108
+00:06:16.515 --> 00:06:20.748
+The long end rises more than the short end, so the curve gets steeper.
+
+109
+00:06:20.748 --> 00:06:21.836
+A bear steepening.
+
+110
+00:06:22.456 --> 00:06:26.679
+You saw something like this in the UK in September twenty twenty-two,
+
+111
+00:06:26.679 --> 00:06:31.392
+when the mini-budget's unfunded tax cuts sent long-dated gilt yields soaring.
+
+112
+00:06:32.762 --> 00:06:34.435
+So, four last things to keep.
+
+113
+00:06:35.055 --> 00:06:35.311
+One.
+
+114
+00:06:35.311 --> 00:06:39.221
+Under pure expectations, a forward rate is the expected rate.
+
+115
+00:06:39.221 --> 00:06:43.451
+Under liquidity preference, it's the expected rate plus a premium.
+
+116
+00:06:44.071 --> 00:06:44.324
+Two.
+
+117
+00:06:44.324 --> 00:06:47.107
+Preferred habitat means a favourite maturity
+
+118
+00:06:47.107 --> 00:06:49.890
+that investors leave if they're paid enough.
+
+119
+00:06:49.890 --> 00:06:52.484
+Segmented markets means they never leave.
+
+120
+00:06:53.104 --> 00:06:53.459
+Three.
+
+121
+00:06:53.459 --> 00:06:56.358
+With key rate durations, take one rate at a time,
+
+122
+00:06:56.358 --> 00:06:58.606
+then add them up, and watch the signs.
+
+123
+00:06:59.226 --> 00:06:59.783
+And four.
+
+124
+00:06:59.783 --> 00:07:02.075
+Price volatility comes from duration,
+
+125
+00:07:02.075 --> 00:07:05.419
+and heavy long-dated issuance gives a bear steepening.
+
+126
+00:07:05.419 --> 00:07:08.205
+That's all nineteen end-of-chapter questions.
+
+127
+00:07:08.205 --> 00:07:12.292
+Note your score, and add anything you got wrong to your error log.
