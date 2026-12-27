@@ -1,1117 +1,1489 @@
 WEBVTT
 
-00:00.120 --> 00:03.836
+1
+00:00:00.120 --> 00:00:03.836
 Arbitrage-Free Valuation, LOS 8: exam cases.
 
-00:04.456 --> 00:09.881
+2
+00:00:04.456 --> 00:00:09.881
 The LOS: describe a Monte Carlo forward-rate simulation and its application.
 
-00:10.501 --> 00:15.539
-In plain words: Monte Carlo is pathwise valuation with the paths picked at random,
+3
+00:00:10.501 --> 00:00:14.065
+In plain words: Monte Carlo is pathwise valuation with the
 
-00:15.539 --> 00:17.935
-because there are far too many to list.
+4
+00:00:14.065 --> 00:00:17.935
+paths picked at random, because there are far too many to list.
 
-00:17.935 --> 00:21.990
+5
+00:00:17.935 --> 00:00:21.990
 Simulate thousands of rate paths, work out the cash flows on each,
 
-00:21.990 --> 00:24.632
+6
+00:00:21.990 --> 00:00:24.632
 discount at that path’s rates, and average.
 
-00:24.632 --> 00:29.117
+7
+00:00:24.632 --> 00:00:29.117
 Keep it arbitrage-free with a drift adjustment, and sensible with bounds.
 
-00:29.737 --> 00:34.421
+8
+00:00:29.737 --> 00:00:34.421
 First, the toolkit: every formula and rule you need, with memory tricks.
 
-00:34.421 --> 00:39.170
+9
+00:00:34.421 --> 00:00:39.170
 Then 2 full exam cases, four questions each, laid out like the real exam.
 
-00:39.170 --> 00:44.049
+10
+00:00:39.170 --> 00:00:44.049
 Do each case at exam pace, then I'll show you how to tackle every question.
 
-00:46.019 --> 00:47.123
+11
+00:00:46.019 --> 00:00:47.123
 Monte Carlo value.
 
-00:47.123 --> 00:51.908
+12
+00:00:47.123 --> 00:00:51.908
 Each path: simulate rates, find the cash flows, discount at that path’s rates.
 
-00:52.528 --> 00:53.289
+13
+00:00:52.528 --> 00:00:53.289
 Random error.
 
-00:53.289 --> 00:55.923
+14
+00:00:53.289 --> 00:00:55.923
 Four times the paths halves the random error.
 
-00:55.923 --> 00:57.913
+15
+00:00:55.923 --> 00:00:57.913
 It does nothing for a wrong model.
 
-00:59.083 --> 01:02.715
+16
+00:00:59.083 --> 00:01:02.715
 Four steps: simulate a path of rates, find its cash flows,
 
-01:02.715 --> 01:07.161
+17
+00:01:02.715 --> 00:01:07.161
 discount them at its rates, then repeat thousands of times and average.
 
-01:07.161 --> 01:10.605
+18
+00:01:07.161 --> 00:01:10.605
 To remember it: Simulate, cash flow, discount, average.
 
-01:11.225 --> 01:16.359
-A drift adjustment nudges the simulated rates so the model prices the benchmark
+19
+00:01:11.225 --> 00:01:14.604
+A drift adjustment nudges the simulated rates so the
 
-01:16.359 --> 01:18.244
-bonds at their market prices.
+20
+00:01:14.604 --> 00:01:18.244
+model prices the benchmark bonds at their market prices.
 
-01:18.244 --> 01:20.129
+21
+00:01:18.244 --> 00:01:20.129
 That keeps it arbitrage-free.
 
-01:20.129 --> 01:23.704
+22
+00:01:20.129 --> 00:01:23.704
 To remember it: The Monte Carlo version of calibrating.
 
-01:24.324 --> 01:28.300
-Upper and lower bounds pull rates back when they wander too far,
+23
+00:01:24.324 --> 00:01:27.306
+Upper and lower bounds pull rates back when they
 
-01:28.300 --> 01:30.226
-which builds in mean reversion.
+24
+00:01:27.306 --> 00:01:30.226
+wander too far, which builds in mean reversion.
 
-01:30.226 --> 01:32.898
+25
+00:01:30.226 --> 00:01:32.898
 To remember it: Bounds give mean reversion.
 
-01:33.518 --> 01:37.282
+26
+00:01:33.518 --> 00:01:37.282
 More paths give a more stable estimate, not a better model.
 
-01:37.282 --> 01:40.471
+27
+00:01:37.282 --> 00:01:40.471
 Wrong assumptions, such as volatility, stay wrong.
 
-01:40.471 --> 01:43.596
+28
+00:01:40.471 --> 00:01:43.596
 To remember it: Precise is not the same as right.
 
-01:44.766 --> 01:49.744
-Use Monte Carlo when cash flows depend on the path and there are too many paths to
+29
+00:01:44.766 --> 00:01:48.408
+Use Monte Carlo when cash flows depend on the path and there
 
-01:49.744 --> 01:52.354
-list: mortgage-backed securities above all.
+30
+00:01:48.408 --> 00:01:52.354
+are too many paths to list: mortgage-backed securities above all.
 
-01:52.354 --> 01:55.024
+31
+00:01:52.354 --> 00:01:55.024
 To remember it: Too many paths: sample them.
 
-01:56.194 --> 02:00.132
+32
+00:01:56.194 --> 00:02:00.132
 When it says “the estimated value”: Average of the path present values.
 
-02:00.752 --> 02:04.288
+33
+00:02:00.752 --> 00:02:04.288
 When it says “keeps the model arbitrage-free”: The drift adjustment.
 
-02:04.908 --> 02:08.260
+34
+00:02:04.908 --> 00:02:08.260
 When it says “builds in mean reversion”: Upper and lower bounds.
 
-02:08.880 --> 02:12.427
+35
+00:02:08.880 --> 00:02:12.427
 When it says “more paths will…”: Cut random error, not model error.
 
-02:13.047 --> 02:16.943
-When it says “why not a binomial tree?”: Path-dependent cash flows,
+36
+00:02:13.047 --> 00:02:15.373
+When it says “why not a binomial tree?”:
 
-02:16.943 --> 02:18.048
-far too many paths.
+37
+00:02:15.373 --> 00:02:18.048
+Path-dependent cash flows, far too many paths.
 
-02:19.218 --> 02:23.889
+38
+00:02:19.218 --> 00:02:23.889
 LOS 7: Monte Carlo is pathwise valuation with sampled paths.
 
-02:24.509 --> 02:29.376
+39
+00:02:24.509 --> 00:02:29.376
 LOS 4: the drift adjustment does the job that calibration does for a tree.
 
-02:29.996 --> 02:35.910
+40
+00:02:29.996 --> 00:02:35.910
 LOS 9: bounds on rates mimic the mean reversion in the CIR and Vasicek models.
 
-02:36.530 --> 02:40.969
-Level I Quant: the standard error of a mean falls with the square root of the
+41
+00:02:36.530 --> 00:02:39.009
+Level I Quant: the standard error of a mean
 
-02:40.969 --> 02:41.660
-sample size.
+42
+00:02:39.009 --> 00:02:41.660
+falls with the square root of the sample size.
 
-02:42.830 --> 02:45.292
+43
+00:02:42.830 --> 00:02:45.292
 Case 1: Ferncliff Asset Management.
 
-02:45.292 --> 02:49.302
+44
+00:02:45.292 --> 00:02:49.302
 Questions 1 to 4, twelve points, 10 minutes at exam pace.
 
-02:49.922 --> 02:52.889
+45
+00:02:49.922 --> 00:02:52.889
 Read the four questions first, so you know what to hunt for.
 
-02:53.509 --> 02:57.135
+46
+00:02:53.509 --> 00:02:57.135
 Then read the case once, marking the numbers each question needs.
 
-02:57.755 --> 02:59.657
+47
+00:02:57.755 --> 00:02:59.657
 Budget 3 minutes a question.
 
-02:59.657 --> 03:04.345
+48
+00:02:59.657 --> 00:03:04.345
 A long calculation can take 4; a concept question should take 1 or 2.
 
-03:04.965 --> 03:06.287
+49
+00:03:04.965 --> 00:03:06.287
 Stuck after 4 minutes?
 
-03:06.287 --> 03:08.329
+50
+00:03:06.287 --> 00:03:08.329
 Pick your best answer and move on.
 
-03:08.329 --> 03:10.672
+51
+00:03:08.329 --> 00:03:10.672
 There is no penalty for a wrong answer.
 
-03:11.842 --> 03:13.602
+52
+00:03:11.842 --> 00:03:13.602
 Ferncliff Asset Management.
 
-03:13.602 --> 03:17.188
+53
+00:03:13.602 --> 00:03:17.188
 A mortgage security valued by simulation: the estimate,
 
-03:17.188 --> 03:22.404
+54
+00:03:17.188 --> 00:03:22.404
 the two adjustments that keep it honest, and what more paths can and cannot fix.
 
-03:23.024 --> 03:24.374
+55
+00:03:23.024 --> 00:03:24.374
 Read the whole case now.
 
-03:24.374 --> 03:27.076
+56
+00:03:24.374 --> 00:03:27.076
 Pause the video if you need longer on this page.
 
-03:29.746 --> 03:31.145
+57
+00:03:29.746 --> 00:03:31.145
 And the four questions.
 
-03:31.145 --> 03:34.553
+58
+00:03:31.145 --> 00:03:34.553
 Do them now, at exam pace: about 10 minutes for the set.
 
-03:35.723 --> 03:39.329
+59
+00:03:35.723 --> 00:03:39.329
 Here is the whole case and all four questions on one screen.
 
-03:39.329 --> 03:42.034
+60
+00:03:39.329 --> 00:03:42.034
 Pause the video now and do them at exam pace.
 
-03:42.034 --> 03:46.061
+61
+00:03:42.034 --> 00:03:46.061
 Write down your answers, and how sure you are, before you carry on.
 
-03:50.681 --> 03:50.953
+62
+00:03:50.681 --> 00:03:50.953
 Done?
 
-03:50.953 --> 03:54.544
+63
+00:03:50.953 --> 00:03:54.544
 Let's go through it together, the way you'd tackle it in the exam.
 
-03:56.014 --> 03:57.680
+64
+00:03:56.014 --> 00:03:57.680
 Let's read the case together.
 
-03:57.680 --> 04:01.298
+65
+00:03:57.680 --> 00:04:01.298
 As we go, I'll mark what matters, and which question it is for.
 
-04:02.318 --> 04:04.182
+66
+00:04:02.318 --> 00:04:04.182
 Exhibit 1: five path values.
 
-04:04.182 --> 04:06.178
+67
+00:04:04.182 --> 00:04:06.178
 The estimate is their average.
 
-04:07.098 --> 04:10.132
+68
+00:04:07.098 --> 00:04:10.132
 Paragraph 2: making the benchmarks price correctly.
 
-04:10.132 --> 04:11.797
+69
+00:04:10.132 --> 00:04:11.797
 That’s the drift adjustment.
 
-04:12.717 --> 04:14.728
+70
+00:04:12.717 --> 00:04:14.728
 Paragraph 3: limits on rates.
 
-04:15.648 --> 04:16.533
+71
+00:04:15.648 --> 00:04:16.533
 Paragraph 5.
 
-04:16.533 --> 04:20.147
+72
+00:04:16.533 --> 00:04:20.147
 Mark: even if our volatility assumption is wrong.
 
-04:20.147 --> 04:21.843
+73
+00:04:20.147 --> 00:04:21.843
 That is for Question 4.
 
-04:22.763 --> 04:23.634
+74
+00:04:22.763 --> 00:04:23.634
 Paragraph 6.
 
-04:23.634 --> 04:26.902
+75
+00:04:23.634 --> 00:04:26.902
 Mark: reduce the variation between estimates.
 
-04:26.902 --> 04:28.572
+76
+00:04:26.902 --> 00:04:28.572
 That is for Question 4.
 
-04:29.492 --> 04:31.148
+77
+00:04:29.492 --> 00:04:31.148
 That is everything we need.
 
-04:31.148 --> 04:32.743
+78
+00:04:31.148 --> 00:04:32.743
 Now, question by question.
 
-04:34.313 --> 04:35.561
+79
+00:04:34.313 --> 00:04:35.561
 Question 1.
 
-04:35.561 --> 04:39.416
+80
+00:04:35.561 --> 00:04:39.416
 Using the five paths in Exhibit 1,
 
-04:39.416 --> 04:46.221
+81
+00:04:39.416 --> 00:04:46.221
 the estimated value of the security is closest to: A, 99.90.
 
-04:46.221 --> 04:47.241
+82
+00:04:46.221 --> 00:04:47.241
 B, 99.95.
 
-04:47.241 --> 04:48.375
+83
+00:04:47.241 --> 00:04:48.375
 C, 101.25.
 
-04:48.995 --> 04:50.672
+84
+00:04:48.995 --> 00:04:50.672
 So what is it really asking?
 
-04:50.672 --> 04:53.307
+85
+00:04:50.672 --> 00:04:53.307
 Average the present values across the paths.
 
-04:53.927 --> 04:54.987
+86
+00:04:53.927 --> 00:04:54.987
 Where do we look?
 
-04:54.987 --> 04:55.610
+87
+00:04:54.987 --> 00:04:55.610
 Exhibit 1.
 
-04:56.230 --> 04:57.699
+88
+00:04:56.230 --> 00:04:57.699
 So, the numbers we need.
 
-04:58.319 --> 05:08.970
+89
+00:04:58.319 --> 00:05:08.970
 Path values: 98.40, 101.25, 96.80, 103.10, 99.95, from Exhibit 1.
 
-05:10.140 --> 05:10.928
+90
+00:05:10.140 --> 00:05:10.928
 The formula.
 
-05:10.928 --> 05:13.749
+91
+00:05:10.928 --> 00:05:13.749
 Value ≈ average of the path present values.
 
-05:13.749 --> 05:16.045
+92
+00:05:13.749 --> 00:05:16.045
 And our numbers are right under it.
 
-05:16.665 --> 05:17.527
+93
+00:05:16.665 --> 00:05:17.527
 Your turn first.
 
-05:17.527 --> 05:21.622
+94
+00:05:17.527 --> 00:05:21.622
 Have a go with these numbers, then press play and we will check it together.
 
-05:24.742 --> 05:26.205
+95
+00:05:24.742 --> 00:05:26.205
 Right, here's how I'd work it.
 
-05:27.025 --> 05:40.408
+96
+00:05:27.025 --> 00:05:40.408
 First, 98.40 + 101.25 + 96.80 + 103.10 + 99.95 = 499.50
 
-05:41.028 --> 05:46.954
+97
+00:05:41.028 --> 00:05:46.954
 Then, 499.50 ÷ 5 = 99.90
 
-05:48.124 --> 05:49.358
+98
+00:05:48.124 --> 00:05:49.358
 Which one would you pick?
 
-05:49.358 --> 05:50.986
+99
+00:05:49.358 --> 00:05:50.986
 Let us check each option in turn.
 
-05:52.806 --> 05:58.656
-A is correct because the Monte Carlo estimate is the average of the path values:
+100
+00:05:52.806 --> 00:05:56.097
+A is correct because the Monte Carlo estimate
 
-05:58.656 --> 05:59.095
-99.90.
+101
+00:05:56.097 --> 00:05:59.095
+is the average of the path values: 99.90.
 
-05:59.715 --> 06:05.600
+102
+00:05:59.715 --> 00:06:05.600
 B is incorrect because 99.95 is the median path value, not the average.
 
-06:06.220 --> 06:12.180
+103
+00:06:06.220 --> 00:06:12.180
 C is incorrect because 101.25 is the value on one path, the second.
 
-06:12.800 --> 06:14.059
+104
+00:06:12.800 --> 00:06:14.059
 So the answer is A.
 
-06:14.679 --> 06:17.858
+105
+00:06:14.679 --> 00:06:17.858
 Remember it: Simulate, cash flow, discount, average.
 
-06:18.478 --> 06:19.837
+106
+00:06:18.478 --> 00:06:19.837
 Time: 30 seconds.
 
-06:21.607 --> 06:22.423
+107
+00:06:21.607 --> 00:06:22.423
 Question 2.
 
-06:22.423 --> 06:28.282
+108
+00:06:22.423 --> 00:06:28.282
 The adjustment described in paragraph 2 is called: A, an upper and lower bound.
 
-06:28.282 --> 06:30.284
+109
+00:06:28.282 --> 00:06:30.284
 B, a volatility adjustment.
 
-06:30.284 --> 06:31.916
+110
+00:06:30.284 --> 00:06:31.916
 C, a drift adjustment.
 
-06:32.536 --> 06:34.086
+111
+00:06:32.536 --> 00:06:34.086
 So what is it really asking?
 
-06:34.086 --> 06:37.297
+112
+00:06:34.086 --> 00:06:37.297
 What makes simulated rates price the benchmarks correctly?
 
-06:37.917 --> 06:38.956
+113
+00:06:37.917 --> 00:06:38.956
 Where do we look?
 
-06:38.956 --> 06:39.690
+114
+00:06:38.956 --> 00:06:39.690
 Paragraph 2.
 
-06:40.310 --> 06:41.915
+115
+00:06:40.310 --> 00:06:41.915
 So, what we need from the case.
 
-06:42.535 --> 06:46.033
+116
+00:06:42.535 --> 00:06:46.033
 Adjustment: benchmarks priced at market, from paragraph 2.
 
-06:47.203 --> 06:47.769
+117
+00:06:47.203 --> 00:06:47.769
 The rule.
 
-06:47.769 --> 06:51.356
+118
+00:06:47.769 --> 00:06:51.356
 Drift adjustment: the Monte Carlo version of calibrating.
 
-06:51.356 --> 06:53.559
+119
+00:06:51.356 --> 00:06:53.559
 And our numbers are right under it.
 
-06:54.179 --> 06:55.041
+120
+00:06:54.179 --> 00:06:55.041
 Your turn first.
 
-06:55.041 --> 06:59.136
+121
+00:06:55.041 --> 00:06:59.136
 Have a go with these numbers, then press play and we will check it together.
 
-07:02.256 --> 07:03.719
+122
+00:07:02.256 --> 00:07:03.719
 Right, here's how I'd work it.
 
-07:04.539 --> 07:08.657
+123
+00:07:04.539 --> 00:07:08.657
 First, left alone, random paths would misprice the benchmark bonds.
 
-07:09.277 --> 07:14.210
-Then, nudging the rates until the benchmarks come out at market prices is the drift
+124
+00:07:09.277 --> 00:07:11.892
+Then, nudging the rates until the benchmarks
 
-07:14.210 --> 07:14.864
-adjustment.
+125
+00:07:11.892 --> 00:07:14.864
+come out at market prices is the drift adjustment.
 
-07:14.864 --> 07:16.885
+126
+00:07:14.864 --> 00:07:16.885
 It keeps the model arbitrage-free.
 
-07:18.055 --> 07:19.289
+127
+00:07:18.055 --> 00:07:19.289
 Which one would you pick?
 
-07:19.289 --> 07:20.917
+128
+00:07:19.289 --> 00:07:20.917
 Let us check each option in turn.
 
-07:22.737 --> 07:27.529
+129
+00:07:22.737 --> 00:07:27.529
 A is incorrect because bounds stop rates wandering too far; that is paragraph 3.
 
-07:28.149 --> 07:31.684
+130
+00:07:28.149 --> 00:07:31.684
 B is incorrect because volatility sets how much rates move,
 
-07:31.684 --> 07:34.560
+131
+00:07:31.684 --> 00:07:34.560
 not whether the benchmarks are priced correctly.
 
-07:35.180 --> 07:40.124
-C is correct because nudging the simulated rates so the benchmarks price at market
+132
+00:07:35.180 --> 00:07:38.255
+C is correct because nudging the simulated rates so
 
-07:40.124 --> 07:41.571
-is the drift adjustment.
+133
+00:07:38.255 --> 00:07:41.571
+the benchmarks price at market is the drift adjustment.
 
-07:42.191 --> 07:43.462
+134
+00:07:42.191 --> 00:07:43.462
 So the answer is C.
 
-07:44.082 --> 07:47.128
+135
+00:07:44.082 --> 00:07:47.128
 Remember it: The Monte Carlo version of calibrating.
 
-07:47.748 --> 07:49.198
+136
+00:07:47.748 --> 00:07:49.198
 Time: 15 seconds.
 
-07:50.968 --> 07:51.748
+137
+00:07:50.968 --> 00:07:51.748
 Question 3.
 
-07:51.748 --> 07:55.650
-The limits described in paragraph 3 mainly serve to: A,
+138
+00:07:51.748 --> 00:07:55.438
+The limits described in paragraph 3 mainly serve to:
 
-07:55.650 --> 07:57.779
-make the model arbitrage-free.
+139
+00:07:55.438 --> 00:07:57.779
+A, make the model arbitrage-free.
 
-07:57.779 --> 08:01.256
+140
+00:07:57.779 --> 00:08:01.256
 B, build mean reversion into the simulated rates.
 
-08:01.256 --> 08:04.307
+141
+00:08:01.256 --> 00:08:04.307
 C, reduce the random error in the estimate.
 
-08:04.927 --> 08:06.537
+142
+00:08:04.927 --> 00:08:06.537
 So what is it really asking?
 
-08:06.537 --> 08:09.586
+143
+00:08:06.537 --> 00:08:09.586
 What do upper and lower limits do to rates over time?
 
-08:10.206 --> 08:11.280
+144
+00:08:10.206 --> 00:08:11.280
 Where do we look?
 
-08:11.280 --> 08:12.038
+145
+00:08:11.280 --> 00:08:12.038
 Paragraph 3.
 
-08:12.658 --> 08:14.263
+146
+00:08:12.658 --> 00:08:14.263
 So, what we need from the case.
 
-08:14.883 --> 08:17.534
+147
+00:08:14.883 --> 00:08:17.534
 Limits: rates pulled back, from paragraph 3.
 
-08:18.704 --> 08:19.247
+148
+00:08:18.704 --> 00:08:19.247
 The rule.
 
-08:19.247 --> 08:20.877
+149
+00:08:19.247 --> 00:08:20.877
 Bounds give mean reversion.
 
-08:20.877 --> 08:22.991
+150
+00:08:20.877 --> 00:08:22.991
 And our numbers are right under it.
 
-08:23.611 --> 08:24.473
+151
+00:08:23.611 --> 00:08:24.473
 Your turn first.
 
-08:24.473 --> 08:28.567
+152
+00:08:24.473 --> 00:08:28.567
 Have a go with these numbers, then press play and we will check it together.
 
-08:31.687 --> 08:33.151
+153
+00:08:31.687 --> 00:08:33.151
 Right, here's how I'd work it.
 
-08:33.971 --> 08:38.406
-First, without limits, random paths can drift to silly levels,
+154
+00:08:33.971 --> 00:08:36.761
+First, without limits, random paths can
 
-08:38.406 --> 08:40.051
-like 20% or below zero.
+155
+00:08:36.761 --> 00:08:40.051
+drift to silly levels, like 20% or below zero.
 
-08:40.671 --> 08:44.698
+156
+00:08:40.671 --> 00:08:44.698
 Then, pulling them back towards normal levels builds in mean reversion.
 
-08:45.868 --> 08:47.102
+157
+00:08:45.868 --> 00:08:47.102
 Which one would you pick?
 
-08:47.102 --> 08:48.730
+158
+00:08:47.102 --> 00:08:48.730
 Let us check each option in turn.
 
-08:50.550 --> 08:54.662
-A is incorrect because arbitrage-freeness comes from the drift adjustment,
+159
+00:08:50.550 --> 00:08:52.828
+A is incorrect because arbitrage-freeness
 
-08:54.662 --> 08:55.495
-not the bounds.
+160
+00:08:52.828 --> 00:08:55.495
+comes from the drift adjustment, not the bounds.
 
-08:56.115 --> 09:00.642
+161
+00:08:56.115 --> 00:09:00.642
 B is correct because limits that pull extreme rates back mimic mean reversion.
 
-09:01.262 --> 09:05.724
+162
+00:09:01.262 --> 00:09:05.724
 C is incorrect because random error falls with more paths, not with bounds.
 
-09:06.344 --> 09:07.647
+163
+00:09:06.344 --> 00:09:07.647
 So the answer is B.
 
-09:08.267 --> 09:10.523
+164
+00:09:08.267 --> 00:09:10.523
 Remember it: Bounds give mean reversion.
 
-09:11.143 --> 09:12.592
+165
+00:09:11.143 --> 00:09:12.592
 Time: 15 seconds.
 
-09:14.362 --> 09:15.156
+166
+00:09:14.362 --> 00:09:15.156
 Question 4.
 
-09:15.156 --> 09:18.044
+167
+00:09:15.156 --> 00:09:18.044
 Which of Talbot’s statements is correct?
 
-09:18.044 --> 09:19.487
+168
+00:09:18.044 --> 00:09:19.487
 A, Statement 1 only.
 
-09:19.487 --> 09:20.931
+169
+00:09:19.487 --> 00:09:20.931
 B, Statement 2 only.
 
-09:20.931 --> 09:22.303
+170
+00:09:20.931 --> 00:09:22.303
 C, Both statements.
 
-09:22.923 --> 09:24.526
+171
+00:09:22.923 --> 00:09:24.526
 So what is it really asking?
 
-09:24.526 --> 09:26.646
+172
+00:09:24.526 --> 00:09:26.646
 Do more paths fix a wrong assumption?
 
-09:26.646 --> 09:28.307
+173
+00:09:26.646 --> 00:09:28.307
 Do they make runs agree more?
 
-09:28.927 --> 09:30.072
+174
+00:09:28.927 --> 00:09:30.072
 Where do we look?
 
-09:30.072 --> 09:31.352
+175
+00:09:30.072 --> 00:09:31.352
 Paragraphs 5 and 6.
 
-09:31.972 --> 09:33.576
+176
+00:09:31.972 --> 00:09:33.576
 So, what we need from the case.
 
-09:34.196 --> 09:38.689
-Statements: more paths and wrong volatility; run-to-run variation,
+177
+00:09:34.196 --> 00:09:37.191
+Statements: more paths and wrong volatility;
 
-09:38.689 --> 09:40.322
-from paragraphs 5 and 6.
+178
+00:09:37.191 --> 00:09:40.322
+run-to-run variation, from paragraphs 5 and 6.
 
-09:41.492 --> 09:42.018
+179
+00:09:41.492 --> 00:09:42.018
 The rule.
 
-09:42.018 --> 09:43.947
+180
+00:09:42.018 --> 00:09:43.947
 Precise is not the same as right.
 
-09:43.947 --> 09:45.992
+181
+00:09:43.947 --> 00:09:45.992
 And our numbers are right under it.
 
-09:46.612 --> 09:47.474
+182
+00:09:46.612 --> 00:09:47.474
 Your turn first.
 
-09:47.474 --> 09:51.569
+183
+00:09:47.474 --> 00:09:51.569
 Have a go with these numbers, then press play and we will check it together.
 
-09:54.689 --> 09:56.152
+184
+00:09:54.689 --> 00:09:56.152
 Right, here's how I'd work it.
 
-09:56.972 --> 10:02.409
-First, Statement 1: more paths cannot fix a wrong volatility; they just give a very
+185
+00:09:56.972 --> 00:10:00.968
+First, Statement 1: more paths cannot fix a wrong volatility;
 
-10:02.409 --> 10:03.784
-precise wrong answer.
+186
+00:10:00.968 --> 00:10:03.784
+they just give a very precise wrong answer.
 
-10:03.784 --> 10:04.439
+187
+00:10:03.784 --> 00:10:04.439
 Incorrect.
 
-10:05.059 --> 10:08.337
+188
+00:10:05.059 --> 00:10:08.337
 Then, Statement 2: more paths shrink the random error,
 
-10:08.337 --> 10:10.583
+189
+00:10:08.337 --> 00:10:10.583
 so different runs agree more closely.
 
-10:10.583 --> 10:11.068
+190
+00:10:10.583 --> 00:10:11.068
 Correct.
 
-10:12.238 --> 10:13.472
+191
+00:10:12.238 --> 00:10:13.472
 Which one would you pick?
 
-10:13.472 --> 10:15.100
+192
+00:10:13.472 --> 00:10:15.100
 Let us check each option in turn.
 
-10:16.920 --> 10:21.565
-A is incorrect because Statement 1 is wrong: more paths reduce random error,
+193
+00:10:16.920 --> 00:10:19.609
+A is incorrect because Statement 1 is wrong:
 
-10:21.565 --> 10:23.888
-not errors in the model’s assumptions.
+194
+00:10:19.609 --> 00:10:23.888
+more paths reduce random error, not errors in the model’s assumptions.
 
-10:24.508 --> 10:29.114
-B is correct because more paths make the estimate more stable from run to run,
+195
+00:10:24.508 --> 00:10:27.697
+B is correct because more paths make the estimate more
 
-10:29.114 --> 10:31.359
-but cannot correct a wrong assumption.
+196
+00:10:27.697 --> 00:10:31.359
+stable from run to run, but cannot correct a wrong assumption.
 
-10:31.979 --> 10:34.494
+197
+00:10:31.979 --> 00:10:34.494
 C is incorrect because Statement 1 is wrong.
 
-10:35.114 --> 10:36.418
+198
+00:10:35.114 --> 00:10:36.418
 So the answer is B.
 
-10:37.038 --> 10:39.706
+199
+00:10:37.038 --> 00:10:39.706
 Remember it: Precise is not the same as right.
 
-10:40.326 --> 10:41.704
+200
+00:10:40.326 --> 00:10:41.704
 Time: 20 seconds.
 
-10:42.324 --> 10:43.186
+201
+00:10:42.324 --> 00:10:43.186
 Still unsure?
 
-10:43.186 --> 10:47.166
+202
+00:10:43.186 --> 00:10:47.166
 Rewatch the Arbitrage-free lesson on monte Carlo simulation.
 
-10:48.936 --> 10:49.723
+203
+00:10:48.936 --> 00:10:49.723
 That's case 1.
 
-10:49.723 --> 10:51.577
+204
+00:10:49.723 --> 00:10:51.577
 Check your answers against these.
 
-10:52.197 --> 10:53.726
+205
+00:10:52.197 --> 00:10:53.726
 Here is what this case trained.
 
-10:55.896 --> 10:57.613
+206
+00:10:55.896 --> 00:10:57.613
 Case 2: Saltash Capital.
 
-10:57.613 --> 11:01.689
+207
+00:10:57.613 --> 00:11:01.689
 Questions 5 to 8, twelve points, 10 minutes at exam pace.
 
-11:02.309 --> 11:06.123
+208
+00:11:02.309 --> 00:11:06.123
 Same routine: questions first, then the case, 3 minutes a question.
 
-11:07.293 --> 11:08.350
+209
+00:11:07.293 --> 00:11:08.350
 Saltash Capital.
 
-11:08.350 --> 11:12.644
+210
+00:11:08.350 --> 00:11:12.644
 The steps in order, why a 30-year mortgage pool needs simulation,
 
-11:12.644 --> 11:16.872
+211
+00:11:12.644 --> 00:11:16.872
 how much more paths help, and one thing Monte Carlo still needs.
 
-11:17.492 --> 11:18.843
+212
+00:11:17.492 --> 00:11:18.843
 Read the whole case now.
 
-11:18.843 --> 11:21.544
+213
+00:11:18.843 --> 00:11:21.544
 Pause the video if you need longer on this page.
 
-11:24.214 --> 11:25.614
+214
+00:11:24.214 --> 00:11:25.614
 And the four questions.
 
-11:25.614 --> 11:29.021
+215
+00:11:25.614 --> 00:11:29.021
 Do them now, at exam pace: about 10 minutes for the set.
 
-11:30.191 --> 11:33.797
+216
+00:11:30.191 --> 00:11:33.797
 Here is the whole case and all four questions on one screen.
 
-11:33.797 --> 11:36.502
+217
+00:11:33.797 --> 00:11:36.502
 Pause the video now and do them at exam pace.
 
-11:36.502 --> 11:40.529
+218
+00:11:36.502 --> 00:11:40.529
 Write down your answers, and how sure you are, before you carry on.
 
-11:45.149 --> 11:45.421
+219
+00:11:45.149 --> 00:11:45.421
 Done?
 
-11:45.421 --> 11:49.012
+220
+00:11:45.421 --> 00:11:49.012
 Let's go through it together, the way you'd tackle it in the exam.
 
-11:50.482 --> 11:52.148
+221
+00:11:50.482 --> 00:11:52.148
 Let's read the case together.
 
-11:52.148 --> 11:55.767
+222
+00:11:52.148 --> 00:11:55.767
 As we go, I'll mark what matters, and which question it is for.
 
-11:56.787 --> 11:59.147
+223
+00:11:56.787 --> 00:11:59.147
 Paragraph 1: the four steps, in order.
 
-12:00.067 --> 12:04.037
+224
+00:12:00.067 --> 00:12:04.037
 Paragraph 2: thirty years of monthly, path-dependent cash flows.
 
-12:04.957 --> 12:08.630
+225
+00:12:04.957 --> 00:12:08.630
 Paragraph 3: a standard deviation and two numbers of paths.
 
-12:09.550 --> 12:10.358
+226
+00:12:09.550 --> 00:12:10.358
 Paragraph 5.
 
-12:10.358 --> 12:13.255
+227
+00:12:10.358 --> 00:12:13.255
 Mark: depend on the path of interest rates.
 
-12:13.255 --> 12:14.804
+228
+00:12:13.255 --> 00:12:14.804
 That is for Question 8.
 
-12:15.724 --> 12:16.482
+229
+00:12:15.724 --> 00:12:16.482
 Paragraph 6.
 
-12:16.482 --> 12:20.019
+230
+00:12:16.482 --> 00:12:20.019
 Mark: does not need to be fitted to the benchmark curve.
 
-12:20.019 --> 12:21.471
+231
+00:12:20.019 --> 00:12:21.471
 That is for Question 8.
 
-12:22.391 --> 12:24.048
+232
+00:12:22.391 --> 00:12:24.048
 That is everything we need.
 
-12:24.048 --> 12:25.643
+233
+00:12:24.048 --> 00:12:25.643
 Now, question by question.
 
-12:27.213 --> 12:27.988
+234
+00:12:27.213 --> 00:12:27.988
 Question 5.
 
-12:27.988 --> 12:33.909
+235
+00:12:27.988 --> 00:12:33.909
 The second step in Pennant’s list is to: A, average the present values across paths.
 
-12:33.909 --> 12:37.222
+236
+00:12:33.909 --> 00:12:37.222
 B, discount the cash flows at the path’s rates.
 
-12:37.222 --> 12:41.170
+237
+00:12:37.222 --> 00:12:41.170
 C, find the security’s cash flows on the simulated path.
 
-12:41.790 --> 12:43.329
+238
+00:12:41.790 --> 00:12:43.329
 So what is it really asking?
 
-12:43.329 --> 12:45.584
+239
+00:12:43.329 --> 00:12:45.584
 What comes right after simulating a path?
 
-12:46.204 --> 12:47.290
+240
+00:12:46.204 --> 00:12:47.290
 Where do we look?
 
-12:47.290 --> 12:48.056
+241
+00:12:47.290 --> 00:12:48.056
 Paragraph 1.
 
-12:48.676 --> 12:50.281
+242
+00:12:48.676 --> 00:12:50.281
 So, what we need from the case.
 
-12:50.901 --> 12:55.163
+243
+00:12:50.901 --> 00:12:55.163
 Steps: simulate; cash flows; discount; average, from paragraph 1.
 
-12:56.333 --> 12:56.881
+244
+00:12:56.333 --> 00:12:56.881
 The rule.
 
-12:56.881 --> 12:59.256
+245
+00:12:56.881 --> 00:12:59.256
 Simulate, cash flow, discount, average.
 
-12:59.256 --> 13:01.388
+246
+00:12:59.256 --> 00:13:01.388
 And our numbers are right under it.
 
-13:02.008 --> 13:02.870
+247
+00:13:02.008 --> 00:13:02.870
 Your turn first.
 
-13:02.870 --> 13:06.964
+248
+00:13:02.870 --> 00:13:06.964
 Have a go with these numbers, then press play and we will check it together.
 
-13:10.084 --> 13:11.548
+249
+00:13:10.084 --> 00:13:11.548
 Right, here's how I'd work it.
 
-13:12.368 --> 13:14.968
+250
+00:13:12.368 --> 00:13:14.968
 First, step 1: simulate a path of rates.
 
-13:15.588 --> 13:18.680
+251
+00:13:15.588 --> 00:13:18.680
 Then, step 2: work out the cash flows on that path,
 
-13:18.680 --> 13:20.803
+252
+00:13:18.680 --> 00:13:20.803
 which is where prepayments come in.
 
-13:20.803 --> 13:22.500
+253
+00:13:20.803 --> 00:13:22.500
 Then discount, then average.
 
-13:23.670 --> 13:24.904
+254
+00:13:23.670 --> 00:13:24.904
 Which one would you pick?
 
-13:24.904 --> 13:26.533
+255
+00:13:24.904 --> 00:13:26.533
 Let us check each option in turn.
 
-13:28.353 --> 13:32.721
+256
+00:13:28.353 --> 00:13:32.721
 A is incorrect because averaging is the last step, after thousands of paths.
 
-13:33.341 --> 13:37.855
+257
+00:13:33.341 --> 00:13:37.855
 B is incorrect because discounting comes third, once the cash flows are known.
 
-13:38.475 --> 13:43.006
-C is correct because the cash flows must be worked out for each path before they
+258
+00:13:38.475 --> 00:13:41.307
+C is correct because the cash flows must be worked
 
-13:43.006 --> 13:44.025
-can be discounted.
+259
+00:13:41.307 --> 00:13:44.025
+out for each path before they can be discounted.
 
-13:44.645 --> 13:45.915
+260
+00:13:44.645 --> 00:13:45.915
 So the answer is C.
 
-13:46.535 --> 13:49.714
+261
+00:13:46.535 --> 00:13:49.714
 Remember it: Simulate, cash flow, discount, average.
 
-13:50.334 --> 13:51.658
+262
+00:13:50.334 --> 00:13:51.658
 Time: 10 seconds.
 
-13:53.428 --> 13:54.168
+263
+00:13:53.428 --> 00:13:54.168
 Question 6.
 
-13:54.168 --> 13:59.614
-The main reason the mortgage-backed security is valued by Monte Carlo rather than
+264
+00:13:54.168 --> 00:13:58.000
+The main reason the mortgage-backed security is valued by
 
-13:59.614 --> 14:01.833
-by listing every path is that: A,
+265
+00:13:58.000 --> 00:14:01.833
+Monte Carlo rather than by listing every path is that: A,
 
-14:01.833 --> 14:06.002
+266
+00:14:01.833 --> 00:14:06.002
 the number of possible monthly paths is far too large to list.
 
-14:06.002 --> 14:09.363
+267
+00:14:06.002 --> 00:14:09.363
 B, its cash flows are fixed, so no tree is needed.
 
-14:09.363 --> 14:12.927
+268
+00:14:09.363 --> 00:14:12.927
 C, Monte Carlo does not need a volatility assumption.
 
-14:13.547 --> 14:15.193
+269
+00:14:13.547 --> 00:14:15.193
 So what is it really asking?
 
-14:15.193 --> 14:18.309
+270
+00:14:15.193 --> 00:14:18.309
 How many paths would a 30-year monthly security have?
 
-14:18.929 --> 14:19.968
+271
+00:14:18.929 --> 00:14:19.968
 Where do we look?
 
-14:19.968 --> 14:20.702
+272
+00:14:19.968 --> 00:14:20.702
 Paragraph 2.
 
-14:21.322 --> 14:22.791
+273
+00:14:21.322 --> 00:14:22.791
 So, the numbers we need.
 
-14:23.411 --> 14:27.601
+274
+00:14:23.411 --> 00:14:27.601
 Security: 30 years, monthly, path-dependent, from paragraph 2.
 
-14:28.771 --> 14:29.797
+275
+00:14:28.771 --> 00:14:29.797
 The formula.
 
-14:29.797 --> 14:34.414
+276
+00:14:29.797 --> 00:14:34.414
 Paths = 2 to the power of N − 1 , with N = 360 months.
 
-14:34.414 --> 14:37.406
+277
+00:14:34.414 --> 00:14:37.406
 And our numbers are right under it.
 
-14:38.026 --> 14:38.888
+278
+00:14:38.026 --> 00:14:38.888
 Your turn first.
 
-14:38.888 --> 14:42.983
+279
+00:14:38.888 --> 00:14:42.983
 Have a go with these numbers, then press play and we will check it together.
 
-14:46.103 --> 14:47.566
+280
+00:14:46.103 --> 00:14:47.566
 Right, here's how I'd work it.
 
-14:48.386 --> 14:55.872
-First, 360 monthly cash flows means 2 to the power of 359 paths: far too many to
+281
+00:14:48.386 --> 00:14:52.129
+First, 360 monthly cash flows means 2 to
 
-14:55.872 --> 14:56.340
-list.
+282
+00:14:52.129 --> 00:14:56.340
+the power of 359 paths: far too many to list.
 
-14:56.960 --> 15:00.472
+283
+00:14:56.960 --> 00:15:00.472
 And the cash flows depend on the path, so a tree will not do.
 
-15:00.472 --> 15:01.451
+284
+00:15:00.472 --> 00:15:01.451
 Sample the paths.
 
-15:02.621 --> 15:03.855
+285
+00:15:02.621 --> 00:15:03.855
 Which one would you pick?
 
-15:03.855 --> 15:05.483
+286
+00:15:03.855 --> 00:15:05.483
 Let us check each option in turn.
 
-15:07.303 --> 15:12.752
-A is correct because with 360 monthly steps there are 2³⁵⁹ paths,
+287
+00:15:07.303 --> 00:15:10.908
+A is correct because with 360 monthly steps
 
-15:12.752 --> 15:15.016
-so they have to be sampled.
+288
+00:15:10.908 --> 00:15:15.016
+there are 2³⁵⁹ paths, so they have to be sampled.
 
-15:15.636 --> 15:20.596
-B is incorrect because the cash flows are not fixed: prepayments depend on the path
+289
+00:15:15.636 --> 00:15:18.743
+B is incorrect because the cash flows are not fixed:
 
-15:20.596 --> 15:21.134
-of rates.
+290
+00:15:18.743 --> 00:15:21.134
+prepayments depend on the path of rates.
 
-15:21.754 --> 15:27.066
-C is incorrect because Monte Carlo does need a volatility assumption to simulate
+291
+00:15:21.754 --> 00:15:24.676
+C is incorrect because Monte Carlo does need
 
-15:27.066 --> 15:27.730
-the paths.
+292
+00:15:24.676 --> 00:15:27.730
+a volatility assumption to simulate the paths.
 
-15:28.350 --> 15:29.609
+293
+00:15:28.350 --> 00:15:29.609
 So the answer is A.
 
-15:30.229 --> 15:32.351
+294
+00:15:30.229 --> 00:15:32.351
 Remember it: Too many paths: sample them.
 
-15:32.971 --> 15:34.421
+295
+00:15:32.971 --> 00:15:34.421
 Time: 15 seconds.
 
-15:36.191 --> 15:37.251
+296
+00:15:36.191 --> 00:15:37.251
 Question 7.
 
-15:37.251 --> 15:45.151
+297
+00:15:37.251 --> 00:15:45.151
 With 3,600 paths, the standard error of the estimate would be closest to: A, 0.05.
 
-15:45.151 --> 15:45.922
+298
+00:15:45.151 --> 00:15:45.922
 B, 0.10.
 
-15:45.922 --> 15:46.693
+299
+00:15:45.922 --> 00:15:46.693
 C, 0.20.
 
-15:47.313 --> 15:48.889
+300
+00:15:47.313 --> 00:15:48.889
 So what is it really asking?
 
-15:48.889 --> 15:52.434
+301
+00:15:48.889 --> 00:15:52.434
 Standard deviation over the square root of the number of paths.
 
-15:53.054 --> 15:54.128
+302
+00:15:53.054 --> 00:15:54.128
 Where do we look?
 
-15:54.128 --> 15:54.886
+303
+00:15:54.128 --> 00:15:54.886
 Paragraph 3.
 
-15:55.506 --> 15:56.975
+304
+00:15:55.506 --> 00:15:56.975
 So, the numbers we need.
 
-15:57.595 --> 16:00.531
+305
+00:15:57.595 --> 00:16:00.531
 Standard deviation: 6.0, from paragraph 3.
 
-16:01.151 --> 16:05.261
+306
+00:16:01.151 --> 00:16:05.261
 Paths: 900, then 3,600, from paragraph 3.
 
-16:06.431 --> 16:07.311
+307
+00:16:06.431 --> 00:16:07.311
 The formula.
 
-16:07.311 --> 16:10.390
+308
+00:16:07.311 --> 00:16:10.390
 Standard error = 6.0 ÷ √(number of paths).
 
-16:10.390 --> 16:12.955
+309
+00:16:10.390 --> 00:16:12.955
 And our numbers are right under it.
 
-16:13.575 --> 16:14.437
+310
+00:16:13.575 --> 00:16:14.437
 Your turn first.
 
-16:14.437 --> 16:18.532
+311
+00:16:14.437 --> 00:16:18.532
 Have a go with these numbers, then press play and we will check it together.
 
-16:21.652 --> 16:23.115
+312
+00:16:21.652 --> 00:16:23.115
 Right, here's how I'd work it.
 
-16:23.935 --> 16:28.396
+313
+00:16:23.935 --> 00:16:28.396
 First, 900 paths: 6.0 ÷ 30 = 0.20
 
-16:29.016 --> 16:32.727
+314
+00:16:29.016 --> 00:16:32.727
 Then, 3,600 paths: 6.0 ÷ 60 = 0.10.
 
-16:32.727 --> 16:36.756
+315
+00:16:32.727 --> 00:16:36.756
 Four times the paths halves the error.
 
-16:37.926 --> 16:39.160
+316
+00:16:37.926 --> 00:16:39.160
 Which one would you pick?
 
-16:39.160 --> 16:40.788
+317
+00:16:39.160 --> 00:16:40.788
 Let us check each option in turn.
 
-16:42.608 --> 16:48.085
+318
+00:16:42.608 --> 00:16:48.085
 A is incorrect because 0.05 would need 16 times the paths, not 4 times.
 
-16:48.705 --> 16:56.469
+319
+00:16:48.705 --> 00:16:56.469
 B is correct because 6.0 ÷ √3,600 = 6.0 ÷ 60 = 0.10.
 
-16:57.089 --> 17:01.934
+320
+00:16:57.089 --> 00:17:01.934
 C is incorrect because 0.20 is the standard error with 900 paths.
 
-17:02.554 --> 17:03.858
+321
+00:17:02.554 --> 00:17:03.858
 So the answer is B.
 
-17:04.478 --> 17:07.128
+322
+00:17:04.478 --> 00:17:07.128
 Remember it: Four times the paths, half the error.
 
-17:07.748 --> 17:09.107
+323
+00:17:07.748 --> 00:17:09.107
 Time: 30 seconds.
 
-17:10.877 --> 17:11.651
+324
+00:17:10.877 --> 00:17:11.651
 Question 8.
 
-17:11.651 --> 17:14.537
+325
+00:17:11.651 --> 00:17:14.537
 Which of Pennant’s statements is correct?
 
-17:14.537 --> 17:15.944
+326
+00:17:14.537 --> 00:17:15.944
 A, Statement 1 only.
 
-17:15.944 --> 17:17.352
+327
+00:17:15.944 --> 00:17:17.352
 B, Statement 2 only.
 
-17:17.352 --> 17:18.689
+328
+00:17:17.352 --> 00:17:18.689
 C, Both statements.
 
-17:19.309 --> 17:20.883
+329
+00:17:19.309 --> 00:17:20.883
 So what is it really asking?
 
-17:20.883 --> 17:22.569
+330
+00:17:20.883 --> 00:17:22.569
 Can it handle path dependence?
 
-17:22.569 --> 17:25.097
+331
+00:17:22.569 --> 00:17:25.097
 Does it still need fitting to the benchmarks?
 
-17:25.717 --> 17:26.862
+332
+00:17:25.717 --> 00:17:26.862
 Where do we look?
 
-17:26.862 --> 17:28.142
+333
+00:17:26.862 --> 00:17:28.142
 Paragraphs 5 and 6.
 
-17:28.762 --> 17:30.367
+334
+00:17:28.762 --> 00:17:30.367
 So, what we need from the case.
 
-17:30.987 --> 17:35.616
+335
+00:17:30.987 --> 00:17:35.616
 Statements: path dependence; fitting to benchmarks, from paragraphs 5 and 6.
 
-17:36.786 --> 17:37.315
+336
+00:17:36.786 --> 00:17:37.315
 The rule.
 
-17:37.315 --> 17:39.722
+337
+00:17:37.315 --> 00:17:39.722
 Drift adjustment keeps it arbitrage-free.
 
-17:39.722 --> 17:41.777
+338
+00:17:39.722 --> 00:17:41.777
 And our numbers are right under it.
 
-17:42.397 --> 17:43.259
+339
+00:17:42.397 --> 00:17:43.259
 Your turn first.
 
-17:43.259 --> 17:47.354
+340
+00:17:43.259 --> 00:17:47.354
 Have a go with these numbers, then press play and we will check it together.
 
-17:50.474 --> 17:51.937
+341
+00:17:50.474 --> 00:17:51.937
 Right, here's how I'd work it.
 
-17:52.757 --> 17:56.258
+342
+00:17:52.757 --> 00:17:56.258
 First, Statement 1: each path has its own cash flows,
 
-17:56.258 --> 17:58.437
+343
+00:17:56.258 --> 00:17:58.437
 so path dependence is no problem.
 
-17:58.437 --> 17:58.965
+344
+00:17:58.437 --> 00:17:58.965
 Correct.
 
-17:59.585 --> 18:04.012
-Then, Statement 2: without a drift adjustment the model would misprice the
+345
+00:17:59.585 --> 00:18:02.876
+Then, Statement 2: without a drift adjustment the model
 
-18:04.012 --> 18:06.106
-benchmarks and could be arbitraged.
+346
+00:18:02.876 --> 00:18:06.106
+would misprice the benchmarks and could be arbitraged.
 
-18:06.106 --> 18:06.704
+347
+00:18:06.106 --> 00:18:06.704
 Incorrect.
 
-18:07.874 --> 18:09.108
+348
+00:18:07.874 --> 00:18:09.108
 Which one would you pick?
 
-18:09.108 --> 18:10.737
+349
+00:18:09.108 --> 00:18:10.737
 Let us check each option in turn.
 
-18:12.557 --> 18:16.456
+350
+00:18:12.557 --> 00:18:16.456
 A is correct because Monte Carlo handles path-dependent cash flows,
 
-18:16.456 --> 18:19.249
+351
+00:18:16.456 --> 00:18:19.249
 but it still has to be fitted to the benchmarks.
 
-18:19.869 --> 18:25.102
-B is incorrect because Statement 2 is wrong: the drift adjustment fits the model to
+352
+00:18:19.869 --> 00:18:22.643
+B is incorrect because Statement 2 is wrong:
 
-18:25.102 --> 18:26.174
-benchmark prices.
+353
+00:18:22.643 --> 00:18:26.174
+the drift adjustment fits the model to benchmark prices.
 
-18:26.794 --> 18:29.329
+354
+00:18:26.794 --> 00:18:29.329
 C is incorrect because Statement 2 is wrong.
 
-18:29.949 --> 18:31.208
+355
+00:18:29.949 --> 00:18:31.208
 So the answer is A.
 
-18:31.828 --> 18:34.874
+356
+00:18:31.828 --> 00:18:34.874
 Remember it: The Monte Carlo version of calibrating.
 
-18:35.494 --> 18:36.872
+357
+00:18:35.494 --> 00:18:36.872
 Time: 20 seconds.
 
-18:37.492 --> 18:38.355
+358
+00:18:37.492 --> 00:18:38.355
 Still unsure?
 
-18:38.355 --> 18:42.335
+359
+00:18:38.355 --> 00:18:42.335
 Rewatch the Arbitrage-free lesson on monte Carlo simulation.
 
-18:44.105 --> 18:44.891
+360
+00:18:44.105 --> 00:18:44.891
 That's case 2.
 
-18:44.891 --> 18:46.745
+361
+00:18:44.891 --> 00:18:46.745
 Check your answers against these.
 
-18:47.365 --> 18:48.895
+362
+00:18:47.365 --> 00:18:48.895
 Here is what this case trained.
 
-18:51.065 --> 18:53.783
+363
+00:18:51.065 --> 00:18:53.783
 Simulate, cash flow, discount, average.
 
-18:53.783 --> 18:56.431
+364
+00:18:53.783 --> 00:18:56.431
 Pathwise valuation with sampled paths.
 
-18:57.051 --> 18:59.324
+365
+00:18:57.051 --> 00:18:59.324
 Drift adjustment: arbitrage-free.
 
-18:59.324 --> 19:00.908
+366
+00:18:59.324 --> 00:19:00.908
 Bounds: mean reversion.
 
-19:00.908 --> 19:02.698
+367
+00:19:00.908 --> 00:19:02.698
 Two adjustments, two jobs.
 
-19:03.318 --> 19:05.439
+368
+00:19:03.318 --> 00:19:05.439
 Precise is not the same as right.
 
-19:05.439 --> 19:08.331
+369
+00:19:05.439 --> 00:19:08.331
 More paths cut random error, not model error.
 
-19:08.951 --> 19:10.607
+370
+00:19:08.951 --> 00:19:10.607
 Too many paths: sample them.
 
-19:10.607 --> 19:13.445
+371
+00:19:10.607 --> 00:19:13.445
 Mortgage-backed securities are the classic case.
 
-19:14.065 --> 19:16.950
+372
+00:19:14.065 --> 00:19:16.950
 Next: LOS 9, term structure models.

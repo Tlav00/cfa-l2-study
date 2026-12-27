@@ -1,0 +1,473 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.415
+This is a rapid recall round, covering every pattern and
+
+2
+00:00:03.415 --> 00:00:06.946
+trap from the practice sets, with new numbers, all mixed up.
+
+3
+00:00:07.566 --> 00:00:08.097
+Part one.
+
+4
+00:00:08.097 --> 00:00:09.276
+Ten quick questions.
+
+5
+00:00:09.276 --> 00:00:10.279
+Don't solve them.
+
+6
+00:00:10.279 --> 00:00:12.756
+Just say the pattern, and your first move.
+
+7
+00:00:13.376 --> 00:00:13.928
+Part two.
+
+8
+00:00:13.928 --> 00:00:15.584
+Six tempting wrong answers.
+
+9
+00:00:15.584 --> 00:00:17.730
+Name the trap before it's revealed.
+
+10
+00:00:18.350 --> 00:00:19.014
+Why bother?
+
+11
+00:00:19.014 --> 00:00:22.695
+Mixing up question types forces you to choose the right tool,
+
+12
+00:00:22.695 --> 00:00:24.928
+which is exactly what the exam tests.
+
+13
+00:00:24.928 --> 00:00:27.643
+And watching this again in two or three days,
+
+14
+00:00:27.643 --> 00:00:30.117
+then a week later, is what makes it last.
+
+15
+00:00:31.487 --> 00:00:35.660
+A three-year zero-coupon bond trades at nought point eight eight nine oh.
+
+16
+00:00:35.660 --> 00:00:37.489
+What's the three-year spot rate?
+
+17
+00:00:37.489 --> 00:00:38.460
+Name the pattern.
+
+18
+00:00:43.600 --> 00:00:44.444
+Price to rate.
+
+19
+00:00:44.444 --> 00:00:48.964
+One over nought point eight eight nine, to the power of a third, minus one.
+
+20
+00:00:48.964 --> 00:00:50.110
+About four percent.
+
+21
+00:00:51.280 --> 00:00:54.367
+The five-year swap rate is three point four oh percent,
+
+22
+00:00:54.367 --> 00:00:57.678
+and the five-year government yield is three point one five.
+
+23
+00:01:02.818 --> 00:01:03.609
+Swap spread.
+
+24
+00:01:03.609 --> 00:01:07.235
+Swap rate minus government yield, at the same maturity.
+
+25
+00:01:07.235 --> 00:01:08.884
+Twenty-five basis points.
+
+26
+00:01:10.054 --> 00:01:14.597
+The two-year yield rises forty basis points, and the ten-year rises ten.
+
+27
+00:01:14.597 --> 00:01:15.859
+Name the curve move.
+
+28
+00:01:20.999 --> 00:01:21.833
+Name the move.
+
+29
+00:01:21.833 --> 00:01:24.217
+Direction first: yields are up, so bear.
+
+30
+00:01:24.217 --> 00:01:27.435
+Then the gap: the short end rose more, so it narrowed.
+
+31
+00:01:27.435 --> 00:01:28.388
+Bear flattening.
+
+32
+00:01:29.558 --> 00:01:34.565
+Spot rates are three point two percent for two years, and three point six for three.
+
+33
+00:01:34.565 --> 00:01:37.247
+Find the one-year rate starting in two years.
+
+34
+00:01:42.387 --> 00:01:43.437
+Spots to forward.
+
+35
+00:01:43.437 --> 00:01:46.094
+Three years at three point six has to match
+
+36
+00:01:46.094 --> 00:01:48.997
+two years at three point two, then the forward.
+
+37
+00:01:48.997 --> 00:01:51.035
+About four point four oh percent.
+
+38
+00:01:52.205 --> 00:01:55.455
+A pension fund that prefers twenty-year bonds buys
+
+39
+00:01:55.455 --> 00:01:58.964
+seven-year bonds, because they pay enough extra yield.
+
+40
+00:01:58.964 --> 00:02:00.199
+Which idea is this?
+
+41
+00:02:05.339 --> 00:02:06.063
+Which theory.
+
+42
+00:02:06.063 --> 00:02:08.793
+A favourite maturity, left when it's paid enough.
+
+43
+00:02:08.793 --> 00:02:10.186
+That's preferred habitat.
+
+44
+00:02:11.356 --> 00:02:15.727
+Par yields are one and a half percent for one year, and two point one for two.
+
+45
+00:02:15.727 --> 00:02:17.296
+Find the two-year spot rate.
+
+46
+00:02:22.436 --> 00:02:23.069
+Bootstrap.
+
+47
+00:02:23.069 --> 00:02:24.968
+A par bond is worth a hundred.
+
+48
+00:02:24.968 --> 00:02:30.220
+Value the coupon with the one-year rate, and the rest belongs to the final payment.
+
+49
+00:02:30.220 --> 00:02:32.245
+About two point one one percent.
+
+50
+00:02:33.415 --> 00:02:36.467
+You expect next year's one-year rate to be four percent.
+
+51
+00:02:36.467 --> 00:02:39.193
+The forward rate for next year is four and a half.
+
+52
+00:02:44.333 --> 00:02:45.553
+View versus forward.
+
+53
+00:02:45.553 --> 00:02:50.616
+Your view is below the forward, so bond prices should end up higher than priced in.
+
+54
+00:02:50.616 --> 00:02:51.226
+Go longer.
+
+55
+00:02:52.396 --> 00:02:56.612
+Swap discount factors are nought point nine seven oh nine for one year,
+
+56
+00:02:56.612 --> 00:02:59.224
+and nought point nine three nine oh for two.
+
+57
+00:02:59.224 --> 00:03:00.887
+Find the two-year swap rate.
+
+58
+00:03:06.027 --> 00:03:06.692
+Swap rate.
+
+59
+00:03:06.692 --> 00:03:11.949
+One minus the last discount factor, divided by the sum of the discount factors.
+
+60
+00:03:11.949 --> 00:03:14.278
+About three point one nine percent.
+
+61
+00:03:15.448 --> 00:03:19.398
+The government announces a big increase in long-dated bond issuance.
+
+62
+00:03:19.398 --> 00:03:20.909
+What happens to the curve?
+
+63
+00:03:26.049 --> 00:03:26.960
+View to curve.
+
+64
+00:03:26.960 --> 00:03:31.061
+More long-dated supply means investors want higher long yields.
+
+65
+00:03:31.061 --> 00:03:33.861
+The long end rises most: a bear steepening.
+
+66
+00:03:35.031 --> 00:03:37.606
+You're given key rate durations, and the two,
+
+67
+00:03:37.606 --> 00:03:40.696
+five and ten-year rates all move by different amounts.
+
+68
+00:03:45.836 --> 00:03:46.741
+Key rate moves.
+
+69
+00:03:46.741 --> 00:03:51.084
+Each duration times its own move, then add them up, and watch the signs.
+
+70
+00:03:52.254 --> 00:03:52.840
+Part two.
+
+71
+00:03:52.840 --> 00:03:53.753
+Spot the trap.
+
+72
+00:03:53.753 --> 00:03:56.750
+The question: find the two-year spot rate from
+
+73
+00:03:56.750 --> 00:03:59.878
+a zero priced at nought point nine four two six.
+
+74
+00:03:59.878 --> 00:04:02.875
+The tempting answer: six point oh nine percent
+
+75
+00:04:02.875 --> 00:04:05.612
+total growth, halved, three point oh four.
+
+76
+00:04:11.752 --> 00:04:12.980
+Forgot compounding.
+
+77
+00:04:12.980 --> 00:04:15.370
+Halving ignores interest on interest.
+
+78
+00:04:15.370 --> 00:04:18.730
+Take the square root instead: exactly three percent.
+
+79
+00:04:19.900 --> 00:04:22.264
+The question: the three-year swap spread.
+
+80
+00:04:22.264 --> 00:04:27.050
+The tempting answer: the five-year swap rate minus the three-year government yield.
+
+81
+00:04:33.190 --> 00:04:34.268
+Mixed maturities.
+
+82
+00:04:34.268 --> 00:04:36.678
+Always use the same maturity for both.
+
+83
+00:04:37.848 --> 00:04:40.392
+The question: the forward rate for year two.
+
+84
+00:04:40.392 --> 00:04:43.398
+The tempting answer was worked out using par yields.
+
+85
+00:04:49.538 --> 00:04:50.372
+Par for spot.
+
+86
+00:04:50.372 --> 00:04:52.746
+Forwards always come from spot rates.
+
+87
+00:04:52.746 --> 00:04:53.773
+Bootstrap first.
+
+88
+00:04:54.943 --> 00:04:59.180
+The question: the change in value when only the ten-year rate moves.
+
+89
+00:04:59.180 --> 00:05:01.922
+The tempting answer used the total duration.
+
+90
+00:05:08.062 --> 00:05:09.828
+Total for an uneven move.
+
+91
+00:05:09.828 --> 00:05:13.714
+Only one rate moved, so use only its key rate duration.
+
+92
+00:05:14.884 --> 00:05:18.367
+The question: the two-year yield falls fifty basis points,
+
+93
+00:05:18.367 --> 00:05:20.169
+and the ten-year falls twenty.
+
+94
+00:05:20.169 --> 00:05:21.010
+Name the move.
+
+95
+00:05:21.010 --> 00:05:23.231
+The tempting answer: bear steepening.
+
+96
+00:05:29.371 --> 00:05:30.331
+Wrong direction.
+
+97
+00:05:30.331 --> 00:05:32.489
+Yields fell, so it's bull, not bear.
+
+98
+00:05:32.489 --> 00:05:35.067
+The gap widened, so it's a bull steepening.
+
+99
+00:05:36.237 --> 00:05:36.820
+Last one.
+
+100
+00:05:36.820 --> 00:05:39.541
+The question: on a downward-sloping curve,
+
+101
+00:05:39.541 --> 00:05:42.456
+is the par rate above or below the spot rate?
+
+102
+00:05:42.456 --> 00:05:44.205
+The tempting answer: below.
+
+103
+00:05:50.345 --> 00:05:51.164
+Mirror image.
+
+104
+00:05:51.164 --> 00:05:53.433
+That's the rule for an upward curve.
+
+105
+00:05:53.433 --> 00:05:56.018
+On a downward curve, par sits above spot.
+
+106
+00:05:57.188 --> 00:05:59.567
+So, four habits to take into the exam.
+
+107
+00:06:00.187 --> 00:06:00.414
+One.
+
+108
+00:06:00.414 --> 00:06:03.245
+Before you solve anything, ask what pattern it is.
+
+109
+00:06:03.245 --> 00:06:05.057
+The cue words tell you the tool.
+
+110
+00:06:05.677 --> 00:06:05.905
+Two.
+
+111
+00:06:05.905 --> 00:06:09.264
+Before you choose an answer, ask which trap each option is.
+
+112
+00:06:09.884 --> 00:06:10.196
+Three.
+
+113
+00:06:10.196 --> 00:06:12.739
+If you were sure and got it wrong, write it down.
+
+114
+00:06:12.739 --> 00:06:16.009
+Those are the mistakes you'll remember best once they're fixed.
+
+115
+00:06:16.629 --> 00:06:17.159
+And four.
+
+116
+00:06:17.159 --> 00:06:17.926
+Space it out.
+
+117
+00:06:17.926 --> 00:06:21.524
+Come back to this in two or three days, then again next week.
+
+118
+00:06:21.524 --> 00:06:23.589
+That's the end of the practice set.

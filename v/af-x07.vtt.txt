@@ -1,1582 +1,2109 @@
 WEBVTT
 
-00:00.120 --> 00:03.857
+1
+00:00:00.120 --> 00:00:03.857
 Arbitrage-Free Valuation, LOS 7: exam cases.
 
-00:04.477 --> 00:09.683
-The LOS: describe pathwise valuation in a binomial interest rate framework and
+2
+00:00:04.477 --> 00:00:07.814
+The LOS: describe pathwise valuation in a binomial
 
-00:09.683 --> 00:15.023
-calculate the value of a fixed-income instrument given its cash flows along each
+3
+00:00:07.814 --> 00:00:11.285
+interest rate framework and calculate the value of a
 
-00:15.023 --> 00:15.357
-path.
+4
+00:00:11.285 --> 00:00:15.357
+fixed-income instrument given its cash flows along each path.
 
-00:15.977 --> 00:19.877
+5
+00:00:15.977 --> 00:00:19.877
 In plain words: list every route rates can take through the tree,
 
-00:19.877 --> 00:23.117
+6
+00:00:19.877 --> 00:00:23.117
 value the bond along each route, and take the average.
 
-00:23.117 --> 00:25.937
+7
+00:00:23.117 --> 00:00:25.937
 It gives the same answer as backward induction,
 
-00:25.937 --> 00:30.137
+8
+00:00:25.937 --> 00:00:30.137
 and it is the only way when cash flows depend on the route rates took.
 
-00:30.757 --> 00:35.456
+9
+00:00:30.757 --> 00:00:35.456
 First, the toolkit: every formula and rule you need, with memory tricks.
 
-00:35.456 --> 00:40.220
+10
+00:00:35.456 --> 00:00:40.220
 Then 3 full exam cases, four questions each, laid out like the real exam.
 
-00:40.220 --> 00:45.115
+11
+00:00:40.220 --> 00:00:45.115
 Do each case at exam pace, then I'll show you how to tackle every question.
 
-00:47.085 --> 00:48.515
+12
+00:00:47.085 --> 00:00:48.515
 Number of paths.
 
-00:48.515 --> 00:50.392
+13
+00:00:48.515 --> 00:00:50.392
 Three years: 4 paths.
 
-00:50.392 --> 00:51.643
+14
+00:00:50.392 --> 00:00:51.643
 Four years: 8.
 
-00:51.643 --> 00:52.984
+15
+00:00:51.643 --> 00:00:52.984
 Ten years: 512.
 
-00:53.604 --> 00:54.720
+16
+00:00:53.604 --> 00:00:54.720
 Value along a path.
 
-00:54.720 --> 00:59.067
+17
+00:00:54.720 --> 00:00:59.067
 Each cash flow is discounted by every rate it passes through on that path.
 
-00:59.687 --> 01:00.633
+18
+00:00:59.687 --> 00:01:00.633
 Pathwise value.
 
-01:00.633 --> 01:03.723
+19
+00:01:00.633 --> 00:01:03.723
 Each path is equally likely in the standard tree.
 
-01:04.893 --> 01:10.166
-Pathwise valuation and backward induction give the same value for any cash flows
+20
+00:01:04.893 --> 00:01:08.518
+Pathwise valuation and backward induction give the same
 
-01:10.166 --> 01:12.077
-that depend only on the node.
+21
+00:01:08.518 --> 00:01:12.077
+value for any cash flows that depend only on the node.
 
-01:12.077 --> 01:14.648
+22
+00:01:12.077 --> 00:01:14.648
 To remember it: Same tree, same answer.
 
-01:15.268 --> 01:19.464
-Up-down and down-up end at the same node, but they are different paths,
+23
+00:01:15.268 --> 00:01:17.691
+Up-down and down-up end at the same node,
 
-01:19.464 --> 01:21.828
-with a different year-1 rate on the way.
+24
+00:01:17.691 --> 00:01:21.828
+but they are different paths, with a different year-1 rate on the way.
 
-01:21.828 --> 01:24.901
+25
+00:01:21.828 --> 00:01:24.901
 To remember it: Same destination, different journey.
 
-01:25.521 --> 01:30.018
-When cash flows depend on the route, as with mortgage-backed securities,
+26
+00:01:25.521 --> 00:01:27.769
+When cash flows depend on the route,
 
-01:30.018 --> 01:31.704
-only pathwise methods work.
+27
+00:01:27.769 --> 00:01:31.704
+as with mortgage-backed securities, only pathwise methods work.
 
-01:31.704 --> 01:34.390
+28
+00:01:31.704 --> 00:01:34.390
 To remember it: History matters: use paths.
 
-01:35.010 --> 01:40.037
-The number of paths explodes, which is why long or monthly instruments need Monte
+29
+00:01:35.010 --> 00:01:36.810
+The number of paths explodes,
 
-01:40.037 --> 01:40.410
-Carlo.
+30
+00:01:36.810 --> 00:01:40.410
+which is why long or monthly instruments need Monte Carlo.
 
-01:40.410 --> 01:43.141
+31
+00:01:40.410 --> 00:01:43.141
 To remember it: Too many paths: sample them.
 
-01:43.761 --> 01:46.850
+32
+00:01:43.761 --> 00:01:46.850
 Do not average the rates first and then discount.
 
-01:46.850 --> 01:49.436
+33
+00:01:46.850 --> 00:01:49.436
 Value each path, then average the values.
 
-01:49.436 --> 01:52.589
+34
+00:01:49.436 --> 00:01:52.589
 To remember it: Average the values, not the rates.
 
-01:53.759 --> 01:57.266
+35
+00:01:53.759 --> 00:01:57.266
 When it says “how many paths”: 2 to the power of N − 1 .
 
-01:57.886 --> 02:02.175
-When it says “the value along the up-up path”: Discount through every rate on that
+36
+00:01:57.886 --> 00:02:00.292
+When it says “the value along the up-up path”:
 
-02:02.175 --> 02:02.436
-path.
+37
+00:02:00.292 --> 00:02:02.436
+Discount through every rate on that path.
 
-02:03.056 --> 02:06.524
+38
+00:02:03.056 --> 00:02:06.524
 When it says “the value of the bond”: Average of the path values.
 
-02:07.144 --> 02:11.577
-When it says “why mortgage-backed securities need paths”: Prepayments depend on the
+39
+00:02:07.144 --> 00:02:10.188
+When it says “why mortgage-backed securities need paths”:
 
-02:11.577 --> 02:12.484
-history of rates.
+40
+00:02:10.188 --> 00:02:12.484
+Prepayments depend on the history of rates.
 
-02:13.104 --> 02:17.719
-When it says “cash flows given along each path”: Use each path’s own cash flows,
+41
+00:02:13.104 --> 00:02:15.873
+When it says “cash flows given along each path”:
 
-02:17.719 --> 02:18.469
-then average.
+42
+00:02:15.873 --> 00:02:18.469
+Use each path’s own cash flows, then average.
 
-02:19.639 --> 02:25.434
-LOS 5: backward induction on the same tree gives the same value for node-based cash
+43
+00:02:19.639 --> 00:02:22.572
+LOS 5: backward induction on the same tree
 
-02:25.434 --> 02:25.853
-flows.
+44
+00:02:22.572 --> 00:02:25.853
+gives the same value for node-based cash flows.
 
-02:26.473 --> 02:31.852
+45
+00:02:26.473 --> 00:02:31.852
 LOS 8: Monte Carlo is pathwise valuation with randomly sampled paths.
 
-02:32.472 --> 02:36.019
+46
+00:02:32.472 --> 00:02:36.019
 Level I: mortgage-backed securities prepay when rates fall,
 
-02:36.019 --> 02:38.905
+47
+00:02:36.019 --> 00:02:38.905
 so their cash flows depend on the path of rates.
 
-02:39.525 --> 02:44.517
-Term Structure (FI1 LOS 1): discounting through a chain of one-year rates is the
+48
+00:02:39.525 --> 00:02:43.706
+Term Structure (FI1 LOS 1): discounting through a chain of one-year
 
-02:44.517 --> 02:47.450
-same idea as discounting through forward rates.
+49
+00:02:43.706 --> 00:02:47.450
+rates is the same idea as discounting through forward rates.
 
-02:48.620 --> 02:50.398
+50
+00:02:48.620 --> 00:02:50.398
 Case 1: Cardross Capital.
 
-02:50.398 --> 02:54.452
+51
+00:02:50.398 --> 00:02:54.452
 Questions 1 to 4, twelve points, 12 minutes at exam pace.
 
-02:55.072 --> 02:58.039
+52
+00:02:55.072 --> 00:02:58.039
 Read the four questions first, so you know what to hunt for.
 
-02:58.659 --> 03:02.285
+53
+00:02:58.659 --> 00:03:02.285
 Then read the case once, marking the numbers each question needs.
 
-03:02.905 --> 03:04.807
+54
+00:03:02.905 --> 00:03:04.807
 Budget 3 minutes a question.
 
-03:04.807 --> 03:09.495
+55
+00:03:04.807 --> 00:03:09.495
 A long calculation can take 4; a concept question should take 1 or 2.
 
-03:10.115 --> 03:11.436
+56
+00:03:10.115 --> 00:03:11.436
 Stuck after 4 minutes?
 
-03:11.436 --> 03:13.479
+57
+00:03:11.436 --> 00:03:13.479
 Pick your best answer and move on.
 
-03:13.479 --> 03:15.821
+58
+00:03:13.479 --> 00:03:15.821
 There is no penalty for a wrong answer.
 
-03:16.991 --> 03:18.091
+59
+00:03:16.991 --> 00:03:18.091
 Cardross Capital.
 
-03:18.091 --> 03:22.811
-Four paths through a tree, a bond valued along each, a tempting shortcut,
+60
+00:03:18.091 --> 00:03:21.453
+Four paths through a tree, a bond valued along each,
 
-03:22.811 --> 03:24.946
-and a count that grows very fast.
+61
+00:03:21.453 --> 00:03:24.946
+a tempting shortcut, and a count that grows very fast.
 
-03:25.566 --> 03:26.916
+62
+00:03:25.566 --> 00:03:26.916
 Read the whole case now.
 
-03:26.916 --> 03:29.618
+63
+00:03:26.916 --> 00:03:29.618
 Pause the video if you need longer on this page.
 
-03:32.288 --> 03:33.681
+64
+00:03:32.288 --> 00:03:33.681
 And the four questions.
 
-03:33.681 --> 03:37.074
+65
+00:03:33.681 --> 00:03:37.074
 Do them now, at exam pace: about 12 minutes for the set.
 
-03:38.244 --> 03:41.851
+66
+00:03:38.244 --> 00:03:41.851
 Here is the whole case and all four questions on one screen.
 
-03:41.851 --> 03:44.555
+67
+00:03:41.851 --> 00:03:44.555
 Pause the video now and do them at exam pace.
 
-03:44.555 --> 03:48.582
+68
+00:03:44.555 --> 00:03:48.582
 Write down your answers, and how sure you are, before you carry on.
 
-03:53.202 --> 03:53.474
+69
+00:03:53.202 --> 00:03:53.474
 Done?
 
-03:53.474 --> 03:57.066
+70
+00:03:53.474 --> 00:03:57.066
 Let's go through it together, the way you'd tackle it in the exam.
 
-03:58.536 --> 04:00.201
+71
+00:03:58.536 --> 00:04:00.201
 Let's read the case together.
 
-04:00.201 --> 04:03.820
+72
+00:04:00.201 --> 00:04:03.820
 As we go, I'll mark what matters, and which question it is for.
 
-04:04.840 --> 04:05.722
+73
+00:04:04.840 --> 00:04:05.722
 Paragraph 1.
 
-04:05.722 --> 04:07.852
+74
+00:04:05.722 --> 00:04:07.852
 Mark: 3-year government bond.
 
-04:07.852 --> 04:09.541
+75
+00:04:07.852 --> 00:04:09.541
 That is for Question 1.
 
-04:10.461 --> 04:14.273
+76
+00:04:10.461 --> 00:04:14.273
 Exhibit 1: all four paths, rates for years 0, 1 and 2.
 
-04:15.193 --> 04:19.190
+77
+00:04:15.193 --> 00:04:19.190
 Paragraph 2: a colleague’s shortcut, averaging the rates first.
 
-04:19.190 --> 04:20.206
+78
+00:04:19.190 --> 00:04:20.206
 Probably a trap.
 
-04:21.126 --> 04:21.997
+79
+00:04:21.126 --> 00:04:21.997
 Paragraph 4.
 
-04:21.997 --> 04:25.844
+80
+00:04:21.997 --> 00:04:25.844
 Mark: same value for this bond as backward induction.
 
-04:25.844 --> 04:27.513
+81
+00:04:25.844 --> 00:04:27.513
 That is for Question 4.
 
-04:28.433 --> 04:29.676
+82
+00:04:28.433 --> 00:04:29.676
 Paragraph 5.
 
-04:29.676 --> 04:31.540
+83
+00:04:29.676 --> 00:04:31.540
 Mark: 1,024 paths.
 
-04:31.540 --> 04:33.922
+84
+00:04:31.540 --> 00:04:33.922
 That is for Question 4.
 
-04:34.842 --> 04:36.498
+85
+00:04:34.842 --> 00:04:36.498
 That is everything we need.
 
-04:36.498 --> 04:38.093
+86
+00:04:36.498 --> 00:04:38.093
 Now, question by question.
 
-04:39.663 --> 04:40.499
+87
+00:04:39.663 --> 00:04:40.499
 Question 1.
 
-04:40.499 --> 04:44.070
+88
+00:04:40.499 --> 00:04:44.070
 The number of paths for Strang’s bond is: A, 3.
 
-04:44.070 --> 04:44.450
+89
+00:04:44.070 --> 00:04:44.450
 B, 4.
 
-04:44.450 --> 04:44.829
+90
+00:04:44.450 --> 00:04:44.829
 C, 8.
 
-04:45.449 --> 04:46.973
+91
+00:04:45.449 --> 00:04:46.973
 So what is it really asking?
 
-04:46.973 --> 04:49.040
+92
+00:04:46.973 --> 00:04:49.040
 How many up-or-down choices are there?
 
-04:49.660 --> 04:50.719
+93
+00:04:49.660 --> 00:04:50.719
 Where do we look?
 
-04:50.719 --> 04:52.339
+94
+00:04:50.719 --> 00:04:52.339
 Exhibit 1 and paragraph 1.
 
-04:52.959 --> 04:54.427
+95
+00:04:52.959 --> 00:04:54.427
 So, the numbers we need.
 
-04:55.047 --> 04:57.444
+96
+00:04:55.047 --> 00:04:57.444
 Bond: 3 years, from paragraph 1.
 
-04:58.614 --> 04:59.474
+97
+00:04:58.614 --> 00:04:59.474
 The formula.
 
-04:59.474 --> 05:01.839
+98
+00:04:59.474 --> 00:05:01.839
 Paths = 2 to the power of N − 1 .
 
-05:01.839 --> 05:04.348
+99
+00:05:01.839 --> 00:05:04.348
 And our numbers are right under it.
 
-05:04.968 --> 05:05.830
+100
+00:05:04.968 --> 00:05:05.830
 Your turn first.
 
-05:05.830 --> 05:09.925
+101
+00:05:05.830 --> 00:05:09.925
 Have a go with these numbers, then press play and we will check it together.
 
-05:13.045 --> 05:14.508
+102
+00:05:13.045 --> 00:05:14.508
 Right, here's how I'd work it.
 
-05:15.328 --> 05:19.957
+103
+00:05:15.328 --> 00:05:19.957
 First, rates are set at years 0, 1 and 2: two choices of up or down.
 
-05:20.577 --> 05:24.046
+104
+00:05:20.577 --> 00:05:24.046
 Then, 2 squared = 4 paths, as Exhibit 1 shows.
 
-05:25.216 --> 05:26.450
+105
+00:05:25.216 --> 00:05:26.450
 Which one would you pick?
 
-05:26.450 --> 05:28.078
+106
+00:05:26.450 --> 00:05:28.078
 Let us check each option in turn.
 
-05:29.898 --> 05:34.075
+107
+00:05:29.898 --> 00:05:34.075
 A is incorrect because 3 counts the nodes in year 2, not the routes to them.
 
-05:34.695 --> 05:40.368
+108
+00:05:34.695 --> 00:05:40.368
 B is correct because a 3-year bond has two up-or-down choices: 2² = 4 paths.
 
-05:40.988 --> 05:45.407
+109
+00:05:40.988 --> 00:05:45.407
 C is incorrect because 8 is 2³, the count for a 4-year bond.
 
-05:46.027 --> 05:47.331
+110
+00:05:46.027 --> 00:05:47.331
 So the answer is B.
 
-05:47.951 --> 05:50.725
+111
+00:05:47.951 --> 00:05:50.725
 Remember it: Same destination, different journey.
 
-05:51.345 --> 05:52.670
+112
+00:05:51.345 --> 00:05:52.670
 Time: 10 seconds.
 
-05:54.440 --> 05:55.794
+113
+00:05:54.440 --> 00:05:55.794
 Question 2.
 
-05:55.794 --> 06:04.165
+114
+00:05:55.794 --> 00:06:04.165
 The value of the bond along the up-up path is closest to: A, 101.10.
 
-06:04.165 --> 06:05.396
+115
+00:06:04.165 --> 00:06:05.396
 B, 102.85.
 
-06:05.396 --> 06:06.627
+116
+00:06:05.396 --> 00:06:06.627
 C, 104.43.
 
-06:07.247 --> 06:08.826
+117
+00:06:07.247 --> 00:06:08.826
 So what is it really asking?
 
-06:08.826 --> 06:12.267
+118
+00:06:08.826 --> 00:06:12.267
 Discount each cash flow through every rate on the up-up path.
 
-06:12.887 --> 06:13.872
+119
+00:06:12.887 --> 00:06:13.872
 Where do we look?
 
-06:13.872 --> 06:15.319
+120
+00:06:13.872 --> 00:06:15.319
 Exhibit 1, the up-up row.
 
-06:15.939 --> 06:17.407
+121
+00:06:15.939 --> 00:06:17.407
 So, the numbers we need.
 
-06:18.027 --> 06:25.322
+122
+00:06:18.027 --> 00:06:25.322
 Up-up rates: 1.8000%, 3.7368%, 5.4620%, from Exhibit 1.
 
-06:25.942 --> 06:28.560
+123
+00:06:25.942 --> 00:06:28.560
 Coupon: 4%, from paragraph 1.
 
-06:29.730 --> 06:31.697
+124
+00:06:29.730 --> 00:06:31.697
 The formula.
 
-06:31.697 --> 06:44.322
+125
+00:06:31.697 --> 00:06:44.322
 PV = 4 ÷ 1.018 + 4 ÷ (1.018 × 1.037368) + 104 ÷ (1.018 × 1.037368 × 1.05462).
 
-06:44.322 --> 06:50.061
+126
+00:06:44.322 --> 00:06:50.061
 And our numbers are right under it.
 
-06:50.681 --> 06:51.543
+127
+00:06:50.681 --> 00:06:51.543
 Your turn first.
 
-06:51.543 --> 06:55.637
+128
+00:06:51.543 --> 00:06:55.637
 Have a go with these numbers, then press play and we will check it together.
 
-06:58.757 --> 07:00.221
+129
+00:06:58.757 --> 00:07:00.221
 Right, here's how I'd work it.
 
-07:01.041 --> 07:03.392
+130
+00:07:01.041 --> 00:07:03.392
 Add the three and you get 101.10.
 
-07:03.392 --> 07:07.525
+131
+00:07:03.392 --> 00:07:07.525
 The brackets around each product matter on the calculator.
 
-07:08.145 --> 07:09.680
+132
+00:07:08.145 --> 00:07:09.680
 Then, = 101.10.
 
-07:09.680 --> 07:11.829
+133
+00:07:09.680 --> 00:07:11.829
 Store it in memory 1.
 
-07:12.999 --> 07:14.233
+134
+00:07:12.999 --> 00:07:14.233
 Which one would you pick?
 
-07:14.233 --> 07:15.861
+135
+00:07:14.233 --> 00:07:15.861
 Let us check each option in turn.
 
-07:17.681 --> 07:22.050
-A is correct because along the up-up path, the highest rates,
+136
+00:07:17.681 --> 00:07:20.689
+A is correct because along the up-up path,
 
-07:22.050 --> 07:23.841
-the bond is worth 101.10.
+137
+00:07:20.689 --> 00:07:23.841
+the highest rates, the bond is worth 101.10.
 
-07:24.461 --> 07:29.921
-B is incorrect because 102.85 is the average over all four paths,
+138
+00:07:24.461 --> 00:07:28.157
+B is incorrect because 102.85 is the average
 
-07:29.921 --> 07:31.602
-not the up-up value.
+139
+00:07:28.157 --> 00:07:31.602
+over all four paths, not the up-up value.
 
-07:32.222 --> 07:37.725
-C is incorrect because 104.43 is the value along the down-down path,
+140
+00:07:32.222 --> 00:07:35.621
+C is incorrect because 104.43 is the value
 
-07:37.725 --> 07:39.505
-with the lowest rates.
+141
+00:07:35.621 --> 00:07:39.505
+along the down-down path, with the lowest rates.
 
-07:40.125 --> 07:41.384
+142
+00:07:40.125 --> 00:07:41.384
 So the answer is A.
 
-07:42.004 --> 07:44.651
+143
+00:07:42.004 --> 00:07:44.651
 Remember it: Discount through every rate on the path.
 
-07:45.271 --> 07:46.580
+144
+00:07:45.271 --> 00:07:46.580
 Time: about a minute.
 
-07:48.350 --> 07:49.861
+145
+00:07:48.350 --> 00:07:49.861
 Question 3.
 
-07:49.861 --> 07:57.146
+146
+00:07:49.861 --> 00:07:57.146
 The value of the bond today is closest to: A, 102.44.
 
-07:57.146 --> 07:58.520
+147
+00:07:57.146 --> 00:07:58.520
 B, 102.84.
 
-07:58.520 --> 07:59.895
+148
+00:07:58.520 --> 00:07:59.895
 C, 102.85.
 
-08:00.515 --> 08:02.199
+149
+00:08:00.515 --> 00:08:02.199
 So what is it really asking?
 
-08:02.199 --> 08:04.846
+150
+00:08:02.199 --> 00:08:04.846
 Value all four paths and average the values.
 
-08:05.466 --> 08:06.518
+151
+00:08:05.466 --> 00:08:06.518
 Where do we look?
 
-08:06.518 --> 08:08.128
+152
+00:08:06.518 --> 00:08:08.128
 Exhibit 1 and paragraph 2.
 
-08:08.748 --> 08:10.216
+153
+00:08:08.748 --> 00:08:10.216
 So, the numbers we need.
 
-08:10.836 --> 08:14.044
+154
+00:08:10.836 --> 00:08:14.044
 All four paths: rates in Exhibit 1, from Exhibit 1.
 
-08:15.214 --> 08:16.555
+155
+00:08:15.214 --> 00:08:16.555
 The formula.
 
-08:16.555 --> 08:21.135
+156
+00:08:16.555 --> 00:08:21.135
 Value = (PV 1 + PV 2 + PV 3 + PV 4 ) ÷ 4.
 
-08:21.135 --> 08:25.044
+157
+00:08:21.135 --> 00:08:25.044
 And our numbers are right under it.
 
-08:25.664 --> 08:26.526
+158
+00:08:25.664 --> 00:08:26.526
 Your turn first.
 
-08:26.526 --> 08:30.621
+159
+00:08:26.526 --> 00:08:30.621
 Have a go with these numbers, then press play and we will check it together.
 
-08:33.741 --> 08:35.205
+160
+00:08:33.741 --> 00:08:35.205
 Right, here's how I'd work it.
 
-08:36.025 --> 08:45.225
+161
+00:08:36.025 --> 00:08:45.225
 First, path values: 101.0977, 102.4412, 103.4226, 104.4326
 
-08:45.845 --> 08:50.695
+162
+00:08:45.845 --> 00:08:50.695
 Then, average: 102.85, the same as backward induction.
 
-08:51.865 --> 08:53.099
+163
+00:08:51.865 --> 00:08:53.099
 Which one would you pick?
 
-08:53.099 --> 08:54.727
+164
+00:08:53.099 --> 00:08:54.727
 Let us check each option in turn.
 
-08:56.547 --> 09:02.334
+165
+00:08:56.547 --> 00:09:02.334
 A is incorrect because 102.44 is the value along just the up-down path.
 
-09:02.954 --> 09:08.492
-B is incorrect because 102.84 is the colleague’s shortcut: averaging the rates
+166
+00:09:02.954 --> 00:09:07.072
+B is incorrect because 102.84 is the colleague’s shortcut:
 
-09:08.492 --> 09:11.757
-first gives a slightly different, wrong value.
+167
+00:09:07.072 --> 00:09:11.757
+averaging the rates first gives a slightly different, wrong value.
 
-09:12.377 --> 09:18.143
+168
+00:09:12.377 --> 00:09:18.143
 C is correct because the average of the four path values is 102.85.
 
-09:18.763 --> 09:20.033
+169
+00:09:18.763 --> 00:09:20.033
 So the answer is C.
 
-09:20.653 --> 09:23.341
+170
+00:09:20.653 --> 00:09:23.341
 Remember it: Average the values, not the rates.
 
-09:23.961 --> 09:26.472
+171
+00:09:23.961 --> 00:09:26.472
 Time: about 3 minutes with all four paths.
 
-09:28.242 --> 09:29.039
+172
+00:09:28.242 --> 00:09:29.039
 Question 4.
 
-09:29.039 --> 09:31.934
+173
+00:09:29.039 --> 00:09:31.934
 Which of Strang’s statements is correct?
 
-09:31.934 --> 09:33.381
+174
+00:09:31.934 --> 00:09:33.381
 A, Statement 1 only.
 
-09:33.381 --> 09:34.829
+175
+00:09:33.381 --> 00:09:34.829
 B, Statement 2 only.
 
-09:34.829 --> 09:36.204
+176
+00:09:34.829 --> 00:09:36.204
 C, Both statements.
 
-09:36.824 --> 09:38.545
+177
+00:09:36.824 --> 00:09:38.545
 So what is it really asking?
 
-09:38.545 --> 09:39.836
+178
+00:09:38.545 --> 00:09:39.836
 Do the methods agree?
 
-09:39.836 --> 09:42.294
+179
+00:09:39.836 --> 00:09:42.294
 How many paths does a 10-year bond have?
 
-09:42.914 --> 09:44.018
+180
+00:09:42.914 --> 00:09:44.018
 Where do we look?
 
-09:44.018 --> 09:45.252
+181
+00:09:44.018 --> 00:09:45.252
 Paragraphs 4 and 5.
 
-09:45.872 --> 09:47.340
+182
+00:09:45.872 --> 00:09:47.340
 So, the numbers we need.
 
-09:47.960 --> 09:51.434
+183
+00:09:47.960 --> 00:09:51.434
 10-year paths: 2 to the power of 9 , from the path formula.
 
-09:52.604 --> 09:53.464
+184
+00:09:52.604 --> 00:09:53.464
 The formula.
 
-09:53.464 --> 09:55.830
+185
+00:09:53.464 --> 00:09:55.830
 Paths = 2 to the power of N − 1 .
 
-09:55.830 --> 09:58.339
+186
+00:09:55.830 --> 00:09:58.339
 And our numbers are right under it.
 
-09:58.959 --> 09:59.821
+187
+00:09:58.959 --> 00:09:59.821
 Your turn first.
 
-09:59.821 --> 10:03.915
+188
+00:09:59.821 --> 00:10:03.915
 Have a go with these numbers, then press play and we will check it together.
 
-10:07.035 --> 10:08.499
+189
+00:10:07.035 --> 00:10:08.499
 Right, here's how I'd work it.
 
-10:09.319 --> 10:14.079
+190
+00:10:09.319 --> 00:10:14.079
 First, Statement 1: backward induction gives 102.85 too.
 
-10:14.079 --> 10:14.759
+191
+00:10:14.079 --> 00:10:14.759
 Correct.
 
-10:15.379 --> 10:21.745
+192
+00:10:15.379 --> 00:10:21.745
 Then, Statement 2: 2 to the power of 9 = 512, not 1,024.
 
-10:21.745 --> 10:22.882
+193
+00:10:21.745 --> 00:10:22.882
 Incorrect.
 
-10:24.052 --> 10:25.286
+194
+00:10:24.052 --> 00:10:25.286
 Which one would you pick?
 
-10:25.286 --> 10:26.914
+195
+00:10:25.286 --> 00:10:26.914
 Let us check each option in turn.
 
-10:28.734 --> 10:33.573
+196
+00:10:28.734 --> 00:10:33.573
 A is correct because both methods average over the same tree,
 
-10:33.573 --> 10:36.746
+197
+00:10:33.573 --> 00:10:36.746
 while a 10-year bond has 2⁹ = 512 paths.
 
-10:37.366 --> 10:42.397
-B is incorrect because Statement 2 is wrong: 1,024 is 2¹⁰,
+198
+00:10:37.366 --> 00:10:41.182
+B is incorrect because Statement 2 is wrong:
 
-10:42.397 --> 10:44.999
-which uses N instead of N − 1.
+199
+00:10:41.182 --> 00:10:44.999
+1,024 is 2¹⁰, which uses N instead of N − 1.
 
-10:45.619 --> 10:48.155
+200
+00:10:45.619 --> 00:10:48.155
 C is incorrect because Statement 2 is wrong.
 
-10:48.775 --> 10:50.034
+201
+00:10:48.775 --> 00:10:50.034
 So the answer is A.
 
-10:50.654 --> 10:52.776
+202
+00:10:50.654 --> 00:10:52.776
 Remember it: Too many paths: sample them.
 
-10:53.396 --> 10:54.773
+203
+00:10:53.396 --> 00:10:54.773
 Time: 20 seconds.
 
-10:55.393 --> 10:56.226
+204
+00:10:55.393 --> 00:10:56.226
 Still unsure?
 
-10:56.226 --> 10:59.812
+205
+00:10:56.226 --> 00:10:59.812
 Rewatch the Arbitrage-free lesson on pathwise valuation.
 
-11:01.582 --> 11:02.368
+206
+00:11:01.582 --> 00:11:02.368
 That's case 1.
 
-11:02.368 --> 11:04.222
+207
+00:11:02.368 --> 00:11:04.222
 Check your answers against these.
 
-11:04.842 --> 11:06.372
+208
+00:11:04.842 --> 00:11:06.372
 Here is what this case trained.
 
-11:08.542 --> 11:10.090
+209
+00:11:08.542 --> 00:11:10.090
 Case 2: Wetherby Bank.
 
-11:10.090 --> 11:14.100
+210
+00:11:10.090 --> 00:11:14.100
 Questions 5 to 8, twelve points, 10 minutes at exam pace.
 
-11:14.720 --> 11:18.533
+211
+00:11:14.720 --> 00:11:18.533
 Same routine: questions first, then the case, 3 minutes a question.
 
-11:19.703 --> 11:20.588
+212
+00:11:19.703 --> 00:11:20.588
 Wetherby Bank.
 
-11:20.588 --> 11:25.579
-A four-year bond, one long path to work along, the reason mortgages need paths,
+213
+00:11:20.588 --> 00:11:23.494
+A four-year bond, one long path to work along,
 
-11:25.579 --> 11:28.106
-and two statements about what a path is.
+214
+00:11:23.494 --> 00:11:28.106
+the reason mortgages need paths, and two statements about what a path is.
 
-11:28.726 --> 11:30.076
+215
+00:11:28.726 --> 00:11:30.076
 Read the whole case now.
 
-11:30.076 --> 11:32.778
+216
+00:11:30.076 --> 00:11:32.778
 Pause the video if you need longer on this page.
 
-11:35.448 --> 11:36.847
+217
+00:11:35.448 --> 00:11:36.847
 And the four questions.
 
-11:36.847 --> 11:40.255
+218
+00:11:36.847 --> 00:11:40.255
 Do them now, at exam pace: about 10 minutes for the set.
 
-11:41.425 --> 11:45.031
+219
+00:11:41.425 --> 00:11:45.031
 Here is the whole case and all four questions on one screen.
 
-11:45.031 --> 11:47.736
+220
+00:11:45.031 --> 00:11:47.736
 Pause the video now and do them at exam pace.
 
-11:47.736 --> 11:51.763
+221
+00:11:47.736 --> 00:11:51.763
 Write down your answers, and how sure you are, before you carry on.
 
-11:56.383 --> 11:56.655
+222
+00:11:56.383 --> 00:11:56.655
 Done?
 
-11:56.655 --> 12:00.246
+223
+00:11:56.655 --> 00:12:00.246
 Let's go through it together, the way you'd tackle it in the exam.
 
-12:01.716 --> 12:03.382
+224
+00:12:01.716 --> 00:12:03.382
 Let's read the case together.
 
-12:03.382 --> 12:07.001
+225
+00:12:03.382 --> 00:12:07.001
 As we go, I'll mark what matters, and which question it is for.
 
-12:08.021 --> 12:09.103
+226
+00:12:08.021 --> 00:12:09.103
 Paragraph 1.
 
-12:09.103 --> 12:13.880
+227
+00:12:09.103 --> 00:12:13.880
 Mark: 4-year government bond; and 3.5% annual coupon.
 
-12:13.880 --> 12:16.585
+228
+00:12:13.880 --> 00:12:16.585
 That is for Questions 5 and 6.
 
-12:17.505 --> 12:19.769
+229
+00:12:17.505 --> 00:12:19.769
 Paragraph 2: one path, four rates.
 
-12:20.689 --> 12:23.217
+230
+00:12:20.689 --> 00:12:23.217
 Paragraph 3: mortgage-backed securities.
 
-12:23.217 --> 12:25.303
+231
+00:12:23.217 --> 00:12:25.303
 Think about why the path matters.
 
-12:26.223 --> 12:27.064
+232
+00:12:26.223 --> 00:12:27.064
 Paragraph 5.
 
-12:27.064 --> 12:28.606
+233
+00:12:27.064 --> 00:12:28.606
 Mark: different paths.
 
-12:28.606 --> 12:30.218
+234
+00:12:28.606 --> 00:12:30.218
 That is for Question 8.
 
-12:31.138 --> 12:31.921
+235
+00:12:31.138 --> 00:12:31.921
 Paragraph 6.
 
-12:31.921 --> 12:34.595
+236
+00:12:31.921 --> 00:12:34.595
 Mark: all of the rates it passes through.
 
-12:34.595 --> 12:36.096
+237
+00:12:34.595 --> 00:12:36.096
 That is for Question 8.
 
-12:37.016 --> 12:38.672
+238
+00:12:37.016 --> 00:12:38.672
 That is everything we need.
 
-12:38.672 --> 12:40.267
+239
+00:12:38.672 --> 00:12:40.267
 Now, question by question.
 
-12:41.837 --> 12:42.743
+240
+00:12:41.837 --> 00:12:42.743
 Question 5.
 
-12:42.743 --> 12:46.779
+241
+00:12:42.743 --> 00:12:46.779
 The number of paths for the 4-year bond is: A, 4.
 
-12:46.779 --> 12:47.191
+242
+00:12:46.779 --> 00:12:47.191
 B, 8.
 
-12:47.191 --> 12:47.685
+243
+00:12:47.191 --> 00:12:47.685
 C, 16.
 
-12:48.305 --> 12:49.953
+244
+00:12:48.305 --> 00:12:49.953
 So what is it really asking?
 
-12:49.953 --> 12:53.191
+245
+00:12:49.953 --> 00:12:53.191
 How many up-or-down choices for four annual cash flows?
 
-12:53.811 --> 12:54.897
+246
+00:12:53.811 --> 00:12:54.897
 Where do we look?
 
-12:54.897 --> 12:55.664
+247
+00:12:54.897 --> 00:12:55.664
 Paragraph 1.
 
-12:56.284 --> 12:57.752
+248
+00:12:56.284 --> 00:12:57.752
 So, the numbers we need.
 
-12:58.372 --> 13:00.719
+249
+00:12:58.372 --> 00:13:00.719
 Bond: 4 years, from paragraph 1.
 
-13:01.889 --> 13:02.821
+250
+00:13:01.889 --> 00:13:02.821
 The formula.
 
-13:02.821 --> 13:06.162
+251
+00:13:02.821 --> 00:13:06.162
 Paths = 2 to the power of N − 1 = 2 cubed .
 
-13:06.162 --> 13:08.882
+252
+00:13:06.162 --> 00:13:08.882
 And our numbers are right under it.
 
-13:09.502 --> 13:10.364
+253
+00:13:09.502 --> 00:13:10.364
 Your turn first.
 
-13:10.364 --> 13:14.458
+254
+00:13:10.364 --> 00:13:14.458
 Have a go with these numbers, then press play and we will check it together.
 
-13:17.578 --> 13:19.042
+255
+00:13:17.578 --> 00:13:19.042
 Right, here's how I'd work it.
 
-13:19.862 --> 13:24.020
+256
+00:13:19.862 --> 00:13:24.020
 First, rates are set at years 0 to 3: three up-or-down choices.
 
-13:24.640 --> 13:26.646
+257
+00:13:24.640 --> 00:13:26.646
 Then, 2 cubed = 8 paths.
 
-13:27.816 --> 13:29.050
+258
+00:13:27.816 --> 00:13:29.050
 Which one would you pick?
 
-13:29.050 --> 13:30.678
+259
+00:13:29.050 --> 00:13:30.678
 Let us check each option in turn.
 
-13:32.498 --> 13:35.924
+260
+00:13:32.498 --> 00:13:35.924
 A is incorrect because 4 is the count for a 3-year bond.
 
-13:36.544 --> 13:42.197
+261
+00:13:36.544 --> 00:13:42.197
 B is correct because four annual cash flows mean three choices: 2³ = 8 paths.
 
-13:42.817 --> 13:48.618
+262
+00:13:42.817 --> 00:13:48.618
 C is incorrect because 16 is 2⁴, which uses N instead of N − 1.
 
-13:49.238 --> 13:50.541
+263
+00:13:49.238 --> 00:13:50.541
 So the answer is B.
 
-13:51.161 --> 13:54.004
+264
+00:13:51.161 --> 00:13:54.004
 Remember it: Paths = 2 to the N minus one.
 
-13:54.624 --> 13:55.948
+265
+00:13:54.624 --> 00:13:55.948
 Time: 10 seconds.
 
-13:57.718 --> 13:59.060
+266
+00:13:57.718 --> 00:13:59.060
 Question 6.
 
-13:59.060 --> 14:08.332
+267
+00:13:59.060 --> 00:14:08.332
 The value of the bond along the path in paragraph 2 is closest to: A, 96.76.
 
-14:08.332 --> 14:09.430
+268
+00:14:08.332 --> 00:14:09.430
 B, 97.01.
 
-14:09.430 --> 14:10.650
+269
+00:14:09.430 --> 00:14:10.650
 C, 101.16.
 
-14:11.270 --> 14:12.893
+270
+00:14:11.270 --> 00:14:12.893
 So what is it really asking?
 
-14:12.893 --> 14:15.964
+271
+00:14:12.893 --> 00:14:15.964
 Discount each cash flow through every rate before it.
 
-14:16.584 --> 14:17.592
+272
+00:14:16.584 --> 00:14:17.592
 Where do we look?
 
-14:17.592 --> 14:18.718
+273
+00:14:17.592 --> 00:14:18.718
 Paragraphs 1 and 2.
 
-14:19.338 --> 14:20.807
+274
+00:14:19.338 --> 00:14:20.807
 So, the numbers we need.
 
-14:21.427 --> 14:28.410
+275
+00:14:21.427 --> 00:14:28.410
 Path rates: 2.0%, 2.9%, 3.6%, 4.4%, from paragraph 2.
 
-14:29.030 --> 14:32.308
+276
+00:14:29.030 --> 00:14:32.308
 Coupon: 3.5%, from paragraph 1.
 
-14:33.478 --> 14:35.583
+277
+00:14:33.478 --> 00:14:35.583
 The formula.
 
-14:35.583 --> 14:49.446
-PV = 3.5 ÷ 1.02 + 3.5 ÷ (1.02 × 1.029) + 3.5 ÷ (1.02 × 1.029 × 1.036) + 103.5 ÷
+278
+00:14:35.583 --> 00:14:45.059
+PV = 3.5 ÷ 1.02 + 3.5 ÷ (1.02 × 1.029) + 3.5 ÷ (1.02 ×
 
-14:49.446 --> 14:54.886
-(1.02 × 1.029 × 1.036 × 1.044).
+279
+00:14:45.059 --> 00:14:54.886
+1.029 × 1.036) + 103.5 ÷ (1.02 × 1.029 × 1.036 × 1.044).
 
-14:54.886 --> 15:01.028
+280
+00:14:54.886 --> 00:15:01.028
 And our numbers are right under it.
 
-15:01.648 --> 15:02.510
+281
+00:15:01.648 --> 00:15:02.510
 Your turn first.
 
-15:02.510 --> 15:06.605
+282
+00:15:02.510 --> 00:15:06.605
 Have a go with these numbers, then press play and we will check it together.
 
-15:09.725 --> 15:11.188
+283
+00:15:09.725 --> 00:15:11.188
 Right, here's how I'd work it.
 
-15:12.008 --> 15:20.554
+284
+00:15:12.008 --> 00:15:20.554
 First, growth factors: 1.02, 1.04958, 1.08736, 1.13521
 
-15:21.174 --> 15:32.726
+285
+00:15:21.174 --> 00:15:32.726
 Then, 3.4314 + 3.3347 + 3.2188 + 91.1726 = 101.16
 
-15:33.896 --> 15:35.130
+286
+00:15:33.896 --> 00:15:35.130
 Which one would you pick?
 
-15:35.130 --> 15:36.758
+287
+00:15:35.130 --> 00:15:36.758
 Let us check each option in turn.
 
-15:38.578 --> 15:46.040
+288
+00:15:38.578 --> 00:15:46.040
 A is incorrect because 96.76 discounts everything at the year-3 rate of 4.4%.
 
-15:46.660 --> 15:51.506
+289
+00:15:46.660 --> 00:15:51.506
 B is incorrect because 97.01 raises each year’s own rate to a power,
 
-15:51.506 --> 15:54.712
+290
+00:15:51.506 --> 00:15:54.712
 instead of chaining the rates along the path.
 
-15:55.332 --> 16:01.244
+291
+00:15:55.332 --> 00:16:01.244
 C is correct because chaining the four rates along the path gives 101.16.
 
-16:01.864 --> 16:03.134
+292
+00:16:01.864 --> 00:16:03.134
 So the answer is C.
 
-16:03.754 --> 16:06.401
+293
+00:16:03.754 --> 00:16:06.401
 Remember it: Discount through every rate on the path.
 
-16:07.021 --> 16:08.672
+294
+00:16:07.021 --> 00:16:08.672
 Time: about 90 seconds.
 
-16:10.442 --> 16:11.144
+295
+00:16:10.442 --> 00:16:11.144
 Question 7.
 
-16:11.144 --> 16:16.188
-Mortgage-backed securities are valued with paths rather than backward induction
+296
+00:16:11.144 --> 00:16:15.550
+Mortgage-backed securities are valued with paths rather than backward
 
-16:16.188 --> 16:19.828
-mainly because: A, their cash flows are fixed in advance.
+297
+00:16:15.550 --> 00:16:19.828
+induction mainly because: A, their cash flows are fixed in advance.
 
-16:19.828 --> 16:22.573
+298
+00:16:19.828 --> 00:16:22.573
 B, they have too few cash flows for a tree.
 
-16:22.573 --> 16:27.426
+299
+00:16:22.573 --> 00:16:27.426
 C, prepayments depend on the history of rates, not just where rates are now.
 
-16:28.046 --> 16:29.615
+300
+00:16:28.046 --> 00:16:29.615
 So what is it really asking?
 
-16:29.615 --> 16:32.977
+301
+00:16:29.615 --> 00:16:32.977
 What makes a mortgage pool’s cash flows depend on the route?
 
-16:33.597 --> 16:34.671
+302
+00:16:33.597 --> 00:16:34.671
 Where do we look?
 
-16:34.671 --> 16:35.429
+303
+00:16:34.671 --> 00:16:35.429
 Paragraph 3.
 
-16:36.049 --> 16:37.654
+304
+00:16:36.049 --> 00:16:37.654
 So, what we need from the case.
 
-16:38.274 --> 16:41.540
+305
+00:16:38.274 --> 00:16:41.540
 Question: why paths for mortgages, from paragraph 3.
 
-16:42.710 --> 16:43.232
+306
+00:16:42.710 --> 00:16:43.232
 The rule.
 
-16:43.232 --> 16:44.795
+307
+00:16:43.232 --> 00:16:44.795
 History matters: use paths.
 
-16:44.795 --> 16:46.823
+308
+00:16:44.795 --> 00:16:46.823
 And our numbers are right under it.
 
-16:47.443 --> 16:48.305
+309
+00:16:47.443 --> 00:16:48.305
 Your turn first.
 
-16:48.305 --> 16:52.399
+310
+00:16:48.305 --> 00:16:52.399
 Have a go with these numbers, then press play and we will check it together.
 
-16:55.519 --> 16:56.983
+311
+00:16:55.519 --> 00:16:56.983
 Right, here's how I'd work it.
 
-16:57.803 --> 17:02.840
-First, homeowners who refinanced when rates fell earlier are no longer there to
+312
+00:16:57.803 --> 00:17:00.864
+First, homeowners who refinanced when rates fell
 
-17:02.840 --> 17:03.860
-refinance again.
+313
+00:17:00.864 --> 00:17:03.860
+earlier are no longer there to refinance again.
 
-17:04.480 --> 17:07.884
+314
+00:17:04.480 --> 00:17:07.884
 So the cash flow at a node depends on how rates got there.
 
-17:07.884 --> 17:08.765
+315
+00:17:07.884 --> 00:17:08.765
 Path-dependent.
 
-17:09.935 --> 17:11.168
+316
+00:17:09.935 --> 00:17:11.168
 Which one would you pick?
 
-17:11.168 --> 17:12.797
+317
+00:17:11.168 --> 00:17:12.797
 Let us check each option in turn.
 
-17:14.617 --> 17:18.761
-A is incorrect because mortgage cash flows are not fixed: they change with
+318
+00:17:14.617 --> 00:17:17.809
+A is incorrect because mortgage cash flows are not fixed:
 
-17:18.761 --> 17:19.433
-prepayments.
+319
+00:17:17.809 --> 00:17:19.433
+they change with prepayments.
 
-17:20.053 --> 17:24.863
+320
+00:17:20.053 --> 00:17:24.863
 B is incorrect because mortgage pools have many monthly cash flows, not too few.
 
-17:25.483 --> 17:29.183
+321
+00:17:25.483 --> 00:17:29.183
 C is correct because prepayments depend on the path rates took,
 
-17:29.183 --> 17:31.298
+322
+00:17:29.183 --> 00:17:31.298
 which backward induction cannot see.
 
-17:31.918 --> 17:33.188
+323
+00:17:31.918 --> 00:17:33.188
 So the answer is C.
 
-17:33.808 --> 17:36.096
+324
+00:17:33.808 --> 00:17:36.096
 Remember it: History matters: use paths.
 
-17:36.716 --> 17:38.166
+325
+00:17:36.716 --> 00:17:38.166
 Time: 15 seconds.
 
-17:39.936 --> 17:40.720
+326
+00:17:39.936 --> 00:17:40.720
 Question 8.
 
-17:40.720 --> 17:43.927
+327
+00:17:40.720 --> 00:17:43.927
 Which of the manager’s statements is correct?
 
-17:43.927 --> 17:45.352
+328
+00:17:43.927 --> 00:17:45.352
 A, Statement 1 only.
 
-17:45.352 --> 17:46.778
+329
+00:17:45.352 --> 00:17:46.778
 B, Statement 2 only.
 
-17:46.778 --> 17:48.132
+330
+00:17:46.778 --> 00:17:48.132
 C, Both statements.
 
-17:48.752 --> 17:50.433
+331
+00:17:48.752 --> 00:17:50.433
 So what is it really asking?
 
-17:50.433 --> 17:52.715
+332
+00:17:50.433 --> 00:17:52.715
 Are up-down and down-up the same path?
 
-17:52.715 --> 17:54.697
+333
+00:17:52.715 --> 00:17:54.697
 How is each cash flow discounted?
 
-17:55.317 --> 17:56.462
+334
+00:17:55.317 --> 00:17:56.462
 Where do we look?
 
-17:56.462 --> 17:57.742
+335
+00:17:56.462 --> 00:17:57.742
 Paragraphs 5 and 6.
 
-17:58.362 --> 17:59.966
+336
+00:17:58.362 --> 00:17:59.966
 So, what we need from the case.
 
-18:00.586 --> 18:05.272
+337
+00:18:00.586 --> 00:18:05.272
 Statements: same node, different paths; discounting, from paragraphs 5 and 6.
 
-18:06.442 --> 18:06.980
+338
+00:18:06.442 --> 00:18:06.980
 The rule.
 
-18:06.980 --> 18:09.130
+339
+00:18:06.980 --> 00:18:09.130
 Same destination, different journey.
 
-18:09.130 --> 18:11.220
+340
+00:18:09.130 --> 00:18:11.220
 And our numbers are right under it.
 
-18:11.840 --> 18:12.702
+341
+00:18:11.840 --> 00:18:12.702
 Your turn first.
 
-18:12.702 --> 18:16.796
+342
+00:18:12.702 --> 00:18:16.796
 Have a go with these numbers, then press play and we will check it together.
 
-18:19.916 --> 18:21.380
+343
+00:18:19.916 --> 00:18:21.380
 Right, here's how I'd work it.
 
-18:22.200 --> 18:26.992
-First, Statement 1: they reach the same node with a different year-1 rate on the
+344
+00:18:22.200 --> 00:18:24.536
+First, Statement 1: they reach the same
 
-18:26.992 --> 18:27.231
-way.
+345
+00:18:24.536 --> 00:18:27.231
+node with a different year-1 rate on the way.
 
-18:27.231 --> 18:27.711
+346
+00:18:27.231 --> 00:18:27.711
 Correct.
 
-18:28.331 --> 18:32.344
+347
+00:18:28.331 --> 00:18:32.344
 Then, Statement 2: that is exactly how Question 6 was done.
 
-18:32.344 --> 18:32.888
+348
+00:18:32.344 --> 00:18:32.888
 Correct.
 
-18:34.058 --> 18:35.292
+349
+00:18:34.058 --> 00:18:35.292
 Which one would you pick?
 
-18:35.292 --> 18:36.920
+350
+00:18:35.292 --> 00:18:36.920
 Let us check each option in turn.
 
-18:38.740 --> 18:41.722
+351
+00:18:38.740 --> 00:18:41.722
 A is incorrect because Statement 2 is also correct.
 
-18:42.342 --> 18:45.426
+352
+00:18:42.342 --> 00:18:45.426
 B is incorrect because Statement 1 is also correct.
 
-18:46.046 --> 18:50.114
+353
+00:18:46.046 --> 00:18:50.114
 C is correct because paths that meet at a node still differ on the way,
 
-18:50.114 --> 18:53.666
+354
+00:18:50.114 --> 00:18:53.666
 and each cash flow is discounted through every rate before it.
 
-18:54.286 --> 18:55.556
+355
+00:18:54.286 --> 00:18:55.556
 So the answer is C.
 
-18:56.176 --> 18:58.951
+356
+00:18:56.176 --> 00:18:58.951
 Remember it: Same destination, different journey.
 
-18:59.571 --> 19:01.021
+357
+00:18:59.571 --> 00:19:01.021
 Time: 15 seconds.
 
-19:01.641 --> 19:02.473
+358
+00:19:01.641 --> 00:19:02.473
 Still unsure?
 
-19:02.473 --> 19:06.059
+359
+00:19:02.473 --> 00:19:06.059
 Rewatch the Arbitrage-free lesson on pathwise valuation.
 
-19:07.829 --> 19:08.616
+360
+00:19:07.829 --> 00:19:08.616
 That's case 2.
 
-19:08.616 --> 19:10.470
+361
+00:19:08.616 --> 00:19:10.470
 Check your answers against these.
 
-19:11.090 --> 19:12.619
+362
+00:19:11.090 --> 00:19:12.619
 Here is what this case trained.
 
-19:14.789 --> 19:16.674
+363
+00:19:14.789 --> 00:19:16.674
 Case 3: Halloway Partners.
 
-19:16.674 --> 19:20.880
+364
+00:19:16.674 --> 00:19:20.880
 Questions 9 to 12, twelve points, 12 minutes at exam pace.
 
-19:21.500 --> 19:25.314
+365
+00:19:21.500 --> 00:19:25.314
 Same routine: questions first, then the case, 3 minutes a question.
 
-19:26.484 --> 19:27.576
+366
+00:19:26.484 --> 00:19:27.576
 Halloway Partners.
 
-19:27.576 --> 19:30.913
+367
+00:19:27.576 --> 00:19:30.913
 A note whose principal depends on the route rates took,
 
-19:30.913 --> 19:33.157
+368
+00:19:30.913 --> 00:19:33.157
 so every path has its own cash flows.
 
-19:33.777 --> 19:35.128
+369
+00:19:33.777 --> 00:19:35.128
 Read the whole case now.
 
-19:35.128 --> 19:37.829
+370
+00:19:35.128 --> 00:19:37.829
 Pause the video if you need longer on this page.
 
-19:40.499 --> 19:41.893
+371
+00:19:40.499 --> 00:19:41.893
 And the four questions.
 
-19:41.893 --> 19:45.286
+372
+00:19:41.893 --> 00:19:45.286
 Do them now, at exam pace: about 12 minutes for the set.
 
-19:46.456 --> 19:50.062
+373
+00:19:46.456 --> 00:19:50.062
 Here is the whole case and all four questions on one screen.
 
-19:50.062 --> 19:52.767
+374
+00:19:50.062 --> 00:19:52.767
 Pause the video now and do them at exam pace.
 
-19:52.767 --> 19:56.794
+375
+00:19:52.767 --> 00:19:56.794
 Write down your answers, and how sure you are, before you carry on.
 
-20:01.414 --> 20:01.686
+376
+00:20:01.414 --> 00:20:01.686
 Done?
 
-20:01.686 --> 20:05.277
+377
+00:20:01.686 --> 00:20:05.277
 Let's go through it together, the way you'd tackle it in the exam.
 
-20:06.747 --> 20:08.413
+378
+00:20:06.747 --> 00:20:08.413
 Let's read the case together.
 
-20:08.413 --> 20:12.032
+379
+00:20:08.413 --> 00:20:12.032
 As we go, I'll mark what matters, and which question it is for.
 
-20:13.052 --> 20:16.916
+380
+00:20:13.052 --> 00:20:16.916
 Paragraph 2: the principal depends on what happened in year 1.
 
-20:16.916 --> 20:18.349
+381
+00:20:16.916 --> 00:20:18.349
 That’s path dependence.
 
-20:19.269 --> 20:21.489
+382
+00:20:19.269 --> 00:20:21.489
 Exhibit 1, paths of one-year rates.
 
-20:21.489 --> 20:23.964
+383
+00:20:21.489 --> 00:20:23.964
 We will need it for Questions 9 and 10.
 
-20:24.884 --> 20:28.029
+384
+00:20:24.884 --> 00:20:28.029
 Paragraph 3: without the feature it would be worth 100.
 
-20:28.949 --> 20:29.802
+385
+00:20:28.949 --> 00:20:29.802
 Paragraph 5.
 
-20:29.802 --> 20:32.433
+386
+00:20:29.802 --> 00:20:32.433
 Mark: depends on how rates got there.
 
-20:32.433 --> 20:34.140
+387
+00:20:32.433 --> 00:20:34.140
 That is for Question 12.
 
-20:35.060 --> 20:35.903
+388
+00:20:35.060 --> 00:20:35.903
 Paragraph 6.
 
-20:35.903 --> 20:39.416
+389
+00:20:35.903 --> 00:20:39.416
 Mark: gives the same value as the pathwise method.
 
-20:39.416 --> 20:41.103
+390
+00:20:39.416 --> 00:20:41.103
 That is for Question 12.
 
-20:42.023 --> 20:43.679
+391
+00:20:42.023 --> 00:20:43.679
 That is everything we need.
 
-20:43.679 --> 20:45.274
+392
+00:20:43.679 --> 00:20:45.274
 Now, question by question.
 
-20:46.844 --> 20:47.798
+393
+00:20:46.844 --> 00:20:47.798
 Question 9.
 
-20:47.798 --> 20:52.737
+394
+00:20:47.798 --> 00:20:52.737
 On how many of the four paths is the principal cut to 97?
 
-20:52.737 --> 20:53.170
+395
+00:20:52.737 --> 00:20:53.170
 A, 1.
 
-20:53.170 --> 20:53.603
+396
+00:20:53.170 --> 00:20:53.603
 B, 2.
 
-20:53.603 --> 20:54.037
+397
+00:20:53.603 --> 00:20:54.037
 C, 3.
 
-20:54.657 --> 20:56.255
+398
+00:20:54.657 --> 00:20:56.255
 So what is it really asking?
 
-20:56.255 --> 20:58.994
+399
+00:20:56.255 --> 00:20:58.994
 On which paths is the year-1 rate the upper one?
 
-20:59.614 --> 21:00.674
+400
+00:20:59.614 --> 00:21:00.674
 Where do we look?
 
-21:00.674 --> 21:02.296
+401
+00:21:00.674 --> 00:21:02.296
 Paragraph 2 and Exhibit 1.
 
-21:02.916 --> 21:04.385
+402
+00:21:02.916 --> 00:21:04.385
 So, the numbers we need.
 
-21:05.005 --> 21:08.994
+403
+00:21:05.005 --> 00:21:08.994
 Feature: cut if the year-1 rate is the upper one, from paragraph 2.
 
-21:10.164 --> 21:10.750
+404
+00:21:10.164 --> 00:21:10.750
 The rule.
 
-21:10.750 --> 21:13.350
+405
+00:21:10.750 --> 00:21:13.350
 Rate rises in year 1: up-up and up-down.
 
-21:13.350 --> 21:15.625
+406
+00:21:13.350 --> 00:21:15.625
 And our numbers are right under it.
 
-21:16.245 --> 21:17.107
+407
+00:21:16.245 --> 00:21:17.107
 Your turn first.
 
-21:17.107 --> 21:21.201
+408
+00:21:17.107 --> 00:21:21.201
 Have a go with these numbers, then press play and we will check it together.
 
-21:24.321 --> 21:25.785
+409
+00:21:24.321 --> 00:21:25.785
 Right, here's how I'd work it.
 
-21:26.605 --> 21:33.005
+410
+00:21:26.605 --> 00:21:33.005
 First, the upper year-1 rate is 3.7368%: it appears on the up-up and up-down paths.
 
-21:33.625 --> 21:35.609
+411
+00:21:33.625 --> 00:21:35.609
 So 2 paths repay 97.
 
-21:36.779 --> 21:38.012
+412
+00:21:36.779 --> 00:21:38.012
 Which one would you pick?
 
-21:38.012 --> 21:39.641
+413
+00:21:38.012 --> 00:21:39.641
 Let us check each option in turn.
 
-21:41.461 --> 21:46.201
-A is incorrect because the cut applies whenever the year-1 rate is the upper one,
+414
+00:21:41.461 --> 00:21:44.211
+A is incorrect because the cut applies whenever
 
-21:46.201 --> 21:47.254
-not only on up-up.
+415
+00:21:44.211 --> 00:21:47.254
+the year-1 rate is the upper one, not only on up-up.
 
-21:47.874 --> 21:52.766
+416
+00:21:47.874 --> 00:21:52.766
 B is correct because two paths, up-up and up-down, start with a rise in year 1.
 
-21:53.386 --> 21:58.633
-C is incorrect because the down-up path ends at the same node as up-down but did
+417
+00:21:53.386 --> 00:21:56.469
+C is incorrect because the down-up path ends at
 
-21:58.633 --> 21:59.880
-not rise in year 1.
+418
+00:21:56.469 --> 00:21:59.880
+the same node as up-down but did not rise in year 1.
 
-22:00.500 --> 22:01.803
+419
+00:22:00.500 --> 00:22:01.803
 So the answer is B.
 
-22:02.423 --> 22:05.198
+420
+00:22:02.423 --> 00:22:05.198
 Remember it: Same destination, different journey.
 
-22:05.818 --> 22:07.268
+421
+00:22:05.818 --> 00:22:07.268
 Time: 15 seconds.
 
-22:09.038 --> 22:10.415
+422
+00:22:09.038 --> 00:22:10.415
 Question 10.
 
-22:10.415 --> 22:18.338
+423
+00:22:10.415 --> 00:22:18.338
 The value of the note along the up-down path is closest to: A, 96.87.
 
-22:18.338 --> 22:19.371
+424
+00:22:18.338 --> 00:22:19.371
 B, 99.60.
 
-22:19.371 --> 22:20.519
+425
+00:22:19.371 --> 00:22:20.519
 C, 100.56.
 
-22:21.139 --> 22:23.177
+426
+00:22:21.139 --> 00:22:23.177
 So what is it really asking?
 
-22:23.177 --> 22:26.743
+427
+00:22:23.177 --> 00:22:26.743
 Up-down repays 97, so its final cash flow is 100.
 
-22:26.743 --> 22:28.490
+428
+00:22:26.743 --> 00:22:28.490
 Discount along the path.
 
-22:29.110 --> 22:30.146
+429
+00:22:29.110 --> 00:22:30.146
 Where do we look?
 
-22:30.146 --> 22:32.830
+430
+00:22:30.146 --> 00:22:32.830
 Exhibit 1, the up-down row, and paragraph 2.
 
-22:33.450 --> 22:34.919
+431
+00:22:33.450 --> 00:22:34.919
 So, the numbers we need.
 
-22:35.539 --> 22:43.025
+432
+00:22:35.539 --> 00:22:43.025
 Up-down rates: 1.8000%, 3.7368%, 3.9662%, from Exhibit 1.
 
-22:43.645 --> 22:48.509
+433
+00:22:43.645 --> 00:22:48.509
 Final cash flow: 97 + 3 = 100, from paragraph 2.
 
-22:49.679 --> 22:51.588
+434
+00:22:49.679 --> 00:22:51.588
 The formula.
 
-22:51.588 --> 23:03.995
+435
+00:22:51.588 --> 00:23:03.995
 PV = 3 ÷ 1.018 + 3 ÷ (1.018 × 1.037368) + 100 ÷ (1.018 × 1.037368 × 1.039662).
 
-23:03.995 --> 23:09.562
+436
+00:23:03.995 --> 00:23:09.562
 And our numbers are right under it.
 
-23:10.182 --> 23:11.044
+437
+00:23:10.182 --> 00:23:11.044
 Your turn first.
 
-23:11.044 --> 23:15.139
+438
+00:23:11.044 --> 00:23:15.139
 Have a go with these numbers, then press play and we will check it together.
 
-23:18.259 --> 23:19.722
+439
+00:23:18.259 --> 00:23:19.722
 Right, here's how I'd work it.
 
-23:20.542 --> 23:24.533
+440
+00:23:20.542 --> 00:23:24.533
 First, final cash flow: 97 + 3 = 100.
 
-23:25.153 --> 23:33.528
+441
+00:23:25.153 --> 00:23:33.528
 Then, 2.9470 + 2.8408 + 91.0808 = 96.87
 
-23:34.698 --> 23:35.932
+442
+00:23:34.698 --> 00:23:35.932
 Which one would you pick?
 
-23:35.932 --> 23:37.561
+443
+00:23:35.932 --> 00:23:37.561
 Let us check each option in turn.
 
-23:39.381 --> 23:46.518
+444
+00:23:39.381 --> 00:23:46.518
 A is correct because the up-down path repays only 97 plus the coupon, worth 96.87.
 
-23:47.138 --> 23:54.189
-B is incorrect because 99.60 is the up-down value of a plain 3% note that repays
+445
+00:23:47.138 --> 00:23:50.928
+B is incorrect because 99.60 is the up-down
 
-23:54.189 --> 23:54.541
-100.
+446
+00:23:50.928 --> 00:23:54.541
+value of a plain 3% note that repays 100.
 
-23:55.161 --> 24:01.354
+447
+00:23:55.161 --> 00:24:01.354
 C is incorrect because 100.56 is the down-up value, where the principal is not cut.
 
-24:01.974 --> 24:03.233
+448
+00:24:01.974 --> 00:24:03.233
 So the answer is A.
 
-24:03.853 --> 24:06.398
+449
+00:24:03.853 --> 00:24:06.398
 Remember it: Each path, its own cash flows.
 
-24:07.018 --> 24:08.327
+450
+00:24:07.018 --> 00:24:08.327
 Time: about a minute.
 
-24:10.097 --> 24:11.454
+451
+00:24:10.097 --> 00:24:11.454
 Question 11.
 
-24:11.454 --> 24:17.338
+452
+00:24:11.454 --> 00:24:17.338
 The value of the note today is closest to: A, 97.26.
 
-24:17.338 --> 24:18.356
+453
+00:24:17.338 --> 00:24:18.356
 B, 98.64.
 
-24:18.356 --> 24:19.488
+454
+00:24:18.356 --> 00:24:19.488
 C, 100.00.
 
-24:20.108 --> 24:21.750
+455
+00:24:20.108 --> 00:24:21.750
 So what is it really asking?
 
-24:21.750 --> 24:25.210
+456
+00:24:21.750 --> 00:24:25.210
 Average the four path values, each with its own cash flows.
 
-24:25.830 --> 24:26.923
+457
+00:24:25.830 --> 00:24:26.923
 Where do we look?
 
-24:26.923 --> 24:29.110
+458
+00:24:26.923 --> 00:24:29.110
 Paragraphs 2 and 3, and Exhibit 1.
 
-24:29.730 --> 24:31.199
+459
+00:24:29.730 --> 00:24:31.199
 So, the numbers we need.
 
-24:31.819 --> 24:37.807
+460
+00:24:31.819 --> 00:24:37.807
 Final cash flows: 100, 100, 103, 103, from paragraph 2.
 
-24:38.977 --> 24:39.741
+461
+00:24:38.977 --> 00:24:39.741
 The formula.
 
-24:39.741 --> 24:42.289
+462
+00:24:39.741 --> 00:24:42.289
 Value = average of the four path values.
 
-24:42.289 --> 24:44.519
+463
+00:24:42.289 --> 00:24:44.519
 And our numbers are right under it.
 
-24:45.139 --> 24:46.001
+464
+00:24:45.139 --> 00:24:46.001
 Your turn first.
 
-24:46.001 --> 24:50.096
+465
+00:24:46.001 --> 00:24:50.096
 Have a go with these numbers, then press play and we will check it together.
 
-24:53.216 --> 24:54.679
+466
+00:24:53.216 --> 00:24:54.679
 Right, here's how I'd work it.
 
-24:55.499 --> 25:04.374
+467
+00:24:55.499 --> 00:25:04.374
 First, path values: 95.5769, 96.8687, 100.5640, 101.5643
 
-25:04.994 --> 25:07.630
+468
+00:25:04.994 --> 00:25:07.630
 Then, average: 98.64
 
-25:08.800 --> 25:10.034
+469
+00:25:08.800 --> 00:25:10.034
 Which one would you pick?
 
-25:10.034 --> 25:11.663
+470
+00:25:10.034 --> 00:25:11.663
 Let us check each option in turn.
 
-25:13.483 --> 25:18.121
+471
+00:25:13.483 --> 00:25:18.121
 A is incorrect because 97.26 cuts the principal on every path,
 
-25:18.121 --> 25:21.414
+472
+00:25:18.121 --> 00:25:21.414
 not just the two where rates rose in year 1.
 
-25:22.034 --> 25:25.807
+473
+00:25:22.034 --> 00:25:25.807
 B is correct because averaging the four path values,
 
-25:25.807 --> 25:29.073
+474
+00:25:25.807 --> 00:25:29.073
 each with its own final payment, gives 98.64.
 
-25:29.693 --> 25:35.248
+475
+00:25:29.693 --> 00:25:35.248
 C is incorrect because 100 is the value of a plain 3% note, ignoring the cut.
 
-25:35.868 --> 25:37.172
+476
+00:25:35.868 --> 00:25:37.172
 So the answer is B.
 
-25:37.792 --> 25:40.336
+477
+00:25:37.792 --> 00:25:40.336
 Remember it: Each path, its own cash flows.
 
-25:40.956 --> 25:42.381
+478
+00:25:40.956 --> 00:25:42.381
 Time: about 2 minutes.
 
-25:44.151 --> 25:45.022
+479
+00:25:44.151 --> 00:25:45.022
 Question 12.
 
-25:45.022 --> 25:48.068
+480
+00:25:45.022 --> 00:25:48.068
 Which of Inchcape’s statements is correct?
 
-25:48.068 --> 25:49.518
+481
+00:25:48.068 --> 00:25:49.518
 A, Statement 1 only.
 
-25:49.518 --> 25:50.969
+482
+00:25:49.518 --> 00:25:50.969
 B, Statement 2 only.
 
-25:50.969 --> 25:52.347
+483
+00:25:50.969 --> 00:25:52.347
 C, Both statements.
 
-25:52.967 --> 25:54.595
+484
+00:25:52.967 --> 00:25:54.595
 So what is it really asking?
 
-25:54.595 --> 25:57.096
+485
+00:25:54.595 --> 00:25:57.096
 Can one node hold two different cash flows?
 
-25:57.096 --> 26:00.120
+486
+00:25:57.096 --> 00:26:00.120
 And can an average cash flow stand in for the paths?
 
-26:00.740 --> 26:01.860
+487
+00:26:00.740 --> 00:26:01.860
 Where do we look?
 
-26:01.860 --> 26:04.299
+488
+00:26:01.860 --> 00:26:04.299
 Paragraphs 5 and 6, with Question 11.
 
-26:04.919 --> 26:06.388
+489
+00:26:04.919 --> 00:26:06.388
 So, the numbers we need.
 
-26:07.008 --> 26:15.209
+490
+00:26:07.008 --> 00:26:15.209
 Values: pathwise 98.64; average cash flow 98.63, from Question 11 and paragraph 6.
 
-26:16.379 --> 26:16.901
+491
+00:26:16.379 --> 00:26:16.901
 The rule.
 
-26:16.901 --> 26:18.465
+492
+00:26:16.901 --> 00:26:18.465
 History matters: use paths.
 
-26:18.465 --> 26:20.492
+493
+00:26:18.465 --> 00:26:20.492
 And our numbers are right under it.
 
-26:21.112 --> 26:21.974
+494
+00:26:21.112 --> 00:26:21.974
 Your turn first.
 
-26:21.974 --> 26:26.068
+495
+00:26:21.974 --> 00:26:26.068
 Have a go with these numbers, then press play and we will check it together.
 
-26:29.188 --> 26:30.652
+496
+00:26:29.188 --> 00:26:30.652
 Right, here's how I'd work it.
 
-26:31.472 --> 26:34.974
+497
+00:26:31.472 --> 00:26:34.974
 First, Statement 1: at the middle year-2 node,
 
-26:34.974 --> 26:38.096
+498
+00:26:34.974 --> 00:26:38.096
 up-down repays 97 and down-up repays 100.
 
-26:38.096 --> 26:40.000
+499
+00:26:38.096 --> 00:26:40.000
 One node, two cash flows.
 
-26:40.000 --> 26:40.609
+500
+00:26:40.000 --> 00:26:40.609
 Correct.
 
-26:41.229 --> 26:47.663
-Then, Statement 2: the average cash flow at spot rates gives 98.63, not 98.64,
+501
+00:26:41.229 --> 00:26:46.755
+Then, Statement 2: the average cash flow at spot rates gives 98.63,
 
-26:47.663 --> 26:51.539
-because the cut comes with the high-rate paths.
+502
+00:26:46.755 --> 00:26:51.539
+not 98.64, because the cut comes with the high-rate paths.
 
-26:51.539 --> 26:52.364
+503
+00:26:51.539 --> 00:26:52.364
 Incorrect.
 
-26:53.534 --> 26:54.768
+504
+00:26:53.534 --> 00:26:54.768
 Which one would you pick?
 
-26:54.768 --> 26:56.396
+505
+00:26:54.768 --> 00:26:56.396
 Let us check each option in turn.
 
-26:58.216 --> 27:02.716
-A is correct because the note’s payment at the middle node depends on the route,
+506
+00:26:58.216 --> 00:27:01.197
+A is correct because the note’s payment at the middle
 
-27:02.716 --> 27:04.459
-so it needs pathwise valuation.
+507
+00:27:01.197 --> 00:27:04.459
+node depends on the route, so it needs pathwise valuation.
 
-27:05.079 --> 27:10.680
-B is incorrect because Statement 2 is wrong: the average cash flow gives 98.63,
+508
+00:27:05.079 --> 00:27:09.404
+B is incorrect because Statement 2 is wrong: the average cash
 
-27:10.680 --> 27:14.013
-since the cut falls on paths with higher rates.
+509
+00:27:09.404 --> 00:27:14.013
+flow gives 98.63, since the cut falls on paths with higher rates.
 
-27:14.633 --> 27:17.168
+510
+00:27:14.633 --> 00:27:17.168
 C is incorrect because Statement 2 is wrong.
 
-27:17.788 --> 27:19.047
+511
+00:27:17.788 --> 00:27:19.047
 So the answer is A.
 
-27:19.667 --> 27:21.955
+512
+00:27:19.667 --> 00:27:21.955
 Remember it: History matters: use paths.
 
-27:22.575 --> 27:24.243
+513
+00:27:22.575 --> 00:27:24.243
 Time: 45 seconds.
 
-27:24.863 --> 27:25.695
+514
+00:27:24.863 --> 00:27:25.695
 Still unsure?
 
-27:25.695 --> 27:29.281
+515
+00:27:25.695 --> 00:27:29.281
 Rewatch the Arbitrage-free lesson on pathwise valuation.
 
-27:31.051 --> 27:31.851
+516
+00:27:31.051 --> 00:27:31.851
 That's case 3.
 
-27:31.851 --> 27:33.734
+517
+00:27:31.851 --> 00:27:33.734
 Check your answers against these.
 
-27:34.354 --> 27:35.884
+518
+00:27:34.354 --> 00:27:35.884
 Here is what this case trained.
 
-27:38.054 --> 27:40.545
+519
+00:27:38.054 --> 00:27:40.545
 Paths = 2 to the power of N − 1 .
 
-27:40.545 --> 27:43.263
+520
+00:27:40.545 --> 00:27:43.263
 Same destination, different journey.
 
-27:43.883 --> 27:46.156
+521
+00:27:43.883 --> 00:27:46.156
 Discount through every rate on the path.
 
-27:46.156 --> 27:48.373
+522
+00:27:46.156 --> 00:27:48.373
 Then average the values, not the rates.
 
-27:48.993 --> 27:50.462
+523
+00:27:48.993 --> 00:27:50.462
 Same tree, same answer.
 
-27:50.462 --> 27:54.424
+524
+00:27:50.462 --> 00:27:54.424
 For node-based cash flows, paths and backward induction agree.
 
-27:55.044 --> 27:56.652
+525
+00:27:55.044 --> 00:27:56.652
 History matters: use paths.
 
-27:56.652 --> 28:01.178
+526
+00:27:56.652 --> 00:28:01.178
 Mortgages and path-dependent notes, and Monte Carlo when there are too many.
 
-28:01.798 --> 28:04.987
+527
+00:28:01.798 --> 00:28:04.987
 Next: LOS 8, Monte Carlo simulation.

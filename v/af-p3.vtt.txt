@@ -1,250 +1,325 @@
 WEBVTT
 
-00:00.120 --> 00:03.675
+1
+00:00:00.120 --> 00:00:03.675
 Another practice item set, this time on paths and models.
 
-00:04.295 --> 00:06.385
-Owen Clarke, at Redmere Capital,
+2
+00:00:04.295 --> 00:00:08.374
+Owen Clarke, at Redmere Capital, values a three-year government
 
-00:06.385 --> 00:11.022
-values a three-year government bond with a three percent annual coupon,
+3
+00:00:08.374 --> 00:00:11.871
+bond with a three percent annual coupon, path by path.
 
-00:11.022 --> 00:11.871
-path by path.
+4
+00:00:12.491 --> 00:00:15.088
+Exhibit one is his tree: two percent today;
 
-00:12.491 --> 00:17.312
-Exhibit one is his tree: two percent today; three point two and two point three
+5
+00:00:15.088 --> 00:00:18.349
+three point two and two point three seven at year one;
 
-00:17.312 --> 00:19.692
-seven at year one; four point nine two,
+6
+00:00:18.349 --> 00:00:22.819
+four point nine two, three point six four and two point seven at year two.
 
-00:19.692 --> 00:22.926
-three point six four and two point seven at year two.
-
-00:23.546 --> 00:26.252
+7
+00:00:23.439 --> 00:00:26.145
 He'll extend the tree to value a four-year bond.
 
-00:26.872 --> 00:30.426
+8
+00:00:26.765 --> 00:00:30.319
 And Redmere needs a term structure model with mean reversion,
 
-00:30.426 --> 00:33.339
+9
+00:00:30.319 --> 00:00:33.232
 and volatility that rises with the level of rates.
 
-00:33.959 --> 00:37.716
+10
+00:00:33.852 --> 00:00:37.609
 The case stays on the left, and your answers build up along the bottom.
 
-00:39.086 --> 00:39.933
+11
+00:00:38.979 --> 00:00:39.819
 Question one.
 
-00:39.933 --> 00:45.141
-The number of interest rate paths Clarke will need for the four-year bond is: A,
+12
+00:00:39.819 --> 00:00:42.402
+The number of interest rate paths Clarke
 
-00:45.141 --> 00:45.532
-eight.
+13
+00:00:42.402 --> 00:00:45.373
+will need for the four-year bond is: A, eight.
 
-00:45.532 --> 00:45.987
+14
+00:00:45.373 --> 00:00:45.825
 B, ten.
 
-00:45.987 --> 00:46.899
+15
+00:00:45.825 --> 00:00:46.729
 Or C, sixteen.
 
-00:47.519 --> 00:49.595
+16
+00:00:47.349 --> 00:00:49.425
 First, what type of question is this?
 
-00:49.595 --> 00:50.548
+17
+00:00:49.425 --> 00:00:50.379
 Name the pattern.
 
-00:55.688 --> 00:59.026
+18
+00:00:55.519 --> 00:00:58.706
 Now solve it, and say how sure you are: one, two or three.
 
-01:06.816 --> 01:08.946
+19
+00:01:06.496 --> 00:01:08.656
 Path count: two to the N minus one.
 
-01:09.566 --> 01:13.806
+20
+00:01:09.276 --> 00:01:13.516
 A four-year bond needs one-year rates at years zero, one, two and three.
 
-01:14.426 --> 01:17.082
+21
+00:01:14.136 --> 00:01:16.773
 That's three choices: two cubed, eight paths.
 
-01:17.082 --> 01:18.026
+22
+00:01:16.773 --> 00:01:17.711
 The answer is A.
 
-01:18.646 --> 01:22.908
+23
+00:01:18.331 --> 00:01:22.592
 B counts the nodes, one plus two plus three plus four, not the paths.
 
-01:22.908 --> 01:24.204
+24
+00:01:22.592 --> 00:01:23.889
 C is two to the four.
 
-01:24.824 --> 01:25.575
+25
+00:01:24.509 --> 00:01:25.260
 On the list.
 
-01:26.945 --> 01:27.794
+26
+00:01:26.630 --> 00:01:27.480
 Question two.
 
-01:27.794 --> 01:32.949
+27
+00:01:27.480 --> 00:01:32.644
 The value of the three-year bond along the path where rates fall and then rise,
 
-01:32.949 --> 01:36.343
+28
+00:01:32.644 --> 00:01:36.044
 down then up, is closest to: A, a hundred point two.
 
-01:36.343 --> 01:38.301
+29
+00:01:36.044 --> 00:01:38.005
 B, a hundred point five three.
 
-01:38.301 --> 01:40.389
+30
+00:01:38.005 --> 00:01:40.097
 Or C, a hundred point nine nine.
 
-01:41.009 --> 01:42.511
+31
+00:01:40.717 --> 00:01:42.219
 What type of question is it?
 
-01:47.651 --> 01:48.421
+32
+00:01:47.359 --> 00:01:48.128
 Now solve it.
 
-01:48.421 --> 01:49.427
+33
+00:01:48.128 --> 00:01:49.134
 How sure are you?
 
-02:05.217 --> 02:09.793
+34
+00:02:04.924 --> 00:02:09.413
 Value along one path: discount each cash flow through every rate on that path.
 
-02:10.413 --> 02:11.304
+35
+00:02:10.033 --> 00:02:10.925
 Down, then up.
 
-02:11.304 --> 02:14.742
+36
+00:02:10.925 --> 00:02:14.363
 From two percent, rates fall to two point three seven,
 
-02:14.742 --> 02:16.907
+37
+00:02:14.363 --> 00:02:16.527
 then rise to three point six four.
 
-02:17.527 --> 02:19.515
-So three over one point oh two,
+38
+00:02:17.147 --> 00:02:21.606
+So three over one point oh two, plus three over one point oh two times
 
-02:19.515 --> 02:23.878
-plus three over one point oh two times one point oh two three seven,
+39
+00:02:21.606 --> 00:02:26.065
+one point oh two three seven, plus a hundred and three over all three.
 
-02:23.878 --> 02:26.444
-plus a hundred and three over all three.
-
-02:27.064 --> 02:28.668
+40
+00:02:26.685 --> 00:02:28.288
 A hundred point nine nine.
 
-02:28.668 --> 02:29.655
+41
+00:02:28.288 --> 00:02:29.275
 The answer is C.
 
-02:30.275 --> 02:32.749
+42
+00:02:29.895 --> 00:02:32.370
 A is the other middle path, up then down.
 
-02:32.749 --> 02:36.009
+43
+00:02:32.370 --> 00:02:35.629
 B is the average of all four, which is question three.
 
-02:36.629 --> 02:37.380
+44
+00:02:36.249 --> 00:02:37.000
 On the list.
 
-02:38.750 --> 02:39.779
+45
+00:02:38.370 --> 00:02:39.410
 Question three.
 
-02:39.779 --> 02:44.994
-Using pathwise valuation, the value of the three-year bond is closest to: A,
+46
+00:02:39.410 --> 00:02:42.322
+Using pathwise valuation, the value of the
 
-02:44.994 --> 02:46.366
-a hundred point two.
+47
+00:02:42.322 --> 00:02:46.066
+three-year bond is closest to: A, a hundred point two.
 
-02:46.366 --> 02:48.425
+48
+00:02:46.066 --> 00:02:48.146
 B, a hundred point five three.
 
-02:48.425 --> 02:51.169
+49
+00:02:48.146 --> 00:02:50.919
 Or C, a hundred and one point eight six.
 
-02:51.789 --> 02:53.292
+50
+00:02:51.539 --> 00:02:53.041
 What type of question is it?
 
-02:58.432 --> 02:59.201
+51
+00:02:58.181 --> 00:02:58.950
 Now solve it.
 
-02:59.201 --> 03:00.207
+52
+00:02:58.950 --> 00:02:59.956
 How sure are you?
 
-03:21.997 --> 03:24.452
+53
+00:03:21.746 --> 00:03:24.118
 Pathwise: all four paths, then the average.
 
-03:25.072 --> 03:27.842
+54
+00:03:24.738 --> 00:03:27.498
 Up, up: ninety-nine point oh five one nine.
 
-03:27.842 --> 03:30.742
+55
+00:03:27.498 --> 00:03:30.386
 Up, down: a hundred point two oh three eight.
 
-03:31.362 --> 03:35.492
+56
+00:03:31.006 --> 00:03:35.159
 Down, up, from question two: a hundred point nine nine two three.
 
-03:35.492 --> 03:39.114
+57
+00:03:35.159 --> 00:03:38.801
 Down, down: a hundred and one point eight six three five.
 
-03:39.734 --> 03:42.498
+58
+00:03:39.421 --> 00:03:42.187
 Average the four: a hundred point five three.
 
-03:42.498 --> 03:43.481
+59
+00:03:42.187 --> 00:03:43.171
 The answer is B.
 
-03:44.101 --> 03:45.654
+60
+00:03:43.791 --> 00:03:45.344
 A and C are single paths.
 
-03:46.274 --> 03:47.025
+61
+00:03:45.964 --> 00:03:46.715
 On the list.
 
-03:48.395 --> 03:49.408
+62
+00:03:48.085 --> 00:03:49.096
 Question four.
 
-03:49.408 --> 03:55.052
+63
+00:03:49.096 --> 00:03:54.728
 The model that best meets Redmere's needs is the: A, Cox-Ingersoll-Ross model.
 
-03:55.052 --> 03:56.282
+64
+00:03:54.728 --> 00:03:55.955
 B, Vasicek model.
 
-03:56.282 --> 03:57.657
+65
+00:03:55.955 --> 00:03:57.327
 Or C, Ho-Lee model.
 
-03:58.277 --> 03:59.780
+66
+00:03:57.947 --> 00:03:59.449
 What type of question is it?
 
-04:04.920 --> 04:05.689
+67
+00:04:04.589 --> 00:04:05.359
 Now solve it.
 
-04:05.689 --> 04:06.695
+68
+00:04:05.359 --> 00:04:06.364
 How sure are you?
 
-04:16.485 --> 04:17.765
+69
+00:04:16.154 --> 00:04:17.435
 Model features again.
 
-04:18.385 --> 04:21.611
+70
+00:04:18.055 --> 00:04:21.281
 Mean reversion narrows it to C I R or Vasicek.
 
-04:22.231 --> 04:27.241
+71
+00:04:21.901 --> 00:04:26.928
 Volatility that rises with the level of rates means sigma root r: C I R.
 
-04:27.241 --> 04:28.354
+72
+00:04:26.928 --> 00:04:28.046
 The answer is A.
 
-04:28.974 --> 04:31.725
+73
+00:04:28.666 --> 00:04:31.417
 Vasicek mean-reverts with flat volatility.
 
-04:31.725 --> 04:33.625
+74
+00:04:31.417 --> 00:04:33.316
 Ho-Lee has no mean reversion.
 
-04:34.245 --> 04:34.996
+75
+00:04:33.936 --> 00:04:34.687
 On the list.
 
-04:36.366 --> 04:38.108
+76
+00:04:36.057 --> 00:04:37.800
 Redmere tested four things.
 
-04:38.108 --> 04:39.786
+77
+00:04:37.800 --> 00:04:39.477
 Counting paths, not nodes.
 
-04:40.406 --> 04:41.929
+78
+00:04:40.097 --> 00:04:41.620
 Valuing along one path.
 
-04:42.549 --> 04:43.934
+79
+00:04:42.240 --> 00:04:43.626
 Averaging every path.
 
-04:44.554 --> 04:48.923
+80
+00:04:44.246 --> 00:04:48.615
 And picking C I R for mean reversion with rising volatility.
 
-04:48.923 --> 04:50.307
+81
+00:04:48.615 --> 00:04:49.998
 Next, rapid recall.
