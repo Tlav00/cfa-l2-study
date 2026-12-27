@@ -1,0 +1,331 @@
+WEBVTT
+
+00:00.120 --> 00:03.766
+This is a rapid recall round on arbitrage-free valuation.
+
+00:03.766 --> 00:08.179
+Every pattern and trap in the module, with new numbers, all mixed up.
+
+00:08.799 --> 00:09.330
+Part one.
+
+00:09.330 --> 00:10.509
+Ten quick questions.
+
+00:10.509 --> 00:11.512
+Don't solve them.
+
+00:11.512 --> 00:13.989
+Just say the pattern, and your first move.
+
+00:14.609 --> 00:15.161
+Part two.
+
+00:15.161 --> 00:16.817
+Six tempting wrong answers.
+
+00:16.817 --> 00:18.964
+Name the trap before it's revealed.
+
+00:19.584 --> 00:22.929
+Mixing question types forces you to pick the right tool,
+
+00:22.929 --> 00:24.662
+which is what the exam tests.
+
+00:24.662 --> 00:27.649
+Watch this again in a few days, then a week later.
+
+00:29.019 --> 00:33.380
+A two-year five percent bond trades at a hundred and four point eight.
+
+00:33.380 --> 00:38.301
+Discounted at the spot curve, its cash flows are worth a hundred and four point
+
+00:38.301 --> 00:38.986
+three five.
+
+00:38.986 --> 00:40.045
+Name the pattern.
+
+00:45.185 --> 00:46.314
+An arbitrage check.
+
+00:46.314 --> 00:50.234
+The price is above the value, so sell the bond and buy the strips,
+
+00:50.234 --> 00:52.550
+for nought point four five per hundred.
+
+00:53.720 --> 00:57.999
+Par rates are one and a half percent for one year, and two point two for two.
+
+00:57.999 --> 00:59.555
+Find the two-year spot rate.
+
+01:04.695 --> 01:05.650
+Bootstrapping.
+
+01:05.650 --> 01:11.244
+A hundred and two point two over one plus S two squared equals a hundred minus two
+
+01:11.244 --> 01:13.768
+point two over one point oh one five.
+
+01:13.768 --> 01:16.293
+Two point two oh seven eight percent.
+
+01:17.463 --> 01:21.133
+Spot rates are two percent for one year and two point eight for two.
+
+01:21.133 --> 01:23.454
+What's the one-year rate, one year forward?
+
+01:28.594 --> 01:29.847
+Forward from spots.
+
+01:29.847 --> 01:33.407
+One point oh two eight squared, over one point oh two,
+
+01:33.407 --> 01:36.573
+minus one: three point six oh six three percent.
+
+01:37.743 --> 01:42.354
+The lower rate at year one is two point six percent, and sigma is ten percent.
+
+01:42.354 --> 01:43.654
+What's the upper rate?
+
+01:48.794 --> 01:49.841
+Adjacent nodes.
+
+01:49.841 --> 01:52.564
+Two point six times e to the two sigma,
+
+01:52.564 --> 01:57.242
+two times nought point one: three point one seven five six percent.
+
+01:58.412 --> 02:03.583
+Two adjacent rates at year two are four point five and three point three percent.
+
+02:03.583 --> 02:05.946
+What volatility does the tree assume?
+
+02:11.086 --> 02:12.515
+Sigma from two rates.
+
+02:12.515 --> 02:16.461
+The natural log of four point five over three point three,
+
+02:16.461 --> 02:19.660
+divided by two: fifteen point five one percent.
+
+02:20.830 --> 02:23.322
+From a node at three point one percent,
+
+02:23.322 --> 02:27.986
+the bond is worth ninety-nine point two up and a hundred point four down.
+
+02:27.986 --> 02:29.200
+The coupon is four.
+
+02:29.200 --> 02:30.606
+What's the node value?
+
+02:35.746 --> 02:36.948
+Backward induction.
+
+02:36.948 --> 02:41.818
+Half of ninety-nine point two plus four, plus a hundred point four plus four,
+
+02:41.818 --> 02:45.549
+all over one point oh three one: a hundred point six eight.
+
+02:46.719 --> 02:50.478
+A six-year bond is valued path by path in a binomial tree.
+
+02:50.478 --> 02:53.006
+How many interest rate paths are there?
+
+02:58.146 --> 02:58.842
+Path count.
+
+02:58.842 --> 03:01.562
+Two to the six minus one: thirty-two paths.
+
+03:02.732 --> 03:07.215
+A Monte Carlo model values a benchmark bond at ninety-nine point six,
+
+03:07.215 --> 03:09.424
+but its market price is a hundred.
+
+03:09.424 --> 03:10.658
+What do you change?
+
+03:15.798 --> 03:16.556
+Calibration.
+
+03:16.556 --> 03:19.460
+Add a drift adjustment to the simulated rates,
+
+03:19.460 --> 03:22.617
+until the model prices the benchmark at a hundred.
+
+03:23.787 --> 03:28.678
+A model pulls rates back to a long-run level, and rates can go below zero.
+
+03:28.678 --> 03:29.471
+Which model?
+
+03:34.611 --> 03:35.637
+Model features.
+
+03:35.637 --> 03:40.905
+Mean reversion with constant volatility, so rates can turn negative: Vasicek.
+
+03:42.075 --> 03:46.964
+Your tree values the three-year par bond at a hundred point four two, not a hundred.
+
+03:46.964 --> 03:49.117
+What do you do to the year-two rates?
+
+03:54.257 --> 03:55.548
+Calibrating the tree.
+
+03:55.548 --> 03:58.436
+The value's too high, so the rates are too low.
+
+03:58.436 --> 04:02.985
+Raise them, keeping the sigma spacing, until the bond prices at a hundred.
+
+04:04.155 --> 04:06.913
+Adjacent rates are four and three percent.
+
+04:06.913 --> 04:07.767
+What's sigma?
+
+04:07.767 --> 04:10.919
+The tempting answer: the log of four over three,
+
+04:10.919 --> 04:13.481
+twenty-eight point seven seven percent.
+
+04:13.481 --> 04:14.400
+Name the trap.
+
+04:20.540 --> 04:21.816
+Forgetting to halve.
+
+04:21.816 --> 04:24.050
+Adjacent nodes sit two sigma apart,
+
+04:24.050 --> 04:27.433
+so divide by two: fourteen point three eight percent.
+
+04:28.603 --> 04:32.811
+The lower year-one rate is two percent, and sigma is twenty percent.
+
+04:32.811 --> 04:33.740
+The upper rate?
+
+04:33.740 --> 04:38.568
+The tempting answer: two times e to the nought point two, two point four four.
+
+04:44.708 --> 04:46.027
+Using e to the sigma.
+
+04:46.027 --> 04:49.419
+It's e to the two sigma: two point nine eight percent.
+
+04:50.589 --> 04:55.540
+The next values are a hundred point two and a hundred and one, the coupon is three,
+
+04:55.540 --> 04:57.867
+and the rate is two and a half percent.
+
+04:57.867 --> 05:00.791
+The tempting answer: ninety-eight point one five.
+
+05:06.931 --> 05:08.328
+Leaving out the coupon.
+
+05:08.328 --> 05:12.096
+Add it to both values first: a hundred and one point oh seven.
+
+05:13.266 --> 05:15.978
+A bond trades at a hundred and one point five,
+
+05:15.978 --> 05:19.102
+and its strips are worth a hundred and one point one.
+
+05:19.102 --> 05:22.286
+The tempting answer: buy the bond and sell the strips.
+
+05:28.426 --> 05:29.193
+The direction.
+
+05:29.193 --> 05:33.741
+The bond is the dear one, so sell it and buy the strips, keeping nought point four.
+
+05:34.911 --> 05:37.785
+Sigma rises from ten to twenty-five percent.
+
+05:37.785 --> 05:40.659
+What happens to an option-free bond's value?
+
+05:40.659 --> 05:44.513
+The tempting answer: it goes up, because the tree is wider.
+
+05:50.653 --> 05:51.406
+Volatility.
+
+05:51.406 --> 05:52.501
+Nothing changes.
+
+05:52.501 --> 05:55.718
+A calibrated tree still matches the spot curve,
+
+05:55.718 --> 05:58.387
+so an option-free bond keeps its value.
+
+05:59.557 --> 06:03.361
+The Monte Carlo paths go from five hundred to five thousand.
+
+06:03.361 --> 06:06.657
+The tempting answer: the value is now more accurate.
+
+06:12.797 --> 06:14.149
+Precise isn't accurate.
+
+06:14.149 --> 06:17.853
+More paths shrink the standard error, but if the model's wrong,
+
+06:17.853 --> 06:19.264
+the value's still wrong.
+
+06:20.434 --> 06:20.950
+To recap.
+
+06:20.950 --> 06:25.658
+Arbitrage compares the price with the spot-curve value, and you sell the dear one.
+
+06:26.278 --> 06:28.628
+Tree nodes sit e to the two sigma apart,
+
+06:28.628 --> 06:32.447
+and the tree is calibrated when the par bonds price at a hundred.
+
+06:33.067 --> 06:36.724
+Node values: the average of the next values plus the coupon,
+
+06:36.724 --> 06:38.552
+discounted at the node's rate.
+
+06:39.173 --> 06:44.474
+And watch the traps: halving sigma, e to the two sigma, the coupon, the direction,
+
+06:44.474 --> 06:45.443
+and volatility.
+
+06:45.443 --> 06:49.064
+Rewatch this in a few days, then try the question pages.

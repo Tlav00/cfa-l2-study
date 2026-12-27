@@ -1,0 +1,325 @@
+WEBVTT
+
+00:00.120 --> 00:02.599
+A practice item set, with new numbers.
+
+00:02.599 --> 00:05.274
+Four questions on one case, at exam pace.
+
+00:05.894 --> 00:10.869
+Priya Shah, at Ashworth Pension, builds a binomial tree for government bonds,
+
+00:10.869 --> 00:13.002
+with eighteen percent volatility.
+
+00:13.622 --> 00:17.357
+Exhibit one is the par curve: two and a half percent for one year,
+
+00:17.357 --> 00:20.753
+three percent for two years, and three point four for three.
+
+00:21.373 --> 00:23.508
+Exhibit two is the calibrated tree,
+
+00:23.508 --> 00:26.620
+with one rate missing: the higher rate at year one.
+
+00:27.240 --> 00:32.591
+She values Bond K, a three-year government bond with a five percent annual coupon.
+
+00:32.591 --> 00:34.157
+And she makes two notes.
+
+00:34.157 --> 00:38.791
+One: Bond K's value from the tree equals its value from the spot rates.
+
+00:38.791 --> 00:43.881
+Two: the middle year-two rate equals the one-year forward rate for year three.
+
+00:44.501 --> 00:48.259
+The case stays on the left, and your answers build up along the bottom.
+
+00:49.629 --> 00:50.604
+Question one.
+
+00:50.604 --> 00:55.330
+The two-year spot rate implied by Exhibit one is closest to: A,
+
+00:55.330 --> 00:57.505
+two point seven five percent.
+
+00:57.505 --> 00:58.780
+B, three percent.
+
+00:58.780 --> 01:02.006
+Or C, three point oh oh seven five percent.
+
+01:02.626 --> 01:04.701
+First, what type of question is this?
+
+01:04.701 --> 01:05.655
+Name the pattern.
+
+01:10.795 --> 01:14.133
+Now solve it, and say how sure you are: one, two or three.
+
+01:27.923 --> 01:32.600
+This is bootstrapping: solve the two-year par bond for one plus S two squared.
+
+01:33.220 --> 01:36.653
+The two-year par bond pays three, then a hundred and three,
+
+01:36.653 --> 01:38.108
+and it's worth a hundred.
+
+01:38.108 --> 01:42.588
+The first payment is discounted at the one-year rate, two and a half percent.
+
+01:43.208 --> 01:47.675
+Three over one point oh two five is two point nine two six eight.
+
+01:47.675 --> 01:53.241
+So one plus S two squared is a hundred and three over ninety-seven point oh seven
+
+01:53.241 --> 01:56.334
+three two: one point oh six one oh five five.
+
+01:56.954 --> 02:01.687
+Take the square root and subtract one: three point oh oh seven five percent.
+
+02:01.687 --> 02:02.683
+The answer is C.
+
+02:03.303 --> 02:04.804
+A averages the par rates.
+
+02:04.804 --> 02:09.848
+B assumes the spot rate equals the par rate, which it doesn't once the curve slopes.
+
+02:10.468 --> 02:11.219
+On the list.
+
+02:12.589 --> 02:13.492
+Question two.
+
+02:13.492 --> 02:18.011
+The missing higher year-one rate in Exhibit two is closest to: A,
+
+02:18.011 --> 02:20.653
+three point four six five one percent.
+
+02:20.653 --> 02:23.711
+B, three point nine three six three percent.
+
+02:23.711 --> 02:26.839
+Or C, four point one four eight five percent.
+
+02:27.459 --> 02:28.962
+What type of question is it?
+
+02:34.102 --> 02:34.871
+Now solve it.
+
+02:34.871 --> 02:35.877
+How sure are you?
+
+02:47.667 --> 02:50.567
+Neighbouring rates again: times e to the two sigma.
+
+02:51.187 --> 02:55.232
+Sigma is eighteen percent, so two sigma is nought point three six,
+
+02:55.232 --> 02:59.644
+and e to the nought point three six is one point four three three three.
+
+03:00.264 --> 03:05.231
+Times the lower rate, two point eight nine four three: four point one four eight
+
+03:05.231 --> 03:06.038
+five percent.
+
+03:06.038 --> 03:07.032
+The answer is C.
+
+03:07.032 --> 03:08.770
+Store it for question three.
+
+03:09.390 --> 03:10.932
+A uses e to the sigma.
+
+03:10.932 --> 03:13.455
+B multiplies by one point three six.
+
+03:14.074 --> 03:14.825
+On the list.
+
+03:16.195 --> 03:17.220
+Question three.
+
+03:17.220 --> 03:21.523
+Using the completed tree, the value of Bond K is closest to: A,
+
+03:21.523 --> 03:23.709
+a hundred and four point oh two.
+
+03:23.709 --> 03:26.237
+B, a hundred and four point five two.
+
+03:26.237 --> 03:29.106
+Or C, a hundred and four point eight four.
+
+03:29.726 --> 03:31.228
+What type of question is it?
+
+03:36.368 --> 03:37.137
+Now solve it.
+
+03:37.137 --> 03:38.143
+How sure are you?
+
+03:59.933 --> 04:02.979
+This is backward induction, with the rate from question two.
+
+04:03.599 --> 04:06.314
+Year two: a hundred and five, over each rate.
+
+04:06.314 --> 04:10.958
+Ninety-nine point one three two eight, a hundred point eight three six three,
+
+04:10.958 --> 04:13.733
+and a hundred and two point oh five nine nine.
+
+04:14.353 --> 04:19.392
+Year one, upper: average the top two, ninety-nine point nine eight four five,
+
+04:19.392 --> 04:23.188
+add five, divide by one point oh four one four eight five.
+
+04:23.188 --> 04:25.478
+A hundred point eight oh two seven.
+
+04:25.478 --> 04:29.078
+Lower: a hundred and three point four five three eight.
+
+04:29.698 --> 04:34.254
+Today: average those, add five, divide by one point oh two five.
+
+04:34.254 --> 04:37.386
+A hundred and four point five one five four.
+
+04:37.386 --> 04:38.525
+The answer is B.
+
+04:39.895 --> 04:43.227
+On the calculator: year two into memories one to three,
+
+04:43.227 --> 04:45.651
+year one into four and five, then today.
+
+04:46.271 --> 04:48.765
+A values one path only, up then down.
+
+04:48.765 --> 04:54.092
+C is what you get with question two's trap rate, three point four six five one.
+
+04:54.712 --> 04:55.463
+On the list.
+
+04:56.833 --> 04:57.800
+Question four.
+
+04:57.800 --> 05:00.079
+Which of Shah's notes is correct?
+
+05:00.079 --> 05:01.253
+A, note one only.
+
+05:01.253 --> 05:02.427
+B, note two only.
+
+05:02.427 --> 05:03.600
+Or C, both notes.
+
+05:04.220 --> 05:05.723
+What type of question is it?
+
+05:10.863 --> 05:11.632
+Now solve it.
+
+05:11.632 --> 05:12.638
+How sure are you?
+
+05:24.428 --> 05:25.856
+Two facts about the tree.
+
+05:26.476 --> 05:27.082
+Step one.
+
+05:27.082 --> 05:30.451
+Bond K is option-free, and the tree is calibrated,
+
+05:30.451 --> 05:33.483
+so its tree value equals its spot-rate value.
+
+05:33.483 --> 05:34.696
+Note one is right.
+
+05:35.316 --> 05:35.916
+Step two.
+
+05:35.916 --> 05:41.319
+Bootstrap the three-year spot rate the same way as question one: three point four
+
+05:41.319 --> 05:42.720
+one nine six percent.
+
+05:42.720 --> 05:46.922
+Then the forward rate for year three is one plus S three cubed,
+
+05:46.922 --> 05:51.525
+over one plus S two squared: four point two four eight seven percent.
+
+05:52.145 --> 05:52.856
+Step three.
+
+05:52.856 --> 05:57.901
+The middle year-two rate is four point one two nine two: close to the forward,
+
+05:57.901 --> 05:58.807
+but not equal.
+
+05:58.807 --> 05:59.971
+Note two is wrong.
+
+05:59.971 --> 06:01.006
+The answer is A.
+
+06:01.626 --> 06:05.560
+B and C fall for the idea that the middle rate is the forward rate.
+
+06:05.560 --> 06:09.905
+The rates spread around the forward, but the middle one isn't equal to it.
+
+06:10.525 --> 06:11.276
+On the list.
+
+06:12.646 --> 06:14.307
+Ashworth tested four things.
+
+06:14.307 --> 06:15.849
+Bootstrapping a spot rate.
+
+06:16.469 --> 06:19.852
+A missing rate, times e to the two sigma, stored for later.
+
+06:20.472 --> 06:22.463
+Backward induction, using memories.
+
+06:23.083 --> 06:27.050
+And two tree facts: a calibrated tree matches the spot rates,
+
+06:27.050 --> 06:30.626
+and the middle rate is close to the forward, not equal.
+
+06:30.626 --> 06:32.122
+Next, another item set.

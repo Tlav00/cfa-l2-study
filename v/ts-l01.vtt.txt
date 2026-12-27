@@ -1,0 +1,409 @@
+WEBVTT
+
+00:00.120 --> 00:01.766
+Say you're fixing a mortgage.
+
+00:01.766 --> 00:03.752
+A one-year fix costs three percent.
+
+00:04.232 --> 00:06.781
+A two-year fix costs three and a half percent.
+
+00:07.261 --> 00:08.329
+Here's the question.
+
+00:08.329 --> 00:11.744
+What is the lender really charging you for year two, on its own?
+
+00:12.224 --> 00:13.676
+It isn't three and a half.
+
+00:13.676 --> 00:15.910
+Let's work it out with a hundred pounds.
+
+00:17.180 --> 00:17.668
+Route one.
+
+00:17.668 --> 00:21.279
+You lock a hundred pounds away for two years, at three and a half percent.
+
+00:21.758 --> 00:25.620
+After two years, it's grown to a hundred and seven pounds, twelve pence.
+
+00:26.100 --> 00:26.608
+Route two.
+
+00:26.608 --> 00:29.303
+You lock it away for just one year, at three percent.
+
+00:29.303 --> 00:31.947
+After a year, you've got a hundred and three pounds.
+
+00:32.427 --> 00:35.498
+Then you roll it on for year two, at a rate you agree today.
+
+00:35.978 --> 00:38.222
+Both routes start and end on the same day,
+
+00:38.222 --> 00:40.519
+so they have to finish with the same money.
+
+00:40.519 --> 00:44.633
+Otherwise traders would borrow one way and invest the other, for free profit.
+
+00:45.113 --> 00:49.626
+So year two has to turn a hundred and three pounds into a hundred and seven twelve.
+
+00:49.626 --> 00:51.258
+That's growth of four percent.
+
+00:51.738 --> 00:53.694
+That four percent is the forward rate.
+
+00:53.694 --> 00:56.630
+The one-year rate, starting in one year, locked in today.
+
+00:56.630 --> 00:59.308
+You'll see it called the one-year, one-year forward.
+
+01:00.678 --> 01:02.848
+Here's the same idea as a formula.
+
+01:03.328 --> 01:05.974
+On the left, two years at the two-year spot rate.
+
+01:05.974 --> 01:09.969
+On the right, one year at the one-year spot, then one year at the forward.
+
+01:10.449 --> 01:11.261
+Now the powers.
+
+01:11.261 --> 01:13.264
+This is the bit that trips people up.
+
+01:13.264 --> 01:16.512
+The power is how many years that rate is growing your money.
+
+01:16.992 --> 01:20.015
+The two-year spot runs for two years, so it's squared.
+
+01:20.015 --> 01:22.029
+The one-year spot runs for one year.
+
+01:22.029 --> 01:25.555
+And the forward lasts one year too, so it gets no power either.
+
+01:26.035 --> 01:28.342
+Rearrange, and plug in the numbers.
+
+01:28.342 --> 01:32.757
+One point zero three five squared, divided by one point zero three,
+
+01:32.757 --> 01:35.723
+gives one point zero four zero zero two four.
+
+01:36.203 --> 01:40.400
+Take off the one, and the forward is four point zero zero two four percent.
+
+01:40.400 --> 01:42.806
+The same answer the hundred pounds gave us.
+
+01:44.176 --> 01:46.336
+The same rule works for longer forwards.
+
+01:46.336 --> 01:49.468
+Say you want the rate for two years, starting in one year.
+
+01:49.468 --> 01:51.520
+That's the one-year, two-year forward.
+
+01:52.000 --> 01:56.338
+Three years at the three-year spot, divided by one year at the one-year spot,
+
+01:56.338 --> 01:57.858
+leaves two years of growth.
+
+01:58.338 --> 02:01.297
+This forward lasts two years, so it gets a power of two.
+
+02:01.297 --> 02:03.780
+That means you take the square root at the end.
+
+02:04.260 --> 02:08.871
+One point zero three nine cubed, over one point zero three, then square-rooted.
+
+02:08.871 --> 02:12.956
+The one-year, two-year forward is about four point three five percent.
+
+02:14.326 --> 02:14.865
+Your turn.
+
+02:14.865 --> 02:18.957
+The one-year spot rate is four percent, and the two-year is four and a half.
+
+02:18.957 --> 02:21.003
+What's the one-year, one-year forward?
+
+02:21.003 --> 02:22.888
+Pause the video if you need longer.
+
+02:28.888 --> 02:32.570
+The two-year spot gets squared, because it runs for two years.
+
+02:32.570 --> 02:35.360
+The one-year spot and the forward get no power.
+
+02:35.360 --> 02:38.864
+One point zero four five squared, over one point zero four.
+
+02:38.864 --> 02:41.120
+The forward is just over five percent.
+
+02:41.600 --> 02:43.376
+You had this right in Session one.
+
+02:43.376 --> 02:45.779
+Now you know why the powers are what they are.
+
+02:47.149 --> 02:48.737
+Let's lay out the whole curve.
+
+02:48.737 --> 02:52.812
+Spot rates of three, three and a half, and three point nine percent, for one,
+
+02:52.812 --> 02:53.871
+two and three years.
+
+02:54.351 --> 02:56.915
+Each spot rate also gives you a price tag.
+
+02:56.915 --> 03:00.212
+A pound in one year is worth ninety-seven pence today.
+
+03:00.212 --> 03:02.226
+In two years, ninety-three pence.
+
+03:02.226 --> 03:03.936
+In three years, eighty-nine.
+
+03:03.936 --> 03:05.584
+Those are discount factors.
+
+03:06.064 --> 03:08.889
+And between each pair of spot rates sits a forward.
+
+03:08.889 --> 03:11.881
+Three percent for year one, four percent for year two,
+
+03:11.881 --> 03:14.319
+and four point seven percent for year three.
+
+03:14.799 --> 03:17.961
+Notice the forwards climb faster than the spot rates.
+
+03:17.961 --> 03:18.618
+Here's why.
+
+03:19.988 --> 03:20.570
+Plot them.
+
+03:20.570 --> 03:22.726
+Here's the spot curve, rising gently.
+
+03:23.206 --> 03:24.522
+And here are the forwards.
+
+03:24.522 --> 03:26.193
+They run ahead of the spot rates.
+
+03:26.673 --> 03:27.792
+Think of exam marks.
+
+03:27.792 --> 03:32.100
+The spot rate is your average mark so far, and the forward is your next mark.
+
+03:32.100 --> 03:35.737
+If your average keeps going up, each new mark has to be above it.
+
+03:35.737 --> 03:38.758
+So on a rising curve, the forward sits above the spot.
+
+03:39.238 --> 03:43.763
+Then there's the par yield, the coupon that prices a bond at exactly a hundred.
+
+03:43.763 --> 03:47.371
+It's an average of the spot rates that leans on the early ones,
+
+03:47.371 --> 03:49.547
+because coupons arrive before the end.
+
+03:49.547 --> 03:52.697
+The early rates are lower, so par sits just under spot.
+
+03:53.177 --> 03:56.243
+So on a rising curve, it's forward, then spot, then par.
+
+03:56.243 --> 03:58.981
+When the curve slopes down, the whole order flips.
+
+04:00.351 --> 04:01.229
+Your turn again.
+
+04:01.229 --> 04:02.545
+The curve slopes upward.
+
+04:02.545 --> 04:06.221
+Rank these three: the five-year par yield, the five-year spot rate,
+
+04:06.221 --> 04:08.197
+and the four-year, one-year forward.
+
+04:08.197 --> 04:09.349
+Pause if you need to.
+
+04:16.349 --> 04:19.111
+The forward is your next mark, so it's the highest.
+
+04:19.111 --> 04:21.549
+Then the five-year spot, your average so far.
+
+04:21.549 --> 04:24.690
+Then the par yield, which leans on the early, lower rates.
+
+04:26.060 --> 04:27.490
+Now, yield to maturity.
+
+04:27.490 --> 04:30.599
+Take a three-year bond with a five percent coupon.
+
+04:30.599 --> 04:34.206
+It pays five pounds, five pounds, then a hundred and five.
+
+04:34.686 --> 04:38.390
+Price each payment at the spot rate for its own date, and add them up.
+
+04:38.390 --> 04:41.299
+The bond is worth a hundred and three pounds, fourteen.
+
+04:41.779 --> 04:44.583
+Now ask, what single rate gives that same price?
+
+04:44.583 --> 04:48.204
+That's the yield to maturity, three point eight seven percent.
+
+04:48.684 --> 04:51.921
+It's a touch below the three-year spot of three point nine.
+
+04:51.921 --> 04:53.128
+That's not about risk.
+
+04:53.128 --> 04:57.352
+The coupons in years one and two get discounted at the lower one and two-year
+
+04:57.352 --> 04:59.327
+rates, and they drag the blend down.
+
+04:59.807 --> 05:01.229
+It's like an average speed.
+
+05:01.229 --> 05:05.284
+One number for the whole trip, which hides how fast you went on each stretch.
+
+05:06.654 --> 05:10.994
+Yield to maturity is only what you'll actually earn if three things happen.
+
+05:10.994 --> 05:12.673
+You hold the bond to the end.
+
+05:12.673 --> 05:15.162
+Every payment arrives, in full and on time.
+
+05:15.162 --> 05:17.940
+And you reinvest each coupon at that same yield.
+
+05:18.420 --> 05:22.550
+If any of those slips, your realised return will be different from your expected
+
+05:22.550 --> 05:22.911
+return.
+
+05:23.391 --> 05:24.139
+One last idea.
+
+05:24.139 --> 05:27.236
+The forward is the market's line, like a bookmaker's odds.
+
+05:27.236 --> 05:29.533
+Think rates will come in below the forward?
+
+05:29.533 --> 05:30.601
+Buy the longer bond.
+
+05:30.601 --> 05:32.257
+Think they'll come in above it?
+
+05:32.257 --> 05:33.325
+Stay short and roll.
+
+05:34.695 --> 05:35.186
+Last one.
+
+05:35.186 --> 05:38.839
+The one-year spot is four percent, the two-year is four and a half,
+
+05:38.839 --> 05:42.711
+and you expect next year's one-year rate to be four and a half percent.
+
+05:42.711 --> 05:45.982
+Do you buy the two-year zero, or buy a one-year and roll it?
+
+05:45.982 --> 05:47.127
+Pause if you need to.
+
+05:54.127 --> 05:55.950
+You worked out the forward earlier.
+
+05:55.950 --> 05:57.408
+It's just over five percent.
+
+05:57.408 --> 06:00.949
+Your view of four and a half is below the line, so buy the two-year.
+
+06:00.949 --> 06:02.928
+It locks in five percent for year two,
+
+06:02.928 --> 06:05.949
+when you think rolling would only get you four and a half.
+
+06:07.319 --> 06:08.910
+So, three things to keep.
+
+06:09.390 --> 06:09.605
+One.
+
+06:09.605 --> 06:13.039
+Two routes over the same period have to end with the same money.
+
+06:13.039 --> 06:15.346
+That's where every forward rate comes from.
+
+06:15.826 --> 06:16.048
+Two.
+
+06:16.048 --> 06:18.485
+The power is how many years that rate lasts.
+
+06:18.965 --> 06:19.318
+Three.
+
+06:19.318 --> 06:22.430
+On a rising curve, it's forward, then spot, then par.
+
+06:22.430 --> 06:24.896
+And yield to maturity is one blended rate.
+
+06:25.376 --> 06:26.824
+Next, learning outcome two.
+
+06:26.824 --> 06:30.737
+Bootstrapping, which is how you find those spot rates in the first place.

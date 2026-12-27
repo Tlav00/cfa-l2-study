@@ -1,0 +1,2059 @@
+WEBVTT
+
+00:00.120 --> 00:03.178
+Arbitrage-Free Valuation: the end-of-topic exam.
+
+00:03.798 --> 00:08.000
+It covers all nine Arbitrage-Free Valuation LOS: arbitrage,
+
+00:08.000 --> 00:13.555
+valuing option-free bonds, the binomial tree, calibration, backward induction,
+
+00:13.555 --> 00:19.466
+zero curve against tree, pathwise valuation, Monte Carlo and term structure models.
+
+00:20.086 --> 00:24.192
+sixteen questions in four item sets, each mixing several LOS.
+
+00:24.192 --> 00:28.971
+Expect a bootstrapped curve that turns into a trade, a half-built tree,
+
+00:28.971 --> 00:31.731
+a note whose payment depends on the path,
+
+00:31.731 --> 00:34.692
+and models to identify from their equations.
+
+00:35.312 --> 00:39.462
+4 item sets, four questions each, laid out like the real exam,
+
+00:39.462 --> 00:41.469
+and harder than the LOS cases.
+
+00:41.469 --> 00:45.351
+Do each set at exam pace before we go through it together.
+
+00:45.351 --> 00:50.437
+The formulas and rules come at the end, so the exam tests your memory first.
+
+00:52.407 --> 00:54.651
+Item set 1: Broadstairs Capital.
+
+00:54.651 --> 00:58.648
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+00:59.268 --> 01:02.235
+Read the four questions first, so you know what to hunt for.
+
+01:02.855 --> 01:06.481
+Then read the case once, marking the numbers each question needs.
+
+01:07.101 --> 01:09.003
+Budget 3 minutes a question.
+
+01:09.003 --> 01:13.691
+A long calculation can take 4; a concept question should take 1 or 2.
+
+01:14.311 --> 01:15.633
+Stuck after 4 minutes?
+
+01:15.633 --> 01:17.675
+Pick your best answer and move on.
+
+01:17.675 --> 01:20.017
+There is no penalty for a wrong answer.
+
+01:21.187 --> 01:23.142
+Item set 1: Broadstairs Capital.
+
+01:23.142 --> 01:27.845
+A par curve to finish bootstrapping, a forward rate, a bond that is too dear,
+
+01:27.845 --> 01:30.899
+and a quick method that would get the trade wrong.
+
+01:31.518 --> 01:32.869
+Read the whole case now.
+
+01:32.869 --> 01:35.571
+Pause the video if you need longer on this page.
+
+01:38.241 --> 01:39.634
+And the four questions.
+
+01:39.634 --> 01:43.027
+Do them now, at exam pace: about 12 minutes for the set.
+
+01:44.197 --> 01:47.804
+Here is the whole case and all four questions on one screen.
+
+01:47.804 --> 01:50.508
+Pause the video now and do them at exam pace.
+
+01:50.508 --> 01:54.535
+Write down your answers, and how sure you are, before you carry on.
+
+01:59.155 --> 01:59.427
+Done?
+
+01:59.427 --> 02:03.019
+Let's go through it together, the way you'd tackle it in the exam.
+
+02:04.489 --> 02:06.154
+Let's read the case together.
+
+02:06.154 --> 02:09.773
+As we go, I'll mark what matters, and which question it is for.
+
+02:10.793 --> 02:13.865
+Paragraph 1: the par curve, and S2 is given.
+
+02:13.865 --> 02:15.890
+We only need to bootstrap S3.
+
+02:16.810 --> 02:22.323
+Paragraph 2: a 5.10% bond at 105.40, and STRIPS are available.
+
+02:22.323 --> 02:24.724
+That’s an arbitrage set-up.
+
+02:25.644 --> 02:28.806
+Paragraph 3: a junior’s shortcut with one rate.
+
+02:28.806 --> 02:29.277
+A trap.
+
+02:30.197 --> 02:31.853
+That is everything we need.
+
+02:31.853 --> 02:33.448
+Now, question by question.
+
+02:35.018 --> 02:36.604
+Question 1.
+
+02:36.604 --> 02:43.094
+The 3-year spot rate is closest to: A, 3.35%.
+
+02:43.094 --> 02:44.392
+B, 3.37%.
+
+02:44.392 --> 02:45.689
+C, 4.20%.
+
+02:46.309 --> 02:48.050
+So what is it really asking?
+
+02:48.050 --> 02:52.092
+Strip the two earlier coupons of the 3-year par bond, then solve.
+
+02:52.712 --> 02:53.798
+Where do we look?
+
+02:53.798 --> 02:54.564
+Paragraph 1.
+
+02:55.184 --> 02:56.653
+So, the numbers we need.
+
+02:57.273 --> 03:02.486
+Par rates: 2.40% and 3.35%, from paragraph 1.
+
+03:03.106 --> 03:06.595
+S 2 : 2.96%, from paragraph 1.
+
+03:07.765 --> 03:09.564
+The formula.
+
+03:09.564 --> 03:20.657
+(1 + S 3 ) cubed = 103.35 ÷ (100 − 3.35 ÷ 1.024 − 3.35 ÷ 1.0296 squared ).
+
+03:20.657 --> 03:25.904
+And our numbers are right under it.
+
+03:26.524 --> 03:27.386
+Your turn first.
+
+03:27.386 --> 03:31.481
+Have a go with these numbers, then press play and we will check it together.
+
+03:34.601 --> 03:36.064
+Right, here's how I'd work it.
+
+03:36.884 --> 03:48.575
+First, earlier coupons: 3.35 ÷ 1.024 + 3.35 ÷ 1.0600 = 6.4317
+
+03:49.195 --> 04:02.297
+Then, (1 + S 3 ) cubed = 103.35 ÷ 93.5683 = 1.1045, so S 3 = 3.37%
+
+04:03.467 --> 04:04.700
+Which one would you pick?
+
+04:04.700 --> 04:06.329
+Let us check each option in turn.
+
+04:08.149 --> 04:12.326
+A is incorrect because 3.35% is the 3-year par rate.
+
+04:12.326 --> 04:16.424
+On a rising curve the spot rate sits just above it.
+
+04:17.044 --> 04:25.525
+B is correct because stripping the two coupons leaves 103.35 worth 93.5683,
+
+04:25.525 --> 04:28.126
+which gives S₃ = 3.37%.
+
+04:28.746 --> 04:33.530
+C is incorrect because 4.20% is the forward rate for year 3.
+
+04:34.150 --> 04:35.454
+So the answer is B.
+
+04:36.074 --> 04:37.829
+Remember it: Strip, then solve.
+
+04:38.449 --> 04:39.874
+Time: about 2 minutes.
+
+04:40.494 --> 04:41.373
+Still unsure?
+
+04:41.373 --> 04:45.763
+Rewatch the Arbitrage-free lesson on valuing an option-free bond,
+
+04:45.763 --> 04:47.452
+or the exam cases for it.
+
+04:49.222 --> 04:50.518
+Question 2.
+
+04:50.518 --> 04:58.644
+The one-year forward rate two years from now is closest to: A, 3.37%.
+
+04:58.644 --> 04:59.703
+B, 4.15%.
+
+04:59.703 --> 05:00.763
+C, 4.20%.
+
+05:01.383 --> 05:03.077
+So what is it really asking?
+
+05:03.077 --> 05:06.101
+Divide the 3-year growth factor by the 2-year one.
+
+05:06.721 --> 05:07.772
+Where do we look?
+
+05:07.772 --> 05:09.441
+Paragraph 1 and Question 1.
+
+05:10.061 --> 05:11.530
+So, the numbers we need.
+
+05:12.150 --> 05:18.533
+Growth factors: 1.0600 and 1.1045, from paragraph 1 and Question 1.
+
+05:19.703 --> 05:20.806
+The formula.
+
+05:20.806 --> 05:25.128
+1 + f = (1 + S 3 ) cubed ÷ (1 + S 2 ) squared .
+
+05:25.128 --> 05:28.346
+And our numbers are right under it.
+
+05:28.966 --> 05:29.828
+Your turn first.
+
+05:29.828 --> 05:33.923
+Have a go with these numbers, then press play and we will check it together.
+
+05:37.043 --> 05:38.506
+Right, here's how I'd work it.
+
+05:39.326 --> 05:45.596
+First, 1.1045 ÷ 1.0600 = 1.0420
+
+05:46.216 --> 05:48.412
+Then, f = 4.20%
+
+05:49.582 --> 05:50.816
+Which one would you pick?
+
+05:50.816 --> 05:52.444
+Let us check each option in turn.
+
+05:54.264 --> 06:00.809
+A is incorrect because 3.37% is the 3-year spot rate, an average over three years.
+
+06:01.429 --> 06:08.435
+B is incorrect because 4.15% uses the par rates in a rough shortcut,
+
+06:08.435 --> 06:14.205
+3 × 3.35 − 2 × 2.95, instead of the spot growth factors.
+
+06:14.825 --> 06:20.607
+C is correct because dividing the growth factors gives a year-3 rate of 4.20%.
+
+06:21.227 --> 06:22.497
+So the answer is C.
+
+06:23.117 --> 06:25.756
+Remember it: Divide neighbouring growth factors.
+
+06:26.376 --> 06:27.735
+Time: 30 seconds.
+
+06:29.505 --> 06:31.059
+Question 3.
+
+06:31.059 --> 06:40.661
+The arbitrage-free value of the 5.10% bond is closest to: A, 104.94.
+
+06:40.661 --> 06:42.073
+B, 105.40.
+
+06:42.073 --> 06:43.485
+C, 107.73.
+
+06:44.105 --> 06:45.718
+So what is it really asking?
+
+06:45.718 --> 06:47.792
+Each cash flow at its own spot rate.
+
+06:48.412 --> 06:49.468
+Where do we look?
+
+06:49.468 --> 06:51.641
+Paragraphs 1 and 2, and Question 1.
+
+06:52.261 --> 06:53.730
+So, the numbers we need.
+
+06:54.350 --> 06:58.580
+Bond: 3 years, 5.10% coupon, from paragraph 2.
+
+06:59.200 --> 07:07.570
+Spot rates: 2.40%, 2.96%, 3.37%, from paragraph 1 and Question 1.
+
+07:08.740 --> 07:10.435
+The formula.
+
+07:10.435 --> 07:20.463
+Value = 5.1 ÷ 1.024 + 5.1 ÷ 1.0296 squared + 105.1 ÷ (1 + S 3 ) cubed .
+
+07:20.463 --> 07:25.407
+And our numbers are right under it.
+
+07:26.027 --> 07:26.889
+Your turn first.
+
+07:26.889 --> 07:30.984
+Have a go with these numbers, then press play and we will check it together.
+
+07:34.104 --> 07:35.567
+Right, here's how I'd work it.
+
+07:36.387 --> 07:42.833
+First, 4.9805 + 4.8111 + 95.1526
+
+07:43.453 --> 07:45.344
+Then, = 104.94.
+
+07:45.344 --> 07:50.890
+The junior’s par-rate shortcut gives 104.92.
+
+07:52.060 --> 07:53.294
+Which one would you pick?
+
+07:53.294 --> 07:54.923
+Let us check each option in turn.
+
+07:56.743 --> 08:02.984
+A is correct because the three cash flows at their own spot rates are worth 104.94.
+
+08:03.604 --> 08:08.860
+B is incorrect because 105.40 is the market price, not the value.
+
+08:09.480 --> 08:15.693
+C is incorrect because 107.73 discounts everything at the 1-year rate.
+
+08:16.313 --> 08:17.572
+So the answer is A.
+
+08:18.192 --> 08:20.740
+Remember it: Each cash flow gets its own rate.
+
+08:21.360 --> 08:22.669
+Time: about a minute.
+
+08:24.439 --> 08:25.260
+Question 4.
+
+08:25.260 --> 08:29.737
+To exploit the bond’s price, Craddock should most likely: A,
+
+08:29.737 --> 08:33.766
+buy the bond and strip it, earning about 0.46 per 100.
+
+08:33.766 --> 08:39.512
+B, buy STRIPS, reconstitute the bond and sell it, earning about 0.46 per 100.
+
+08:39.512 --> 08:45.257
+C, buy STRIPS, reconstitute the bond and sell it, earning about 0.48 per 100.
+
+08:45.877 --> 08:47.536
+So what is it really asking?
+
+08:47.536 --> 08:49.432
+Cheap or dear against its zeros?
+
+08:49.432 --> 08:50.972
+Which trade, and how much?
+
+08:51.592 --> 08:52.692
+Where do we look?
+
+08:52.692 --> 08:54.957
+Paragraphs 2 and 3, and Question 3.
+
+08:55.577 --> 08:57.046
+So, the numbers we need.
+
+08:57.666 --> 09:01.443
+Market price: 105.40, from paragraph 2.
+
+09:02.063 --> 09:05.695
+Value: 104.94, from Question 3.
+
+09:06.865 --> 09:07.768
+The formula.
+
+09:07.768 --> 09:09.876
+Dear: reconstitute and sell.
+
+09:09.876 --> 09:11.607
+Profit = price − value.
+
+09:11.607 --> 09:14.242
+And our numbers are right under it.
+
+09:14.862 --> 09:15.724
+Your turn first.
+
+09:15.724 --> 09:19.818
+Have a go with these numbers, then press play and we will check it together.
+
+09:22.938 --> 09:24.402
+Right, here's how I'd work it.
+
+09:25.222 --> 09:31.168
+First, 105.40 against 104.94: the bond is dear.
+
+09:31.788 --> 09:37.126
+Then, buy the STRIPS for 104.94, put them together,
+
+09:37.126 --> 09:40.998
+sell the bond for 105.40: about 0.46.
+
+09:42.168 --> 09:43.402
+Which one would you pick?
+
+09:43.402 --> 09:45.030
+Let us check each option in turn.
+
+09:46.850 --> 09:51.060
+A is incorrect because stripping is the trade for a cheap bond; this one is too
+
+09:51.060 --> 09:51.326
+dear.
+
+09:51.946 --> 09:59.886
+B is correct because the STRIPS cost 104.94 and the reconstituted bond sells for
+
+09:59.886 --> 10:00.581
+105.40.
+
+10:01.201 --> 10:08.012
+C is incorrect because 0.48 uses the junior’s par-rate value of 104.92,
+
+10:08.012 --> 10:10.794
+not the arbitrage-free value.
+
+10:11.414 --> 10:12.718
+So the answer is B.
+
+10:13.338 --> 10:16.258
+Remember it: Buy the cheap side, sell the dear side.
+
+10:16.878 --> 10:18.238
+Time: 30 seconds.
+
+10:18.858 --> 10:19.704
+Still unsure?
+
+10:19.704 --> 10:23.804
+Rewatch the Arbitrage-free lesson on what arbitrage-free means,
+
+10:23.804 --> 10:25.431
+or the exam cases for it.
+
+10:27.201 --> 10:28.260
+That's item set 1.
+
+10:28.260 --> 10:30.202
+Check your answers against these.
+
+10:30.822 --> 10:32.590
+Here is what this item set trained.
+
+10:34.760 --> 10:36.870
+Item set 2: Kilverstone Bank.
+
+10:36.870 --> 10:41.018
+Questions 5 to 8, twelve points, 12 minutes at exam pace.
+
+10:41.638 --> 10:45.451
+Same routine: questions first, then the case, 3 minutes a question.
+
+10:46.621 --> 10:48.455
+Item set 2: Kilverstone Bank.
+
+10:48.455 --> 10:53.134
+A tree with a gap to fill, a calibration check, a full backward induction,
+
+10:53.134 --> 10:56.549
+and two statements about what moves and what does not.
+
+10:57.169 --> 10:58.520
+Read the whole case now.
+
+10:58.520 --> 11:01.221
+Pause the video if you need longer on this page.
+
+11:03.891 --> 11:05.285
+And the four questions.
+
+11:05.285 --> 11:08.678
+Do them now, at exam pace: about 12 minutes for the set.
+
+11:09.848 --> 11:13.454
+Here is the whole case and all four questions on one screen.
+
+11:13.454 --> 11:16.159
+Pause the video now and do them at exam pace.
+
+11:16.159 --> 11:20.186
+Write down your answers, and how sure you are, before you carry on.
+
+11:24.806 --> 11:25.078
+Done?
+
+11:25.078 --> 11:28.669
+Let's go through it together, the way you'd tackle it in the exam.
+
+11:30.139 --> 11:31.805
+Let's read the case together.
+
+11:31.805 --> 11:35.424
+As we go, I'll mark what matters, and which question it is for.
+
+11:36.444 --> 11:40.373
+Paragraph 1: a calibrated tree at 14%, with a gap.
+
+11:41.293 --> 11:43.980
+Exhibit 1: the lower year-1 rate is missing.
+
+11:44.900 --> 11:46.072
+Paragraph 2.
+
+11:46.072 --> 11:48.612
+Mark: 3.50% annual coupon.
+
+11:48.612 --> 11:50.858
+That is for Question 7.
+
+11:51.778 --> 11:52.587
+Paragraph 4.
+
+11:52.587 --> 11:54.610
+Mark: would be worth the same.
+
+11:54.610 --> 11:56.160
+That is for Question 8.
+
+11:57.080 --> 11:57.969
+Paragraph 5.
+
+11:57.969 --> 12:00.118
+Mark: raise the year-1 rates.
+
+12:00.118 --> 12:01.822
+That is for Question 8.
+
+12:02.742 --> 12:04.398
+That is everything we need.
+
+12:04.398 --> 12:05.993
+Now, question by question.
+
+12:07.563 --> 12:08.879
+Question 5.
+
+12:08.879 --> 12:15.580
+The missing lower year-1 rate is closest to: A, 2.6024%.
+
+12:15.580 --> 12:16.896
+B, 2.9935%.
+
+12:16.896 --> 12:18.212
+C, 3.1633%.
+
+12:18.832 --> 12:20.454
+So what is it really asking?
+
+12:20.454 --> 12:22.886
+Upper rate times e to the minus two sigma.
+
+12:23.506 --> 12:24.771
+Where do we look?
+
+12:24.771 --> 12:27.225
+Exhibit 1 and the 14% volatility.
+
+12:27.845 --> 12:29.313
+So, the numbers we need.
+
+12:29.933 --> 12:33.756
+Upper year-1 rate: 3.4433%, from Exhibit 1.
+
+12:34.376 --> 12:37.417
+Volatility: 14%, from paragraph 1.
+
+12:38.587 --> 12:39.790
+The formula.
+
+12:39.790 --> 12:44.101
+Lower = 3.4433% × e to the power of −0.28 .
+
+12:44.101 --> 12:47.609
+And our numbers are right under it.
+
+12:48.229 --> 12:49.091
+Your turn first.
+
+12:49.091 --> 12:53.186
+Have a go with these numbers, then press play and we will check it together.
+
+12:56.306 --> 12:57.770
+Right, here's how I'd work it.
+
+12:58.590 --> 13:04.286
+First, e to the power of −0.28 = 0.7558
+
+13:04.906 --> 13:11.490
+Then, 3.4433% × 0.7558 = 2.6024%
+
+13:12.660 --> 13:13.893
+Which one would you pick?
+
+13:13.893 --> 13:15.522
+Let us check each option in turn.
+
+13:17.342 --> 13:26.603
+A is correct because neighbouring rates differ by e to the power of 2σ = e to the
+
+13:26.603 --> 13:31.519
+power of 0.28 : 3.4433% ÷ 1.3231 = 2.6024%.
+
+13:32.139 --> 13:37.764
+B is incorrect because 2.9935% uses e to the power of −σ ,
+
+13:37.764 --> 13:40.383
+not e to the power of −2σ .
+
+13:41.003 --> 13:45.656
+C is incorrect because 3.1633% takes off 0.28 points,
+
+13:45.656 --> 13:48.816
+as if rates moved by a fixed amount.
+
+13:49.436 --> 13:50.695
+So the answer is A.
+
+13:51.315 --> 13:53.346
+Remember it: Two sigma for neighbours.
+
+13:53.966 --> 13:55.325
+Time: 30 seconds.
+
+13:55.945 --> 13:56.791
+Still unsure?
+
+13:56.791 --> 14:01.277
+Rewatch the Arbitrage-free lesson on the binomial interest rate tree,
+
+14:01.277 --> 14:02.902
+or the exam cases for it.
+
+14:04.672 --> 14:05.763
+Question 6.
+
+14:05.763 --> 14:13.296
+At the lower year-1 node, the value of the 2-year par bond is closest to: A,
+
+14:13.296 --> 14:14.089
+98.8947.
+
+14:14.089 --> 14:15.180
+B, 99.7053.
+
+14:15.180 --> 14:16.369
+C, 100.0000.
+
+14:16.989 --> 14:19.052
+So what is it really asking?
+
+14:19.052 --> 14:23.694
+The final 102.30, discounted one year at the lower year-1 rate.
+
+14:24.314 --> 14:25.342
+Where do we look?
+
+14:25.342 --> 14:27.881
+Paragraph 1 and your answer to Question 5.
+
+14:28.501 --> 14:29.970
+So, the numbers we need.
+
+14:30.590 --> 14:34.820
+Final payment: 102.30, from the 2-year par bond.
+
+14:35.440 --> 14:39.315
+Lower year-1 rate: 2.6024%, from Question 5.
+
+14:40.485 --> 14:41.666
+The formula.
+
+14:41.666 --> 14:45.505
+V L = 102.30 ÷ (1 + lower year-1 rate).
+
+14:45.505 --> 14:48.950
+And our numbers are right under it.
+
+14:49.570 --> 14:50.432
+Your turn first.
+
+14:50.432 --> 14:54.526
+Have a go with these numbers, then press play and we will check it together.
+
+14:57.646 --> 14:59.110
+Right, here's how I'd work it.
+
+14:59.930 --> 15:06.885
+First, 102.30 ÷ 1.026024 = 99.7053
+
+15:07.505 --> 15:16.804
+Check: [(98.8947 + 99.7053) ÷ 2 + 2.30] ÷ 1.016 = 100.00.
+
+15:16.804 --> 15:18.598
+Calibrated.
+
+15:19.768 --> 15:21.002
+Which one would you pick?
+
+15:21.002 --> 15:22.630
+Let us check each option in turn.
+
+15:24.450 --> 15:29.561
+A is incorrect because 98.8947 is the value at the upper year-1 node.
+
+15:30.181 --> 15:37.283
+B is correct because 102.30 discounted at 2.6024% is 99.7053.
+
+15:37.903 --> 15:43.206
+C is incorrect because 100 is the par bond’s value today, not at the year-1 node.
+
+15:43.826 --> 15:45.130
+So the answer is B.
+
+15:45.750 --> 15:47.930
+Remember it: Each node, its own rate.
+
+15:48.550 --> 15:49.909
+Time: 30 seconds.
+
+15:51.679 --> 15:53.201
+Question 7.
+
+15:53.201 --> 16:00.395
+The value of the 3.50% bond is closest to: A, 99.23.
+
+16:00.395 --> 16:01.778
+B, 101.04.
+
+16:01.778 --> 16:03.162
+C, 102.00.
+
+16:03.782 --> 16:05.474
+So what is it really asking?
+
+16:05.474 --> 16:07.407
+Year 2, then year 1, then today.
+
+16:08.027 --> 16:09.079
+Where do we look?
+
+16:09.079 --> 16:10.688
+Exhibit 1 and paragraph 2.
+
+16:11.308 --> 16:12.777
+So, the numbers we need.
+
+16:13.397 --> 16:16.582
+Tree: all rates, from Exhibit 1 and Question 5.
+
+16:17.202 --> 16:20.411
+Coupon: 3.50%, from paragraph 2.
+
+16:21.581 --> 16:22.911
+The formula.
+
+16:22.911 --> 16:27.344
+V = [(V H + V L ) ÷ 2 + 3.50] ÷ (1 + r).
+
+16:27.344 --> 16:31.223
+And our numbers are right under it.
+
+16:31.843 --> 16:32.705
+Your turn first.
+
+16:32.705 --> 16:36.800
+Have a go with these numbers, then press play and we will check it together.
+
+16:39.920 --> 16:41.383
+Right, here's how I'd work it.
+
+16:42.203 --> 16:52.337
+First, Year 2: 103.5 ÷ (1 + r): 98.5610, 99.7232, 100.6199
+
+16:52.957 --> 16:57.512
+Then, Year 1: 99.2254 and 101.0420
+
+16:58.132 --> 17:09.573
+And finally, Today: [(99.2254 + 101.0420) ÷ 2 + 3.50] ÷ 1.016 = 102.00
+
+17:10.743 --> 17:11.977
+Which one would you pick?
+
+17:11.977 --> 17:13.605
+Let us check each option in turn.
+
+17:15.425 --> 17:20.557
+A is incorrect because 99.23 is the value at the upper year-1 node.
+
+17:21.177 --> 17:26.870
+B is incorrect because 101.04 is the value at the lower year-1 node.
+
+17:27.490 --> 17:31.092
+C is correct because stepping back to today gives 102.00,
+
+17:31.092 --> 17:32.798
+the same as the spot rates.
+
+17:33.418 --> 17:34.688
+So the answer is C.
+
+17:35.308 --> 17:37.485
+Remember it: Average, add, discount.
+
+17:38.105 --> 17:39.596
+Time: about 3 minutes.
+
+17:40.216 --> 17:41.049
+Still unsure?
+
+17:41.049 --> 17:46.300
+Rewatch the Arbitrage-free lesson on backward induction, or the exam cases for it.
+
+17:48.070 --> 17:48.861
+Question 8.
+
+17:48.861 --> 17:51.595
+Which of Wren’s statements is correct?
+
+17:51.595 --> 17:53.034
+A, Statement 1 only.
+
+17:53.034 --> 17:54.473
+B, Statement 2 only.
+
+17:54.473 --> 17:55.840
+C, Both statements.
+
+17:56.460 --> 17:58.115
+So what is it really asking?
+
+17:58.115 --> 18:00.539
+Does volatility move an option-free bond?
+
+18:00.539 --> 18:03.554
+Which way do you adjust when the price is too high?
+
+18:04.174 --> 18:05.278
+Where do we look?
+
+18:05.278 --> 18:06.512
+Paragraphs 4 and 5.
+
+18:07.132 --> 18:08.600
+So, the numbers we need.
+
+18:09.220 --> 18:14.369
+Statements: 20% volatility; 100.40, from paragraphs 4 and 5.
+
+18:15.539 --> 18:16.121
+The rule.
+
+18:16.121 --> 18:17.610
+Wider tree, same price.
+
+18:17.610 --> 18:19.033
+Price high, rates low.
+
+18:19.033 --> 18:21.298
+And our numbers are right under it.
+
+18:21.918 --> 18:22.780
+Your turn first.
+
+18:22.780 --> 18:26.875
+Have a go with these numbers, then press play and we will check it together.
+
+18:29.995 --> 18:31.458
+Right, here's how I'd work it.
+
+18:32.278 --> 18:36.423
+First, Statement 1: a recalibrated tree still matches the curve,
+
+18:36.423 --> 18:38.950
+so an option-free bond keeps its value.
+
+18:38.950 --> 18:39.468
+Correct.
+
+18:40.088 --> 18:46.296
+Then, Statement 2: 100.40 is above 100, so the rates were too low and must rise.
+
+18:46.296 --> 18:46.917
+Correct.
+
+18:48.087 --> 18:49.321
+Which one would you pick?
+
+18:49.321 --> 18:50.949
+Let us check each option in turn.
+
+18:52.769 --> 18:55.751
+A is incorrect because Statement 2 is also correct.
+
+18:56.371 --> 18:59.455
+B is incorrect because Statement 1 is also correct.
+
+19:00.075 --> 19:04.243
+C is correct because volatility leaves option-free values alone,
+
+19:04.243 --> 19:07.694
+and a price above 100 means the rates must be raised.
+
+19:08.314 --> 19:09.584
+So the answer is C.
+
+19:10.204 --> 19:12.271
+Remember it: Price high, rates low.
+
+19:12.891 --> 19:14.269
+Time: 20 seconds.
+
+19:14.889 --> 19:15.736
+Still unsure?
+
+19:15.736 --> 19:21.209
+Rewatch the Arbitrage-free lesson on calibrating the tree, or the exam cases for it.
+
+19:22.979 --> 19:24.036
+That's item set 2.
+
+19:24.036 --> 19:25.976
+Check your answers against these.
+
+19:26.596 --> 19:28.364
+Here is what this item set trained.
+
+19:30.534 --> 19:32.828
+Item set 3: Rendcomb Partners.
+
+19:32.828 --> 19:37.264
+Questions 9 to 12, twelve points, 12 minutes at exam pace.
+
+19:37.884 --> 19:41.697
+Same routine: questions first, then the case, 3 minutes a question.
+
+19:42.867 --> 19:44.885
+Item set 3: Rendcomb Partners.
+
+19:44.885 --> 19:47.308
+A path count, a bond along one path,
+
+19:47.308 --> 19:51.278
+and a note whose principal depends on the route rates took.
+
+19:51.898 --> 19:53.249
+Read the whole case now.
+
+19:53.249 --> 19:55.950
+Pause the video if you need longer on this page.
+
+19:58.620 --> 20:00.014
+And the four questions.
+
+20:00.014 --> 20:03.407
+Do them now, at exam pace: about 12 minutes for the set.
+
+20:04.577 --> 20:08.183
+Here is the whole case and all four questions on one screen.
+
+20:08.183 --> 20:10.888
+Pause the video now and do them at exam pace.
+
+20:10.888 --> 20:14.915
+Write down your answers, and how sure you are, before you carry on.
+
+20:19.535 --> 20:19.807
+Done?
+
+20:19.807 --> 20:23.398
+Let's go through it together, the way you'd tackle it in the exam.
+
+20:24.868 --> 20:26.534
+Let's read the case together.
+
+20:26.534 --> 20:30.153
+As we go, I'll mark what matters, and which question it is for.
+
+20:31.173 --> 20:32.840
+Exhibit 1: the four paths.
+
+20:33.760 --> 20:36.754
+Paragraph 3: the principal depends on year 1.
+
+20:36.754 --> 20:37.819
+Path dependence.
+
+20:38.739 --> 20:39.672
+Paragraph 4.
+
+20:39.672 --> 20:41.927
+Mark: 5-year annual-pay bond.
+
+20:41.927 --> 20:43.716
+That is for Question 9.
+
+20:44.636 --> 20:45.511
+Paragraph 6.
+
+20:45.511 --> 20:47.843
+Mark: depends on the path taken.
+
+20:47.843 --> 20:49.592
+That is for Question 12.
+
+20:50.512 --> 20:51.334
+Paragraph 7.
+
+20:51.334 --> 20:54.419
+Mark: would give the same value as the paths.
+
+20:54.419 --> 20:56.065
+That is for Question 12.
+
+20:56.985 --> 20:58.641
+That is everything we need.
+
+20:58.641 --> 21:00.236
+Now, question by question.
+
+21:01.806 --> 21:02.738
+Question 9.
+
+21:02.738 --> 21:08.413
+In a similar tree, a 5-year annual-pay bond would have: A, 8 paths.
+
+21:08.413 --> 21:09.429
+B, 16 paths.
+
+21:09.429 --> 21:10.446
+C, 32 paths.
+
+21:11.066 --> 21:12.696
+So what is it really asking?
+
+21:12.696 --> 21:14.035
+Two to the N minus one.
+
+21:14.655 --> 21:15.713
+Where do we look?
+
+21:15.713 --> 21:16.460
+Paragraph 4.
+
+21:17.080 --> 21:18.548
+So, the numbers we need.
+
+21:19.168 --> 21:22.090
+Bond: 5 years, annual, from paragraph 4.
+
+21:23.260 --> 21:24.178
+The formula.
+
+21:24.178 --> 21:28.386
+Paths = 2 to the power of N − 1 = 2 to the power of 4 .
+
+21:28.386 --> 21:31.063
+And our numbers are right under it.
+
+21:31.683 --> 21:32.545
+Your turn first.
+
+21:32.545 --> 21:36.640
+Have a go with these numbers, then press play and we will check it together.
+
+21:39.760 --> 21:41.224
+Right, here's how I'd work it.
+
+21:42.044 --> 21:47.476
+First, five annual cash flows: rates at years 0 to 4, four up-or-down choices.
+
+21:48.096 --> 21:51.001
+Then, 2 to the power of 4 = 16 paths.
+
+21:52.171 --> 21:53.405
+Which one would you pick?
+
+21:53.405 --> 21:55.033
+Let us check each option in turn.
+
+21:56.853 --> 22:00.347
+A is incorrect because 8 is the count for a 4-year bond.
+
+22:00.967 --> 22:06.167
+B is correct because five cash flows mean four choices: 2⁴ = 16.
+
+22:06.787 --> 22:12.550
+C is incorrect because 32 is 2⁵, which uses N instead of N − 1.
+
+22:13.170 --> 22:14.474
+So the answer is B.
+
+22:15.094 --> 22:17.936
+Remember it: Paths = 2 to the N minus one.
+
+22:18.556 --> 22:19.881
+Time: 10 seconds.
+
+22:21.651 --> 22:23.213
+Question 10.
+
+22:23.213 --> 22:33.496
+Along the down-down path, the value of the 3.50% bond is closest to: A, 101.66.
+
+22:33.496 --> 22:34.797
+B, 102.47.
+
+22:34.797 --> 22:36.099
+C, 103.33.
+
+22:36.719 --> 22:38.222
+So what is it really asking?
+
+22:38.222 --> 22:40.905
+Discount through every rate on the down-down path.
+
+22:41.525 --> 22:42.531
+Where do we look?
+
+22:42.531 --> 22:44.246
+Exhibit 1, the down-down row.
+
+22:44.866 --> 22:46.335
+So, the numbers we need.
+
+22:46.955 --> 22:53.802
+Down-down rates: 1.6000%, 2.6024%, 2.8624%, from Exhibit 1.
+
+22:54.972 --> 22:56.923
+The formula.
+
+22:56.923 --> 23:10.576
+PV = 3.5 ÷ 1.016 + 3.5 ÷ (1.016 × 1.026024) + 103.5 ÷ (1.016 × 1.026024 × 1.028624).
+
+23:10.576 --> 23:16.265
+And our numbers are right under it.
+
+23:16.885 --> 23:17.747
+Your turn first.
+
+23:17.747 --> 23:21.841
+Have a go with these numbers, then press play and we will check it together.
+
+23:24.961 --> 23:26.425
+Right, here's how I'd work it.
+
+23:27.245 --> 23:34.172
+First, 3.4449 + 3.3575 + 96.5234
+
+23:34.792 --> 23:39.901
+Then, = 103.33, the highest of the four: the lowest rates.
+
+23:41.071 --> 23:42.305
+Which one would you pick?
+
+23:42.305 --> 23:43.933
+Let us check each option in turn.
+
+23:45.753 --> 23:51.239
+A is incorrect because 101.66 is the value along the up-down path.
+
+23:51.859 --> 23:57.508
+B is incorrect because 102.47 is the value along the down-up path.
+
+23:58.128 --> 24:03.333
+C is correct because along the down-down path, with the lowest rates,
+
+24:03.333 --> 24:05.219
+the bond is worth 103.33.
+
+24:05.839 --> 24:07.110
+So the answer is C.
+
+24:07.730 --> 24:10.376
+Remember it: Discount through every rate on the path.
+
+24:10.996 --> 24:12.305
+Time: about a minute.
+
+24:14.075 --> 24:15.652
+Question 11.
+
+24:15.652 --> 24:21.695
+The value of the note is closest to: A, 98.29.
+
+24:21.695 --> 24:22.878
+B, 99.44.
+
+24:22.878 --> 24:24.191
+C, 100.57.
+
+24:24.811 --> 24:26.506
+So what is it really asking?
+
+24:26.506 --> 24:30.984
+Give each path its own final payment, value along each path, then average.
+
+24:31.604 --> 24:32.713
+Where do we look?
+
+24:32.713 --> 24:34.409
+Paragraph 3 and Exhibit 1.
+
+24:35.029 --> 24:36.498
+So, the numbers we need.
+
+24:37.118 --> 24:42.188
+Feature: repays 95 if the year-1 rate is the upper one, from paragraph 3.
+
+24:42.808 --> 24:45.383
+Coupon: 3%, from paragraph 3.
+
+24:46.553 --> 24:47.226
+The rule.
+
+24:47.226 --> 24:49.319
+Up-up and up-down: final 98.
+
+24:49.319 --> 24:51.786
+Down-up and down-down: final 103.
+
+24:51.786 --> 24:54.402
+And our numbers are right under it.
+
+24:55.022 --> 24:55.884
+Your turn first.
+
+24:55.884 --> 24:59.979
+Have a go with these numbers, then press play and we will check it together.
+
+25:03.099 --> 25:04.563
+Right, here's how I'd work it.
+
+25:05.383 --> 25:13.892
+First, path values: 94.6035, 95.6505, 101.0317, 101.8877
+
+25:14.512 --> 25:16.935
+Then, average: 98.29
+
+25:18.105 --> 25:19.339
+Which one would you pick?
+
+25:19.339 --> 25:20.967
+Let us check each option in turn.
+
+25:22.787 --> 25:27.923
+A is correct because the two paths that rise in year 1 repay 95,
+
+25:27.923 --> 25:31.695
+and averaging all four path values gives 98.29.
+
+25:32.315 --> 25:37.599
+B is incorrect because 99.44 cuts the principal only on the up-up path,
+
+25:37.599 --> 25:40.948
+as if the feature depended on the final node.
+
+25:41.568 --> 25:46.529
+C is incorrect because 100.57 ignores the cut altogether.
+
+25:47.149 --> 25:48.408
+So the answer is A.
+
+25:49.028 --> 25:51.573
+Remember it: Each path, its own cash flows.
+
+25:52.193 --> 25:53.683
+Time: about 3 minutes.
+
+25:54.303 --> 25:55.171
+Still unsure?
+
+25:55.171 --> 26:00.642
+Rewatch the Arbitrage-free lesson on pathwise valuation, or the exam cases for it.
+
+26:02.412 --> 26:03.276
+Question 12.
+
+26:03.276 --> 26:06.298
+Which of Ashcroft’s statements is correct?
+
+26:06.298 --> 26:07.737
+A, Statement 1 only.
+
+26:07.737 --> 26:09.176
+B, Statement 2 only.
+
+26:09.176 --> 26:10.544
+C, Both statements.
+
+26:11.164 --> 26:12.810
+So what is it really asking?
+
+26:12.810 --> 26:15.278
+Can one node carry two different payments?
+
+26:15.278 --> 26:17.101
+Does an average cash flow work?
+
+26:17.721 --> 26:18.863
+Where do we look?
+
+26:18.863 --> 26:21.348
+Paragraphs 6 and 7, with Question 11.
+
+26:21.968 --> 26:23.437
+So, the numbers we need.
+
+26:24.057 --> 26:30.686
+Values: paths 98.29; average cash flow 98.27, from Question 11.
+
+26:31.856 --> 26:32.377
+The rule.
+
+26:32.377 --> 26:33.941
+History matters: use paths.
+
+26:33.941 --> 26:35.968
+And our numbers are right under it.
+
+26:36.588 --> 26:37.450
+Your turn first.
+
+26:37.450 --> 26:41.545
+Have a go with these numbers, then press play and we will check it together.
+
+26:44.665 --> 26:46.128
+Right, here's how I'd work it.
+
+26:46.948 --> 26:53.018
+First, Statement 1: up-down repays 95 and down-up repays 100, at the same node.
+
+26:53.018 --> 26:53.632
+Correct.
+
+26:54.252 --> 27:00.751
+Then, Statement 2: the average payment at spot rates gives 98.27, not 98.29.
+
+27:00.751 --> 27:04.086
+The cut comes with the high-rate paths.
+
+27:04.086 --> 27:04.941
+Incorrect.
+
+27:06.111 --> 27:07.344
+Which one would you pick?
+
+27:07.344 --> 27:08.973
+Let us check each option in turn.
+
+27:10.793 --> 27:15.260
+A is correct because the note’s payment at the middle node depends on the route,
+
+27:15.260 --> 27:18.554
+and an average cash flow misses how it lines up with rates.
+
+27:19.174 --> 27:25.215
+B is incorrect because Statement 2 is wrong: the average cash flow at spot rates
+
+27:25.215 --> 27:26.121
+gives 98.27.
+
+27:26.741 --> 27:29.277
+C is incorrect because Statement 2 is wrong.
+
+27:29.897 --> 27:31.156
+So the answer is A.
+
+27:31.776 --> 27:34.064
+Remember it: History matters: use paths.
+
+27:34.684 --> 27:36.043
+Time: 30 seconds.
+
+27:37.813 --> 27:38.910
+That's item set 3.
+
+27:38.910 --> 27:40.923
+Check your answers against these.
+
+27:41.543 --> 27:43.310
+Here is what this item set trained.
+
+27:45.480 --> 27:48.557
+Item set 4: Halesowen Asset Management.
+
+27:48.557 --> 27:53.211
+Questions 13 to 16, twelve points, 12 minutes at exam pace.
+
+27:53.831 --> 27:57.644
+Same routine: questions first, then the case, 3 minutes a question.
+
+27:58.814 --> 28:01.376
+Item set 4: Halesowen Asset Management.
+
+28:01.376 --> 28:05.318
+A drift to calculate, a volatility that depends on the rate,
+
+28:05.318 --> 28:10.310
+a simulation that needs more paths, and a model chosen for the wrong reason.
+
+28:10.930 --> 28:12.281
+Read the whole case now.
+
+28:12.281 --> 28:14.983
+Pause the video if you need longer on this page.
+
+28:17.653 --> 28:19.046
+And the four questions.
+
+28:19.046 --> 28:22.439
+Do them now, at exam pace: about 12 minutes for the set.
+
+28:23.609 --> 28:27.215
+Here is the whole case and all four questions on one screen.
+
+28:27.215 --> 28:29.920
+Pause the video now and do them at exam pace.
+
+28:29.920 --> 28:33.947
+Write down your answers, and how sure you are, before you carry on.
+
+28:38.567 --> 28:38.839
+Done?
+
+28:38.839 --> 28:42.430
+Let's go through it together, the way you'd tackle it in the exam.
+
+28:43.900 --> 28:45.566
+Let's read the case together.
+
+28:45.566 --> 28:49.185
+As we go, I'll mark what matters, and which question it is for.
+
+28:50.205 --> 28:54.450
+Paragraph 1: Vasicek, with today’s rate below the long-run level.
+
+28:55.370 --> 28:58.765
+Paragraph 2: CIR volatility at two rate levels.
+
+28:59.685 --> 29:02.206
+Paragraph 3: a standard error to halve.
+
+29:03.126 --> 29:04.008
+Paragraph 5.
+
+29:04.008 --> 29:08.562
+Mark: price benchmark government bonds at their market prices.
+
+29:08.562 --> 29:10.325
+That is for Question 16.
+
+29:11.245 --> 29:12.115
+Paragraph 6.
+
+29:12.115 --> 29:15.230
+Mark: pulled back towards a long-run level.
+
+29:15.230 --> 29:16.969
+That is for Question 16.
+
+29:17.889 --> 29:19.545
+That is everything we need.
+
+29:19.545 --> 29:21.141
+Now, question by question.
+
+29:22.711 --> 29:23.864
+Question 13.
+
+29:23.864 --> 29:31.654
+In the Vasicek model, the expected change in the short rate over the next year is
+
+29:31.654 --> 29:35.693
+closest to: A, +0.53%: rates tend to rise.
+
+29:35.693 --> 29:38.578
+B, −0.53%: rates tend to fall.
+
+29:38.578 --> 29:41.462
+C, +1.50%: rates tend to rise.
+
+29:42.083 --> 29:43.887
+So what is it really asking?
+
+29:43.887 --> 29:46.142
+a times (b − r), and read the sign.
+
+29:46.762 --> 29:47.848
+Where do we look?
+
+29:47.848 --> 29:48.615
+Paragraph 1.
+
+29:49.235 --> 29:50.703
+So, the numbers we need.
+
+29:51.323 --> 29:55.347
+a and b: 0.35 and 4.0%, from paragraph 1.
+
+29:55.967 --> 29:59.125
+Short rate: 2.5%, from paragraph 1.
+
+30:00.295 --> 30:01.782
+The formula.
+
+30:01.782 --> 30:06.738
+Drift = a(b − r) = 0.35 × (4.0% − 2.5%).
+
+30:06.738 --> 30:11.074
+And our numbers are right under it.
+
+30:11.694 --> 30:12.556
+Your turn first.
+
+30:12.556 --> 30:16.651
+Have a go with these numbers, then press play and we will check it together.
+
+30:19.771 --> 30:21.235
+Right, here's how I'd work it.
+
+30:22.055 --> 30:28.965
+First, b − r = 4.0% − 2.5% = +1.5%
+
+30:29.585 --> 30:38.662
+Then, 0.35 × 1.5% = +0.525%: rates tend to rise towards 4%.
+
+30:39.832 --> 30:41.066
+Which one would you pick?
+
+30:41.066 --> 30:42.695
+Let us check each option in turn.
+
+30:44.515 --> 30:54.556
+A is correct because with r below b the drift is positive: 0.35 × 1.5% ≈ +0.53% a
+
+30:54.556 --> 30:55.176
+year.
+
+30:55.796 --> 31:00.629
+B is incorrect because it has the sign wrong: a rate below its long-run level is
+
+31:00.629 --> 31:01.233
+pulled up.
+
+31:01.853 --> 31:09.351
+C is incorrect because +1.50% is the gap b − r before multiplying by the speed a.
+
+31:09.971 --> 31:11.230
+So the answer is A.
+
+31:11.850 --> 31:13.772
+Remember it: Below home, drift up.
+
+31:14.392 --> 31:15.769
+Time: 20 seconds.
+
+31:16.389 --> 31:17.239
+Still unsure?
+
+31:17.239 --> 31:21.093
+Rewatch the Arbitrage-free lesson on term structure models,
+
+31:21.093 --> 31:22.726
+or the exam cases for it.
+
+31:24.496 --> 31:25.495
+Question 14.
+
+31:25.495 --> 31:31.405
+In the CIR model, the volatility of rate changes at a short rate of 9%,
+
+31:31.405 --> 31:34.235
+compared with 1%, is: A, the same.
+
+31:34.235 --> 31:36.150
+B, three times as high.
+
+31:36.150 --> 31:37.981
+C, nine times as high.
+
+31:38.601 --> 31:40.369
+So what is it really asking?
+
+31:40.369 --> 31:43.148
+σ times the square root of r, at each level.
+
+31:43.768 --> 31:44.807
+Where do we look?
+
+31:44.807 --> 31:45.541
+Paragraph 2.
+
+31:46.161 --> 31:47.630
+So, the numbers we need.
+
+31:48.250 --> 31:51.058
+σ: 0.12, from paragraph 2.
+
+31:51.678 --> 31:55.474
+Rate levels: 9% and 1%, from paragraph 2.
+
+31:56.644 --> 31:57.595
+The formula.
+
+31:57.595 --> 31:58.942
+Volatility = σ√r.
+
+31:58.942 --> 32:01.717
+And our numbers are right under it.
+
+32:02.337 --> 32:03.199
+Your turn first.
+
+32:03.199 --> 32:07.293
+Have a go with these numbers, then press play and we will check it together.
+
+32:10.413 --> 32:11.877
+Right, here's how I'd work it.
+
+32:12.697 --> 32:22.580
+First, at 9%: 0.12 × √0.09 = 0.12 × 0.30 = 3.6%.
+
+32:22.580 --> 32:27.933
+At 1%: 0.12 × 0.10 = 1.2%.
+
+32:28.553 --> 32:33.696
+Then, 3.6% ÷ 1.2% = three times.
+
+32:34.866 --> 32:36.099
+Which one would you pick?
+
+32:36.099 --> 32:37.728
+Let us check each option in turn.
+
+32:39.548 --> 32:45.063
+A is incorrect because constant volatility belongs to Vasicek and Ho-Lee, not CIR.
+
+32:45.683 --> 32:56.995
+B is correct because volatility follows √r: √0.09 ÷ √0.01 = 0.30 ÷ 0.10 = 3.
+
+32:57.615 --> 33:02.158
+C is incorrect because nine times follows r itself, not its square root.
+
+33:02.778 --> 33:04.082
+So the answer is B.
+
+33:04.702 --> 33:08.836
+Remember it: Root r: volatility grows with the square root of the rate.
+
+33:09.456 --> 33:10.815
+Time: 30 seconds.
+
+33:12.585 --> 33:13.793
+Question 15.
+
+33:13.793 --> 33:21.745
+To cut the standard error to 0.05, the number of paths needed is closest to: A,
+
+33:21.745 --> 33:22.349
+5,000.
+
+33:22.349 --> 33:23.255
+B, 7,500.
+
+33:23.255 --> 33:24.261
+C, 10,000.
+
+33:24.882 --> 33:27.014
+So what is it really asking?
+
+33:27.014 --> 33:30.442
+Standard error = standard deviation ÷ √paths.
+
+33:30.442 --> 33:31.965
+Solve for the paths.
+
+33:32.585 --> 33:33.659
+Where do we look?
+
+33:33.659 --> 33:34.417
+Paragraph 3.
+
+33:35.037 --> 33:36.506
+So, the numbers we need.
+
+33:37.126 --> 33:42.239
+Paths and standard deviation: 2,500 and 5.0, from paragraph 3.
+
+33:42.859 --> 33:45.700
+Target: 0.05, from paragraph 3.
+
+33:46.870 --> 33:47.692
+The formula.
+
+33:47.692 --> 33:51.463
+Paths = (standard deviation ÷ standard error) squared .
+
+33:51.463 --> 33:53.863
+And our numbers are right under it.
+
+33:54.483 --> 33:55.345
+Your turn first.
+
+33:55.345 --> 33:59.439
+Have a go with these numbers, then press play and we will check it together.
+
+34:02.559 --> 34:04.023
+Right, here's how I'd work it.
+
+34:04.843 --> 34:12.250
+First, Today: 5.0 ÷ √2,500 = 5.0 ÷ 50 = 0.10
+
+34:12.870 --> 34:19.158
+Then, for 0.05: (5.0 ÷ 0.05) squared = 100 squared = 10,000 paths.
+
+34:19.158 --> 34:23.446
+Halving the error takes four times the paths.
+
+34:24.616 --> 34:25.849
+Which one would you pick?
+
+34:25.849 --> 34:27.478
+Let us check each option in turn.
+
+34:29.298 --> 34:34.512
+A is incorrect because doubling the paths only cuts the error by about 29%,
+
+34:34.512 --> 34:35.347
+not by half.
+
+34:35.967 --> 34:44.659
+B is incorrect because 7,500 paths would give 5.0 ÷ 86.6 ≈ 0.058.
+
+34:45.279 --> 34:50.293
+C is correct because the error falls with the square root of the paths: halving it
+
+34:50.293 --> 34:52.311
+needs four times as many, 10,000.
+
+34:52.931 --> 34:54.201
+So the answer is C.
+
+34:54.821 --> 34:57.471
+Remember it: Four times the paths, half the error.
+
+34:58.091 --> 34:59.450
+Time: 30 seconds.
+
+35:00.070 --> 35:00.976
+Still unsure?
+
+35:00.976 --> 35:05.157
+Rewatch the Arbitrage-free lesson on monte Carlo simulation,
+
+35:05.157 --> 35:06.899
+or the exam cases for it.
+
+35:08.669 --> 35:09.558
+Question 16.
+
+35:09.558 --> 35:12.817
+Which of the deputy’s statements is correct?
+
+35:12.817 --> 35:14.298
+A, Statement 1 only.
+
+35:14.298 --> 35:15.779
+B, Statement 2 only.
+
+35:15.779 --> 35:17.186
+C, Both statements.
+
+35:17.806 --> 35:19.402
+So what is it really asking?
+
+35:19.402 --> 35:21.341
+What does the drift adjustment do?
+
+35:21.341 --> 35:22.767
+Which models mean-revert?
+
+35:23.387 --> 35:24.532
+Where do we look?
+
+35:24.532 --> 35:25.811
+Paragraphs 5 and 6.
+
+35:26.431 --> 35:28.036
+So, what we need from the case.
+
+35:28.656 --> 35:33.758
+Statements: drift adjustment; Ho-Lee for mean reversion, from paragraphs 5 and 6.
+
+35:34.928 --> 35:35.613
+The rule.
+
+35:35.613 --> 35:38.125
+Drift adjustment: arbitrage-free.
+
+35:38.125 --> 35:40.028
+a(b − r): mean reversion.
+
+35:40.028 --> 35:42.692
+And our numbers are right under it.
+
+35:43.312 --> 35:44.174
+Your turn first.
+
+35:44.174 --> 35:48.269
+Have a go with these numbers, then press play and we will check it together.
+
+35:51.389 --> 35:52.852
+Right, here's how I'd work it.
+
+35:53.672 --> 35:57.785
+First, Statement 1: that is exactly what the drift adjustment does.
+
+35:57.785 --> 35:58.276
+Correct.
+
+35:58.896 --> 36:04.416
+Then, Statement 2: Ho-Lee has no mean reversion, so it cannot pull rates back.
+
+36:04.416 --> 36:05.902
+CIR or Vasicek would.
+
+36:05.902 --> 36:06.609
+Incorrect.
+
+36:07.779 --> 36:09.013
+Which one would you pick?
+
+36:09.013 --> 36:10.641
+Let us check each option in turn.
+
+36:12.461 --> 36:17.462
+A is correct because the drift adjustment fits the simulation to benchmark prices,
+
+36:17.462 --> 36:20.816
+while Ho-Lee lacks the mean reversion the deputy wants.
+
+36:21.436 --> 36:26.518
+B is incorrect because Statement 2 is wrong: a model without mean reversion cannot
+
+36:26.518 --> 36:28.749
+pull rates back to a long-run level.
+
+36:29.369 --> 36:31.904
+C is incorrect because Statement 2 is wrong.
+
+36:32.524 --> 36:33.783
+So the answer is A.
+
+36:34.403 --> 36:36.425
+Remember it: a and b: the pull home.
+
+36:37.045 --> 36:38.422
+Time: 20 seconds.
+
+36:40.192 --> 36:41.282
+That's item set 4.
+
+36:41.282 --> 36:43.281
+Check your answers against these.
+
+36:43.901 --> 36:45.669
+Here is what this item set trained.
+
+36:47.839 --> 36:49.235
+Arbitrage-free value.
+
+36:49.235 --> 36:50.632
+Cheap: buy and strip.
+
+36:50.632 --> 36:52.495
+Dear: reconstitute and sell.
+
+36:53.114 --> 36:54.822
+Bootstrapping and forwards.
+
+36:54.822 --> 36:57.098
+Strip, solve, divide growth factors.
+
+36:57.718 --> 36:58.432
+The tree.
+
+36:58.432 --> 37:00.256
+Year N has N + 1 rates.
+
+37:01.426 --> 37:02.767
+Backward induction.
+
+37:02.767 --> 37:05.167
+Calibrated: every par bond at 100.
+
+37:05.787 --> 37:06.166
+Paths.
+
+37:06.166 --> 37:08.056
+Each path, its own cash flows.
+
+37:08.676 --> 37:10.287
+Monte Carlo and models.
+
+37:10.287 --> 37:12.388
+More paths: stable, not right.
+
+37:13.558 --> 37:18.904
+Value additivity and dominance: the same cash flows cost the same; more in every
+
+37:18.904 --> 37:20.040
+state costs more.
+
+37:20.040 --> 37:23.448
+To remember it: A coupon bond is a bundle of zeros.
+
+37:24.068 --> 37:26.021
+Calibrate one year at a time.
+
+37:26.021 --> 37:28.917
+Price above 100: rates too low, raise them.
+
+37:28.917 --> 37:31.476
+To remember it: Price high, rates low.
+
+37:32.096 --> 37:37.244
+For option-free bonds, zero curve, tree and paths all agree, at any volatility.
+
+37:37.244 --> 37:39.850
+To remember it: Same curve, same answer.
+
+37:40.470 --> 37:43.988
+Path-dependent cash flows need paths or Monte Carlo.
+
+37:43.988 --> 37:47.575
+The average cash flow at spot rates is not the value.
+
+37:47.575 --> 37:50.484
+To remember it: History matters: use paths.
+
+37:51.104 --> 37:53.293
+Drift adjustment: arbitrage-free.
+
+37:53.293 --> 37:54.819
+Bounds: mean reversion.
+
+37:54.819 --> 37:58.002
+More paths: less random error, same model error.
+
+37:58.002 --> 38:01.252
+To remember it: Precise is not the same as right.
+
+38:02.422 --> 38:07.286
+CIR and Vasicek mean-revert; Ho-Lee and KWF fit today.
+
+38:07.286 --> 38:10.077
+Root or log: no negative rates.
+
+38:10.077 --> 38:13.500
+To remember it: KWF is Ho-Lee in logs.
+
+38:14.670 --> 38:16.948
+A coupon bond is a bundle of zeros.
+
+38:16.948 --> 38:19.357
+Bootstrap, value, then trade the gap.
+
+38:19.977 --> 38:24.238
+Neighbours: × e to the power of 2σ ; average, add, discount.
+
+38:24.238 --> 38:28.214
+Calibrated trees agree with the curve at any volatility.
+
+38:28.834 --> 38:30.557
+History matters: use paths.
+
+38:30.557 --> 38:34.387
+Each path its own cash flows; no average-cash-flow shortcut.
+
+38:35.007 --> 38:36.966
+Precise is not the same as right.
+
+38:36.966 --> 38:40.767
+Drift adjustment, bounds, and the four models with their quirks.
+
+38:41.387 --> 38:45.086
+That completes the Fixed Income exam-case series so far.
+
+38:45.086 --> 38:48.588
+Next topic: valuation of bonds with embedded options.

@@ -1,0 +1,151 @@
+WEBVTT
+
+00:00.120 --> 00:01.724
+Here's one from your world.
+
+00:01.724 --> 00:05.765
+A solar farm borrows fifty million pounds at Sonia plus two percent.
+
+00:06.245 --> 00:09.121
+The lenders want the interest rate risk hedged.
+
+00:09.121 --> 00:10.835
+So the project signs a swap.
+
+00:10.835 --> 00:15.058
+It pays a fixed three point eight eight percent, and gets Sonia back.
+
+00:15.538 --> 00:18.634
+The Sonia it receives covers the Sonia on the loan.
+
+00:18.634 --> 00:22.398
+So its all-in cost is fixed at five point eight eight percent,
+
+00:22.398 --> 00:25.312
+about two point nine four million pounds a year.
+
+00:25.792 --> 00:28.471
+That three point eight eight percent is a swap rate.
+
+00:28.471 --> 00:29.861
+So where does it come from?
+
+00:31.131 --> 00:35.667
+In a plain interest rate swap, one side pays a fixed rate and the other pays a
+
+00:35.667 --> 00:37.179
+floating rate, like Sonia.
+
+00:37.659 --> 00:41.855
+The swap rate is the fixed rate that makes the deal fair at the start.
+
+00:41.855 --> 00:44.852
+So the swap's worth zero to both sides on day one.
+
+00:45.332 --> 00:49.690
+That means the fixed leg and the floating leg have the same present value.
+
+00:49.690 --> 00:54.462
+Which makes a swap rate a par rate, and you work it out exactly like a par yield.
+
+00:54.942 --> 00:57.962
+With the discount factors from learning outcome one,
+
+00:57.962 --> 01:02.377
+the three-year swap rate comes out at about three point eight eight percent.
+
+01:02.377 --> 01:06.966
+That's the same as the three-year par yield, because a swap rate is a par rate.
+
+01:08.236 --> 01:12.130
+So why do banks and investors price so much off the swap curve,
+
+01:12.130 --> 01:13.923
+rather than government bonds?
+
+01:13.923 --> 01:14.788
+A few reasons.
+
+01:15.268 --> 01:17.464
+First, it reflects bank credit risk,
+
+01:17.464 --> 01:20.696
+which is close to how banks actually fund themselves.
+
+01:20.696 --> 01:25.636
+Second, it's quoted at lots of maturities, while government curves can have gaps.
+
+01:26.116 --> 01:30.585
+Third, it isn't pushed around by government supply, regulation or tax.
+
+01:30.585 --> 01:35.946
+Fourth, swap markets work the same way across countries, so they're easy to compare.
+
+01:36.426 --> 01:38.636
+And fifth, banks hedge with swaps.
+
+01:38.636 --> 01:43.509
+So valuing their assets and liabilities off the same curve keeps everything
+
+01:43.509 --> 01:44.224
+consistent.
+
+01:45.494 --> 01:46.074
+Your turn.
+
+01:46.074 --> 01:48.743
+Swap zero rates are four percent for one year,
+
+01:48.743 --> 01:51.180
+and four and a half percent for two years.
+
+01:51.180 --> 01:52.920
+What's the two-year swap rate?
+
+01:52.920 --> 01:54.371
+Pause if you need longer.
+
+02:02.371 --> 02:04.363
+Start with the discount factors,
+
+02:04.363 --> 02:08.223
+about nought point nine six two and nought point nine one six.
+
+02:08.223 --> 02:12.767
+Then it's one minus the last discount factor, divided by the sum of both.
+
+02:13.247 --> 02:16.916
+The two-year swap rate is about four point four nine percent.
+
+02:16.916 --> 02:21.186
+Just under the two-year zero rate, like any par rate on a rising curve.
+
+02:22.456 --> 02:23.921
+So, three things to keep.
+
+02:24.401 --> 02:24.641
+One.
+
+02:24.641 --> 02:29.081
+The swap rate is the fixed rate that makes a swap worth zero at the start.
+
+02:29.561 --> 02:29.791
+Two.
+
+02:29.791 --> 02:33.535
+It's a par rate, so you calculate it the same way as a par yield.
+
+02:34.015 --> 02:34.386
+Three.
+
+02:34.386 --> 02:38.459
+Banks price off the swap curve because it carries bank-level risk,
+
+02:38.459 --> 02:43.644
+it's quoted at lots of maturities, and it isn't distorted by government bond supply.
+
+02:44.124 --> 02:45.712
+Next, learning outcome six.
+
+02:45.712 --> 02:47.712
+The swap spread, and the I-spread.

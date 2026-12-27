@@ -1,0 +1,436 @@
+WEBVTT
+
+00:00.120 --> 00:04.157
+This is the first end-of-chapter video for Arbitrage-Free Valuation.
+
+00:04.157 --> 00:08.373
+It puts every formula and every fact you need to remember in one place,
+
+00:08.373 --> 00:10.807
+so you can write them into your notebook.
+
+00:11.427 --> 00:13.084
+First, eight formula cards.
+
+00:13.084 --> 00:17.378
+Each one says what the letters mean, gives you a trick to remember it,
+
+00:17.378 --> 00:20.262
+and works one example with the calculator keys.
+
+00:20.262 --> 00:24.188
+Most use one example: a three-year four percent government bond,
+
+00:24.188 --> 00:27.624
+on a par curve of two, two and a half and three percent,
+
+00:27.624 --> 00:30.201
+with a tree at fifteen percent volatility.
+
+00:30.821 --> 00:35.507
+Then the facts that aren't calculations: arbitrage, the tree and calibration,
+
+00:35.507 --> 00:39.038
+paths and Monte Carlo, and the four term structure models.
+
+00:39.658 --> 00:42.728
+After each card there's a short pause to write it down.
+
+00:42.728 --> 00:45.408
+Pause the video for longer whenever you need to.
+
+00:46.778 --> 00:47.365
+Card one.
+
+00:47.365 --> 00:52.585
+Value an option-free bond by discounting each cash flow at the spot rate for its
+
+00:52.585 --> 00:53.433
+own maturity.
+
+00:54.053 --> 00:59.283
+Each cash flow is really a zero-coupon bond, so it gets the zero rate for its date.
+
+00:59.903 --> 01:03.682
+The trick: each cash flow at its own rate, to the power of its own year.
+
+01:04.302 --> 01:06.956
+The example: four over one point oh two,
+
+01:06.956 --> 01:10.407
+plus four over one point oh five oh seven five four,
+
+01:10.407 --> 01:15.052
+plus a hundred and four over one point oh nine three three seven five.
+
+01:15.052 --> 01:19.034
+A hundred and two point eight four six seven, in A O S mode.
+
+01:26.824 --> 01:27.424
+Card two.
+
+01:27.424 --> 01:28.358
+Bootstrapping.
+
+01:28.358 --> 01:33.362
+The two-year par bond pays two point five and a hundred and two point five,
+
+01:33.362 --> 01:35.563
+and it's worth exactly a hundred.
+
+01:35.563 --> 01:37.765
+Solve for one plus S two squared.
+
+01:38.385 --> 01:42.537
+The par bond's coupon is the par rate, and it's worth exactly a hundred.
+
+01:43.157 --> 01:46.390
+The trick: take the payments you already know off a hundred,
+
+01:46.390 --> 01:48.707
+and divide the last payment by what's left.
+
+01:49.327 --> 01:53.101
+Keys: a hundred and two point five, divided by, bracket,
+
+01:53.101 --> 01:58.222
+a hundred minus two point five over one point oh two, close bracket, equals,
+
+01:58.222 --> 01:59.031
+square root.
+
+01:59.031 --> 02:02.063
+S two is two point five oh six three percent.
+
+02:09.853 --> 02:10.563
+Card three.
+
+02:10.563 --> 02:15.596
+A one-year forward rate is one plus the longer spot rate, raised to its years,
+
+02:15.596 --> 02:17.338
+divided by the shorter one.
+
+02:17.958 --> 02:21.470
+F is the one-year rate for a year that starts in the future.
+
+02:22.090 --> 02:25.952
+The trick: the longer journey, divided by the part you've already done.
+
+02:26.572 --> 02:31.942
+One point oh five oh seven five four over one point oh two: three point oh one five
+
+02:31.942 --> 02:32.718
+one percent.
+
+02:40.508 --> 02:41.124
+Card four.
+
+02:41.124 --> 02:45.983
+The arbitrage profit is the gap between the arbitrage-free value and the market
+
+02:45.983 --> 02:46.353
+price.
+
+02:46.973 --> 02:51.806
+The arbitrage-free value is what the zero-coupon bonds that copy the bond cost.
+
+02:52.426 --> 02:55.256
+The trick: buy the cheap side, sell the dear side.
+
+02:55.256 --> 02:58.597
+If the bond is cheap, buy it, strip it, and sell the zeros.
+
+02:59.217 --> 03:01.651
+Value a hundred and two point eight five,
+
+03:01.651 --> 03:06.400
+price a hundred and two point two: buy the bond, and make nought point six five.
+
+03:14.190 --> 03:14.885
+Card five.
+
+03:14.885 --> 03:19.615
+In the tree, each rate is the one below it times e to the two sigma.
+
+03:19.615 --> 03:22.188
+Two steps apart, e to the four sigma.
+
+03:22.808 --> 03:25.629
+Sigma is the volatility of the one-year rate.
+
+03:25.629 --> 03:28.827
+The rates are lognormal, so they can't go negative.
+
+03:29.447 --> 03:30.890
+The trick: watch the two.
+
+03:30.890 --> 03:33.199
+Neighbours are two steps of sigma apart.
+
+03:33.819 --> 03:38.336
+Two point five six seven eight times point three, second, e to the x,
+
+03:38.336 --> 03:41.281
+equals: three point four six six two percent.
+
+03:49.071 --> 03:49.634
+Card six.
+
+03:49.634 --> 03:54.446
+The volatility from two neighbouring rates is the log of their ratio, halved.
+
+03:55.066 --> 03:57.159
+The two rates have to be at the same date.
+
+03:57.779 --> 04:00.082
+The trick: it's card five backwards.
+
+04:00.082 --> 04:01.298
+Divide, log, halve.
+
+04:01.298 --> 04:03.986
+Divide by four if they're two steps apart.
+
+04:04.606 --> 04:09.860
+Three point four six six two over two point five six seven eight, equals, L N,
+
+04:09.860 --> 04:12.016
+divided by two: fifteen percent.
+
+04:19.806 --> 04:20.482
+Card seven.
+
+04:20.482 --> 04:25.405
+The value at a node is the average of the next two values, each plus the coupon,
+
+04:25.405 --> 04:27.313
+discounted at this node's rate.
+
+04:27.933 --> 04:31.914
+V H and V L are the next two values, C is the coupon paid then,
+
+04:31.914 --> 04:35.011
+and r is the rate at the node you're standing on.
+
+04:35.631 --> 04:38.356
+The trick: average, add the coupon, discount.
+
+04:38.356 --> 04:40.113
+And always start at maturity.
+
+04:40.733 --> 04:45.893
+The example's upper year-one node: ninety-eight point seven oh two eight plus a
+
+04:45.893 --> 04:49.681
+hundred point oh two three two, divided by two, plus four,
+
+04:49.681 --> 04:52.751
+divided by one point oh three four six six two.
+
+04:52.751 --> 04:55.038
+Ninety-nine point nine oh oh three.
+
+05:02.828 --> 05:03.550
+Card eight.
+
+05:03.550 --> 05:07.816
+A bond with N annual cash flows has two to the N minus one paths,
+
+05:07.816 --> 05:12.148
+and its pathwise value is the average of its value along each one.
+
+05:12.768 --> 05:15.653
+N is the years to maturity, with annual steps.
+
+05:16.273 --> 05:20.178
+The trick: one up-or-down choice for each gap between cash flows.
+
+05:20.178 --> 05:21.620
+Then average every path.
+
+05:22.240 --> 05:23.686
+Three years, four paths.
+
+05:23.686 --> 05:27.845
+Their values average to a hundred and two point eight four six seven,
+
+05:27.845 --> 05:29.714
+the same as backward induction.
+
+05:37.504 --> 05:39.250
+Learning outcomes one and two.
+
+05:39.250 --> 05:43.092
+An arbitrage is a sure profit with none of your own money at risk,
+
+05:43.092 --> 05:45.479
+and the arbitrage-free value leaves none.
+
+05:46.099 --> 05:51.435
+Value additivity, the law of one price: the same cash flows have the same price.
+
+05:51.435 --> 05:53.769
+A coupon bond is a bundle of zeros.
+
+05:54.389 --> 05:58.819
+Dominance: if something pays more in every situation, it must cost more.
+
+05:59.439 --> 06:03.858
+If the bond is cheaper than its zeros, buy it, strip it and sell the zeros.
+
+06:03.858 --> 06:05.684
+If it's dearer, do the reverse.
+
+06:06.304 --> 06:10.786
+And for an option-free bond, spot rates and forward rates give the same value.
+
+06:20.576 --> 06:22.651
+Learning outcomes three and four.
+
+06:22.651 --> 06:26.737
+Each node is a possible one-year rate, with fifty-fifty branches,
+
+06:26.737 --> 06:28.246
+and the tree recombines.
+
+06:28.866 --> 06:33.686
+The rates are lognormal: no negative rates, and higher rates move more in points.
+
+06:34.306 --> 06:36.595
+The rates spread around the forward rates.
+
+06:36.595 --> 06:39.919
+The middle rate is close to the forward, but not equal to it.
+
+06:40.539 --> 06:45.308
+Calibrating means every benchmark par bond is priced at exactly a hundred,
+
+06:45.308 --> 06:46.532
+one year at a time.
+
+06:46.532 --> 06:50.076
+If the value comes out too high, the rates are too low.
+
+06:50.696 --> 06:54.922
+And higher volatility gives a wider tree, still priced to the benchmarks.
+
+07:04.712 --> 07:06.598
+Learning outcomes five and six.
+
+07:06.598 --> 07:10.980
+Backward induction starts at maturity and steps back one year at a time.
+
+07:11.600 --> 07:15.252
+The coupon is added when you step back, not at the node itself.
+
+07:15.252 --> 07:17.281
+And high rates sit with low values.
+
+07:17.901 --> 07:23.271
+For an option-free bond, a calibrated tree gives exactly the same value as the spot
+
+07:23.271 --> 07:25.795
+rates, so volatility doesn't change it.
+
+07:26.415 --> 07:30.944
+You need a tree when cash flows depend on future rates: callable, putable,
+
+07:30.944 --> 07:32.414
+capped or floored bonds.
+
+07:33.034 --> 07:36.179
+Because in a tree you can change the cash flow at each node.
+
+07:45.969 --> 07:48.027
+Learning outcomes seven and eight.
+
+07:48.027 --> 07:50.629
+A path is one route from today to maturity,
+
+07:50.629 --> 07:53.353
+and up-down is a different path from down-up.
+
+07:53.353 --> 07:55.835
+There are two to the N minus one of them.
+
+07:56.455 --> 08:01.415
+The pathwise value is the average along every path, the same as backward induction.
+
+08:01.415 --> 08:04.284
+You need it when cash flows depend on the route.
+
+08:04.904 --> 08:09.033
+Monte Carlo draws random paths, works out the cash flows on each,
+
+08:09.033 --> 08:10.811
+discounts them and averages.
+
+08:11.431 --> 08:14.735
+A drift adjustment makes it price the benchmarks correctly,
+
+08:14.735 --> 08:16.694
+and bounds build in mean reversion.
+
+08:17.314 --> 08:20.823
+And more paths give a more stable estimate, not a better model.
+
+08:30.613 --> 08:32.107
+Learning outcome nine.
+
+08:32.107 --> 08:36.657
+Equilibrium models, C I R and Vasicek, mean-revert to b at speed a,
+
+08:36.657 --> 08:39.170
+and don't have to fit today's prices.
+
+08:39.790 --> 08:44.165
+Arbitrage-free models, Ho-Lee and K W F, use a drift, theta t,
+
+08:44.165 --> 08:47.552
+fitted to today's curve, with no mean reversion.
+
+08:48.172 --> 08:52.489
+C I R has sigma times root r, so volatility rises with rates,
+
+08:52.489 --> 08:54.471
+and rates can't go negative.
+
+08:55.091 --> 08:59.150
+Vasicek and Ho-Lee have a plain sigma, so constant volatility,
+
+08:59.150 --> 09:01.245
+and negative rates are possible.
+
+09:01.865 --> 09:06.617
+And K W F is Ho-Lee in logs: lognormal, so no negative rates.
+
+09:06.617 --> 09:09.343
+Gauss plus is a multi-factor model.
+
+09:19.133 --> 09:20.063
+How to use this.
+
+09:20.063 --> 09:24.015
+Write each card on half a page: the formula boxed, then the letters,
+
+09:24.015 --> 09:25.526
+the trick and the example.
+
+09:25.526 --> 09:28.607
+Put the trick in a different colour, so it jumps out.
+
+09:29.227 --> 09:32.896
+Then cover the formula and write it from memory, two days running.
+
+09:33.516 --> 09:37.751
+Say the facts out loud on the train, then try the must-remember drill page.
+
+09:38.371 --> 09:41.700
+And then do the Larchmont item set in the next video.
+
+09:41.700 --> 09:44.902
+Every question there uses something on these cards.
+
+09:44.902 --> 09:46.661
+Next up, Larchmont Advisors.

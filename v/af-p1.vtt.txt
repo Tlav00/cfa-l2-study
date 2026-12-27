@@ -1,0 +1,307 @@
+WEBVTT
+
+00:00.120 --> 00:05.206
+These are practice questions on arbitrage-free valuation, with brand new numbers.
+
+00:05.206 --> 00:09.350
+Each one stands on its own, and the routine is the same as always.
+
+00:09.970 --> 00:11.797
+Answer before you see anything.
+
+00:11.797 --> 00:13.153
+Name the pattern first.
+
+00:13.153 --> 00:14.391
+Say how sure you are.
+
+00:14.391 --> 00:16.984
+And learn the trap behind each wrong answer.
+
+00:17.604 --> 00:19.126
+Five quick ones to start.
+
+00:20.496 --> 00:21.294
+Question one.
+
+00:21.294 --> 00:26.144
+Zeros are worth nought point nine nine oh one, nought point nine seven oh nine,
+
+00:26.144 --> 00:30.809
+and nought point nine four seven nine per one, for one, two and three years.
+
+00:30.809 --> 00:35.597
+A three-year four and a half percent annual-coupon government bond trades at a
+
+00:35.597 --> 00:37.378
+hundred and seven point four.
+
+00:37.378 --> 00:41.675
+The arbitrage profit is about: A, nought point four eight per hundred,
+
+00:41.675 --> 00:44.007
+buying the zeros and selling the bond.
+
+00:44.007 --> 00:48.795
+B, nought point four eight per hundred, buying the bond and selling the zeros.
+
+00:48.795 --> 00:53.645
+Or C, nought point one nine per hundred, buying the bond and selling the zeros.
+
+00:54.265 --> 00:56.341
+First, what type of question is this?
+
+00:56.341 --> 00:57.295
+Name the pattern.
+
+01:02.435 --> 01:05.772
+Now solve it, and say how sure you are: one, two or three.
+
+01:21.562 --> 01:23.111
+This is value additivity.
+
+01:23.111 --> 01:27.510
+The bond has to be worth what the bundle of zeros that copies it costs.
+
+01:28.130 --> 01:31.330
+Four point five times nought point nine nine oh one,
+
+01:31.330 --> 01:34.962
+plus four point five times nought point nine seven oh nine,
+
+01:34.962 --> 01:39.578
+plus a hundred and four point five times nought point nine four seven nine.
+
+01:39.578 --> 01:41.917
+A hundred and seven point eight eight.
+
+01:42.537 --> 01:46.556
+The bond trades at a hundred and seven point four, so it's cheap.
+
+01:46.556 --> 01:48.596
+Buy it, strip it, sell the zeros.
+
+01:48.596 --> 01:50.575
+Profit, nought point four eight.
+
+01:50.575 --> 01:51.564
+The answer is B.
+
+01:52.184 --> 01:53.956
+A has the direction backwards.
+
+01:53.956 --> 01:58.860
+C discounts every cash flow with the three-year factor, instead of each at its own.
+
+02:00.230 --> 02:01.119
+Question two.
+
+02:01.119 --> 02:05.977
+In a binomial tree, the lower year-one rate is three point one percent,
+
+02:05.977 --> 02:08.371
+and volatility is fourteen percent.
+
+02:08.371 --> 02:13.434
+The higher year-one rate is closest to: A, three point five seven percent.
+
+02:13.434 --> 02:15.760
+B, three point nine seven percent.
+
+02:15.760 --> 02:17.744
+Or C, four point one percent.
+
+02:18.364 --> 02:19.867
+What type of question is it?
+
+02:25.007 --> 02:25.776
+Now solve it.
+
+02:25.776 --> 02:26.782
+How sure are you?
+
+02:36.572 --> 02:40.206
+This is the neighbouring rates pattern: times e to the two sigma.
+
+02:40.826 --> 02:42.836
+Two sigma is nought point two eight,
+
+02:42.836 --> 02:46.689
+and e to the nought point two eight is one point three two three one.
+
+02:47.309 --> 02:52.029
+Three point one times one point three two three one: four point one percent.
+
+02:52.029 --> 02:53.023
+The answer is C.
+
+02:53.643 --> 02:55.111
+A uses e to the sigma.
+
+02:55.111 --> 02:57.514
+B multiplies by one point two eight.
+
+02:58.884 --> 02:59.877
+Question three.
+
+02:59.877 --> 03:05.301
+Two neighbouring rates at the same date are four point six percent and three point
+
+03:05.301 --> 03:06.095
+six percent.
+
+03:06.095 --> 03:10.858
+The volatility the tree assumes is closest to: A, six point one percent.
+
+03:10.858 --> 03:12.842
+B, twelve point three percent.
+
+03:12.842 --> 03:15.290
+Or C, twenty-four point five percent.
+
+03:15.910 --> 03:17.412
+What type of question is it?
+
+03:22.552 --> 03:23.321
+Now solve it.
+
+03:23.321 --> 03:24.327
+How sure are you?
+
+03:34.117 --> 03:37.434
+Volatility from two rates: the log of the ratio, halved.
+
+03:38.054 --> 03:42.755
+Four point six over three point six is one point two seven seven eight.
+
+03:42.755 --> 03:45.536
+Its log is nought point two four five one.
+
+03:46.156 --> 03:48.329
+Halve it: twelve point three percent.
+
+03:48.329 --> 03:49.269
+The answer is B.
+
+03:49.889 --> 03:53.703
+A divides by four, which is only for rates two steps apart.
+
+03:53.703 --> 03:54.931
+C forgets to halve.
+
+03:56.301 --> 03:57.184
+Question four.
+
+03:57.184 --> 04:00.273
+A node's one-year rate is two point nine percent.
+
+04:00.273 --> 04:05.505
+The two nodes it leads to are worth a hundred point six and a hundred and one point
+
+04:05.505 --> 04:08.468
+eight, and the bond pays a three annual coupon.
+
+04:08.468 --> 04:12.944
+Its value at this node is closest to: A, ninety-eight point three five.
+
+04:12.944 --> 04:15.150
+B, a hundred and one point two six.
+
+04:15.150 --> 04:17.356
+Or C, a hundred and four point two.
+
+04:17.976 --> 04:19.479
+What type of question is it?
+
+04:24.619 --> 04:25.388
+Now solve it.
+
+04:25.388 --> 04:26.394
+How sure are you?
+
+04:38.184 --> 04:42.659
+This is one step of backward induction: average, add the coupon, discount.
+
+04:43.279 --> 04:48.142
+The average of a hundred point six and a hundred and one point eight is a hundred
+
+04:48.142 --> 04:49.223
+and one point two.
+
+04:49.223 --> 04:52.285
+Add the three coupon: a hundred and four point two.
+
+04:52.905 --> 04:57.234
+Divide by one point oh two nine: a hundred and one point two six.
+
+04:57.234 --> 04:58.299
+The answer is B.
+
+04:58.919 --> 05:00.312
+A forgets the coupon.
+
+05:00.312 --> 05:01.771
+C forgets to discount.
+
+05:03.141 --> 05:04.150
+Question five.
+
+05:04.150 --> 05:08.476
+An analyst wants a term structure model with mean reversion,
+
+05:08.476 --> 05:12.080
+in which volatility rises with the level of rates.
+
+05:12.080 --> 05:15.613
+The best fit is the: A, Cox-Ingersoll-Ross model.
+
+05:15.613 --> 05:16.839
+B, Vasicek model.
+
+05:16.839 --> 05:19.506
+Or C, Kalotay-Williams-Fabozzi model.
+
+05:20.126 --> 05:21.628
+What type of question is it?
+
+05:26.768 --> 05:27.538
+Now solve it.
+
+05:27.538 --> 05:28.544
+How sure are you?
+
+05:36.334 --> 05:37.994
+This is about model features.
+
+05:38.614 --> 05:41.331
+Mean reversion means C I R or Vasicek.
+
+05:41.951 --> 05:46.598
+Volatility that rises with rates means sigma times root r: C I R.
+
+05:46.598 --> 05:47.741
+The answer is A.
+
+05:48.361 --> 05:52.416
+Vasicek mean-reverts, but its volatility is constant.
+
+05:52.416 --> 05:54.558
+K W F has no mean reversion.
+
+05:55.928 --> 05:57.161
+Five warm-ups done.
+
+05:57.161 --> 05:59.950
+Bond against its zeros: buy the cheap side.
+
+06:00.570 --> 06:04.788
+Neighbouring rates: e to the two sigma, and the log of the ratio, halved.
+
+06:05.408 --> 06:07.941
+A node: average, add the coupon, discount.
+
+06:08.561 --> 06:13.781
+And C I R is the mean-reverting model with volatility that rises with rates.
+
+06:13.781 --> 06:15.498
+Next up, a full item set.

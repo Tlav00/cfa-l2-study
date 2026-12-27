@@ -1,0 +1,310 @@
+WEBVTT
+
+00:00.120 --> 00:01.344
+Picture a set menu.
+
+00:01.344 --> 00:03.664
+A starter on its own is five pounds.
+
+00:04.144 --> 00:06.660
+A starter and a main together cost eighteen.
+
+00:06.660 --> 00:08.319
+So the main must be thirteen.
+
+00:08.799 --> 00:11.694
+Three courses cost twenty-four, so dessert is six.
+
+00:12.174 --> 00:15.114
+You never saw the main or the dessert priced on their own.
+
+00:15.114 --> 00:17.852
+You worked each one out from what you'd already found.
+
+00:17.852 --> 00:18.917
+That's bootstrapping.
+
+00:20.187 --> 00:24.019
+In the bond market, the rates you usually see quoted are par yields.
+
+00:24.019 --> 00:24.865
+Here's a curve.
+
+00:24.865 --> 00:28.698
+Two percent for one year, rising to three point four for four years.
+
+00:29.178 --> 00:32.945
+But to price cash flows properly, you need a spot rate for each year,
+
+00:32.945 --> 00:34.747
+and you can't see those directly.
+
+00:34.747 --> 00:38.515
+So you back them out, one year at a time, starting with the shortest.
+
+00:39.785 --> 00:41.404
+Start with the one-year bond.
+
+00:41.404 --> 00:45.090
+You pay a hundred pounds for it, and it pays a two percent coupon.
+
+00:45.090 --> 00:46.765
+But it only makes one payment.
+
+00:46.765 --> 00:50.785
+Two pounds of coupon, plus the hundred back, all at the end of year one.
+
+00:51.265 --> 00:52.729
+One payment, on one date.
+
+00:52.729 --> 00:55.187
+That's exactly what a zero-coupon bond is.
+
+00:55.187 --> 00:57.294
+So its yield is already a spot rate.
+
+00:57.294 --> 01:01.859
+The one-year spot is two percent, and that's where the two percent comes from.
+
+01:02.339 --> 01:06.332
+As a price tag, a pound in one year is worth ninety-eight pence today.
+
+01:06.332 --> 01:07.301
+Keep that number.
+
+01:07.301 --> 01:08.784
+You'll use it in a second.
+
+01:10.054 --> 01:11.306
+Now the two-year bond.
+
+01:11.306 --> 01:14.605
+It costs a hundred, and pays two pounds fifty in year one,
+
+01:14.605 --> 01:16.937
+then a hundred and two fifty in year two.
+
+01:17.417 --> 01:17.929
+Step one.
+
+01:17.929 --> 01:20.490
+Value the coupon you already have a rate for.
+
+01:20.490 --> 01:24.190
+It arrives in year one, so discount it at the one-year spot rate,
+
+01:24.190 --> 01:26.751
+not at the bond's own two and a half percent.
+
+01:26.751 --> 01:28.459
+Year-one money, year-one rate.
+
+01:28.459 --> 01:30.337
+That gives two pounds forty-five.
+
+01:30.817 --> 01:31.349
+Step two.
+
+01:31.349 --> 01:32.651
+Take it off the price.
+
+01:32.651 --> 01:36.319
+A hundred minus two forty-five leaves ninety-seven fifty-five.
+
+01:36.319 --> 01:39.158
+That's what the year-two payment is worth today.
+
+01:39.638 --> 01:40.255
+Step three.
+
+01:40.255 --> 01:43.397
+Divide by the year-two payment, a hundred and two fifty.
+
+01:43.397 --> 01:47.044
+That gives a discount factor of nought point nine five one seven.
+
+01:47.524 --> 01:48.111
+Step four.
+
+01:48.111 --> 01:49.287
+Turn it into a rate.
+
+01:49.287 --> 01:53.873
+One over the discount factor, square-rooted because it's two years, minus one.
+
+01:53.873 --> 01:56.989
+The two-year spot rate is two point five one percent.
+
+01:57.469 --> 02:00.561
+In Session one, the slip was stopping after step one.
+
+02:00.561 --> 02:04.119
+The coupon's value today is a stepping stone, not the answer.
+
+02:04.119 --> 02:05.810
+Always carry on to step four.
+
+02:07.180 --> 02:07.712
+Your turn.
+
+02:07.712 --> 02:11.755
+The one-year par yield is four percent, and the two-year is four point four.
+
+02:11.755 --> 02:13.351
+What's the two-year spot rate?
+
+02:13.351 --> 02:14.681
+Pause if you need longer.
+
+02:21.681 --> 02:23.679
+The one-year spot is four percent,
+
+02:23.679 --> 02:27.265
+so a pound in a year is worth nought point nine six one five.
+
+02:27.265 --> 02:30.792
+Step one, four forty times that is four pounds twenty-three.
+
+02:30.792 --> 02:31.556
+Recognise it?
+
+02:31.556 --> 02:34.906
+That was your Session one answer, and it's only step one.
+
+02:35.386 --> 02:38.611
+Take it off a hundred to get ninety-five seventy-seven.
+
+02:38.611 --> 02:41.483
+Divide by a hundred and four forty, then convert.
+
+02:41.483 --> 02:44.356
+The two-year spot is four point four one percent.
+
+02:45.726 --> 02:46.915
+Then you just repeat.
+
+02:46.915 --> 02:48.443
+Here's what we have so far.
+
+02:48.923 --> 02:53.509
+For three years, value both coupons using the two discount factors you've already
+
+02:53.509 --> 02:53.849
+found.
+
+02:53.849 --> 02:56.907
+Three pounds times both of them is five pounds eighty.
+
+02:57.387 --> 03:00.512
+Take that off a hundred, divide by a hundred and three,
+
+03:00.512 --> 03:03.695
+and the three-year spot is three point zero two percent.
+
+03:04.175 --> 03:07.933
+Same again for four years, and you get three point four four percent.
+
+03:08.413 --> 03:09.305
+Look at the gap.
+
+03:09.305 --> 03:13.933
+The spot rates sit above the par yields, and the gap widens the further out you go.
+
+03:13.933 --> 03:16.275
+That's the rule from learning outcome one.
+
+03:16.275 --> 03:18.450
+On a rising curve, spot sits above par.
+
+03:19.820 --> 03:21.426
+Four traps the exam likes.
+
+03:21.426 --> 03:21.673
+One.
+
+03:21.673 --> 03:24.639
+Never average the par yields to get a spot rate.
+
+03:24.639 --> 03:26.369
+It's a classic wrong answer.
+
+03:26.849 --> 03:27.072
+Two.
+
+03:27.072 --> 03:30.523
+Discount each coupon at the spot rate for the year it arrives.
+
+03:30.523 --> 03:34.919
+Use the bond's own yield for every payment and you just get the par yield back.
+
+03:35.399 --> 03:35.734
+Three.
+
+03:35.734 --> 03:38.021
+Don't stop at the coupon's present value.
+
+03:38.021 --> 03:42.260
+Take it off the price, divide by the last payment, then turn it into a rate.
+
+03:42.740 --> 03:43.259
+And four.
+
+03:43.259 --> 03:44.818
+Watch the coupon frequency.
+
+03:44.818 --> 03:49.204
+With semiannual coupons, each period is half a year, so you halve the rates.
+
+03:50.574 --> 03:53.356
+One more, to tie it back to learning outcome one.
+
+03:53.356 --> 03:58.069
+Using the spot rates you just found, two percent and two point five zero six three,
+
+03:58.069 --> 04:00.227
+what's the one-year, one-year forward?
+
+04:07.227 --> 04:09.860
+The two-year spot squared, over the one-year spot.
+
+04:09.860 --> 04:12.494
+The forward is about three point zero two percent.
+
+04:12.494 --> 04:16.813
+Once you've bootstrapped the spot rates, every forward falls straight out of them.
+
+04:18.183 --> 04:19.775
+So, three things to keep.
+
+04:20.255 --> 04:20.480
+One.
+
+04:20.480 --> 04:23.691
+The one-year par yield is already the one-year spot rate,
+
+04:23.691 --> 04:26.057
+because it's just one payment on one date.
+
+04:26.537 --> 04:26.767
+Two.
+
+04:26.767 --> 04:28.435
+Every step goes the same way.
+
+04:28.435 --> 04:32.978
+Value the coupons you can, take them off the price, divide by the last payment,
+
+04:32.978 --> 04:33.668
+and convert.
+
+04:34.148 --> 04:34.499
+Three.
+
+04:34.499 --> 04:39.298
+On a rising curve, spot sits above par, and the gap widens the further out you go.
+
+04:39.778 --> 04:41.338
+Next, learning outcome three.
+
+04:41.338 --> 04:45.158
+What active managers do with forward rates, and rolling down the curve.

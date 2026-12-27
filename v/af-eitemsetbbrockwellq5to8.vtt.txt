@@ -1,0 +1,361 @@
+WEBVTT
+
+00:00.120 --> 00:04.518
+This is end-of-chapter item set B: four more exam-style questions,
+
+00:04.518 --> 00:06.051
+numbered five to eight.
+
+00:06.051 --> 00:10.182
+This one covers paths, Monte Carlo, and term structure models.
+
+00:10.802 --> 00:11.865
+Here's the case.
+
+00:11.865 --> 00:14.721
+Mei Lin, an analyst at Brockwell Insurance,
+
+00:14.721 --> 00:20.102
+values a three-year government bond with a four and a half percent annual coupon,
+
+00:20.102 --> 00:21.763
+using pathwise valuation.
+
+00:21.763 --> 00:26.612
+Next she plans to value a five-year bond the same way, with annual steps.
+
+00:27.232 --> 00:32.191
+Exhibit one is her binomial tree: one and a half percent today; two point nine
+
+00:32.191 --> 00:37.404
+seven and two point two at year one; four point three seven, three point two four,
+
+00:37.404 --> 00:39.375
+and two point four at year two.
+
+00:39.995 --> 00:42.941
+Brockwell's chief investment officer, Tom Hale,
+
+00:42.941 --> 00:46.827
+values the firm's mortgage-backed securities with Monte Carlo.
+
+00:46.827 --> 00:48.206
+He makes two comments.
+
+00:48.206 --> 00:53.221
+One: running twenty thousand paths instead of two thousand brings their estimate
+
+00:53.221 --> 00:54.788
+closer to the true value.
+
+00:54.788 --> 00:59.364
+Two: their drift adjustment makes the simulated rates price the benchmark
+
+00:59.364 --> 01:01.056
+government bonds correctly.
+
+01:01.676 --> 01:04.296
+And Lin is choosing a term structure model.
+
+01:04.296 --> 01:07.464
+She wants one that fits today's yield curve exactly,
+
+01:07.464 --> 01:09.475
+and doesn't allow negative rates.
+
+01:10.095 --> 01:13.852
+The case stays on the left, and your answers build up along the bottom.
+
+01:15.222 --> 01:16.173
+Question five.
+
+01:16.173 --> 01:21.813
+The number of interest rate paths Lin will need for the five-year bond is: A, five.
+
+01:21.813 --> 01:22.560
+B, sixteen.
+
+01:22.560 --> 01:23.715
+Or C, thirty-two.
+
+01:24.335 --> 01:26.411
+First, what type of question is this?
+
+01:26.411 --> 01:27.365
+Name the pattern.
+
+01:32.505 --> 01:35.842
+Now solve it, and say how sure you are: one, two or three.
+
+01:43.632 --> 01:46.869
+This is the path count pattern: two to the N minus one.
+
+01:47.489 --> 01:48.086
+Step one.
+
+01:48.086 --> 01:53.389
+A five-year bond with annual steps needs one-year rates at years zero, one, two,
+
+01:53.389 --> 01:54.384
+three and four.
+
+01:55.004 --> 01:55.595
+Step two.
+
+01:55.595 --> 01:59.927
+That's four up-or-down choices, so two to the four: sixteen paths.
+
+01:59.927 --> 02:00.977
+The answer is B.
+
+02:00.977 --> 02:06.163
+Check it against Exhibit one: a three-year bond has two choices, so four paths.
+
+02:06.783 --> 02:08.211
+A is the number of years.
+
+02:08.211 --> 02:12.439
+C is two to the five: but there's no choice to make at the last cash flow.
+
+02:13.060 --> 02:13.810
+On the list.
+
+02:15.180 --> 02:16.117
+Question six.
+
+02:16.117 --> 02:21.593
+Using pathwise valuation, the value of the three-year bond is closest to: A,
+
+02:21.593 --> 02:24.115
+a hundred and four point five four.
+
+02:24.115 --> 02:26.853
+B, a hundred and five point five nine.
+
+02:26.853 --> 02:29.736
+Or C, a hundred and five point nine one.
+
+02:30.356 --> 02:31.858
+What type of question is it?
+
+02:36.998 --> 02:37.767
+Now solve it.
+
+02:37.767 --> 02:38.773
+How sure are you?
+
+03:04.563 --> 03:06.200
+This is pathwise valuation.
+
+03:06.200 --> 03:10.382
+Four paths through the tree: value the bond along each, then average.
+
+03:11.002 --> 03:13.913
+Up then up: one and a half, two point nine seven,
+
+03:13.913 --> 03:15.991
+and four point three seven percent.
+
+03:15.991 --> 03:20.862
+Along that path the bond is worth a hundred and four point five three eight eight.
+
+03:21.482 --> 03:25.407
+Up then down: a hundred and five point five eight seven three.
+
+03:25.407 --> 03:29.142
+Down then up: a hundred and six point three four nine four.
+
+03:29.142 --> 03:33.005
+Down then down: a hundred and seven point one four nine nine.
+
+03:33.625 --> 03:36.823
+Average the four: a hundred and five point nine one.
+
+03:36.823 --> 03:37.807
+The answer is C.
+
+03:37.807 --> 03:40.944
+And it's the same as backward induction would give.
+
+03:41.564 --> 03:44.562
+A and B are single paths: up-up and up-down alone.
+
+03:45.182 --> 03:45.933
+On the list.
+
+03:47.303 --> 03:48.493
+On the calculator.
+
+03:48.493 --> 03:53.784
+Path one: four point five over one point oh one five, plus four point five over,
+
+03:53.784 --> 03:58.347
+in brackets, one point oh one five times one point oh two nine seven,
+
+03:58.347 --> 04:02.513
+plus a hundred and four point five over all three, in brackets.
+
+04:02.513 --> 04:03.571
+Store it in one.
+
+04:04.191 --> 04:08.984
+Do the other three paths into memories two, three and four, then recall all four,
+
+04:08.984 --> 04:10.700
+add them, and divide by four.
+
+04:12.070 --> 04:13.074
+Question seven.
+
+04:13.074 --> 04:15.482
+Which of Hale's comments is correct?
+
+04:15.482 --> 04:18.559
+A, the comment about the number of paths only.
+
+04:18.559 --> 04:21.704
+B, the comment about the drift adjustment only.
+
+04:21.704 --> 04:23.042
+Or C, both comments.
+
+04:23.662 --> 04:25.164
+What type of question is it?
+
+04:30.304 --> 04:31.073
+Now solve it.
+
+04:31.073 --> 04:32.079
+How sure are you?
+
+04:41.869 --> 04:43.757
+This is the Monte Carlo trap.
+
+04:44.377 --> 04:44.925
+Step one.
+
+04:44.925 --> 04:48.820
+More paths cut the random error, so the estimate is more stable.
+
+04:49.440 --> 04:49.976
+Step two.
+
+04:49.976 --> 04:52.954
+But that doesn't make it closer to the true value.
+
+04:52.954 --> 04:55.158
+If the model's assumptions are wrong,
+
+04:55.158 --> 04:58.732
+twenty thousand paths just give a very precise wrong answer.
+
+04:58.732 --> 04:59.983
+Comment one is wrong.
+
+05:00.603 --> 05:01.322
+Step three.
+
+05:01.322 --> 05:06.422
+The drift adjustment does exactly what Hale says: it makes the simulated rates
+
+05:06.422 --> 05:11.260
+price the benchmark bonds correctly, which keeps the model arbitrage-free.
+
+05:11.260 --> 05:12.634
+Comment two is right.
+
+05:12.634 --> 05:13.680
+The answer is B.
+
+05:14.300 --> 05:17.176
+A treats a stable estimate as an accurate one.
+
+05:17.176 --> 05:18.177
+C is half right.
+
+05:18.797 --> 05:19.548
+On the list.
+
+05:20.918 --> 05:21.999
+Question eight.
+
+05:21.999 --> 05:26.541
+The term structure model that best meets Lin's needs is the: A,
+
+05:26.541 --> 05:28.343
+Cox-Ingersoll-Ross model.
+
+05:28.343 --> 05:29.497
+B, Ho-Lee model.
+
+05:29.497 --> 05:32.164
+Or C, Kalotay-Williams-Fabozzi model.
+
+05:32.784 --> 05:34.286
+What type of question is it?
+
+05:39.426 --> 05:40.196
+Now solve it.
+
+05:40.196 --> 05:41.201
+How sure are you?
+
+05:50.991 --> 05:52.770
+This is about model features.
+
+05:52.770 --> 05:54.059
+Lin needs two things.
+
+05:54.679 --> 05:55.358
+Step one.
+
+05:55.358 --> 06:01.170
+Fitting today's curve exactly means an arbitrage-free model: Ho-Lee or K W F.
+
+06:01.790 --> 06:02.540
+Step two.
+
+06:02.540 --> 06:08.368
+No negative rates means a square root of r or a log of r in the model.
+
+06:08.368 --> 06:09.866
+K W F has the log.
+
+06:09.866 --> 06:11.199
+The answer is C.
+
+06:11.199 --> 06:13.613
+K W F is just Ho-Lee in logs.
+
+06:14.233 --> 06:18.768
+A, C I R, rules out negative rates, but it's an equilibrium model,
+
+06:18.768 --> 06:20.966
+so it needn't fit today's curve.
+
+06:20.966 --> 06:25.982
+B, Ho-Lee, fits the curve, but its plain sigma d z allows negative rates.
+
+06:26.602 --> 06:27.353
+On the list.
+
+06:28.723 --> 06:30.879
+So item set B tested four things.
+
+06:30.879 --> 06:33.034
+Paths are two to the N minus one.
+
+06:33.654 --> 06:36.252
+Pathwise valuation averages every path.
+
+06:36.872 --> 06:41.149
+More Monte Carlo paths give a stable estimate, not a more accurate one,
+
+06:41.149 --> 06:43.980
+and the drift adjustment prices the benchmarks.
+
+06:44.600 --> 06:48.939
+And an arbitrage-free model with no negative rates is K W F.
+
+06:48.939 --> 06:50.819
+Next, the short questions.

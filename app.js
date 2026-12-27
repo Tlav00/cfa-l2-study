@@ -108,7 +108,7 @@ function vidProgress(v) { const w = S.watch[v.id]; if (!w) return 0; if (w.done)
 function modProgress(m) { const vs = (m.videos || []).filter(v => v.ready); const done = vs.filter(v => S.watch[v.id] && S.watch[v.id].done).length; return { done, total: (m.videos || []).length, ready: vs.length }; }
 function attemptsFor(key) { return Object.values(S.attempts).filter(a => a.key === key).sort((a, b) => b.t - a.t); }
 function bestPct(key) { const as = attemptsFor(key); return as.length ? Math.max(...as.map(a => Math.round(100 * a.c / a.n))) : null; }
-const KIND = { qbank: 'Official item-set layout · results when you submit', itemsets: 'Highlight the vignette · check each set', eoc: 'Questions by LOS', drill: 'Quick-fire recall' };
+const KIND = { qbank: 'QBank · 24 questions · official layout', itemsets: 'Item sets · 20 questions · official layout', eoc: 'Questions by LOS', drill: 'Quick-fire recall' };
 const CAT = [['lesson', 'Lessons'], ['eoc', 'End of chapter'], ['practice', 'Practice videos'], ['exam', 'LOS exam cases']];
 
 // ---------- routing ----------
@@ -148,20 +148,18 @@ function home() {
   const due = reviewsDue();
   V.innerHTML = `
 <style>
-.hero{margin-inline:calc(50% - 50vw);background:var(--acc);color:var(--on-acc);padding:clamp(22px,4vw,44px) 0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,4vw,48px);align-items:end}
-.big{font-family:var(--head);font-weight:800;font-size:clamp(88px,17vw,200px);line-height:.85}
-.hero h1{color:var(--on-acc);margin:.15em 0 0}.hero p{margin:.4em 0 0;opacity:.92}
-.hero .wk{background:rgba(0,0,0,.16);border-radius:16px;padding:18px}
-.hero .wk h3{color:var(--on-acc)}.hero a{color:var(--on-acc)}
-.hero .btn{border-color:var(--on-acc);color:var(--on-acc)}.hero .btn.solid{background:var(--on-acc);color:#111}
+.hero{padding:28px 0 22px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,4vw,40px);align-items:end;padding:0}
+.big{font-weight:700;font-size:clamp(64px,11vw,112px);line-height:.9;color:var(--ink)}
+.hero h1{margin:.1em 0 0}.hero p{margin:.4em 0 0;color:var(--mute)}
+.hero .wk{border:1px solid var(--line);border-radius:10px;padding:18px}
 .kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin:22px 0}
-.kp div{background:var(--card);border-radius:14px;padding:14px}.kp b{display:block;font-family:var(--head);font-size:34px;line-height:1}.kp span{font-size:14px;color:var(--mute)}
+.kp div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}.kp b{display:block;font-size:30px;line-height:1}.kp span{font-size:14px;color:var(--mute)}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="hero"><div class="wrap">
  <div><div class="big">${days}</div><h1>days to Level II</h1><p>Exam window from ${esc(fmtDate(examDate()))}. ${tr ? `You've logged <b>${esc(fmtNum(kpi['Hours logged']))} hours</b> in your tracker.` : 'Import your tracker to see your hours here.'}</p></div>
- <div class="wk">${wk ? `<p class="small" style="margin:0 0 4px;opacity:.85">This week, from ${esc(fmtShort(wk.wk))}</p><h3>${esc(wk.what || 'No module planned')}</h3>
+ <div class="wk">${wk ? `<p class="small mute" style="margin:0 0 4px">This week, from ${esc(fmtShort(wk.wk))}</p><h3>${esc(wk.what || 'No module planned')}</h3>
   <p class="small">Target ${esc(fmtNum(wk.tgt))} h · logged ${esc(fmtNum(wk.act))} h · on the site ${hrs(siteWeekSecs(weekStart(today())))} h</p>${wk.dates ? `<p class="small">${esc(wk.dates)}</p>` : ''}`
    : `<h3>${tr ? 'Nothing planned this week' : 'Bring in your tracker'}</h3><p class="small">${tr ? 'Your weekly plan has no row for this week.' : 'Upload your Excel tracker once and this page shows your plan, hours and reviews due, on your phone too.'}</p>`}
   <div class="row" style="margin-top:12px">${cv ? `<a class="btn solid" href="#v-${esc(cv.id)}">Resume ${esc(shortTitle(cv))}</a>` : ''}<a class="btn" href="#tracker">${tr ? 'Tracker' : 'Import tracker'}</a></div></div>
@@ -191,7 +189,7 @@ let studyTopic = 'all';
 function study() {
   const tops = C.topics.map(t => ({ ...t, mods: C.modules.filter(m => m.topic === t.id) }));
   const nb = C.modules.filter(m => m.videos).length;
-  V.innerHTML = `<style>.mrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:14px;border-radius:14px;background:var(--card);text-decoration:none;color:var(--ink)}.mrow:hover{background:var(--card2)}.mrow .n{font-weight:600}.mrow .x{grid-column:1/-1}.tsec{margin:28px 0}</style>
+  V.innerHTML = `<style>.mrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:14px;border-radius:8px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink)}.mrow:hover{background:var(--card2)}.mrow .n{font-weight:600}.mrow .x{grid-column:1/-1}.tsec{margin:28px 0}</style>
 <div style="padding:28px 0 8px"><h1>Curriculum</h1><p class="mute">All 10 topics and ${C.modules.length} modules, in your tracker's order. ${nb} modules have full sets so far; the rest have a ready-made prompt to build them.</p>
 <div class="chips" role="group" aria-label="Topic">${[['all', 'All']].concat(C.topics.map(t => [t.id, t.name])).map(([id, n]) => `<button class="chip${studyTopic === id ? ' on' : ''}" data-topic="${id}">${esc(n)}</button>`).join('')}</div>
 <p style="margin-top:14px"><a class="btn sm" href="#next">Prompts for the next modules</a></p></div>
@@ -213,7 +211,7 @@ function moduleView(id) {
   const built = !!m.videos;
   const tab = modTab[id] || (built ? 'videos' : 'los');
   const tabs = built ? [['videos', 'Videos'], ['practice', 'Practice'], ['formulas', 'Formulas'], ['los', 'LOS and notes']] : [['los', 'LOS']];
-  V.innerHTML = `<style>.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 22px;border-bottom:1px solid var(--line);padding-bottom:12px}.vcat{margin:0 0 26px}.vi .s{display:flex;gap:10px;align-items:center}.vi .bar{flex:1;max-width:160px}.tick{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);flex:none;display:grid;place-items:center;font-size:13px;font-weight:800}.tick.on{background:var(--ok);border-color:var(--ok);color:#fff}.los li{margin:0 0 10px}</style>
+  V.innerHTML = `<style>.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 22px;border-bottom:1px solid var(--line);padding-bottom:12px}.vcat{margin:0 0 26px}.vi .s{display:flex;gap:10px;align-items:center}.vi .bar{flex:1;max-width:160px}.tick{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);flex:none;display:grid;place-items:center;font-size:13px;font-weight:800}.tick.on{background:var(--acc);border-color:var(--acc);color:#fff}.los li{margin:0 0 10px}</style>
 <div style="padding:26px 0 0"><p class="small"><a href="#study">Curriculum</a> · ${esc(topicName(m.topic))}</p><h1>${esc(m.short || m.name)}</h1>
 <p class="mute">${esc(m.name)} · ${m.los.length} LOS${m.week ? ' · week of ' + esc(fmtShort(m.week)) : ''} ${STAT(m)}</p>
 ${built ? '' : `<div class="card" style="margin:18px 0"><h3>Build this module</h3><p>Copy this prompt into a new chat with Claude. It asks for the same full set as Fixed Income, then tells Claude to add it all to this site.</p><button class="btn solid" data-prompt="${esc(m.id)}">Copy the prompt</button></div>`}
@@ -258,7 +256,7 @@ function watch(id) {
 .ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
 .chap{max-height:min(70vh,640px);overflow:auto;display:grid;gap:4px;align-content:start}
 .chap button{display:flex;gap:10px;text-align:left;background:transparent;border:0;border-radius:10px;padding:9px 10px;color:var(--ink);min-height:44px;align-items:baseline}
-.chap button:hover{background:var(--card)}.chap button.on{background:var(--card2);font-weight:600}.chap time{color:var(--mute);font-size:13px;min-width:44px;font-variant-numeric:tabular-nums}
+.chap button:hover{background:var(--card2)}.chap button.on{background:var(--card2);font-weight:600}.chap time{color:var(--mute);font-size:13px;min-width:44px;font-variant-numeric:tabular-nums}
 @media(max-width:900px){.player{grid-template-columns:minmax(0,1fr)}.chap{max-height:none}}</style>
 <div style="padding-top:20px"><p class="small"><a href="#m-${esc(m.id)}">${esc(m.short)}</a> · ${esc((CAT.find(c => c[0] === v.cat) || [])[1] || '')}</p><h2>${esc(v.title)}</h2></div>
 <div class="player"><div>
@@ -343,7 +341,7 @@ addEventListener('message', e => {
 async function pageView(id) {
   const p = PAGE[id]; if (!p) return practice();
   const m = MOD[p.mod];
-  V.innerHTML = `<style>.pbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 0}.pf{width:100%;height:calc(100dvh - 140px);border:0;border-radius:14px;background:var(--card)}@media(max-width:860px){.pf{height:calc(100dvh - 210px)}}</style>
+  V.innerHTML = `<style>.pbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 0}.pf{width:100%;height:calc(100vh - 140px);height:calc(100dvh - 140px);border:1px solid var(--line);border-radius:8px;background:#fff}@media(max-width:860px){.pf{height:calc(100dvh - 210px)}}</style>
 <div class="pbar"><a class="btn sm" href="${m ? '#m-' + esc(m.id) : '#practice'}">← ${esc(m ? m.short : 'Practice')}</a><b class="sp">${esc(p.title)}</b><span class="small mute">${p.kind === 'qbank' ? 'Answers sync as you go; your score saves when you submit.' : 'Your answers save as you go, on every device.'}</span></div>
 <iframe class="pf" id="pf" title="${esc(p.title)}"></iframe>`;
   await syncIn(p.key);
@@ -393,7 +391,7 @@ async function renderFormulas(el, mod, q) {
   let D; try { D = await getFB(mod); } catch (e) { el.innerHTML = '<p>Could not load the formulas. Check your connection.</p>'; return; }
   const ql = (q || '').trim().toLowerCase();
   const secs = D.sections.filter(s => !/^how to use/i.test(s.title)).map(s => ({ ...s, cards: s.cards.filter(c => !ql || (c.title + ' ' + c.los + ' ' + c.body.map(blockText).join(' ')).toLowerCase().includes(ql)) })).filter(s => s.cards.length);
-  el.innerHTML = `<style>.fcard{background:var(--card);border-radius:16px;padding:18px;break-inside:avoid;margin:0 0 16px}.fcard h3{display:flex;gap:10px;align-items:baseline}.fcard h3 .n{color:var(--acc-ink)}.fcard ul,.fcard ol{padding-left:20px;margin:0 0 .6em}.fcard li{margin:0 0 .45em}.fx{overflow-x:auto;overflow-y:hidden;padding:6px 0 10px;font-size:1.08em}kbd{font:600 13px/1 var(--body);border:1.5px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:2px 5px;background:var(--bg);white-space:nowrap}.fcols{columns:2 420px;column-gap:16px}.fcard.hid .fb{display:none}.fcard .rv{display:none}.fcard.hid .rv{display:inline-flex}</style>
+  el.innerHTML = `<style>.fcard{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;break-inside:avoid;margin:0 0 16px}.fcard h3{display:flex;gap:10px;align-items:baseline}.fcard h3 .n{color:var(--acc)}.fcard ul,.fcard ol{padding-left:20px;margin:0 0 .6em}.fcard li{margin:0 0 .45em}.fx{overflow-x:auto;overflow-y:hidden;padding:6px 0 10px;font-size:1.08em}kbd{font:600 13px/1 var(--body);border:1.5px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:2px 5px;background:var(--bg);white-space:nowrap}.fcols{columns:2 420px;column-gap:16px}.fcard.hid .fb{display:none}.fcard .rv{display:none}.fcard.hid .rv{display:inline-flex}</style>
 ${secs.length ? secs.map(s => `<section style="margin:0 0 26px"><h2>${esc(s.title)}</h2><div class="fcols">${s.cards.map(c => `<article class="fcard${fstate.flash && c.kind === 'formula' ? ' hid' : ''}"><h3>${c.n ? `<span class="n">${c.n}</span>` : ''}<span class="sp">${esc(c.title)}</span>${c.los ? `<span class="tag">${esc(c.los)}</span>` : ''}</h3><button class="btn sm rv">Show it</button><div class="fb">${c.body.map(blockHtml).join('')}</div></article>`).join('')}</div></section>`).join('') : '<p class="mute">Nothing matches that search.</p>'}`;
   $$('.rv', el).forEach(b => b.addEventListener('click', () => b.closest('.fcard').classList.remove('hid')));
 }
@@ -478,7 +476,7 @@ function trackerBody(t) {
   const weeks = (t.weeks || []).filter(w => w.wk <= addDays(today(), 28)).slice(-10);
   const mx = Math.max(1, ...weeks.map(w => Math.max(+w.tgt || 0, +w.act || 0)));
   const up = (t.dates || []).filter(d => d.date >= today()).slice(0, 6);
-  return `<div class="kp" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin:18px 0">${[['Hours logged', fmtNum(k['Hours logged'])], ['Behind plan by', k['Behind plan by']], ["This week's target", k["This week's target"]], ['Modules learnt', k['Modules learnt']], ['Latest mock', k['Latest mock']], ['Reviews due', due.length], ['Still stuck', k['Still stuck']], ['Needed per week', fmtNum(k['Needed per week'])]].map(([a, b]) => `<div class="card" style="padding:14px"><b style="display:block;font-family:var(--head);font-size:32px;line-height:1">${esc(b ?? '–')}</b><span class="small mute">${esc(a)}</span></div>`).join('')}</div>
+  return `<div class="kp" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin:18px 0">${[['Hours logged', fmtNum(k['Hours logged'])], ['Behind plan by', k['Behind plan by']], ["This week's target", k["This week's target"]], ['Modules learnt', k['Modules learnt']], ['Latest mock', k['Latest mock']], ['Reviews due', due.length], ['Still stuck', k['Still stuck']], ['Needed per week', fmtNum(k['Needed per week'])]].map(([a, b]) => `<div class="card" style="padding:14px"><b style="display:block;font-size:30px;line-height:1">${esc(b ?? '–')}</b><span class="small mute">${esc(a)}</span></div>`).join('')}</div>
 ${t.thisWeek ? `<div class="card"><b>This week:</b> ${esc(t.thisWeek)}${t.focus ? `<p class="small mute" style="margin:8px 0 0"><b>Focus next:</b> ${esc(t.focus)}</p>` : ''}</div>` : ''}
 <section style="margin:30px 0"><h2>Hours by week</h2><p class="small mute"><span class="tag">grey</span> target · <span class="tag acc">red</span> logged</p><div class="wkbars">${weeks.map(w => `<div class="wkb"><span>${esc(fmtShort(w.wk))}</span><span class="tr"><i class="g" style="width:${Math.round(100 * (+w.tgt || 0) / mx)}%"></i><i class="a" style="width:${Math.round(100 * (+w.act || 0) / mx)}%"></i></span><b>${esc(fmtNum(w.act))}/${esc(fmtNum(w.tgt))}</b></div>`).join('')}</div></section>
 ${stuckList().length ? `<section style="margin:30px 0"><h2>Still stuck</h2><p class="mute">Your tracker sends these to Claude. Tap to copy them and paste into a chat.</p><div class="list">${stuckList().map(e => `<div class="card" style="padding:14px"><p class="small" style="margin:0 0 4px">${esc(e.module)}</p><p style="margin:0">${esc(e.wrong)}</p></div>`).join('')}</div><p style="margin-top:12px"><button class="btn sm solid" id="cpstuck">Copy them for Claude</button></p></section>` : ''}

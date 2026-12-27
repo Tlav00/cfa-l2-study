@@ -1,0 +1,427 @@
+WEBVTT
+
+00:00.120 --> 00:04.813
+These are the short questions from the end of the chapter, nine to sixteen.
+
+00:04.813 --> 00:07.066
+No case: each one stands on its own.
+
+00:07.066 --> 00:09.319
+Some are quick sums, some are facts.
+
+00:09.939 --> 00:11.843
+If you know them, they take a minute.
+
+00:11.843 --> 00:13.542
+If you don't, they eat your time.
+
+00:14.162 --> 00:14.979
+Same routine.
+
+00:14.979 --> 00:20.196
+Read it, pick A, B or C, then we work through why the right answer is right and the
+
+00:20.196 --> 00:21.264
+others are wrong.
+
+00:22.634 --> 00:23.512
+Question nine.
+
+00:23.512 --> 00:27.524
+Government zeros are priced at nought point nine eight five two,
+
+00:27.524 --> 00:32.288
+nought point nine six six, and nought point nine four three per one of face,
+
+00:32.288 --> 00:34.105
+for one, two and three years.
+
+00:34.105 --> 00:39.308
+A three-year government bond with a three percent annual coupon trades at a hundred
+
+00:39.308 --> 00:40.812
+and two point four five.
+
+00:40.812 --> 00:43.382
+Which strategy earns an arbitrage profit?
+
+00:43.382 --> 00:46.266
+A, buy the bond, strip it, and sell the zeros,
+
+00:46.266 --> 00:49.149
+for about nought point five three per hundred.
+
+00:49.149 --> 00:52.597
+B, buy the zeros, reconstitute them, and sell the bond,
+
+00:52.597 --> 00:54.728
+for about nought point five three.
+
+00:54.728 --> 00:57.423
+Or C, neither, because no arbitrage exists.
+
+01:13.213 --> 01:14.136
+The answer is A.
+
+01:14.136 --> 01:18.348
+The zeros value the bond at three times nought point nine eight five two,
+
+01:18.348 --> 01:20.829
+plus three times nought point nine six six,
+
+01:20.829 --> 01:25.330
+plus a hundred and three times nought point nine four three: a hundred and two
+
+01:25.330 --> 01:26.311
+point nine eight.
+
+01:26.311 --> 01:30.234
+The bond trades at a hundred and two point four five, so it's cheap.
+
+01:30.234 --> 01:34.042
+Buy it, strip it, and sell the zeros, for nought point five three.
+
+01:34.662 --> 01:35.011
+Not B.
+
+01:35.011 --> 01:39.668
+It's the right size of profit in the wrong direction: you'd be selling the cheap
+
+01:39.668 --> 01:39.959
+side.
+
+01:40.579 --> 01:41.178
+And not C.
+
+01:41.178 --> 01:44.112
+The two prices are nought point five three apart.
+
+01:44.732 --> 01:46.877
+Buy the cheap side, sell the dear side.
+
+01:48.247 --> 01:49.081
+Question ten.
+
+01:49.081 --> 01:52.223
+The one-year spot rate is two point four percent,
+
+01:52.223 --> 01:55.686
+and the two-year spot rate is three point one percent.
+
+01:55.686 --> 02:00.817
+The arbitrage-free value of a two-year bond with a five percent annual coupon is
+
+02:00.817 --> 02:04.087
+closest to: A, a hundred and three point six three.
+
+02:04.087 --> 02:06.460
+B, a hundred and three point six six.
+
+02:06.460 --> 02:08.897
+Or C, a hundred and five point oh two.
+
+02:22.687 --> 02:23.768
+The answer is B.
+
+02:23.768 --> 02:28.428
+Each cash flow at its own spot rate: five over one point oh two four,
+
+02:28.428 --> 02:32.480
+plus a hundred and five over one point oh three one squared.
+
+02:32.480 --> 02:34.776
+A hundred and three point six six.
+
+02:35.396 --> 02:35.770
+Not A.
+
+02:35.770 --> 02:39.380
+That discounts both cash flows at three point one percent,
+
+02:39.380 --> 02:41.932
+which treats it like a yield to maturity.
+
+02:42.552 --> 02:45.768
+And not C, which uses two point four percent for both.
+
+02:46.388 --> 02:48.451
+Each cash flow gets its own spot rate.
+
+02:49.821 --> 02:50.930
+Question eleven.
+
+02:50.930 --> 02:53.494
+Using the spot rates in question ten,
+
+02:53.494 --> 02:58.277
+the one-year rate for year two implied by the curve is closest to: A,
+
+02:58.277 --> 03:00.286
+two point seven five percent.
+
+03:00.286 --> 03:02.158
+B, three point one percent.
+
+03:02.158 --> 03:04.376
+Or C, three point eight percent.
+
+03:14.166 --> 03:15.258
+The answer is C.
+
+03:15.258 --> 03:20.446
+One plus S two squared, over one plus S one: one point oh three one squared,
+
+03:20.446 --> 03:22.289
+over one point oh two four.
+
+03:22.289 --> 03:26.999
+One point oh three eight oh four eight, so three point eight percent.
+
+03:27.619 --> 03:30.371
+Not A, which just averages the two spot rates.
+
+03:30.991 --> 03:33.948
+And not B, which is the two-year spot rate itself.
+
+03:34.568 --> 03:37.497
+One plus S two squared, over one plus S one.
+
+03:38.867 --> 03:39.942
+Question twelve.
+
+03:39.942 --> 03:44.578
+In a binomial tree, the lower year-one rate is two point six percent,
+
+03:44.578 --> 03:46.929
+and volatility is eighteen percent.
+
+03:46.929 --> 03:51.699
+The higher year-one rate is closest to: A, three point one one percent.
+
+03:51.699 --> 03:53.917
+B, three point five four percent.
+
+03:53.917 --> 03:56.470
+Or C, three point seven three percent.
+
+04:06.260 --> 04:07.312
+The answer is C.
+
+04:07.312 --> 04:11.128
+The higher rate is the lower one times e to the two sigma.
+
+04:11.128 --> 04:13.497
+Two sigma is nought point three six.
+
+04:13.497 --> 04:18.694
+Two point six times one point four three three three is three point seven three
+
+04:18.694 --> 04:19.221
+percent.
+
+04:19.841 --> 04:21.831
+Not A, which uses e to the sigma.
+
+04:22.451 --> 04:27.735
+And not B, which multiplies by one point three six instead of e to the nought point
+
+04:27.735 --> 04:28.372
+three six.
+
+04:28.992 --> 04:30.581
+Always e to the two sigma.
+
+04:31.951 --> 04:33.151
+Question thirteen.
+
+04:33.151 --> 04:38.552
+Two neighbouring rates at the same date in a binomial tree are four point oh five
+
+04:38.552 --> 04:40.286
+percent and three percent.
+
+04:40.286 --> 04:45.287
+The volatility the tree assumes is closest to: A, seven and a half percent.
+
+04:45.287 --> 04:46.554
+B, fifteen percent.
+
+04:46.554 --> 04:47.954
+Or C, thirty percent.
+
+04:57.744 --> 04:58.724
+The answer is B.
+
+04:58.724 --> 05:03.442
+The log of the ratio, halved: the log of one point three five is nought point
+
+05:03.442 --> 05:06.076
+three, and half of that is fifteen percent.
+
+05:06.696 --> 05:07.066
+Not A.
+
+05:07.066 --> 05:10.587
+Dividing by four is only right for rates two steps apart.
+
+05:11.207 --> 05:13.276
+And not C, which forgets to halve it.
+
+05:13.896 --> 05:15.460
+Log of the ratio, halved.
+
+05:16.830 --> 05:17.954
+Question fourteen.
+
+05:17.954 --> 05:22.575
+A node in a binomial tree has a one-year rate of three point four percent.
+
+05:22.575 --> 05:27.570
+The bond's values at the two nodes it leads to are ninety-nine point eight and a
+
+05:27.570 --> 05:31.566
+hundred and one point two, and it pays an annual coupon of four.
+
+05:31.566 --> 05:35.562
+Its value at this node is closest to: A, ninety-seven point two.
+
+05:35.562 --> 05:37.685
+B, a hundred and one point oh six.
+
+05:37.685 --> 05:39.933
+Or C, a hundred and four point five.
+
+05:53.723 --> 05:54.802
+The answer is B.
+
+05:54.802 --> 05:59.257
+Average the two values, a hundred point five, add the four coupon,
+
+05:59.257 --> 06:01.821
+and divide by one point oh three four.
+
+06:01.821 --> 06:03.913
+A hundred and one point oh six.
+
+06:04.533 --> 06:06.421
+Not A, which forgets the coupon.
+
+06:07.041 --> 06:09.196
+And not C, which forgets to discount.
+
+06:09.816 --> 06:11.824
+Average, add the coupon, discount.
+
+06:13.194 --> 06:14.318
+Question fifteen.
+
+06:14.318 --> 06:19.209
+Compared with valuing an option-free bond with the spot rates the tree was
+
+06:19.209 --> 06:24.167
+calibrated to, a calibrated binomial tree gives a value that is: A, higher,
+
+06:24.167 --> 06:27.670
+because the tree allows for interest rate volatility.
+
+06:27.670 --> 06:31.702
+B, lower, because the nodes with high rates reduce the value.
+
+06:31.702 --> 06:32.693
+Or C, the same.
+
+06:40.483 --> 06:42.210
+The answer is C, the same.
+
+06:42.210 --> 06:45.464
+A calibrated tree prices every benchmark exactly,
+
+06:45.464 --> 06:49.050
+so for fixed cash flows it agrees with the spot rates.
+
+06:49.670 --> 06:50.027
+Not A.
+
+06:50.027 --> 06:53.245
+Volatility doesn't change an option-free bond's value.
+
+06:53.865 --> 06:54.469
+And not B.
+
+06:54.469 --> 06:57.188
+The high-rate and low-rate nodes balance out.
+
+06:57.808 --> 07:00.057
+Same value, whatever the volatility.
+
+07:01.427 --> 07:02.638
+Question sixteen.
+
+07:02.638 --> 07:08.408
+Which statement about the Cox-Ingersoll-Ross and Vasicek models is most accurate?
+
+07:08.408 --> 07:12.895
+A, in the C I R model, volatility rises as interest rates rise.
+
+07:12.895 --> 07:17.382
+B, in the Vasicek model, interest rates cannot become negative.
+
+07:17.382 --> 07:22.866
+Or C, both models use a time-varying drift chosen to fit today's yield curve.
+
+07:32.656 --> 07:33.754
+The answer is A.
+
+07:33.754 --> 07:37.526
+In C I R the shock is sigma times the square root of r,
+
+07:37.526 --> 07:39.858
+so volatility grows as rates rise.
+
+07:40.478 --> 07:40.944
+Not B.
+
+07:40.944 --> 07:44.679
+Vasicek's plain sigma d z allows negative rates.
+
+07:45.299 --> 07:46.073
+And not C.
+
+07:46.073 --> 07:51.801
+A time-varying drift fitted to today's curve is the arbitrage-free models,
+
+07:51.801 --> 07:53.117
+Ho-Lee and K W F.
+
+07:53.117 --> 07:55.827
+C I R and Vasicek mean-revert to b.
+
+07:56.447 --> 07:58.265
+C I R has the square root.
+
+07:58.265 --> 07:59.383
+Vasicek doesn't.
+
+08:00.753 --> 08:03.252
+So the short questions tested four things.
+
+08:03.252 --> 08:06.404
+Arbitrage: buy the cheap side and sell the dear side.
+
+08:07.024 --> 08:10.700
+Spot rates and forward rates are the same curve, written two ways.
+
+08:11.320 --> 08:16.400
+The tree: e to the two sigma, the log of the ratio halved, and the node formula.
+
+08:16.400 --> 08:19.512
+And a calibrated tree agrees with the spot rates.
+
+08:20.132 --> 08:23.954
+And the models: C I R has the square root, Vasicek doesn't,
+
+08:23.954 --> 08:26.026
+and both are equilibrium models.
+
+08:26.026 --> 08:28.682
+That's the end-of-chapter questions done.

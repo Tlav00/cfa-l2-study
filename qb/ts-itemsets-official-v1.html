@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Term Structure item sets</title>
+<meta name="claude:search" content="CFA Level II Fixed Income: The Term Structure and Interest Rate Dynamics item sets in the official Level II item-set layout.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#ffffff,#141516);--ink:light-dark(#111111,#ececec);--mut:light-dark(#595959,#a9a9a9);--rule:light-dark(#1a1a1a,#cfcfcf);--line:light-dark(#9c9c9c,#575757);--pick:light-dark(#eef2f7,#222a33);--pickb:light-dark(#2b4c7e,#8fb3e8);--ok:light-dark(#0c6b3a,#72d39e);--okbg:light-dark(#e7f4ec,#15301f);--no:light-dark(#a3271c,#ff9b8f);--nobg:light-dark(#fbebe9,#3a1c19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Calibri,Carlito,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+body.noscroll{overflow:hidden}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:1240px;margin:0 auto}.doc{max-width:860px;margin:0 auto}
+h1,h2,h3{line-height:1.15;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pickb);outline-offset:2px}
+.scroll{overflow-x:auto}.m{color:var(--mut)}
+[hidden]{display:none!important}
+mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{padding-bottom:10px}
+.hd h1{font-size:clamp(26px,3.6vw,36px);font-weight:700;text-align:center;line-height:1.2}
+.rule{border:0;border-top:1.5px solid var(--rule);margin:14px 0 18px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;color:var(--mut);margin:0 0 14px;padding:0;list-style:none}
+.how p{margin:0 0 8px}
+.bar{position:sticky;top:0;z-index:30;background:var(--bg);border-block:1px solid var(--line)}
+.barin{display:flex;align-items:center;gap:10px;padding:6px max(5vw,16px)}
+#prog{flex:1 1 auto;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#timerbtn,.go{flex:none}
+@media(max-width:600px){#timerbtn,.go{padding:6px 12px;font-size:15px}}
+#timerbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+#timerbtn.on{border-color:var(--pickb);color:var(--pickb);font-variant-numeric:tabular-nums}
+#timerbtn.over{border-color:var(--no);color:var(--no)}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+</style>
+<header class="band hd"><div class="doc">
+<h1>CFA Level II Practice<br>Item-Set Questions</h1>
+<hr class="rule">
+<ul class="facts"><li>Fixed Income: The Term Structure and Interest Rate Dynamics</li><li>5 item sets</li><li>20 questions</li><li>60 minutes at exam pace</li></ul>
+<div class="how">
+<p>Read each vignette, then choose A, B or C for every question. Nothing is marked until you submit at the end, and your answers stay in this browser until then.</p>
+<p class="m">To highlight, select words in a vignette, exhibit or question and tap <b>Highlight</b>; tap a highlight to remove it. On a wide screen the vignette stays beside its questions. On a phone, tap <b>Vignette</b> at the bottom of the screen to read it again.</p>
+</div>
+</div></header>
+<div class="bar"><div class="barin"><span id="prog" aria-live="polite">Answered 0 of 20</span><button type="button" id="timerbtn" title="Start a 60-minute timer">Start timer</button><a class="go" id="golink" href="#submit">Submit</a></div></div>
+
+<style>
+.set{border-bottom:1px solid var(--line)}
+.setlbl{font-size:15px;font-weight:700;color:var(--mut);margin:0 0 12px}
+.topic{color:var(--mut);font-size:15.5px;line-height:1.35;margin:0 0 18px}
+.vig p{margin:0 0 14px}.vig ul{margin:0 0 14px;padding-left:1.4em}.vig li{margin:0 0 5px}
+.ex{margin:4px 0 20px}
+.ex figcaption{text-align:center;margin:0 0 6px}.ex figcaption b{display:block}
+.ex table{border-collapse:collapse;width:100%;font-size:15.5px}
+.ex th,.ex td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.ex th{font-weight:700}.ex .n{text-align:right;white-space:nowrap}.ex th.n{white-space:normal}.ex .tot td{font-weight:700}
+.qrule{border:0;border-top:1.5px solid var(--rule);margin:4px 0 22px}
+.q{margin:0 0 28px}
+.stem{margin:0 0 10px}.qn{font-weight:700;margin-right:6px}
+.opts{display:grid;gap:6px;margin-left:clamp(0px,2vw,22px)}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid transparent;border-radius:8px;min-height:44px;cursor:pointer}
+.opt:hover{background:var(--pick)}
+.opt input{margin:4px 0 0;width:18px;height:18px;flex:none;accent-color:var(--pickb)}
+.opt .L{font-weight:700;flex:none;width:1.5em}
+.opt.picked{background:var(--pick);border-color:var(--pickb)}
+.locked .opt{cursor:default}.locked .opt:hover{background:none}
+.locked .opt.picked{background:var(--pick)}
+.opt.is-ans{background:var(--okbg)!important;border-color:var(--ok)}
+.opt.is-wrong{background:var(--nobg)!important;border-color:var(--no)}
+.mk{margin:8px 0 0 clamp(0px,2vw,22px);font-weight:700}.mk.ok{color:var(--ok)}.mk.no{color:var(--no)}
+.casefab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+@media(min-width:1080px){.sgrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start}.ccol{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding-right:28px}.qcol{border-left:1.5px solid var(--rule);padding-left:28px}.qrule{display:none}.casefab{display:none!important}}
+@media(max-width:600px){.ex table{font-size:14px}.ex th,.ex td{padding:4px 6px}}
+</style>
+
+<section class="band set" id="set-1" data-set="1"><div class="w">
+<h2 class="setlbl">Item set 1 of 5</h2>
+<div class="sgrid"><div class="ccol" id="ccol-1"><div class="cin" id="cin-1">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 1 vignette" id="hb-1-c0">Lena Fischer is a junior analyst at Ashdown Partners, which manages sterling government bond portfolios. Her manager asks her to value bonds using the government spot curve in Exhibit 1. All bonds pay annual coupons and have a face value of 100.</p><figure class="ex" data-hl data-hll="Item set 1, Exhibit 1" id="hb-1-x0"><figcaption><b>Exhibit 1</b>Government spot rates</figcaption><div class="scroll"><table><thead><tr><th>Maturity</th><th>Spot rate</th></tr></thead><tbody><tr><td>1 year</td><td class="n">1.80%</td></tr><tr><td>2 years</td><td class="n">2.30%</td></tr><tr><td>3 years</td><td class="n">2.70%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 1 vignette" id="hb-1-c1">First, Fischer must price a 3-year government bond with a 3.50% annual coupon. She then works out a forward rate and the 3-year par rate for a client report.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c2">A client asks about returns. Fischer replies: “If you buy the 3-year bond today and hold it to maturity, your realised return will be the bond's yield to maturity.”</p>
+</div></div></div><div class="qcol" id="qcol-1"><hr class="qrule">
+<div class="q" id="q-1" data-n="1" data-set="1">
+<p class="stem" data-hl data-hll="Question 1" id="hb-1-s1"><span class="qn">1.</span>The price of the 3-year, 3.50% coupon bond is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s1"><label class="opt" id="o-1-0"><input type="radio" name="q1" id="r1a" value="0"><span class="L">A.</span><span class="ot">99.10</span></label><label class="opt" id="o-1-1"><input type="radio" name="q1" id="r1b" value="1"><span class="L">B.</span><span class="ot">102.28</span></label><label class="opt" id="o-1-2"><input type="radio" name="q1" id="r1c" value="2"><span class="L">C.</span><span class="ot">102.33</span></label></div>
+<p class="mk" id="mk-1" hidden></p></div>
+<div class="q" id="q-2" data-n="2" data-set="1">
+<p class="stem" data-hl data-hll="Question 2" id="hb-1-s2"><span class="qn">2.</span>The 1-year forward rate starting two years from now is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s2"><label class="opt" id="o-2-0"><input type="radio" name="q2" id="r2a" value="0"><span class="L">A.</span><span class="ot">2.50%</span></label><label class="opt" id="o-2-1"><input type="radio" name="q2" id="r2b" value="1"><span class="L">B.</span><span class="ot">3.50%</span></label><label class="opt" id="o-2-2"><input type="radio" name="q2" id="r2c" value="2"><span class="L">C.</span><span class="ot">6.40%</span></label></div>
+<p class="mk" id="mk-2" hidden></p></div>
+<div class="q" id="q-3" data-n="3" data-set="1">
+<p class="stem" data-hl data-hll="Question 3" id="hb-1-s3"><span class="qn">3.</span>The 3-year par rate is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s3"><label class="opt" id="o-3-0"><input type="radio" name="q3" id="r3a" value="0"><span class="L">A.</span><span class="ot">2.68%</span></label><label class="opt" id="o-3-1"><input type="radio" name="q3" id="r3b" value="1"><span class="L">B.</span><span class="ot">2.70%</span></label><label class="opt" id="o-3-2"><input type="radio" name="q3" id="r3c" value="2"><span class="L">C.</span><span class="ot">2.72%</span></label></div>
+<p class="mk" id="mk-3" hidden></p></div>
+<div class="q" id="q-4" data-n="4" data-set="1">
+<p class="stem" data-hl data-hll="Question 4" id="hb-1-s4"><span class="qn">4.</span>Fischer's statement about realised return is:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s4"><label class="opt" id="o-4-0"><input type="radio" name="q4" id="r4a" value="0"><span class="L">A.</span><span class="ot">correct, with no further conditions</span></label><label class="opt" id="o-4-1"><input type="radio" name="q4" id="r4b" value="1"><span class="L">B.</span><span class="ot">incorrect, because realised return always equals the 3-year spot rate</span></label><label class="opt" id="o-4-2"><input type="radio" name="q4" id="r4c" value="2"><span class="L">C.</span><span class="ot">correct only if the coupons are reinvested at the yield to maturity and the bond doesn't default</span></label></div>
+<p class="mk" id="mk-4" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-2" data-set="2"><div class="w">
+<h2 class="setlbl">Item set 2 of 5</h2>
+<div class="sgrid"><div class="ccol" id="ccol-2"><div class="cin" id="cin-2">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 2 vignette" id="hb-2-c0">Marcus Tan manages a euro government bond portfolio at Calder Insurance, with a one-year investment horizon. Exhibit 2 shows today's par curve. All bonds pay annual coupons.</p><figure class="ex" data-hl data-hll="Item set 2, Exhibit 2" id="hb-2-x0"><figcaption><b>Exhibit 2</b>Par yields</figcaption><div class="scroll"><table><thead><tr><th>Maturity</th><th>Par yield</th></tr></thead><tbody><tr><td>1 year</td><td class="n">4.20%</td></tr><tr><td>2 years</td><td class="n">4.60%</td></tr><tr><td>3 years</td><td class="n">4.85%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 2 vignette" id="hb-2-c1">Tan's colleague, Ada Moreno, suggests buying 3-year zero-coupon bonds and selling them after a year. She says: “If the curve doesn't move, the 3-year zero will earn more over the year than its own yield.”</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c2">Tan's own view is that next year's 1-year rate will be 5.40%.</p>
+</div></div></div><div class="qcol" id="qcol-2"><hr class="qrule">
+<div class="q" id="q-5" data-n="5" data-set="2">
+<p class="stem" data-hl data-hll="Question 5" id="hb-2-s5"><span class="qn">5.</span>The 3-year spot rate is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s5"><label class="opt" id="o-5-0"><input type="radio" name="q5" id="r5a" value="0"><span class="L">A.</span><span class="ot">4.55%</span></label><label class="opt" id="o-5-1"><input type="radio" name="q5" id="r5b" value="1"><span class="L">B.</span><span class="ot">4.85%</span></label><label class="opt" id="o-5-2"><input type="radio" name="q5" id="r5c" value="2"><span class="L">C.</span><span class="ot">4.87%</span></label></div>
+<p class="mk" id="mk-5" hidden></p></div>
+<div class="q" id="q-6" data-n="6" data-set="2">
+<p class="stem" data-hl data-hll="Question 6" id="hb-2-s6"><span class="qn">6.</span>The 1-year forward rate starting one year from now is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s6"><label class="opt" id="o-6-0"><input type="radio" name="q6" id="r6a" value="0"><span class="L">A.</span><span class="ot">5.00%</span></label><label class="opt" id="o-6-1"><input type="radio" name="q6" id="r6b" value="1"><span class="L">B.</span><span class="ot">5.02%</span></label><label class="opt" id="o-6-2"><input type="radio" name="q6" id="r6c" value="2"><span class="L">C.</span><span class="ot">5.39%</span></label></div>
+<p class="mk" id="mk-6" hidden></p></div>
+<div class="q" id="q-7" data-n="7" data-set="2">
+<p class="stem" data-hl data-hll="Question 7" id="hb-2-s7"><span class="qn">7.</span>Moreno's statement is:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s7"><label class="opt" id="o-7-0"><input type="radio" name="q7" id="r7a" value="0"><span class="L">A.</span><span class="ot">correct, because the bond rolls down the curve</span></label><label class="opt" id="o-7-1"><input type="radio" name="q7" id="r7b" value="1"><span class="L">B.</span><span class="ot">incorrect, because if the curve doesn't move the bond earns exactly its yield</span></label><label class="opt" id="o-7-2"><input type="radio" name="q7" id="r7c" value="2"><span class="L">C.</span><span class="ot">incorrect, because the bond's price falls as it gets shorter</span></label></div>
+<p class="mk" id="mk-7" hidden></p></div>
+<div class="q" id="q-8" data-n="8" data-set="2">
+<p class="stem" data-hl data-hll="Question 8" id="hb-2-s8"><span class="qn">8.</span>Given his view, Tan's most appropriate strategy is to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s8"><label class="opt" id="o-8-0"><input type="radio" name="q8" id="r8a" value="0"><span class="L">A.</span><span class="ot">buy the 3-year bond</span></label><label class="opt" id="o-8-1"><input type="radio" name="q8" id="r8b" value="1"><span class="L">B.</span><span class="ot">be indifferent between maturities</span></label><label class="opt" id="o-8-2"><input type="radio" name="q8" id="r8c" value="2"><span class="L">C.</span><span class="ot">buy 1-year bonds and roll them</span></label></div>
+<p class="mk" id="mk-8" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-3" data-set="3"><div class="w">
+<h2 class="setlbl">Item set 3 of 5</h2>
+<div class="sgrid"><div class="ccol" id="ccol-3"><div class="cin" id="cin-3">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 3 vignette" id="hb-3-c0">Isla Brennan works in the treasury team at Mendip Bank, which prices loans and derivatives for corporate clients. Exhibit 3 shows government bond yields and swap rates. A client's 5-year bond yields 5.35%.</p><figure class="ex" data-hl data-hll="Item set 3, Exhibit 3" id="hb-3-x0"><figcaption><b>Exhibit 3</b>Government yields and swap rates</figcaption><div class="scroll"><table><thead><tr><th>Maturity</th><th>Government yield</th><th>Swap rate</th></tr></thead><tbody><tr><td>2 years</td><td class="n">3.65%</td><td class="n">3.92%</td></tr><tr><td>5 years</td><td class="n">3.80%</td><td class="n">4.18%</td></tr><tr><td>7 years</td><td class="n">3.95%</td><td class="n">4.29%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 3 vignette" id="hb-3-c1">Brennan's manager makes two statements about pricing:</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c2">Statement 1: “We price off the swap curve because it reflects the funding cost of banks like us.”Statement 2: “We price off the swap curve because it carries no credit risk.”</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c3">Over the past month, the 3-month TED spread has widened from 22bp to 95bp, and the 3-month Libor–OIS spread from 10bp to 70bp.</p>
+</div></div></div><div class="qcol" id="qcol-3"><hr class="qrule">
+<div class="q" id="q-9" data-n="9" data-set="3">
+<p class="stem" data-hl data-hll="Question 9" id="hb-3-s9"><span class="qn">9.</span>The 7-year swap spread is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s9"><label class="opt" id="o-9-0"><input type="radio" name="q9" id="r9a" value="0"><span class="L">A.</span><span class="ot">34bp</span></label><label class="opt" id="o-9-1"><input type="radio" name="q9" id="r9b" value="1"><span class="L">B.</span><span class="ot">38bp</span></label><label class="opt" id="o-9-2"><input type="radio" name="q9" id="r9c" value="2"><span class="L">C.</span><span class="ot">49bp</span></label></div>
+<p class="mk" id="mk-9" hidden></p></div>
+<div class="q" id="q-10" data-n="10" data-set="3">
+<p class="stem" data-hl data-hll="Question 10" id="hb-3-s10"><span class="qn">10.</span>The I-spread on the client's 5-year bond is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s10"><label class="opt" id="o-10-0"><input type="radio" name="q10" id="r10a" value="0"><span class="L">A.</span><span class="ot">38bp</span></label><label class="opt" id="o-10-1"><input type="radio" name="q10" id="r10b" value="1"><span class="L">B.</span><span class="ot">117bp</span></label><label class="opt" id="o-10-2"><input type="radio" name="q10" id="r10c" value="2"><span class="L">C.</span><span class="ot">155bp</span></label></div>
+<p class="mk" id="mk-10" hidden></p></div>
+<div class="q" id="q-11" data-n="11" data-set="3">
+<p class="stem" data-hl data-hll="Question 11" id="hb-3-s11"><span class="qn">11.</span>Which of the manager's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s11"><label class="opt" id="o-11-0"><input type="radio" name="q11" id="r11a" value="0"><span class="L">A.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-11-1"><input type="radio" name="q11" id="r11b" value="1"><span class="L">B.</span><span class="ot">Statement 2 only</span></label><label class="opt" id="o-11-2"><input type="radio" name="q11" id="r11c" value="2"><span class="L">C.</span><span class="ot">Both statements</span></label></div>
+<p class="mk" id="mk-11" hidden></p></div>
+<div class="q" id="q-12" data-n="12" data-set="3">
+<p class="stem" data-hl data-hll="Question 12" id="hb-3-s12"><span class="qn">12.</span>Which spread better isolates bank credit and liquidity risk from investors rushing into government bills?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s12"><label class="opt" id="o-12-0"><input type="radio" name="q12" id="r12a" value="0"><span class="L">A.</span><span class="ot">The TED spread</span></label><label class="opt" id="o-12-1"><input type="radio" name="q12" id="r12b" value="1"><span class="L">B.</span><span class="ot">The swap spread</span></label><label class="opt" id="o-12-2"><input type="radio" name="q12" id="r12c" value="2"><span class="L">C.</span><span class="ot">The Libor–OIS spread</span></label></div>
+<p class="mk" id="mk-12" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-4" data-set="4"><div class="w">
+<h2 class="setlbl">Item set 4 of 5</h2>
+<div class="sgrid"><div class="ccol" id="ccol-4"><div class="cin" id="cin-4">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 4 vignette" id="hb-4-c0">Sam Adeyemi is an analyst at Harwick Pension Scheme. The 1-year government rate is 2.40%, and the 1-year forward rate one year from now is 3.10%. Adeyemi expects next year's 1-year rate to be 2.75%, and believes investors need extra return for tying their money up for longer.</p><figure class="ex" data-hl data-hll="Item set 4, Exhibit 4" id="hb-4-x0"><figcaption><b>Exhibit 4</b>Key rate durations</figcaption><div class="scroll"><table><thead><tr><th>Key rate</th><th>Duration</th></tr></thead><tbody><tr><td>2 years</td><td class="n">1.2</td></tr><tr><td>7 years</td><td class="n">2.6</td></tr><tr><td>20 years</td><td class="n">3.7</td></tr><tr><td>Total (effective)</td><td class="n">7.5</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 4 vignette" id="hb-4-c1">A colleague describes a different theory: “Over a short holding period, every bond is expected to earn the risk-free rate. Over longer horizons, risk premiums can exist.”</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c2">Harwick holds a £40 million portfolio with the key rate durations in Exhibit 4. The investment committee is also choosing between a bullet (5- to 7-year bonds) and a barbell (2-year and 20-year bonds) with the same duration. It expects the curve to flatten.</p>
+</div></div></div><div class="qcol" id="qcol-4"><hr class="qrule">
+<div class="q" id="q-13" data-n="13" data-set="4">
+<p class="stem" data-hl data-hll="Question 13" id="hb-4-s13"><span class="qn">13.</span>Adeyemi's view is most consistent with the:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s13"><label class="opt" id="o-13-0"><input type="radio" name="q13" id="r13a" value="0"><span class="L">A.</span><span class="ot">pure expectations theory</span></label><label class="opt" id="o-13-1"><input type="radio" name="q13" id="r13b" value="1"><span class="L">B.</span><span class="ot">liquidity preference theory</span></label><label class="opt" id="o-13-2"><input type="radio" name="q13" id="r13c" value="2"><span class="L">C.</span><span class="ot">segmented markets theory</span></label></div>
+<p class="mk" id="mk-13" hidden></p></div>
+<div class="q" id="q-14" data-n="14" data-set="4">
+<p class="stem" data-hl data-hll="Question 14" id="hb-4-s14"><span class="qn">14.</span>The colleague's description best matches the:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s14"><label class="opt" id="o-14-0"><input type="radio" name="q14" id="r14a" value="0"><span class="L">A.</span><span class="ot">local expectations theory</span></label><label class="opt" id="o-14-1"><input type="radio" name="q14" id="r14b" value="1"><span class="L">B.</span><span class="ot">unbiased expectations theory</span></label><label class="opt" id="o-14-2"><input type="radio" name="q14" id="r14c" value="2"><span class="L">C.</span><span class="ot">preferred habitat theory</span></label></div>
+<p class="mk" id="mk-14" hidden></p></div>
+<div class="q" id="q-15" data-n="15" data-set="4">
+<p class="stem" data-hl data-hll="Question 15" id="hb-4-s15"><span class="qn">15.</span>The 2-year rate rises 10bp, the 7-year rate falls 15bp and the 20-year rate rises 10bp. The change in the portfolio's value is closest to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s15"><label class="opt" id="o-15-0"><input type="radio" name="q15" id="r15a" value="0"><span class="L">A.</span><span class="ot">−£50,000</span></label><label class="opt" id="o-15-1"><input type="radio" name="q15" id="r15b" value="1"><span class="L">B.</span><span class="ot">−£40,000</span></label><label class="opt" id="o-15-2"><input type="radio" name="q15" id="r15c" value="2"><span class="L">C.</span><span class="ot">+£40,000</span></label></div>
+<p class="mk" id="mk-15" hidden></p></div>
+<div class="q" id="q-16" data-n="16" data-set="4">
+<p class="stem" data-hl data-hll="Question 16" id="hb-4-s16"><span class="qn">16.</span>If the curve flattens as expected, which portfolio is most likely to do better?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s16"><label class="opt" id="o-16-0"><input type="radio" name="q16" id="r16a" value="0"><span class="L">A.</span><span class="ot">The barbell</span></label><label class="opt" id="o-16-1"><input type="radio" name="q16" id="r16b" value="1"><span class="L">B.</span><span class="ot">The bullet</span></label><label class="opt" id="o-16-2"><input type="radio" name="q16" id="r16c" value="2"><span class="L">C.</span><span class="ot">Neither, because their durations match</span></label></div>
+<p class="mk" id="mk-16" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-5" data-set="5"><div class="w">
+<h2 class="setlbl">Item set 5 of 5</h2>
+<div class="sgrid"><div class="ccol" id="ccol-5"><div class="cin" id="cin-5">
+<p class="topic">TOPIC: FIXED INCOME<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 5 vignette" id="hb-5-c0">Rhea Kapoor runs the Orwell Macro Fund. Her economist expects a recession: the central bank is likely to cut its policy rate sharply, while long-term inflation expectations stay steady.</p><figure class="ex" data-hl data-hll="Item set 5, Exhibit 5" id="hb-5-x0"><figcaption><b>Exhibit 5</b>Duration and yield volatility</figcaption><div class="scroll"><table><thead><tr><th>Bond</th><th>Duration</th><th>Annual yield volatility</th></tr></thead><tbody><tr><td>2-year</td><td class="n">1.95</td><td class="n">1.30%</td></tr><tr><td>10-year</td><td class="n">8.2</td><td class="n">0.75%</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 5 vignette" id="hb-5-c1">Exhibit 5 shows durations and typical annual yield volatility for two government bonds.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c2">Kapoor also compares a 10-year conventional gilt yielding 4.35% with a 10-year inflation-linked gilt with a real yield of 1.55%. Her inflation strategist expects UK inflation to average 3.40% a year over the next ten years.</p>
+</div></div></div><div class="qcol" id="qcol-5"><hr class="qrule">
+<div class="q" id="q-17" data-n="17" data-set="5">
+<p class="stem" data-hl data-hll="Question 17" id="hb-5-s17"><span class="qn">17.</span>Based on Exhibit 5, which statement is most accurate?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s17"><label class="opt" id="o-17-0"><input type="radio" name="q17" id="r17a" value="0"><span class="L">A.</span><span class="ot">The 2-year bond's price is more volatile, because its yield moves more</span></label><label class="opt" id="o-17-1"><input type="radio" name="q17" id="r17b" value="1"><span class="L">B.</span><span class="ot">The 10-year bond's price is more volatile: about 6.2% against about 2.5%</span></label><label class="opt" id="o-17-2"><input type="radio" name="q17" id="r17c" value="2"><span class="L">C.</span><span class="ot">Their price volatility is about the same, because higher yield volatility offsets shorter duration</span></label></div>
+<p class="mk" id="mk-17" hidden></p></div>
+<div class="q" id="q-18" data-n="18" data-set="5">
+<p class="stem" data-hl data-hll="Question 18" id="hb-5-s18"><span class="qn">18.</span>Given the inflation strategist's forecast, which bond looks more attractive?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s18"><label class="opt" id="o-18-0"><input type="radio" name="q18" id="r18a" value="0"><span class="L">A.</span><span class="ot">The inflation-linked gilt</span></label><label class="opt" id="o-18-1"><input type="radio" name="q18" id="r18b" value="1"><span class="L">B.</span><span class="ot">The conventional gilt</span></label><label class="opt" id="o-18-2"><input type="radio" name="q18" id="r18c" value="2"><span class="L">C.</span><span class="ot">Neither: they should do the same</span></label></div>
+<p class="mk" id="mk-18" hidden></p></div>
+<div class="q" id="q-19" data-n="19" data-set="5">
+<p class="stem" data-hl data-hll="Question 19" id="hb-5-s19"><span class="qn">19.</span>Based on the economist's forecast, the yield curve change Kapoor should most likely expect is:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s19"><label class="opt" id="o-19-0"><input type="radio" name="q19" id="r19a" value="0"><span class="L">A.</span><span class="ot">bear steepening</span></label><label class="opt" id="o-19-1"><input type="radio" name="q19" id="r19b" value="1"><span class="L">B.</span><span class="ot">bull flattening</span></label><label class="opt" id="o-19-2"><input type="radio" name="q19" id="r19c" value="2"><span class="L">C.</span><span class="ot">bull steepening</span></label></div>
+<p class="mk" id="mk-19" hidden></p></div>
+<div class="q" id="q-20" data-n="20" data-set="5">
+<p class="stem" data-hl data-hll="Question 20" id="hb-5-s20"><span class="qn">20.</span>To position the fund for the economist's view, Kapoor should most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s20"><label class="opt" id="o-20-0"><input type="radio" name="q20" id="r20a" value="0"><span class="L">A.</span><span class="ot">move duration toward the long end of the curve</span></label><label class="opt" id="o-20-1"><input type="radio" name="q20" id="r20b" value="1"><span class="L">B.</span><span class="ot">move duration toward the short end of the curve</span></label><label class="opt" id="o-20-2"><input type="radio" name="q20" id="r20c" value="2"><span class="L">C.</span><span class="ot">keep the portfolio's key rate durations matched to the benchmark</span></label></div>
+<p class="mk" id="mk-20" hidden></p></div>
+</div></div></div></section>
+<style>
+.subsec .doc{text-align:left}
+.sbtns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+#submitbtn{background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:14px 26px;min-height:52px;font-weight:700;font-size:17px}
+#submitbtn.warn{background:var(--no);color:#fff}
+#restartbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;color:var(--mut)}
+</style>
+<section class="band subsec" id="submit"><div class="doc">
+<h2>End of test</h2>
+<p id="submitmsg">When you have answered all 20 questions, submit. Your score and the answers appear below once you do.</p>
+<div class="sbtns"><button type="button" id="submitbtn">Submit all answers</button><button type="button" id="restartbtn" hidden>Clear my answers and start again</button></div>
+</div></section>
+<style>
+#results{border-top:1.5px solid var(--rule)}
+#results h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}
+.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.big{font-size:clamp(44px,7vw,60px);font-weight:700;line-height:1}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,160px) 3em;gap:12px;align-items:center;margin:6px 0}
+.tr{height:10px;background:var(--pick);border-radius:999px;overflow:hidden}.fl{height:100%;background:var(--ok)}
+.kh{margin-top:34px!important}
+.ka{border-top:1px solid var(--line);padding:18px 0 8px}
+.ka p{margin:0 0 10px}
+.kopt{display:flex;gap:8px;margin:0 0 4px clamp(0px,2vw,22px)}
+.kopt .L{font-weight:700;flex:none;width:1.5em}
+.kopt.ok{color:var(--ok);font-weight:700}.kopt.no{color:var(--no)}
+.tag{font-size:13px;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 8px;margin-left:8px;white-space:nowrap}
+.ans{margin-top:12px!important}
+.calc{border-collapse:collapse;margin:2px 0 12px;font-size:15.5px;width:100%;max-width:680px}
+.calc td{border:1px solid var(--line);padding:5px 10px;vertical-align:top}.calc td+td{text-align:right}
+.keys{font-size:15px}
+.copy{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+#copybtn{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700}
+#copytext{width:100%;margin-top:10px;padding:10px;font:14px/1.45 Consolas,ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.hls{margin-top:26px}.hls ul{padding-left:20px}.hls li{margin:6px 0}
+.hltool{position:fixed;z-index:70;left:0;top:0}
+.hltool button{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap}
+.shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4)}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.shhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.shhead p{margin:0;font-weight:700}
+#sheetx{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+.shbody{overflow:auto;overscroll-behavior:contain;padding:14px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+</style>
+<section class="band" id="results" hidden><div class="doc">
+<h2>Your results</h2>
+<p class="score"><span class="big" id="score"></span><span id="pct" class="m"></span></p>
+<div id="bysets"></div>
+<h2 class="kh">Answers to the item-set questions</h2>
+<div id="key"></div>
+<div class="copy"><button type="button" id="copybtn">Copy my results for Claude</button><span id="copymsg" class="m" aria-live="polite"></span></div>
+<textarea id="copytext" rows="9" hidden aria-label="Your results as text"></textarea>
+<div class="hls"><h3>Your highlights</h3><ul id="hllist"></ul></div>
+</div></section>
+<div class="hltool" id="hltool" hidden><button type="button" id="hlbtn">Highlight</button></div>
+<button type="button" class="casefab" id="casefab" hidden aria-haspopup="dialog">Vignette</button>
+<div class="shade" id="shade" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+<div class="shhead"><p id="sheett">Vignette</p><button type="button" id="sheetx">Close</button></div>
+<div class="shbody" id="shbody"></div>
+</div>
+
+<script>
+{
+
+const ENC = 'eyJ0aXRsZSI6ICJUZXJtIFN0cnVjdHVyZSBpdGVtIHNldHMiLCAic2V0cyI6IFt7Im5hbWUiOiAiQXNoZG93biBQYXJ0bmVycyIsICJxcyI6IFsxLCAyLCAzLCA0XX0sIHsibmFtZSI6ICJDYWxkZXIgSW5zdXJhbmNlIiwgInFzIjogWzUsIDYsIDcsIDhdfSwgeyJuYW1lIjogIk1lbmRpcCBCYW5rIiwgInFzIjogWzksIDEwLCAxMSwgMTJdfSwgeyJuYW1lIjogIkhhcndpY2sgUGVuc2lvbiBTY2hlbWUiLCAicXMiOiBbMTMsIDE0LCAxNSwgMTZdfSwgeyJuYW1lIjogIk9yd2VsbCBNYWNybyBGdW5kIiwgInFzIjogWzE3LCAxOCwgMTksIDIwXX1dLCAicXMiOiB7IjEiOiB7ImFucyI6IDIsICJ0YWciOiAiUHJpY2UgYSBib25kIHdpdGggc3BvdCByYXRlcyIsICJ0cmFwcyI6IFsiZm9yZ290IHRoZSBsYXN0IGNvdXBvbiIsICJvbmUgcmF0ZSBmb3IgZXZlcnl0aGluZyIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBkaXNjb3VudHMgb25seSB0aGUgMTAwIGluIHllYXIgMywgbm90IDEwMy41MC4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpdCBkaXNjb3VudHMgZXZlcnkgY2FzaCBmbG93IGF0IDIuNzAlLiIsICJDIGlzIGNvcnJlY3QuIENhc2ggZmxvd3MgcGVyIDEwMDogPGI+My41MDwvYj4gaW4geWVhciAxLCA8Yj4zLjUwPC9iPiBpbiB5ZWFyIDIsIDxiPjEwMy41MDwvYj4gaW4geWVhciAzICh0aGUgbGFzdCBjb3Vwb24gcGx1cyB0aGUgMTAwIGJhY2spLiBZZWFyIDE6IDMuNTAgw7cgMS4wMTggPSA8Yj4zLjQ0PC9iPiBZZWFyIDI6IDMuNTAgw7cgMS4wMjPCsiA9IDxiPjMuMzQ8L2I+IFllYXIgMzogMTAzLjUwIMO3IDEuMDI3wrMgPSA8Yj45NS41NTwvYj4gUHJpY2UgPSAzLjQ0ICsgMy4zNCArIDk1LjU1ID0gPGI+MTAyLjMzPC9iPiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjIiOiB7ImFucyI6IDEsICJ0YWciOiAiU3BvdCByYXRlcyDihpIgZm9yd2FyZCByYXRlIiwgInRyYXBzIjogWyJzaW1wbGUgYXZlcmFnZSIsICIiLCAid3Jvbmcgc3RhcnRpbmcgcG9pbnQiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgbWlkcG9pbnQgb2YgdGhlIDIteWVhciBhbmQgMy15ZWFyIHNwb3QgcmF0ZXMuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIHR3byByb3V0ZXMgb3ZlciB0aHJlZSB5ZWFycyBtdXN0IGVuZCB1cCB0aGUgc2FtZTogKDEgKyBT4oKDKcKzID0gKDEgKyBT4oKCKcKyIMOXICgxICsgZuKCgikuICgxLjAyNynCsyDDtyAoMS4wMjMpwrIgPSAxLjA4MzIgw7cgMS4wNDY1ID0gMS4wMzUwIGbigoIgPSA8Yj4zLjUwJTwvYj4gR3V0IGNoZWNrOiB0aHJlZSB5ZWFycyBhdmVyYWdlIDIuNzAlIGFuZCB0aGUgZmlyc3QgdHdvIGF2ZXJhZ2Ugb25seSAyLjMwJSwgc28geWVhciAzIG11c3QgcGF5IHdlbGwgYWJvdmUgMi43MCUuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgMS4wMjfCsyDDtyAxLjAxOCDiiJIgMSBpcyBhIHR3by15ZWFyIHJhdGUgc3RhcnRpbmcgaW4gb25lIHllYXIsIGFuZCBpdCBpc24ndCBhbm51YWxpc2VkLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjMiOiB7ImFucyI6IDAsICJ0YWciOiAiUGFyIHJhdGUgdnMgc3BvdCByYXRlIiwgInRyYXBzIjogWyIiLCAic3BvdCBmb3IgcGFyIiwgIm1pcnJvciBpbWFnZSJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QuIERpc2NvdW50IGZhY3RvcnM6IDEgw7cgMS4wMTggPSAwLjk4MjMsICAxIMO3IDEuMDIzwrIgPSAwLjk1NTUsICAxIMO3IDEuMDI3wrMgPSAwLjkyMzIgQSBwYXIgYm9uZCBwYXlzIGNvdXBvbiBjIGVhY2ggeWVhciBhbmQgMTAwIGF0IHRoZSBlbmQsIGFuZCBpcyB3b3J0aCAxMDAuIFNvIGMgw5cgKHN1bSBvZiBkaXNjb3VudCBmYWN0b3JzKSArIDEwMCDDlyAwLjkyMzIgPSAxMDAuIFBhciByYXRlID0gKDEg4oiSIDAuOTIzMikgw7cgKDAuOTgyMyArIDAuOTU1NSArIDAuOTIzMikgPSAwLjA3Njggw7cgMi44NjEwID0gPGI+Mi42OCU8L2I+IiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhhdCdzIHRoZSAzLXllYXIgc3BvdCByYXRlLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIG9uIGFuIHVwd2FyZCBjdXJ2ZSwgcGFyIHNpdHMgYSBsaXR0bGUgYmVsb3cgc3BvdCwgbm90IGFib3ZlLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjQiOiB7ImFucyI6IDIsICJ0YWciOiAiUmVhbGlzZWQgdnMgZXhwZWN0ZWQgcmV0dXJuIiwgInRyYXBzIjogWyJtaXNzaW5nIGFzc3VtcHRpb25zIiwgIndyb25nIHJhdGUiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaG9sZGluZyB0byBtYXR1cml0eSBpcyBub3QgZW5vdWdoOiByZWludmVzdG1lbnQgYW5kIGRlZmF1bHQgbWF0dGVyIHRvby4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBhIGNvdXBvbiBib25kIGhhcyBjYXNoIGZsb3dzIGF0IHNldmVyYWwgZGF0ZXMsIHNvIG5vIHNpbmdsZSBzcG90IHJhdGUgaXMgaXRzIHJldHVybi4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgdGhlIHlpZWxkIHRvIG1hdHVyaXR5IGlzIHlvdXIgcmVhbGlzZWQgcmV0dXJuIG9ubHkgaWYgdGhyZWUgdGhpbmdzIGhvbGQ6IDEuIFlvdSBob2xkIHRoZSBib25kIHRvIG1hdHVyaXR5LiAyLiBFdmVyeSBjb3Vwb24gaXMgcmVpbnZlc3RlZCBhdCB0aGUgeWllbGQgdG8gbWF0dXJpdHkuIDMuIFRoZSBib25kIHBheXMgZXZlcnl0aGluZyBpdCBwcm9taXNlZCAobm8gZGVmYXVsdCkuIElmIGNvdXBvbnMgYXJlIHJlaW52ZXN0ZWQgYXQgbG93ZXIgcmF0ZXMsIHRoZSByZWFsaXNlZCByZXR1cm4gY29tZXMgaW4gYmVsb3cgdGhlIHlpZWxkLCBhbmQgdGhlIG90aGVyIHdheSByb3VuZC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI1IjogeyJhbnMiOiAyLCAidGFnIjogIkJvb3RzdHJhcCBmcm9tIHBhciB5aWVsZHMiLCAidHJhcHMiOiBbInNpbXBsZSBhdmVyYWdlIiwgInBhciBmb3Igc3BvdCIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgYXZlcmFnZSBvZiB0aGUgdGhyZWUgcGFyIHlpZWxkcy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGF0J3MgdGhlIDMteWVhciBwYXIgeWllbGQuIiwgIkMgaXMgY29ycmVjdC4gMS15ZWFyIGRpc2NvdW50IGZhY3RvcjogMSDDtyAxLjA0MiA9IDxiPjAuOTU5NzwvYj4gMi15ZWFyIHBhciBib25kOiBjb3Vwb24gNC42MCDDlyAwLjk1OTcgPSA0LjQxLCBzbyA5NS41OSBiZWxvbmdzIHRvIHRoZSAxMDQuNjAuIERpc2NvdW50IGZhY3RvciA9IDk1LjU5IMO3IDEwNC42MCA9IDxiPjAuOTEzODwvYj4gMy15ZWFyIHBhciBib25kOiBjb3Vwb25zIDQuODUgw5cgKDAuOTU5NyArIDAuOTEzOCkgPSA5LjA5LCBzbyA5MC45MSBiZWxvbmdzIHRvIHRoZSAxMDQuODUuIERpc2NvdW50IGZhY3RvciA9IDkwLjkxIMO3IDEwNC44NSA9IDxiPjAuODY3MTwvYj4gU3BvdCByYXRlOiAoMSDDtyAwLjg2NzEpPHN1cD4xLzM8L3N1cD4g4oiSIDEgPSA8Yj40Ljg3JTwvYj4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI2IjogeyJhbnMiOiAxLCAidGFnIjogIlNwb3QgcmF0ZXMg4oaSIGZvcndhcmQgcmF0ZSIsICJ0cmFwcyI6IFsicGFyIGZvciBzcG90IiwgIiIsICJ3cm9uZyBzdGFydGluZyBwb2ludCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSByaWdodCBzdW0gZG9uZSB3aXRoIHBhciB5aWVsZHM6IDEuMDQ2wrIgw7cgMS4wNDIg4oiSIDEuIiwgIkIgaXMgY29ycmVjdC4gU3BvdCByYXRlczogMSB5ZWFyIDQuMjAlIChhIDEteWVhciBib25kIGlzIGEgc2luZ2xlIHBheW1lbnQpLCAyIHllYXJzIDQuNjElIChib290c3RyYXBwZWQpLiAoMSArIFPigoIpwrIgw7cgKDEgKyBT4oKBKSA9IDEgKyBm4oKBOiAgMS4wNDYxwrIgw7cgMS4wNDIgPSAxLjA1MDIgZuKCgSA9IDxiPjUuMDIlPC9iPi4gU2FtZSBhbnN3ZXIgZnJvbSBkaXNjb3VudCBmYWN0b3JzOiAwLjk1OTcgw7cgMC45MTM4IOKIkiAxLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoYXQncyB0aGUgZm9yd2FyZCBmb3IgeWVhciAzICgwLjkxMzggw7cgMC44NjcxIOKIkiAxKS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI3IjogeyJhbnMiOiAwLCAidGFnIjogIlJvbGwtZG93biAodW5jaGFuZ2VkIGN1cnZlKSIsICJ0cmFwcyI6IFsiIiwgImN1cnZlIHZzIGJvbmQiLCAid3JvbmcgZGlyZWN0aW9uIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIGJ1eSB0aGUgMy15ZWFyIHplcm8gYXQgMC44NjcxIChpdHMgc3BvdCByYXRlIGlzIDQuODclKS4gQSB5ZWFyIGxhdGVyIGl0J3MgYSAyLXllYXIgemVyby4gVGhlIGN1cnZlIGhhc24ndCBtb3ZlZCwgc28gaXQncyBwcmljZWQgYXQgdGhlIDIteWVhciBzcG90IHJhdGUsIDQuNjElOiAwLjkxMzguIFJldHVybiA9IDAuOTEzOCDDtyAwLjg2NzEg4oiSIDEgPSA8Yj41LjM5JTwvYj4sIG1vcmUgdGhhbiBpdHMgNC44NyUgeWllbGQuIEl0cyB5aWVsZCBmZWxsIGZyb20gNC44NyUgdG8gNC42MSUgYXMgaXQgZ290IHNob3J0ZXIsIHNvIGl0cyBwcmljZSByb3NlLiBUaGF0IGV4dHJhIGlzIHRoZSByb2xsLWRvd24gcmV0dXJuLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSBjdXJ2ZSBzdGF5cyBwdXQsIGJ1dCB0aGUgYm9uZCBtb3ZlcyBhbG9uZyBpdCB0byBhIGxvd2VyIHlpZWxkLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIG9uIGFuIHVwd2FyZCBjdXJ2ZSB0aGUgeWllbGQgZmFsbHMgYXMgdGhlIGJvbmQgc2hvcnRlbnMsIHNvIHRoZSBwcmljZSByaXNlcy4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI4IjogeyJhbnMiOiAyLCAidGFnIjogIlZpZXcgdnMgZm9yd2FyZCByYXRlcyIsICJ0cmFwcyI6IFsid3JvbmcgZGlyZWN0aW9uIiwgIm5vLXZpZXcgYW5zd2VyIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGdvaW5nIGxvbmdlciBpcyByaWdodCBvbmx5IGlmIHlvdSBleHBlY3QgcmF0ZXMgYmVsb3cgNS4wMiUuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2Ugb25seSB0cnVlIGlmIGhpcyB2aWV3IG1hdGNoZWQgdGhlIGZvcndhcmQgZXhhY3RseS4iLCAiQyBpcyBjb3JyZWN0LiBXaGF0J3MgcHJpY2VkIGluOiB0aGUgMS15ZWFyIHJhdGUgb25lIHllYXIgZnJvbSBub3cgaXMgdGhlIGZvcndhcmQsIDxiPjUuMDIlPC9iPi4gVGFuIGV4cGVjdHMgNS40MCUsIHdoaWNoIGlzIDxiPmFib3ZlPC9iPiB0aGUgZm9yd2FyZC4gSGlnaGVyIHJhdGVzIHRoYW4gcHJpY2VkIGluIG1lYW5zIGJvbmQgcHJpY2VzIGVuZCB1cCBsb3dlciB0aGFuIHByaWNlZCBpbiwgc28gbG9uZ2VyIGJvbmRzIGxvc2UuIENoZWNrIHdpdGggYSAyLXllYXIgYm9uZDogYnV5IGF0IDAuOTEzODsgaWYgbmV4dCB5ZWFyJ3MgcmF0ZSBpcyA1LjQwJSwgaXQncyB3b3J0aCAxIMO3IDEuMDU0ID0gMC45NDg4LiBSZXR1cm4gMy44MyUsIGJlbG93IHRoZSA0LjIwJSBvbiBhIDEteWVhciBib25kLiBTbyBzdGF5IHNob3J0IGFuZCByb2xsOiA8Yj5DPC9iPi4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI5IjogeyJhbnMiOiAwLCAidGFnIjogIlN3YXAgc3ByZWFkIG9yIEktc3ByZWFkIiwgInRyYXBzIjogWyIiLCAid3JvbmcgbWF0dXJpdHkiLCAibWl4ZWQgbWF0dXJpdGllcyJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QuIFN3YXAgc3ByZWFkID0gc3dhcCByYXRlIOKIkiBnb3Zlcm5tZW50IHlpZWxkLCBzYW1lIG1hdHVyaXR5LiA3IHllYXJzOiA0LjI5JSDiiJIgMy45NSUgPSAwLjM0JSA9IDxiPjM0YnA8L2I+IiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhhdCdzIHRoZSA1LXllYXIgc3ByZWFkOiA0LjE4JSDiiJIgMy44MCUuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgNy15ZWFyIHN3YXAgcmF0ZSBtaW51cyB0aGUgNS15ZWFyIGdvdmVybm1lbnQgeWllbGQuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTAiOiB7ImFucyI6IDEsICJ0YWciOiAiU3dhcCBzcHJlYWQgb3IgSS1zcHJlYWQiLCAidHJhcHMiOiBbIndyb25nIHNwcmVhZCIsICIiLCAid3JvbmcgYmVuY2htYXJrIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhhdCdzIHRoZSA1LXllYXIgc3dhcCBzcHJlYWQsIG5vdCB0aGUgYm9uZCdzIHNwcmVhZC4iLCAiQiBpcyBjb3JyZWN0LiBJLXNwcmVhZCA9IGJvbmQgeWllbGQg4oiSIHN3YXAgcmF0ZSBhdCB0aGUgc2FtZSBtYXR1cml0eS4gNS4zNSUg4oiSIDQuMTglID0gMS4xNyUgPSA8Yj4xMTdicDwvYj4gSXQgbWVhc3VyZXMgdGhlIGJvbmQncyBjcmVkaXQgYW5kIGxpcXVpZGl0eSByaXNrIG92ZXIgdGhlIHN3YXAgY3VydmUuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhhdCdzIHRoZSBzcHJlYWQgb3ZlciB0aGUgZ292ZXJubWVudCB5aWVsZCAoNS4zNSUg4oiSIDMuODAlKSwgYSBHLXNwcmVhZC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxMSI6IHsiYW5zIjogMCwgInRhZyI6ICJXaHkgdGhlIHN3YXAgY3VydmUiLCAidHJhcHMiOiBbIiIsICJyaXNrLWZyZWUgbXl0aCIsICJyaXNrLWZyZWUgbXl0aCJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBTdGF0ZW1lbnQgMSBpcyByaWdodC4gU3dhcCByYXRlcyByZWZsZWN0IHRoZSBjcmVkaXQgcmlzayBvZiBiYW5rcywgc28gdGhleSBzaXQgY2xvc2UgdG8gd2hhdCBhIGJhbmsgcGF5cyB0byBmdW5kIGEgbG9hbi4gVGhlIHN3YXAgY3VydmUgYWxzbyBleGlzdHMgYXQgZXZlcnkgbWF0dXJpdHksIHRyYWRlcyBpbiBodWdlIHZvbHVtZSwgYW5kIGlzbid0IGRpc3RvcnRlZCBieSBnb3Zlcm5tZW50IGJvbmQgc3VwcGx5LCB0YXggb3IgY2VudHJhbCBiYW5rIGJ1eWluZy4gU3RhdGVtZW50IDIgaXMgd3JvbmcuIFN3YXAgcmF0ZXMgY2FycnkgYmFuayBjcmVkaXQgcmlzay4gVGhhdCdzIHdoeSB0aGV5IHNpdCBhYm92ZSBnb3Zlcm5tZW50IHlpZWxkcy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgc3dhcCBjdXJ2ZSBjYXJyaWVzIGJhbmsgY3JlZGl0IHJpc2suIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgbmVlZHMgU3RhdGVtZW50IDIgdG8gYmUgcmlnaHQsIGFuZCBpdCBpc24ndC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxMiI6IHsiYW5zIjogMiwgInRhZyI6ICJTaG9ydC10ZXJtIHNwcmVhZHMgKFRFRCwgTGlib3LigJNPSVMpIiwgInRyYXBzIjogWyJmbGlnaHQgdG8gcXVhbGl0eSBtaXhlZCBpbiIsICJ3cm9uZyBzcHJlYWQiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgVEVEIGNvbXBhcmVzIHdpdGggVC1iaWxscywgd2hvc2UgeWllbGRzIGZhbGwgd2hlbiBpbnZlc3RvcnMgcnVzaCB0byBzYWZldHkuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgYSBzd2FwIHNwcmVhZCBpcyBhIGxvbmdlci10ZXJtIGdhcCBiZXR3ZWVuIHN3YXAgcmF0ZXMgYW5kIGdvdmVybm1lbnQgeWllbGRzLiIsICJDIGlzIGNvcnJlY3QuIFRFRCBzcHJlYWQgPSAzLW1vbnRoIGJhbmsgcmF0ZSDiiJIgMy1tb250aCBUcmVhc3VyeSBiaWxsIHlpZWxkLiBJbiBhIHNjYXJlLCBpbnZlc3RvcnMgcGlsZSBpbnRvIFQtYmlsbHMgYW5kIHB1c2ggdGhlaXIgeWllbGRzIGRvd24sIHNvIFRFRCB3aWRlbnMgcGFydGx5IGZyb20gdGhhdCBmbGlnaHQgdG8gcXVhbGl0eS4gTGlib3LigJNPSVMgPSAzLW1vbnRoIGJhbmsgcmF0ZSDiiJIgT0lTIGZvciB0aGUgc2FtZSB0ZXJtLiBPSVMgdHJhY2tzIHRoZSBleHBlY3RlZCBwb2xpY3kgcmF0ZSBhbmQgaGFzIGFsbW9zdCBubyBjcmVkaXQgcmlzaywgYW5kIG5vIFQtYmlsbCBkZW1hbmQgaW4gaXQuIFNvIExpYm9y4oCTT0lTIGlzb2xhdGVzIGJhbmsgY3JlZGl0IGFuZCBsaXF1aWRpdHkgcmlzazogPGI+QzwvYj4uIEhlcmUgYm90aCB3aWRlbmVkLCB3aGljaCBwb2ludHMgdG8gc3RyZXNzIGluIHRoZSBiYW5raW5nIHN5c3RlbS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxMyI6IHsiYW5zIjogMSwgInRhZyI6ICJXaGljaCB0ZXJtIHN0cnVjdHVyZSB0aGVvcnkiLCAidHJhcHMiOiBbImZvcndhcmQgPSBleHBlY3RlZCIsICIiLCAid3JvbmcgdGhlb3J5Il0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgcHVyZSBleHBlY3RhdGlvbnMgc2F5cyB0aGVyZSBpcyBubyBwcmVtaXVtLCBidXQgaGVyZSB0aGUgZm9yd2FyZCBpcyAwLjM1JSBhYm92ZSBoaXMgZXhwZWN0ZWQgcmF0ZS4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgdGhlIGZvcndhcmQgaXMgMy4xMCUsIGJ1dCBBZGV5ZW1pIGV4cGVjdHMgb25seSAyLjc1JS4gVGhlIDAuMzUlIGdhcCBpcyBhIHByZW1pdW0gZm9yIGxlbmRpbmcgZm9yIGxvbmdlci4gSW52ZXN0b3JzIG5lZWQgZXh0cmEgZm9yIHR5aW5nIG1vbmV5IHVwOiB0aGF0J3MgbGlxdWlkaXR5IHByZWZlcmVuY2UuIFVuZGVyIHB1cmUgZXhwZWN0YXRpb25zLCB0aGUgZm9yd2FyZCB3b3VsZCBlcXVhbCB0aGUgZXhwZWN0ZWQgcmF0ZSwgd2l0aCBubyBnYXAuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2Ugc2VnbWVudGVkIG1hcmtldHMgc2F5cyBub3RoaW5nIGFib3V0IGEgcHJlbWl1bSBmb3IgbWF0dXJpdHk6IGVhY2ggbWF0dXJpdHkgaXMgaXRzIG93biBtYXJrZXQuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTQiOiB7ImFucyI6IDAsICJ0YWciOiAiV2hpY2ggdGVybSBzdHJ1Y3R1cmUgdGhlb3J5IiwgInRyYXBzIjogWyIiLCAiYWxsIGhvcml6b25zIHZzIHNob3J0IiwgIndyb25nIHRoZW9yeSJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QuIExvY2FsIGV4cGVjdGF0aW9uczogcmlzayBuZXV0cmFsaXR5IGhvbGRzIG9ubHkgb3ZlciBzaG9ydCBob2xkaW5nIHBlcmlvZHMuIE92ZXIgb25lIHNob3J0IHBlcmlvZCwgZXZlcnkgYm9uZCBpcyBleHBlY3RlZCB0byBlYXJuIHRoZSByaXNrLWZyZWUgcmF0ZS4gT3ZlciBsb25nZXIgaG9yaXpvbnMsIGl0IGFsbG93cyByaXNrIHByZW1pdW1zLiBUaGF0J3MgZXhhY3RseSB0aGUgY29sbGVhZ3VlJ3MgZGVzY3JpcHRpb24uIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdW5iaWFzZWQgZXhwZWN0YXRpb25zIGFwcGxpZXMgb3ZlciBldmVyeSBob3Jpem9uLCB3aXRoIG5vIHByZW1pdW1zIGF0IGFsbC4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBwcmVmZXJyZWQgaGFiaXRhdCBpcyBhYm91dCBmYXZvdXJpdGUgbWF0dXJpdGllcyB0aGF0IGludmVzdG9ycyBsZWF2ZSBvbmx5IGlmIHBhaWQgZW5vdWdoLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjE1IjogeyJhbnMiOiAxLCAidGFnIjogIktleSByYXRlIG1vdmVzIiwgInRyYXBzIjogWyJ0b3RhbCBmb3IgYW4gdW5ldmVuIG1vdmUiLCAiIiwgInNpZ24gZmxpcCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIDcuNSDDlyB0aGUgYXZlcmFnZSBtb3ZlICgrMS43YnApIG9ubHkgd29ya3MgZm9yIGEgcGFyYWxsZWwgc2hpZnQuIiwgIkIgaXMgY29ycmVjdC4gMi15ZWFyOiDiiJIxLjIgw5cgMC4xMCUgPSDiiJIwLjEyJSA3LXllYXI6IOKIkjIuNiDDlyDiiJIwLjE1JSA9ICswLjM5JSAyMC15ZWFyOiDiiJIzLjcgw5cgMC4xMCUgPSDiiJIwLjM3JSBUb3RhbDog4oiSMC4xMiUgKyAwLjM5JSDiiJIgMC4zNyUgPSDiiJIwLjEwJSwgYW5kIOKIkjAuMTAlIMOXIMKjNDBtID0gPGI+4oiSwqM0MCwwMDA8L2I+IFRoZSBlbmRzIHJvc2UgYW5kIHRoZSBtaWRkbGUgZmVsbDogdGhhdCdzIGEgY2hhbmdlIGluIGN1cnZhdHVyZSwgbm90IGEgcGFyYWxsZWwgc2hpZnQuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIHJhdGVzIHRoYXQgcm9zZSAoMi15ZWFyIGFuZCAyMC15ZWFyKSBvdXR3ZWlnaCB0aGUgNy15ZWFyIGdhaW4uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTYiOiB7ImFucyI6IDAsICJ0YWciOiAiQmFyYmVsbCB2cyBidWxsZXQiLCAidHJhcHMiOiBbIiIsICJ3cm9uZyBkaXJlY3Rpb24iLCAiZHVyYXRpb24gaXMgdGhlIHdob2xlIHN0b3J5Il0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIGEgZmxhdHRlbmluZyBtZWFucyBsb25nIHlpZWxkcyBmYWxsIHJlbGF0aXZlIHRvIHNob3J0IHlpZWxkcy4gVGhlIGJhcmJlbGwgaG9sZHMgYSBsb3Qgb2YgMjAteWVhciBib25kcywgc28gaXRzIHJpc2sgc2l0cyBhdCB0aGUgbG9uZyBlbmQsIHdoaWNoIGdhaW5zLiBJdHMgMi15ZWFyIGJvbmRzIGxvc2UgbGl0dGxlIGlmIHNob3J0IHlpZWxkcyByaXNlLCBiZWNhdXNlIHRoZWlyIGR1cmF0aW9uIGlzIHNob3J0LiBUaGUgYnVsbGV0IHNpdHMgaW4gdGhlIG1pZGRsZSBhbmQgbWlzc2VzIG1vc3Qgb2YgdGhlIGxvbmctZW5kIGdhaW4uIFNvIHRoZSBiYXJiZWxsIGRvZXMgYmV0dGVyOiA8Yj5BPC9iPi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBhIGJ1bGxldCB3aW5zIGlmIHRoZSBjdXJ2ZSBzdGVlcGVucyBhcm91bmQgaXQuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2Ugc2FtZSBkdXJhdGlvbiwgYnV0IHZlcnkgZGlmZmVyZW50IGtleSByYXRlIGR1cmF0aW9ucy4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxNyI6IHsiYW5zIjogMSwgInRhZyI6ICJQcmljZSB2b2xhdGlsaXR5IiwgInRyYXBzIjogWyJ5aWVsZCB2b2wgZm9yIHByaWNlIHZvbCIsICIiLCAibm8gY2FsY3VsYXRpb24iXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBiaWdnZXIgeWllbGQgbW92ZXMgZG9uJ3QgbWVhbiBiaWdnZXIgcHJpY2UgbW92ZXMgb25jZSBkdXJhdGlvbiBpcyBjb3VudGVkLiIsICJCIGlzIGNvcnJlY3QuIFByaWNlIHZvbGF0aWxpdHkg4omIIGR1cmF0aW9uIMOXIHlpZWxkIHZvbGF0aWxpdHkuIDIteWVhcjogMS45NSDDlyAxLjMwJSDiiYggPGI+Mi41JTwvYj4gMTAteWVhcjogOC4yIMOXIDAuNzUlIOKJiCA8Yj42LjIlPC9iPiBUaGUgMTAteWVhciB5aWVsZCBtb3ZlcyBsZXNzLCBidXQgaXRzIGR1cmF0aW9uIGlzIG1vcmUgdGhhbiBmb3VyIHRpbWVzIGJpZ2dlciwgc28gaXRzIHByaWNlIG1vdmVzIGZhciBtb3JlLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGRvIHRoZSBtdWx0aXBsaWNhdGlvbjogMi41JSBhZ2FpbnN0IDYuMiUgaXNuJ3QgY2xvc2UuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTgiOiB7ImFucyI6IDAsICJ0YWciOiAiQnJlYWtldmVuIGluZmxhdGlvbiIsICJ0cmFwcyI6IFsiIiwgIndyb25nIGRpcmVjdGlvbiIsICJuby12aWV3IGFuc3dlciJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QuIEJyZWFrZXZlbiBpbmZsYXRpb24gPSBub21pbmFsIHlpZWxkIOKIkiByZWFsIHlpZWxkID0gNC4zNSUg4oiSIDEuNTUlID0gPGI+Mi44MCU8L2I+LiBUaGF0J3MgdGhlIGluZmxhdGlvbiB0aGUgbWFya2V0IGhhcyBwcmljZWQgaW4uIFRoZSBzdHJhdGVnaXN0IGV4cGVjdHMgMy40MCUsIGFib3ZlIHRoZSBicmVha2V2ZW4uIFRoZSBsaW5rZWQgZ2lsdCBwYXlzIGl0cyByZWFsIHlpZWxkIHBsdXMgYWN0dWFsIGluZmxhdGlvbiwgcm91Z2hseSAxLjU1JSArIDMuNDAlIOKJiCA0Ljk1JSwgYWdhaW5zdCA0LjM1JSBvbiB0aGUgY29udmVudGlvbmFsIGdpbHQuIFNvIHRoZSBpbmZsYXRpb24tbGlua2VkIGdpbHQ6IDxiPkE8L2I+LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSBjb252ZW50aW9uYWwgZ2lsdCB3aW5zIG9ubHkgaWYgaW5mbGF0aW9uIGNvbWVzIGluIGJlbG93IDIuODAlLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZXkgbWF0Y2ggb25seSBpZiBpbmZsYXRpb24gYXZlcmFnZXMgZXhhY3RseSB0aGUgMi44MCUgYnJlYWtldmVuLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjE5IjogeyJhbnMiOiAyLCAidGFnIjogIkVjb25vbWljIHZpZXcg4oaSIGN1cnZlIiwgInRyYXBzIjogWyJ3cm9uZyBkaXJlY3Rpb24iLCAid3JvbmcgZW5kIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGJlYXIgbWVhbnMgeWllbGRzIHJpc2luZy4gQ3V0cyBwdXNoIHRoZW0gZG93bi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBidWxsIGZsYXR0ZW5pbmcgbmVlZHMgbG9uZyB5aWVsZHMgdG8gZmFsbCBtb3JlIHRoYW4gc2hvcnQgb25lcy4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2Ugc2hhcnAgcmF0ZSBjdXRzIHB1c2ggc2hvcnQgeWllbGRzIGRvd24gaGFyZC4gWWllbGRzIGZhbGxpbmcgbWVhbnMgcHJpY2VzIHJpc2U6IDxiPmJ1bGw8L2I+LiBMb25nLXRlcm0gaW5mbGF0aW9uIGV4cGVjdGF0aW9ucyBhcmUgc3RlYWR5LCBzbyB0aGUgbG9uZyBlbmQgbW92ZXMgbXVjaCBsZXNzLiBTaG9ydCB5aWVsZHMgZmFsbCBtb3JlIHRoYW4gbG9uZyB5aWVsZHMsIHNvIHRoZSBnYXAgd2lkZW5zOiA8Yj5zdGVlcGVuaW5nPC9iPi4gQnVsbCBzdGVlcGVuaW5nOiA8Yj5DPC9iPi4gTWFyY2ggMjAyMCB3YXMgYSByZWFsIGV4YW1wbGUsIHdoZW4gdGhlIEZlZCBjdXQgcmF0ZXMgdG8gbmVhciB6ZXJvLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjIwIjogeyJhbnMiOiAxLCAidGFnIjogIkVjb25vbWljIHZpZXcg4oaSIGN1cnZlIiwgInRyYXBzIjogWyJ3cm9uZyBlbmQiLCAiIiwgIm5vLXZpZXcgYW5zd2VyIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgbG9uZyB5aWVsZHMgYXJlIGV4cGVjdGVkIHRvIHN0YXkgZmFpcmx5IHN0ZWFkeS4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgdGhlIGJpZ2dlc3QgZmFsbCBpbiB5aWVsZHMgaXMgZXhwZWN0ZWQgYXQgdGhlIHNob3J0IGVuZC4gS2V5IHJhdGUgZHVyYXRpb24gaXMgd2hhdCBlYXJucyBtb25leSB3aGVuIGEgeWllbGQgZmFsbHMuIFNvIHB1dCBtb3JlIG9mIGl0IHdoZXJlIHlpZWxkcyBzaG91bGQgZmFsbCBtb3N0LiBUaGF0IG1lYW5zIG1vdmluZyBkdXJhdGlvbiB0b3dhcmQgdGhlIHNob3J0IGVuZCwgZm9yIGV4YW1wbGUgYnV5aW5nIDIteWVhciBib25kcyBhbmQgc2VsbGluZyAxMC15ZWFyIGJvbmRzOiA8Yj5CPC9iPi4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBtYXRjaGluZyB0aGUgYmVuY2htYXJrIGlnbm9yZXMgdGhlIHZpZXcgZW50aXJlbHkuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9fX0=';
+const CFG = { key: 'ts-itemsets-official-v1', mins: 60 };
+let state = {};
+try { state = JSON.parse(localStorage.getItem(CFG.key) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(CFG.key, JSON.stringify(state)); } catch (e) {} };
+const hot = window.claude && window.claude.hot;
+let started = false;
+function go(d) { if (started) return; started = true; start(d || {}); }
+function start(d) {
+if (!state.p && d && d.p) state = d;
+if (!state.p || typeof state.p !== 'object') state.p = {};
+if (hot && hot.snapshot) { try { hot.snapshot(() => state); } catch (e) {} }
+const DATA = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(ENC), c => c.charCodeAt(0))));
+const L = 'ABC';
+const cards = [...document.querySelectorAll('.q')];
+const total = cards.length;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const done = () => !!state.sub;
+const pick = n => (state.p[n] == null ? null : +state.p[n]);
+const answered = () => cards.filter(q => pick(q.dataset.n) != null).length;
+const right = () => cards.filter(q => pick(q.dataset.n) === DATA.qs[q.dataset.n].ans).length;
+const golink = $('golink'), prog = $('prog'), sbtn = $('submitbtn'), smsg = $('submitmsg'), rbtn = $('restartbtn'), res = $('results'), tbtn = $('timerbtn');
+const MSG = smsg.textContent;
+
+function syncPicks() {
+  cards.forEach(q => {
+    const p = pick(q.dataset.n);
+    q.querySelectorAll('input').forEach(r => { r.checked = p === +r.value; r.closest('.opt').classList.toggle('picked', r.checked); });
+  });
+}
+function progress() {
+  prog.textContent = done() ? 'Score: ' + right() + '/' + total : 'Answered ' + answered() + ' of ' + total;
+}
+cards.forEach(q => q.querySelectorAll('input').forEach(r => r.addEventListener('change', () => {
+  if (done()) { syncPicks(); return; }
+  state.p[q.dataset.n] = +r.value; save(); syncPicks(); progress();
+  if (armed) { armed = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG; }
+})));
+
+function mark(on) {
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n), mk = $('mk-' + n);
+    q.classList.toggle('locked', on);
+    q.querySelectorAll('input').forEach(r => { r.disabled = on; });
+    q.querySelectorAll('.opt').forEach((o, i) => { o.classList.toggle('is-ans', on && i === K.ans); o.classList.toggle('is-wrong', on && p === i && p !== K.ans); });
+    mk.hidden = !on; mk.className = 'mk';
+    if (on) {
+      mk.classList.add(p === K.ans ? 'ok' : 'no');
+      mk.textContent = p === K.ans ? 'Correct: ' + L[K.ans] + '.' : (p == null ? 'Not answered. ' : 'Your answer: ' + L[p] + '. ') + (p === K.ans ? '' : 'Correct answer: ' + L[K.ans] + '.');
+    }
+  });
+}
+function renderKey() {
+  const bys = $('bysets'); bys.textContent = '';
+  DATA.sets.forEach((S, i) => {
+    const r = S.qs.filter(n => pick(n) === DATA.qs[n].ans).length;
+    const row = el('div', 'row'); row.append(el('span', null, 'Item set ' + (i + 1) + ': ' + S.name + ' (Questions ' + S.qs[0] + ' to ' + S.qs[S.qs.length - 1] + ')'));
+    const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (100 * r / S.qs.length) + '%'; tr.append(fl); row.append(tr);
+    row.append(el('span', null, r + '/' + S.qs.length)); bys.append(row);
+  });
+  const c = right();
+  $('score').textContent = c + '/' + total;
+  $('pct').textContent = Math.round(100 * c / total) + '% correct';
+  const out = [];
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    const stem = q.querySelector('.stem').textContent.replace(/^\s*\d+\.\s*/, '');
+    const opts = [...q.querySelectorAll('.ot')].map(o => o.textContent);
+    let h = '<div class="ka" id="ka-' + n + '"><p><span class="qn">' + n + '.</span>' + esc(stem) + '</p>';
+    opts.forEach((t, i) => {
+      const cls = i === K.ans ? ' ok' : (i === p ? ' no' : '');
+      h += '<div class="kopt' + cls + '"><span class="L">' + L[i] + '.</span><span>' + esc(t) +
+        (i === K.ans ? '<span class="tag">Correct</span>' : '') + (i === p ? '<span class="tag">Your answer</span>' : '') + '</span></div>';
+    });
+    h += '<p class="ans"><b>Answer: ' + L[K.ans] + '</b>' + (p == null ? ' <span class="m">(not answered)</span>' : '') + '</p>';
+    h += '<p>' + K.exp[K.ans] + '</p>';
+    if (K.calc.length) h += '<table class="calc"><tbody>' + K.calc.map(r => '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>').join('') + '</tbody></table>';
+    if (K.keys) h += '<p class="keys m">' + K.keys + '</p>';
+    [0, 1, 2].filter(i => i !== K.ans).forEach(i => { h += '<p>' + K.exp[i] + '</p>'; });
+    out.push(h + '</div>');
+  });
+  $('key').innerHTML = out.join('');
+}
+let th = 0;
+function tlabel() {
+  if (!state.tEnd) { tbtn.className = ''; tbtn.textContent = 'Start timer'; tbtn.title = 'Start a ' + CFG.mins + '-minute timer'; return; }
+  const left = Math.max(0, Math.round((state.tEnd - Date.now()) / 1000));
+  if (left === 0) { clearInterval(th); th = 0; tbtn.className = 'over'; tbtn.textContent = 'Time\u2019s up'; tbtn.title = 'Tap to reset the timer'; return; }
+  tbtn.className = 'on'; tbtn.title = 'Tap to stop the timer'; tbtn.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0') + ' left';
+}
+function runTimer() { clearInterval(th); th = 0; if (state.tEnd && Date.now() < state.tEnd) th = setInterval(tlabel, 1000); tlabel(); }
+tbtn.addEventListener('click', () => {
+  if (done()) return;
+  state.tEnd = state.tEnd ? 0 : Date.now() + CFG.mins * 60000; save(); runTimer();
+});
+function applySubmitted(scroll) {
+  state.tEnd = 0; runTimer(); tbtn.disabled = true; tbtn.textContent = 'Timer off';
+  mark(true); renderKey();
+  sbtn.hidden = true; rbtn.hidden = false; res.hidden = false; golink.textContent = 'Results'; golink.href = '#results';
+  smsg.textContent = 'Submitted. Your score and the answers are below.';
+  progress(); renderHL();
+  if (scroll) res.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+let armed = false;
+sbtn.addEventListener('click', () => {
+  if (done()) return;
+  const un = total - answered();
+  if (un && !armed) {
+    armed = true; sbtn.classList.add('warn'); sbtn.textContent = 'Submit anyway';
+    smsg.textContent = 'You have ' + un + ' unanswered question' + (un > 1 ? 's' : '') + '. There is no penalty for guessing in the exam, so answer ' + (un > 1 ? 'them' : 'it') + ' first, or tap Submit anyway.';
+    return;
+  }
+  state.sub = true; save(); applySubmitted(true); report();
+});
+let rarmed = false;
+rbtn.addEventListener('click', () => {
+  if (!rarmed) { rarmed = true; rbtn.textContent = 'Tap again to clear every answer'; return; }
+  rarmed = false; rbtn.textContent = 'Clear my answers and start again';
+  state.p = {}; state.sub = false; state.tEnd = 0; save();
+  mark(false); syncPicks(); $('key').textContent = '';
+  armed = false; sbtn.hidden = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG;
+  rbtn.hidden = true; res.hidden = true; tbtn.disabled = false; golink.textContent = 'Submit'; golink.href = '#submit'; runTimer(); progress();
+  $('set-1').scrollIntoView({ block: 'start' });
+});
+function summary() {
+  const c = right(), lines = [DATA.title + ': my results', 'Score ' + c + '/' + total + ' (' + Math.round(100 * c / total) + '%)'];
+  DATA.sets.forEach((S, i) => lines.push('Item set ' + (i + 1) + ' (' + S.name + '): ' + S.qs.filter(n => pick(n) === DATA.qs[n].ans).length + '/' + S.qs.length));
+  lines.push('');
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    lines.push('Q' + n + ' [' + K.tag + ']: ' + (p == null ? 'not answered (answer ' + L[K.ans] + ')' :
+      'picked ' + L[p] + (p === K.ans ? ' (right)' : ' (wrong, answer ' + L[K.ans] + (K.traps[p] ? '; trap: ' + K.traps[p] : '') + ')')));
+  });
+  const hs = hlItems();
+  if (hs.length) { lines.push('', 'My highlights:'); hs.forEach(h => lines.push('- ' + h.label + ': \u201c' + h.text + '\u201d')); }
+  return lines.join('\n');
+}
+function report() {
+  try {
+    const sets = DATA.sets.map(S => ({ name: S.name, c: S.qs.filter(n => pick(n) === DATA.qs[n].ans).length, n: S.qs.length }));
+    const qs = cards.map(q => { const n = q.dataset.n, K = DATA.qs[n], p = pick(n); return { n: +n, tag: K.tag || '', ok: p === K.ans }; });
+    if (window.parent !== window) window.parent.postMessage({ kind: 'cfa-result', key: CFG.key, title: DATA.title, c: right(), n: total, sets, qs, summary: summary() }, location.origin);
+  } catch (e) {}
+}
+$('copybtn').addEventListener('click', () => {
+  const t = summary(), ta = $('copytext'), msg = $('copymsg');
+  ta.value = t;
+  const fallback = () => { ta.hidden = false; ta.focus(); ta.select(); msg.textContent = 'Copy the text below, then paste it into the chat.'; };
+  try { navigator.clipboard.writeText(t).then(() => { msg.textContent = 'Copied. Paste it into the chat with Claude.'; ta.hidden = false; }, fallback); } catch (e) { fallback(); }
+});
+/* ---------- highlighting ---------- */
+if (!state._hl || typeof state._hl !== 'object') state._hl = {};
+const HL = state._hl;
+const tool = document.getElementById('hltool'), hbtn = document.getElementById('hlbtn');
+const BAD = /^(TABLE|THEAD|TBODY|TR|OL|UL)$/;
+function texts(block) {
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), a = []; let n;
+  while ((n = w.nextNode())) if (!BAD.test(n.parentNode.nodeName)) a.push(n);
+  return a;
+}
+function offsetIn(block, node, off) {
+  const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off);
+  return r.toString().length;
+}
+function unwrap(block) {
+  block.querySelectorAll('mark.hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+  block.normalize();
+}
+function paint(block) {
+  unwrap(block);
+  const rs = HL[block.id]; if (!rs || !rs.length) return;
+  rs.forEach(([s, e]) => {
+    let pos = 0;
+    texts(block).forEach(n => {
+      const len = n.length, a = Math.max(s, pos) - pos, b = Math.min(e, pos + len) - pos; pos += len;
+      if (a >= b || !n.data.slice(a, b).trim()) return;
+      let mid = n; if (a > 0) mid = n.splitText(a); if (b - a < mid.length) mid.splitText(b - a);
+      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.insertBefore(m, mid); m.append(mid);
+    });
+  });
+}
+function addRange(id, s, e) {
+  const rs = (HL[id] || []).concat([[s, e]]).sort((x, y) => x[0] - y[0]), out = [];
+  rs.forEach(r => { const last = out[out.length - 1]; if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else out.push([r[0], r[1]]); });
+  HL[id] = out;
+}
+let pend = null, hideT = 0;
+function hideTool() { tool.hidden = true; pend = null; }
+function place(rect) {
+  tool.hidden = false;
+  const w = tool.offsetWidth || 130, h = tool.offsetHeight || 46;
+  let x = rect.left + rect.width / 2 - w / 2, y = rect.bottom + 10;
+  if (y + h > innerHeight - 8) y = rect.top - h - 10;
+  x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(8, Math.min(innerHeight - h - 8, y));
+  tool.style.left = x + 'px'; tool.style.top = y + 'px';
+}
+function blockOf(node) { const e = node.nodeType === 1 ? node : node.parentNode; return e && e.closest ? e.closest('[data-hl]') : null; }
+function onSel() {
+  const sel = getSelection();
+  if (!sel || !sel.rangeCount || sel.isCollapsed) { if (pend && pend.add) { clearTimeout(hideT); hideT = setTimeout(hideTool, 450); } return; }
+  const r = sel.getRangeAt(0), b = blockOf(r.startContainer);
+  if (!b || b !== blockOf(r.endContainer) || !b.id) { hideTool(); return; }
+  let s = offsetIn(b, r.startContainer, r.startOffset), e = offsetIn(b, r.endContainer, r.endOffset);
+  const txt = b.textContent;
+  while (s < e && /\s/.test(txt[s])) s++;
+  while (e > s && /\s/.test(txt[e - 1])) e--;
+  if (e - s < 1) { hideTool(); return; }
+  clearTimeout(hideT);
+  pend = { add: true, block: b, s, e };
+  hbtn.textContent = 'Highlight';
+  place(r.getBoundingClientRect());
+}
+let selT = 0;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSel, 140); });
+tool.addEventListener('pointerdown', ev => { ev.preventDefault(); clearTimeout(hideT); });
+tool.addEventListener('mousedown', ev => ev.preventDefault());
+hbtn.addEventListener('click', () => {
+  if (!pend) return;
+  const b = pend.block;
+  if (pend.add) addRange(b.id, pend.s, pend.e);
+  else HL[b.id] = (HL[b.id] || []).filter(r => !(r[0] <= pend.at && pend.at < r[1]));
+  if (HL[b.id] && !HL[b.id].length) delete HL[b.id];
+  paint(b); save();
+  try { getSelection().removeAllRanges(); } catch (e) {}
+  hideTool(); renderHL();
+});
+document.addEventListener('click', ev => {
+  const m = ev.target.closest && ev.target.closest('mark.hl');
+  if (!m) { if (pend && !pend.add && !tool.contains(ev.target)) hideTool(); return; }
+  const sel = getSelection(); if (sel && !sel.isCollapsed) return;
+  const b = blockOf(m); if (!b) return;
+  pend = { add: false, block: b, mark: m, at: offsetIn(b, m.firstChild || m, 0) };
+  hbtn.textContent = 'Remove highlight';
+  place(m.getBoundingClientRect());
+});
+addEventListener('scroll', () => {
+  if (tool.hidden || !pend) return;
+  if (pend.add) { onSel(); return; }
+  const r = pend.mark && pend.mark.isConnected ? pend.mark.getBoundingClientRect() : null;
+  if (!r || r.bottom < 0 || r.top > innerHeight) hideTool(); else place(r);
+}, { passive: true });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !tool.hidden) hideTool(); });
+function hlItems() {
+  const out = [];
+  document.querySelectorAll('[data-hl]').forEach(b => (HL[b.id] || []).forEach(([s, e]) => {
+    let pos = 0, t = '', last = null;
+    texts(b).forEach(n => {
+      const L = n.length, a0 = Math.max(s, pos) - pos, b0 = Math.min(e, pos + L) - pos; pos += L;
+      const seg = n.data.slice(a0, b0);
+      if (a0 >= b0 || !seg.trim()) return;
+      const box = n.parentNode.closest('td,th,li,p,h4,figcaption,div');
+      t += (last && box !== last ? ' \u00b7 ' : '') + seg; last = box;
+    });
+    t = t.replace(/\s+/g, ' ').trim(); if (t.length > 160) t = t.slice(0, 157) + '\u2026';
+    out.push({ label: b.dataset.hll || b.id, text: t, id: b.id });
+  }));
+  return out;
+}
+function renderHL() {
+  const ul = document.getElementById('hllist'); if (!ul) return;
+  ul.textContent = '';
+  const hs = hlItems();
+  if (!hs.length) { ul.append(el('li', 'm', 'None. Select any words in a vignette, exhibit or question, then tap Highlight.')); return; }
+  hs.forEach(h => { const li = el('li'); li.append(el('b', null, h.label + ': '), el('mark', 'hl', h.text)); ul.append(li); });
+}
+document.querySelectorAll('[data-hl]').forEach(b => { if (HL[b.id]) paint(b); });
+Object.keys(HL).forEach(id => { if (!document.getElementById(id)) delete HL[id]; });
+document.querySelectorAll('.hlreset').forEach(btn => btn.addEventListener('click', () => {
+  const pre = 'hb-' + btn.dataset.set + '-';
+  Object.keys(HL).filter(id => id.startsWith(pre)).forEach(id => { delete HL[id]; const b = document.getElementById(id); if (b) paint(b); });
+  save(); renderHL();
+}));
+
+/* ---------- case sheet on narrow screens ---------- */
+const wideMQ = matchMedia('(min-width: 1080px)');
+const fab = document.getElementById('casefab'), sheet = document.getElementById('sheet'), shade = document.getElementById('shade');
+const shbody = document.getElementById('shbody'), sheett = document.getElementById('sheett'), sheetx = document.getElementById('sheetx');
+let curSet = null, openSet = null;
+const visQ = new Set(), visC = new Set();
+function updFab() {
+  if (wideMQ.matches || openSet) { fab.hidden = true; return; }
+  const ns = [...visQ].sort((a, b) => a - b);
+  curSet = ns.length ? ns[0] : null;
+  fab.hidden = !curSet || visC.has(curSet);
+  if (curSet) fab.textContent = 'Vignette \u00b7 set ' + curSet;
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      const n = +en.target.id.split('-')[1], bag = en.target.classList.contains('qcol') ? visQ : visC;
+      if (en.isIntersecting) bag.add(n); else bag.delete(n);
+    });
+    updFab();
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  document.querySelectorAll('.qcol,.ccol').forEach(x => io.observe(x));
+}
+function openSheet(n) {
+  const cin = document.getElementById('cin-' + n), col = document.getElementById('ccol-' + n);
+  col.style.minHeight = col.offsetHeight + 'px';
+  shbody.append(cin); openSet = n;
+  sheett.textContent = document.querySelector('#set-' + n + ' h2').textContent;
+  sheet.hidden = false; shade.hidden = false; fab.hidden = true;
+  document.body.classList.add('noscroll');
+  shbody.scrollTop = 0; sheetx.focus();
+}
+function closeSheet() {
+  if (!openSet) return;
+  const n = openSet, col = document.getElementById('ccol-' + n);
+  col.append(document.getElementById('cin-' + n)); col.style.minHeight = '';
+  openSet = null; sheet.hidden = true; shade.hidden = true;
+  document.body.classList.remove('noscroll');
+  hideTool(); updFab(); if (!fab.hidden) fab.focus();
+}
+fab.addEventListener('click', () => { if (curSet) openSheet(curSet); });
+sheetx.addEventListener('click', closeSheet);
+shade.addEventListener('click', closeSheet);
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && openSet) closeSheet(); });
+const onMQ = () => { if (wideMQ.matches) closeSheet(); updFab(); };
+if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
+
+syncPicks(); progress(); runTimer();
+if (done()) applySubmitted(false); else renderHL();
+}
+if (hot && hot.ready) { try { hot.ready(go); } catch (e) { go({}); } setTimeout(() => go({}), 1500); } else go({});
+}
+</script>
+</body>
+</html>
