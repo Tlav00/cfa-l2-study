@@ -8,8 +8,7 @@
 <meta name="claude:search" content="A private CFA Level II study site that works like a prep provider's platform: every topic and module of the curriculum with progress, narrated lesson, end-of-chapter, practice and exam-case videos with chapters and resume, QBanks and item sets that save automatically, a searchable formula bank for phone and desktop, a study tracker that reads an Excel tracker, and copy-ready prompts for building the next topic.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" media="print" onload="this.media='all'">
 <style>
 :root,:root[data-theme]{color-scheme:light;--bg:#ffffff;--ink:#1b1b1b;--mute:#5f6368;--line:#dcdfe3;--card:#ffffff;--card2:#f5f6f8;--acc:#1f4e8c;--acc-ink:#1f4e8c;--ok:#1e6b3b;--warn:#8a5a00;--on-acc:#ffffff;--head:Calibri,Carlito,'Segoe UI',Arial,sans-serif;--body:Calibri,Carlito,'Segoe UI',Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -47,7 +46,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media(max-width:600px){table{font-size:13px}.scroll .name{position:sticky;inset-inline-start:0;width:36vw;background:var(--bg)}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script>new MutationObserver(function(){var cs=document.querySelectorAll('.stack td:not([data-l])');for(var k=0;k<cs.length;k++){var c=cs[k],i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=(c.closest('table').rows[0].cells[i]||{}).textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <style>
@@ -81,6 +80,20 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;p
  </nav>
 </div></header>
 <main id="view" class="wrap" tabindex="-1"><p class="mute" style="padding:40px 0">Loading your study site…</p></main>
+<script>
+(function () {
+  // If the app has not drawn anything after a while, say why instead of spinning for ever.
+  function tell(msg) {
+    if (window.__siteReady) return;
+    var v = document.getElementById('view'); if (!v) return;
+    v.innerHTML = '<div style="padding:40px 0;max-width:640px"><h2>Still loading</h2><p>' + msg + '</p>' +
+      '<p>If you opened the link inside WhatsApp, Instagram or Opera Mini, open it in Chrome or Safari instead.</p>' +
+      '<p><a class="btn solid" href="javascript:location.reload()">Try again</a></p></div>';
+  }
+  window.addEventListener('error', function (e) { if (e && e.message) tell('Something stopped the page from starting (' + String(e.message).slice(0, 120) + ').'); });
+  setTimeout(function () { tell('This is usually a slow connection. Give it a few more seconds, then tap Try again.'); }, 15000);
+})();
+</script>
 <script src="app.js"></script>
 </body>
 </html>
