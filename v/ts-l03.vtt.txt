@@ -1,211 +1,281 @@
 WEBVTT
 
-00:00.120 --> 00:03.892
+1
+00:00:00.120 --> 00:00:03.892
 Think of the forward rate as the market's line, like a bookmaker's odds.
 
-00:04.373 --> 00:08.422
+2
+00:00:04.512 --> 00:00:08.562
 Everyone can see it, so just agreeing with it doesn't make you any money.
 
-00:08.422 --> 00:12.360
+3
+00:00:08.562 --> 00:00:12.500
 You only win by disagreeing with the line, and turning out to be right.
 
-00:12.840 --> 00:15.261
+4
+00:00:13.120 --> 00:00:15.541
 That's really the whole of this learning outcome.
 
-00:15.261 --> 00:16.397
+5
+00:00:15.541 --> 00:00:16.677
 Let's see why it works.
 
-00:17.667 --> 00:20.316
+6
+00:00:17.947 --> 00:00:20.596
 Let's use the curve from learning outcome one.
 
-00:20.316 --> 00:24.231
+7
+00:00:20.596 --> 00:00:24.511
 Spot rates of three, three and a half, and three point nine percent.
 
-00:24.711 --> 00:28.190
+8
+00:00:25.131 --> 00:00:28.610
 Buy a three-year zero today for about eighty-nine pounds.
 
-00:28.190 --> 00:30.753
+9
+00:00:28.610 --> 00:00:31.173
 A year later, it's become a two-year zero.
 
-00:31.233 --> 00:33.096
+10
+00:00:31.793 --> 00:00:33.656
 Now say the forwards come true.
 
-00:33.096 --> 00:37.364
+11
+00:00:33.656 --> 00:00:37.924
 The two-year rate a year from now turns out to be exactly the one-year,
 
-00:37.364 --> 00:40.609
+12
+00:00:37.924 --> 00:00:41.169
 two-year forward, about four point three five percent.
 
-00:40.609 --> 00:44.336
+13
+00:00:41.169 --> 00:00:44.896
 At that rate, the bond's worth ninety-one pounds eighty-three.
 
-00:44.816 --> 00:46.796
+14
+00:00:45.516 --> 00:00:47.496
 You've made two pounds sixty-seven.
 
-00:46.796 --> 00:50.982
+15
+00:00:47.496 --> 00:00:51.682
 That's three percent, exactly what a one-year deposit would have paid you.
 
-00:51.462 --> 00:52.680
+16
+00:00:52.302 --> 00:00:53.520
 And it's not a fluke.
 
-00:52.680 --> 00:55.926
+17
+00:00:53.520 --> 00:00:56.766
 Try the same thing with the one-year and two-year zeros,
 
-00:55.926 --> 00:58.766
+18
+00:00:56.766 --> 00:00:59.606
 and every single one of them earns three percent.
 
-00:59.246 --> 01:03.494
-So if the forwards come true, every bond earns today's one-year rate,
+19
+00:01:00.226 --> 00:01:03.058
+So if the forwards come true, every bond earns
 
-01:03.494 --> 01:04.848
-whatever its maturity.
+20
+00:01:03.058 --> 00:01:05.828
+today's one-year rate, whatever its maturity.
 
-01:04.848 --> 01:05.710
+21
+00:01:05.828 --> 00:01:06.690
 No free lunch.
 
-01:06.980 --> 01:11.367
+22
+00:01:07.960 --> 00:01:12.347
 So an active manager compares their own view of future rates with the forwards.
 
-01:11.847 --> 01:16.557
+23
+00:01:12.967 --> 00:01:17.677
 If you think rates will come in below the forwards, bonds are cheap right now.
 
-01:16.557 --> 01:20.844
+24
+00:01:17.677 --> 00:01:21.964
 So you extend duration, or buy bonds forward and lock in today's price.
 
-01:21.324 --> 01:25.718
+25
+00:01:22.584 --> 00:01:26.978
 If you think rates will come in above the forwards, bonds are expensive.
 
-01:25.718 --> 01:28.586
+26
+00:01:26.978 --> 00:01:29.846
 So you shorten duration, or sell bonds forward.
 
-01:29.066 --> 01:32.279
+27
+00:01:30.466 --> 00:01:33.679
 And if your view matches the forwards, there's no edge.
 
-01:32.279 --> 01:34.850
+28
+00:01:33.679 --> 00:01:36.250
 Every maturity just earns the one-year rate.
 
-01:35.330 --> 01:39.464
+29
+00:01:36.870 --> 00:01:41.004
 Buying forward works because bond prices move the opposite way to rates.
 
-01:39.464 --> 01:43.425
-You agree a price today, and if rates come in lower than the forward,
+30
+00:01:41.004 --> 00:01:43.932
+You agree a price today, and if rates come in lower
 
-01:43.425 --> 01:45.492
-the bond's worth more than you paid.
+31
+00:01:43.932 --> 00:01:47.032
+than the forward, the bond's worth more than you paid.
 
-01:46.762 --> 01:49.558
+32
+00:01:48.302 --> 00:01:51.098
 Here's the risk side of this, from real life.
 
-01:49.558 --> 01:53.347
+33
+00:01:51.098 --> 00:01:54.887
 In twenty twenty and twenty twenty-one, with rates near zero,
 
-01:53.347 --> 01:57.137
+34
+00:01:54.887 --> 00:01:58.677
 Silicon Valley Bank bought a huge amount of long-dated bonds.
 
-01:57.617 --> 02:02.580
-Then in twenty twenty-two, rates rose much faster than the forwards had implied,
+35
+00:01:59.297 --> 00:02:02.895
+Then in twenty twenty-two, rates rose much faster than the
 
-02:02.580 --> 02:04.814
-and those bonds lost a lot of value.
+36
+00:02:02.895 --> 00:02:06.494
+forwards had implied, and those bonds lost a lot of value.
 
-02:05.294 --> 02:09.815
+37
+00:02:07.114 --> 00:02:11.635
 In March twenty twenty-three, depositors pulled their money and the bank collapsed.
 
-02:10.295 --> 02:14.667
+38
+00:02:12.255 --> 00:02:16.627
 Long bonds only beat the short rate if rates come in below the forwards.
 
-02:14.667 --> 02:17.582
+39
+00:02:16.627 --> 00:02:19.542
 For Silicon Valley Bank, they came in far above.
 
-02:18.852 --> 02:19.486
+40
+00:02:20.812 --> 00:02:21.446
 Your turn.
 
-02:19.486 --> 02:24.299
-A colleague says the forwards show rates rising to four point seven percent,
+41
+00:02:21.446 --> 00:02:24.612
+A colleague says the forwards show rates rising to
 
-02:24.299 --> 02:26.072
-so long bonds are a bad buy.
+42
+00:02:24.612 --> 00:02:28.032
+four point seven percent, so long bonds are a bad buy.
 
-02:26.072 --> 02:27.529
+43
+00:02:28.032 --> 00:02:29.489
 What's wrong with that?
 
-02:27.529 --> 02:28.859
+44
+00:02:29.489 --> 00:02:30.819
 Pause if you need to.
 
-02:35.859 --> 02:38.323
+45
+00:02:37.959 --> 00:02:40.423
 The forwards already include that rise.
 
-02:38.323 --> 02:43.377
-If rates go up exactly as the forwards say, long bonds still earn three percent,
+46
+00:02:40.423 --> 00:02:43.140
+If rates go up exactly as the forwards say,
 
-02:43.377 --> 02:44.957
-the same as the one-year.
+47
+00:02:43.140 --> 00:02:47.057
+long bonds still earn three percent, the same as the one-year.
 
-02:44.957 --> 02:49.063
+48
+00:02:47.057 --> 00:02:51.163
 They only lose out if rates rise by more than the forwards imply.
 
-02:50.333 --> 02:50.874
+49
+00:02:52.433 --> 00:02:52.974
 One more.
 
-02:50.874 --> 02:55.557
+50
+00:02:52.974 --> 00:02:57.657
 You think the one-year rate two years from now will be four point two percent.
 
-02:55.557 --> 02:58.979
+51
+00:02:57.657 --> 00:03:01.079
 The two-year, one-year forward is about four point seven.
 
-02:58.979 --> 03:02.641
+52
+00:03:01.079 --> 00:03:04.741
 Do you buy or sell a one-year zero for delivery in two years?
 
-03:10.641 --> 03:12.404
+53
+00:03:12.881 --> 00:03:14.644
 Your view is below the forward.
 
-03:12.404 --> 03:16.272
-So the bond will end up worth more than the price you lock in today,
+54
+00:03:14.644 --> 00:03:17.431
+So the bond will end up worth more than the price
 
-03:16.272 --> 03:18.035
-which means you buy it forward.
+55
+00:03:17.431 --> 00:03:20.275
+you lock in today, which means you buy it forward.
 
-03:18.515 --> 03:21.933
+56
+00:03:20.895 --> 00:03:24.313
 You agree to pay about ninety-five and a half pence per pound.
 
-03:21.933 --> 03:26.069
+57
+00:03:24.313 --> 00:03:28.449
 If you're right, it'll be worth about ninety-six pence when it's delivered.
 
-03:27.339 --> 03:28.804
+58
+00:03:29.719 --> 00:03:31.184
 So, three things to keep.
 
-03:29.284 --> 03:29.524
+59
+00:03:31.804 --> 00:03:32.044
 One.
 
-03:29.524 --> 03:33.247
-If the forwards come true, every bond earns the one-year rate,
+60
+00:03:32.044 --> 00:03:34.626
+If the forwards come true, every bond earns
 
-03:33.247 --> 03:34.568
-whatever its maturity.
+61
+00:03:34.626 --> 00:03:37.088
+the one-year rate, whatever its maturity.
 
-03:35.048 --> 03:35.279
+62
+00:03:37.708 --> 00:03:37.939
 Two.
 
-03:35.279 --> 03:39.257
+63
+00:03:37.939 --> 00:03:41.917
 You only beat that by disagreeing with the forwards, and being right.
 
-03:39.257 --> 03:40.987
+64
+00:03:41.917 --> 00:03:43.647
 Below the forwards, go longer.
 
-03:40.987 --> 03:42.314
+65
+00:03:43.647 --> 00:03:44.974
 Above them, go shorter.
 
-03:42.794 --> 03:43.151
+66
+00:03:45.594 --> 00:03:45.951
 Three.
 
-03:43.151 --> 03:46.782
+67
+00:03:45.951 --> 00:03:49.582
 Buying forward pays off when rates come in below the forward,
 
-03:46.782 --> 03:49.818
+68
+00:03:49.582 --> 00:03:52.618
 because bond prices move the opposite way to rates.
 
-03:50.298 --> 03:52.084
+69
+00:03:53.238 --> 00:03:55.024
 Next up, learning outcome four.
 
-03:52.084 --> 03:53.754
+70
+00:03:55.024 --> 00:03:56.694
 Rolling down the yield curve.

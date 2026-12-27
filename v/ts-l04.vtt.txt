@@ -1,181 +1,241 @@
 WEBVTT
 
-00:00.120 --> 00:01.356
+1
+00:00:00.120 --> 00:00:01.356
 Picture an escalator.
 
-00:01.356 --> 00:05.478
+2
+00:00:01.356 --> 00:00:05.478
 On an upward-sloping curve, the longer the bond, the higher its yield.
 
-00:05.958 --> 00:07.266
+3
+00:00:06.098 --> 00:00:07.406
 Buy a three-year bond.
 
-00:07.266 --> 00:12.264
+4
+00:00:07.406 --> 00:00:12.404
 A year later, it's a two-year bond, so it's stepped down the curve to a lower yield.
 
-00:12.264 --> 00:14.584
+5
+00:00:12.404 --> 00:00:14.724
 And a lower yield means a higher price.
 
-00:15.064 --> 00:18.826
+6
+00:00:15.344 --> 00:00:19.106
 If the curve stays where it is, the escalator does the work for you.
 
-00:18.826 --> 00:20.818
+7
+00:00:19.106 --> 00:00:21.098
 That's rolling down the yield curve.
 
-00:22.088 --> 00:23.509
+8
+00:00:22.368 --> 00:00:23.789
 Same bond as last time.
 
-00:23.509 --> 00:27.029
+9
+00:00:23.789 --> 00:00:27.309
 You buy a three-year zero for eighty-nine pounds sixteen.
 
-00:27.509 --> 00:32.362
-If the curve doesn't move, then a year later it's priced at today's two-year rate,
+10
+00:00:27.929 --> 00:00:31.243
+If the curve doesn't move, then a year later it's priced
 
-00:32.362 --> 00:33.841
-three and a half percent.
+11
+00:00:31.243 --> 00:00:34.261
+at today's two-year rate, three and a half percent.
 
-00:33.841 --> 00:38.575
+12
+00:00:34.261 --> 00:00:38.995
 It's worth ninety-three thirty-five, a return of about four point seven percent.
 
-00:39.055 --> 00:43.468
+13
+00:00:39.615 --> 00:00:44.028
 Compare that with the forwards coming true, which you saw in the last video.
 
-00:43.468 --> 00:47.706
+14
+00:00:44.028 --> 00:00:48.266
 Then it's only worth ninety-one eighty-three, and you earn three percent.
 
-00:48.186 --> 00:51.443
+15
+00:00:48.886 --> 00:00:52.143
 That extra one point seven percent is the roll-down.
 
-00:51.443 --> 00:54.638
+16
+00:00:52.143 --> 00:00:55.338
 It comes purely from sliding down to a lower yield.
 
-00:55.908 --> 00:59.417
+17
+00:00:56.608 --> 00:01:00.117
 Here's the full picture, holding each zero for one year.
 
-00:59.417 --> 01:03.053
+18
+00:01:00.117 --> 00:01:03.753
 If the forwards come true, every bond earns three percent.
 
-01:03.053 --> 01:04.557
+19
+00:01:03.753 --> 00:01:05.257
 Those are the grey bars.
 
-01:05.037 --> 01:08.402
+20
+00:01:05.877 --> 00:01:09.242
 If the curve stays put, the longer the bond, the more you earn.
 
-01:08.402 --> 01:09.310
+21
+00:01:09.242 --> 00:01:10.150
 That's the green.
 
-01:09.790 --> 01:11.455
+22
+00:01:10.770 --> 00:01:12.435
 And there's a neat pattern.
 
-01:11.455 --> 01:14.600
+23
+00:01:12.435 --> 00:01:15.580
 Each zero earns the forward rate for its last year.
 
-01:14.600 --> 01:19.225
+24
+00:01:15.580 --> 00:01:20.205
 The two-year zero earns the one-year, one-year forward, about four percent.
 
-01:19.225 --> 01:24.219
+25
+00:01:20.205 --> 00:01:25.199
 The three-year zero earns the two-year, one-year forward, about four point seven.
 
-01:24.699 --> 01:26.967
+26
+00:01:25.819 --> 00:01:28.087
 So the steeper the curve, the bigger the pick-up.
 
-01:28.237 --> 01:29.178
+27
+00:01:29.357 --> 00:01:30.298
 Here's the catch.
 
-01:29.178 --> 01:31.668
+28
+00:01:30.298 --> 00:01:32.788
 The forwards are telling you rates will rise.
 
-01:31.668 --> 01:33.772
+29
+00:01:32.788 --> 00:01:34.892
 Rolling down is a bet that they won't.
 
-01:34.252 --> 01:37.415
+30
+00:01:35.512 --> 00:01:38.675
 Say the whole curve shifts up by one percent instead.
 
-01:37.415 --> 01:42.011
+31
+00:01:38.675 --> 00:01:43.271
 A year later, your bond is a two-year zero priced at four and a half percent.
 
-01:42.491 --> 01:47.466
+32
+00:01:43.891 --> 00:01:48.866
 It's worth about ninety-one fifty-seven, a return of only two point seven percent.
 
-01:47.466 --> 01:52.380
+33
+00:01:48.866 --> 00:01:53.780
 That's less than the three percent you'd have got from a simple one-year deposit.
 
-01:52.860 --> 01:54.963
+34
+00:01:54.400 --> 00:01:56.503
 The escalator was running the wrong way.
 
-01:56.233 --> 01:56.868
+35
+00:01:57.773 --> 00:01:58.408
 Your turn.
 
-01:56.868 --> 01:57.567
+36
+00:01:58.408 --> 00:01:59.107
 Same curve.
 
-01:57.567 --> 02:01.572
+37
+00:01:59.107 --> 00:02:03.112
 Your horizon is one year, and you expect the curve not to move.
 
-02:01.572 --> 02:05.512
+38
+00:02:03.112 --> 00:02:07.052
 Which zero gives you the highest return, and roughly how much?
 
-02:12.512 --> 02:13.772
+39
+00:02:14.192 --> 00:02:15.452
 The three-year zero.
 
-02:13.772 --> 02:18.053
+40
+00:02:15.452 --> 00:02:19.733
 It rolls down to a two-year bond priced at three and a half percent,
 
-02:18.053 --> 02:20.635
+41
+00:02:19.733 --> 00:02:22.315
 and earns about four point seven percent.
 
-02:20.635 --> 02:23.972
+42
+00:02:22.315 --> 00:02:25.652
 Which, again, is just the two-year, one-year forward.
 
-02:25.242 --> 02:27.005
+43
+00:02:26.922 --> 00:02:28.685
 Last one, in words this time.
 
-02:27.005 --> 02:31.018
+44
+00:02:28.685 --> 00:02:32.698
 When does rolling down the curve actually beat a one-year deposit?
 
-02:38.018 --> 02:42.983
+45
+00:02:39.837 --> 00:02:44.803
 When the curve slopes upward, and rates rise by less than the forwards imply.
 
-02:42.983 --> 02:45.046
+46
+00:02:44.803 --> 00:02:46.866
 If the curve stays put, you win.
 
-02:45.046 --> 02:48.335
+47
+00:02:46.866 --> 00:02:50.155
 If rates rise exactly as the forwards say, you tie.
 
-02:48.335 --> 02:50.592
+48
+00:02:50.155 --> 00:02:52.412
 And if they rise by more, you lose.
 
-02:51.862 --> 02:53.327
+49
+00:02:53.682 --> 00:02:55.147
 So, three things to keep.
 
-02:53.807 --> 02:54.060
+50
+00:02:55.767 --> 00:02:56.020
 One.
 
-02:54.060 --> 02:59.182
-On an upward-sloping curve, a bond slides down to a lower yield as it gets older,
+51
+00:02:56.020 --> 00:02:59.245
+On an upward-sloping curve, a bond slides down to a
 
-02:59.182 --> 03:00.573
-and its price goes up.
+52
+00:02:59.245 --> 00:03:02.533
+lower yield as it gets older, and its price goes up.
 
-03:01.053 --> 03:01.289
+53
+00:03:03.153 --> 00:03:03.389
 Two.
 
-03:01.289 --> 03:05.885
+54
+00:03:03.389 --> 00:03:07.985
 If the curve doesn't move, each zero earns the forward rate for its last year.
 
-03:05.885 --> 03:08.596
+55
+00:03:07.985 --> 00:03:10.696
 The steeper the curve, the bigger the pick-up.
 
-03:09.076 --> 03:09.447
+56
+00:03:11.316 --> 00:03:11.687
 Three.
 
-03:09.447 --> 03:10.128
+57
+00:03:11.687 --> 00:03:12.368
 It's a bet.
 
-03:10.128 --> 03:13.841
+58
+00:03:12.368 --> 00:03:16.081
 It only works if rates rise by less than the forwards imply.
 
-03:14.321 --> 03:16.036
+59
+00:03:16.701 --> 00:03:18.416
 Next, learning outcome five.
 
-03:16.036 --> 03:19.465
+60
+00:03:18.416 --> 00:03:21.845
 The swap rate curve, and why so much gets priced off it.

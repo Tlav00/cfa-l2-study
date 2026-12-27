@@ -1,187 +1,249 @@
 WEBVTT
 
-00:00.120 --> 00:03.224
+1
+00:00:00.120 --> 00:00:03.224
 Short-term interest rates are like tomorrow's weather.
 
-00:03.224 --> 00:06.212
+2
+00:00:03.224 --> 00:00:06.212
 The forecast changes a lot from one day to the next.
 
-00:06.692 --> 00:09.089
+3
+00:00:06.832 --> 00:00:09.229
 Long-term rates are more like the climate.
 
-00:09.089 --> 00:11.886
+4
+00:00:09.229 --> 00:00:12.026
 The average over the next ten years barely moves.
 
-00:12.366 --> 00:15.518
+5
+00:00:12.646 --> 00:00:15.798
 And yet, long bonds still swing around more in price.
 
-00:15.518 --> 00:18.968
+6
+00:00:15.798 --> 00:00:19.248
 This learning outcome is about why both of those are true.
 
-00:20.238 --> 00:22.546
+7
+00:00:20.518 --> 00:00:22.826
 Two reasons short yields move more.
 
-00:22.546 --> 00:25.249
+8
+00:00:22.826 --> 00:00:25.529
 First, short rates track monetary policy.
 
-00:25.249 --> 00:30.194
-Every change in what the market expects the central bank to do hits one and
+9
+00:00:25.529 --> 00:00:28.892
+Every change in what the market expects the central
 
-00:30.194 --> 00:31.843
-two-year yields directly.
+10
+00:00:28.892 --> 00:00:32.123
+bank to do hits one and two-year yields directly.
 
-00:32.323 --> 00:36.833
+11
+00:00:32.743 --> 00:00:37.253
 Second, a long rate is really an average of lots of future short rates.
 
-00:36.833 --> 00:42.106
+12
+00:00:37.253 --> 00:00:42.526
 Changes expected far in the future tend to cancel out, so long yields are steadier.
 
-00:42.586 --> 00:47.265
+13
+00:00:43.146 --> 00:00:47.825
 So if you plot yield volatility against maturity, it usually slopes down.
 
-00:48.535 --> 00:49.700
+14
+00:00:49.095 --> 00:00:50.260
 Here's the catch.
 
-00:49.700 --> 00:54.976
+15
+00:00:50.260 --> 00:00:55.536
 A bond's price volatility is roughly its duration times its yield volatility.
 
-00:55.456 --> 01:00.539
-A two-year bond, with a duration of one point nine and a yield volatility of one
+16
+00:00:56.156 --> 00:01:00.794
+A two-year bond, with a duration of one point nine and a yield volatility
 
-01:00.539 --> 01:04.988
-point one percent, moves about two percent in price in a typical year.
+17
+00:01:00.794 --> 00:01:05.688
+of one point one percent, moves about two percent in price in a typical year.
 
-01:05.468 --> 01:09.691
+18
+00:01:06.308 --> 00:01:10.531
 A ten-year bond's yield moves less, about nought point eight percent.
 
-01:09.691 --> 01:14.466
+19
+00:01:10.531 --> 00:01:15.306
 But its duration is eight and a half, so its price moves almost seven percent.
 
-01:14.946 --> 01:19.132
+20
+00:01:15.926 --> 00:01:20.112
 On a million pounds, that's about twenty-one thousand for the two-year,
 
-01:19.132 --> 01:21.608
+21
+00:01:20.112 --> 00:01:22.588
 and sixty-eight thousand for the ten-year.
 
-01:21.608 --> 01:24.143
+22
+00:01:22.588 --> 00:01:25.123
 Think of duration as the length of a lever.
 
-01:24.143 --> 01:27.504
+23
+00:01:25.123 --> 00:01:28.484
 The short end gets pushed harder, but its lever is short.
 
-01:28.774 --> 01:30.234
+24
+00:01:29.754 --> 00:01:31.198
 You've seen this happen.
 
-01:30.234 --> 01:33.153
+25
+00:01:31.198 --> 00:01:34.086
 On the thirteenth of March, twenty twenty-three,
 
-01:33.153 --> 01:35.646
-just after Silicon Valley Bank collapsed,
+26
+00:01:34.086 --> 00:01:37.515
+just after Silicon Valley Bank collapsed, the US two-year
 
-01:35.646 --> 01:40.512
-the US two-year yield fell by more than half a percentage point in a single day.
+27
+00:01:37.515 --> 00:01:41.365
+yield fell by more than half a percentage point in a single day.
 
-01:40.512 --> 01:42.580
+28
+00:01:41.365 --> 00:01:43.411
 Its biggest daily fall in decades.
 
-01:43.060 --> 01:44.767
+29
+00:01:44.031 --> 00:01:45.738
 The ten-year moved far less.
 
-01:44.767 --> 01:49.889
+30
+00:01:45.738 --> 00:01:50.860
 Markets suddenly expected the Fed to stop hiking, and that hits the short end first.
 
-01:51.159 --> 01:52.457
+31
+00:01:52.130 --> 00:01:53.429
 There are exceptions.
 
-01:52.457 --> 01:55.672
+32
+00:01:53.429 --> 00:01:56.643
 When inflation or government borrowing is the worry,
 
-01:55.672 --> 01:58.764
+33
+00:01:56.643 --> 00:01:59.735
 long yields can be the volatile part of the curve.
 
-01:58.764 --> 02:02.968
+34
+00:01:59.735 --> 00:02:03.939
 And when rates are stuck near zero, short-rate volatility collapses.
 
-02:03.448 --> 02:04.687
+35
+00:02:04.559 --> 00:02:05.798
 Why does it matter?
 
-02:04.687 --> 02:08.731
+36
+00:02:05.798 --> 00:02:09.843
 Bonds with options, like callables, putables, caps and floors,
 
-02:08.731 --> 02:11.797
+37
+00:02:09.843 --> 00:02:12.908
 are priced using a volatility at each maturity.
 
-02:11.797 --> 02:15.711
+38
+00:02:12.908 --> 00:02:16.822
 Use one flat number across the curve, and you misprice them.
 
-02:15.711 --> 02:18.712
+39
+00:02:16.822 --> 00:02:19.823
 Hedges and risk limits need to reflect it too.
 
-02:19.982 --> 02:20.622
+40
+00:02:21.093 --> 00:02:21.733
 Your turn.
 
-02:20.622 --> 02:23.822
-A five-year bond has a duration of four point six,
+41
+00:02:21.733 --> 00:02:26.085
+A five-year bond has a duration of four point six, and the five-year
 
-02:23.822 --> 02:29.134
-and the five-year yield has an annual volatility of nought point nine five percent.
+42
+00:02:26.085 --> 00:02:30.246
+yield has an annual volatility of nought point nine five percent.
 
-02:29.134 --> 02:32.143
+43
+00:02:30.246 --> 00:02:33.254
 What's its approximate annual price volatility?
 
-02:39.143 --> 02:41.296
+44
+00:02:40.394 --> 00:02:42.547
 Duration times yield volatility.
 
-02:41.296 --> 02:44.256
+45
+00:02:42.547 --> 00:02:45.508
 Four point six times nought point nine five,
 
-02:44.256 --> 02:47.352
+46
+00:02:45.508 --> 00:02:48.603
 which is about four point three seven percent.
 
-02:48.622 --> 02:49.179
+47
+00:02:49.873 --> 00:02:50.430
 One more.
 
-02:49.179 --> 02:53.885
+48
+00:02:50.430 --> 00:02:55.136
 A central bank switches from holding rates steady to an active hiking cycle.
 
-02:53.885 --> 02:57.848
+49
+00:02:55.136 --> 00:02:59.099
 What usually happens to the shape of the yield volatility curve?
 
-03:04.848 --> 03:07.159
-Short-end volatility rises the most,
+50
+00:03:06.239 --> 00:03:09.834
+Short-end volatility rises the most, because uncertainty
 
-03:07.159 --> 03:12.230
-because uncertainty about the next few policy moves hits short yields directly.
+51
+00:03:09.834 --> 00:03:13.621
+about the next few policy moves hits short yields directly.
 
-03:12.230 --> 03:14.477
+52
+00:03:13.621 --> 00:03:15.868
 So the downward slope gets steeper.
 
-03:15.747 --> 03:17.212
+53
+00:03:17.138 --> 00:03:18.603
 So, three things to keep.
 
-03:17.692 --> 03:17.926
+54
+00:03:19.223 --> 00:03:19.457
 One.
 
-03:17.926 --> 03:22.307
+55
+00:03:19.457 --> 00:03:23.839
 Short yields usually move more than long yields, because they track policy.
 
-03:22.787 --> 03:23.061
+56
+00:03:24.459 --> 00:03:24.732
 Two.
 
-03:23.061 --> 03:27.161
+57
+00:03:24.732 --> 00:03:28.833
 Price volatility is roughly duration times yield volatility,
 
-03:27.161 --> 03:29.895
+58
+00:03:28.833 --> 00:03:31.566
 so long bonds still swing more in price.
 
-03:30.375 --> 03:30.764
+59
+00:03:32.186 --> 00:03:32.575
 Three.
 
-03:30.764 --> 03:35.686
+60
+00:03:32.575 --> 00:03:37.497
 Bonds with options need a volatility for each maturity, not one flat number.
 
-03:36.166 --> 03:37.320
+61
+00:03:38.117 --> 00:03:39.271
 Next, the last one.
 
-03:37.320 --> 03:42.180
+62
+00:03:39.271 --> 00:03:44.131
 Learning outcome eleven, reading the news to form a view on rates and the curve.

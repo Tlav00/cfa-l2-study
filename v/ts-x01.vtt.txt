@@ -1,2014 +1,2681 @@
 WEBVTT
 
-00:00.120 --> 00:02.882
+1
+00:00:00.120 --> 00:00:02.882
 Term Structure, LOS 1: exam cases.
 
-00:03.502 --> 00:09.116
+2
+00:00:03.502 --> 00:00:09.116
 The LOS: describe relationships among spot rates, forward rates, yield to maturity,
 
-00:09.116 --> 00:14.053
+3
+00:00:09.116 --> 00:00:14.053
 expected and realized returns on bonds, and the shape of the yield curve.
 
-00:14.673 --> 00:18.898
+4
+00:00:14.673 --> 00:00:18.898
 In plain words: how spot rates, forward rates and yields fit together,
 
-00:18.898 --> 00:23.606
+5
+00:00:18.898 --> 00:00:23.606
 how the shape of the curve orders them, and what return a bond actually earns.
 
-00:24.226 --> 00:28.925
+6
+00:00:24.226 --> 00:00:28.925
 First, the toolkit: every formula and rule you need, with memory tricks.
 
-00:28.925 --> 00:33.689
+7
+00:00:28.925 --> 00:00:33.689
 Then 3 full exam cases, four questions each, laid out like the real exam.
 
-00:33.689 --> 00:38.584
+8
+00:00:33.689 --> 00:00:38.584
 Do each case at exam pace, then I'll show you how to tackle every question.
 
-00:40.554 --> 00:42.034
+9
+00:00:40.554 --> 00:00:42.034
 Price from spot rates.
 
-00:42.034 --> 00:46.675
-Each cash flow is divided by one plus the spot rate for its own year,
+10
+00:00:42.034 --> 00:00:45.128
+Each cash flow is divided by one plus the spot
 
-00:46.675 --> 00:48.424
-to the power of that year.
+11
+00:00:45.128 --> 00:00:48.424
+rate for its own year, to the power of that year.
 
-00:48.424 --> 00:51.586
+12
+00:00:48.424 --> 00:00:51.586
 A spot rate is the yield on a zero-coupon bond.
 
-00:52.206 --> 00:54.105
+13
+00:00:52.206 --> 00:00:54.105
 Forward rate from spot rates.
 
-00:54.105 --> 00:57.445
+14
+00:00:54.105 --> 00:00:57.445
 One plus S two, squared, divided by one plus S one,
 
-00:57.445 --> 00:59.606
+15
+00:00:57.445 --> 00:00:59.606
 equals one plus the forward rate.
 
-00:59.606 --> 01:04.321
-Two years at the two-year rate must equal one year at the one-year rate,
+16
+00:00:59.606 --> 00:01:02.881
+Two years at the two-year rate must equal one year
 
-01:04.321 --> 01:06.221
-then one year at the forward.
+17
+00:01:02.881 --> 00:01:06.221
+at the one-year rate, then one year at the forward.
 
-01:06.841 --> 01:08.665
+18
+00:01:06.841 --> 00:01:08.665
 A forward that lasts two years.
 
-01:08.665 --> 01:11.371
+19
+00:01:08.665 --> 00:01:11.371
 Divide the 3-year growth by the 1-year growth.
 
-01:11.371 --> 01:15.372
+20
+00:01:11.371 --> 00:01:15.372
 That leaves two years of growth, so take the square root at the end.
 
-01:16.542 --> 01:20.219
+21
+00:01:16.542 --> 00:01:20.219
 Forward price of a zero (the forward pricing model).
 
-01:20.219 --> 01:25.948
-To buy a 2-year zero one year from now: price of the 3-year zero today ÷ price of
+22
+00:01:20.219 --> 00:01:22.978
+To buy a 2-year zero one year from now:
 
-01:25.948 --> 01:27.504
-the 1-year zero today.
+23
+00:01:22.978 --> 00:01:27.504
+price of the 3-year zero today ÷ price of the 1-year zero today.
 
-01:27.504 --> 01:30.404
+24
+00:01:27.504 --> 00:01:30.404
 It is the forward rate written in prices.
 
-01:31.024 --> 01:32.389
+25
+00:01:31.024 --> 00:01:32.389
 Yield to maturity.
 
-01:32.389 --> 01:34.588
+26
+00:01:32.389 --> 00:01:34.588
 One rate for every cash flow.
 
-01:34.588 --> 01:39.516
+27
+00:01:34.588 --> 00:01:39.516
 It is a blend of the spot rates, leaning towards the longest one,
 
-01:39.516 --> 01:44.217
+28
+00:01:39.516 --> 00:01:44.217
 and on the BA II Plus it is just N, PMT, FV, PV, then CPT I/Y.
 
-01:44.837 --> 01:47.151
+29
+00:01:44.837 --> 00:01:47.151
 Realized return held to maturity.
 
-01:47.151 --> 01:52.691
-Grow each coupon to maturity at the rate you actually reinvest at, add the 100,
+30
+00:01:47.151 --> 00:01:51.779
+Grow each coupon to maturity at the rate you actually reinvest at,
 
-01:52.691 --> 01:56.127
-divide by what you paid, then take the N-th root.
+31
+00:01:51.779 --> 00:01:56.127
+add the 100, divide by what you paid, then take the N-th root.
 
-01:57.297 --> 02:01.883
+32
+00:01:57.297 --> 00:02:01.883
 Upward-sloping curve: forward rate > spot rate > par yield (and YTM).
 
-02:01.883 --> 02:04.541
+33
+00:02:01.883 --> 00:02:04.541
 Downward-sloping curve: the order flips.
 
-02:04.541 --> 02:06.934
+34
+00:02:04.541 --> 00:02:06.934
 To remember it: Think of exam marks.
 
-02:06.934 --> 02:11.453
+35
+00:02:06.934 --> 00:02:11.453
 The forward is your next mark, the spot rate is your average so far,
 
-02:11.453 --> 02:15.640
+36
+00:02:11.453 --> 00:02:15.640
 and the par yield is an average that leans on your early marks.
 
-02:15.640 --> 02:20.358
+37
+00:02:15.640 --> 00:02:20.358
 If your marks are rising, next mark > average > early-weighted average.
 
-02:20.978 --> 02:25.048
+38
+00:02:20.978 --> 00:02:25.048
 A coupon bond’s YTM is a blend of the spot rates it uses,
 
-02:25.048 --> 02:29.475
+39
+00:02:25.048 --> 00:02:29.475
 so on a rising curve it sits just below the longest spot rate.
 
-02:29.475 --> 02:32.759
+40
+00:02:29.475 --> 00:02:32.759
 To remember it: A spot rate is a zero’s yield.
 
-02:32.759 --> 02:36.972
+41
+00:02:32.759 --> 00:02:36.972
 Coupons drag the YTM towards the earlier, lower spot rates.
 
-02:37.592 --> 02:42.740
-Discounting with spot rates or with a chain of one-year forward rates gives exactly
+42
+00:02:37.592 --> 00:02:40.445
+Discounting with spot rates or with a chain of
 
-02:42.740 --> 02:43.670
-the same price.
+43
+00:02:40.445 --> 00:02:43.670
+one-year forward rates gives exactly the same price.
 
-02:43.670 --> 02:47.391
+44
+00:02:43.670 --> 00:02:47.391
 To remember it: Chain the forwards and you rebuild the spot.
 
-02:47.391 --> 02:49.376
+45
+00:02:47.391 --> 00:02:49.376
 Same rates, different packaging.
 
-02:49.996 --> 02:55.040
-If forward rates are realized, every bond earns the 1-year spot rate over the next
+46
+00:02:49.996 --> 00:02:51.841
+If forward rates are realized,
 
-02:55.040 --> 02:55.347
-year.
+47
+00:02:51.841 --> 00:02:55.347
+every bond earns the 1-year spot rate over the next year.
 
-02:55.347 --> 03:00.268
-To remember it: Forwards come true means no free lunch: everyone earns the short
+48
+00:02:55.347 --> 00:02:58.731
+To remember it: Forwards come true means no free lunch:
 
-03:00.268 --> 03:00.576
-rate.
+49
+00:02:58.731 --> 00:03:00.576
+everyone earns the short rate.
 
-03:01.746 --> 03:05.851
+50
+00:03:01.746 --> 00:03:05.851
 YTM = realized return only if you Hold to maturity,
 
-03:05.851 --> 03:10.520
+51
+00:03:05.851 --> 00:03:10.520
 Reinvest every coupon at the YTM, and there is no Default.
 
-03:10.520 --> 03:14.384
+52
+00:03:10.520 --> 00:03:14.384
 To remember it: HRD: Hold, Reinvest, no Default.
 
-03:14.384 --> 03:19.295
+53
+00:03:14.384 --> 00:03:19.295
 Miss any one and the realized return moves away from the YTM.
 
-03:19.915 --> 03:24.800
+54
+00:03:19.915 --> 00:03:24.800
 If future rates come in below the forwards, longer bonds beat the 1-year rate.
 
-03:24.800 --> 03:26.805
+55
+00:03:24.800 --> 00:03:26.805
 Above the forwards, they lag it.
 
-03:26.805 --> 03:31.628
+56
+00:03:26.805 --> 00:03:31.628
 To remember it: Rates below forecast means prices above forecast, so you win.
 
-03:32.798 --> 03:38.145
-When it says “the price of the bond is closest to” + spot rates: Each cash flow ÷
+57
+00:03:32.798 --> 00:03:37.023
+When it says “the price of the bond is closest to” + spot rates:
 
-03:38.145 --> 03:39.333
-its own spot rate.
+58
+00:03:37.023 --> 00:03:39.333
+Each cash flow ÷ its own spot rate.
 
-03:39.333 --> 03:40.852
+59
+00:03:39.333 --> 00:03:40.852
 Never one rate for all.
 
-03:41.472 --> 03:43.964
-When it says “the one-year rate,
+60
+00:03:41.472 --> 00:03:45.599
+When it says “the one-year rate, two years from now”:
 
-03:43.964 --> 03:48.792
-two years from now”: (1 + S 3 ) cubed ÷ (1 + S 2 ) squared − 1
+61
+00:03:45.599 --> 00:03:48.792
+(1 + S 3 ) cubed ÷ (1 + S 2 ) squared − 1
 
-03:49.412 --> 03:55.674
-When it says “forward price … for delivery in one year”: Longer zero ÷ shorter zero
+62
+00:03:49.412 --> 00:03:53.637
+When it says “forward price … for delivery in one year”:
 
-03:55.674 --> 03:56.051
-× 100
+63
+00:03:53.637 --> 00:03:56.051
+Longer zero ÷ shorter zero × 100
 
-03:56.671 --> 04:01.670
+64
+00:03:56.671 --> 00:04:01.670
 When it says “if forward rates are realized” + a return: The 1-year spot rate.
 
-04:01.670 --> 04:03.080
+65
+00:04:01.670 --> 00:04:03.080
 No calculation needed.
 
-04:03.700 --> 04:09.409
-When it says “realized return” + a reinvestment rate: Grow the coupons at that
+66
+00:04:03.700 --> 00:04:07.579
+When it says “realized return” + a reinvestment rate:
 
-04:09.409 --> 04:13.582
-rate, then (total ÷ price) to the power of one over N − 1
+67
+00:04:07.579 --> 00:04:13.582
+Grow the coupons at that rate, then (total ÷ price) to the power of one over N − 1
 
-04:14.202 --> 04:17.121
-When it says “compared with the spot rate,
+68
+00:04:14.202 --> 00:04:18.024
+When it says “compared with the spot rate, the YTM is”:
 
-04:17.121 --> 04:21.569
-the YTM is”: Rising curve: YTM just below the longest spot rate.
+69
+00:04:18.024 --> 00:04:21.569
+Rising curve: YTM just below the longest spot rate.
 
-04:22.738 --> 04:27.706
-Bootstrapping (FI1 LOS 2) is how you get these spot rates when the exam only gives
+70
+00:04:22.738 --> 00:04:25.525
+Bootstrapping (FI1 LOS 2) is how you get these
 
-04:27.706 --> 04:28.555
-you par rates.
+71
+00:04:25.525 --> 00:04:28.555
+spot rates when the exam only gives you par rates.
 
-04:29.175 --> 04:34.305
-Arbitrage-free valuation (FI4 LOS 2) is exactly “each cash flow at its own spot
+72
+00:04:29.175 --> 00:04:32.638
+Arbitrage-free valuation (FI4 LOS 2) is exactly “each
 
-04:34.305 --> 04:39.566
-rate”, and the binomial tree’s rates are these forwards spread out by volatility.
+73
+00:04:32.638 --> 00:04:35.840
+cash flow at its own spot rate”, and the binomial
 
-04:40.186 --> 04:45.419
-Credit (FI2 LOS 1): CVA brings each year’s expected loss back to today with the
+74
+00:04:35.840 --> 00:04:39.566
+tree’s rates are these forwards spread out by volatility.
 
-04:45.419 --> 04:47.407
-same year-by-year discounting.
+75
+00:04:40.186 --> 00:04:43.896
+Credit (FI2 LOS 1): CVA brings each year’s expected loss
 
-04:48.027 --> 04:52.592
-CDS (FI3 LOS 3): both legs are brought back to today the same way,
+76
+00:04:43.896 --> 00:04:47.407
+back to today with the same year-by-year discounting.
 
-04:52.592 --> 04:53.906
-one year at a time.
+77
+00:04:48.027 --> 00:04:51.001
+CDS (FI3 LOS 3): both legs are brought back
 
-04:54.526 --> 04:59.272
-Rolling down the curve (FI1 LOS 4) is what happens when the curve does not move the
+78
+00:04:51.001 --> 00:04:53.906
+to today the same way, one year at a time.
 
-04:59.272 --> 05:00.473
-way the forwards say.
+79
+00:04:54.526 --> 00:04:57.385
+Rolling down the curve (FI1 LOS 4) is what happens
 
-05:01.643 --> 05:03.803
+80
+00:04:57.385 --> 00:05:00.473
+when the curve does not move the way the forwards say.
+
+81
+00:05:01.643 --> 00:05:03.803
 Case 1: Ardleigh Pension Trust.
 
-05:03.803 --> 05:07.774
+82
+00:05:03.803 --> 00:05:07.774
 Questions 1 to 4, twelve points, 12 minutes at exam pace.
 
-05:08.394 --> 05:11.361
+83
+00:05:08.394 --> 00:05:11.361
 Read the four questions first, so you know what to hunt for.
 
-05:11.981 --> 05:15.607
+84
+00:05:11.981 --> 00:05:15.607
 Then read the case once, marking the numbers each question needs.
 
-05:16.227 --> 05:18.129
+85
+00:05:16.227 --> 00:05:18.129
 Budget 3 minutes a question.
 
-05:18.129 --> 05:22.817
+86
+00:05:18.129 --> 00:05:22.817
 A long calculation can take 4; a concept question should take 1 or 2.
 
-05:23.437 --> 05:24.759
+87
+00:05:23.437 --> 00:05:24.759
 Stuck after 4 minutes?
 
-05:24.759 --> 05:26.801
+88
+00:05:24.759 --> 00:05:26.801
 Pick your best answer and move on.
 
-05:26.801 --> 05:29.144
+89
+00:05:26.801 --> 00:05:29.144
 There is no penalty for a wrong answer.
 
-05:30.314 --> 05:31.884
+90
+00:05:30.314 --> 00:05:31.884
 Ardleigh Pension Trust.
 
-05:31.884 --> 05:37.278
+91
+00:05:31.884 --> 00:05:37.278
 A pension analyst has a rising spot curve, a 3-year coupon bond, a 4-year zero,
 
-05:37.278 --> 05:42.262
+92
+00:05:37.278 --> 00:05:42.262
 and some questions from the committee about forwards, yields and returns.
 
-05:42.882 --> 05:44.233
+93
+00:05:42.882 --> 00:05:44.233
 Read the whole case now.
 
-05:44.233 --> 05:46.934
+94
+00:05:44.233 --> 00:05:46.934
 Pause the video if you need longer on this page.
 
-05:49.604 --> 05:50.998
+95
+00:05:49.604 --> 00:05:50.998
 And the four questions.
 
-05:50.998 --> 05:54.391
+96
+00:05:50.998 --> 00:05:54.391
 Do them now, at exam pace: about 12 minutes for the set.
 
-05:55.561 --> 05:59.167
+97
+00:05:55.561 --> 00:05:59.167
 Here is the whole case and all four questions on one screen.
 
-05:59.167 --> 06:01.872
+98
+00:05:59.167 --> 00:06:01.872
 Pause the video now and do them at exam pace.
 
-06:01.872 --> 06:05.899
+99
+00:06:01.872 --> 00:06:05.899
 Write down your answers, and how sure you are, before you carry on.
 
-06:10.519 --> 06:10.791
+100
+00:06:10.519 --> 00:06:10.791
 Done?
 
-06:10.791 --> 06:14.382
+101
+00:06:10.791 --> 00:06:14.382
 Let's go through it together, the way you'd tackle it in the exam.
 
-06:15.852 --> 06:17.518
+102
+00:06:15.852 --> 00:06:17.518
 Let's read the case together.
 
-06:17.518 --> 06:21.137
+103
+00:06:17.518 --> 00:06:21.137
 As we go, I'll mark what matters, and which question it is for.
 
-06:22.157 --> 06:26.561
+104
+00:06:22.157 --> 00:06:26.561
 Exhibit 1, the spot rates, rising from 2.30% to 3.55%.
 
-06:26.561 --> 06:32.923
+105
+00:06:26.561 --> 00:06:32.923
 A rising curve tells us the order straight away: forward above spot above par.
 
-06:32.923 --> 06:36.348
+106
+00:06:32.923 --> 00:06:36.348
 We will use these rates in every question.
 
-06:37.268 --> 06:39.781
+107
+00:06:37.268 --> 00:06:39.781
 Paragraph 3 has the two bonds.
 
-06:39.781 --> 06:45.896
+108
+00:06:39.781 --> 00:06:45.896
 Bond A is a 3-year bond with a 4.50% coupon, and Bond B is a 4-year zero.
 
-06:45.896 --> 06:51.760
+109
+00:06:45.896 --> 00:06:51.760
 I’d mark both: Bond A is for Questions 1 and 3, Bond B for Question 4.
 
-06:52.680 --> 06:57.197
+110
+00:06:52.680 --> 00:06:57.175
 Paragraph 4: Ferris’s shortcut, discount everything at the 3-year rate.
 
-06:57.197 --> 07:00.314
-When a colleague offers a shortcut in a vignette,
+111
+00:06:57.175 --> 00:07:01.543
+When a colleague offers a shortcut in a vignette, it is usually there
 
-07:00.314 --> 07:03.113
-it is usually there to build a wrong answer,
+112
+00:07:01.543 --> 00:07:05.721
+to build a wrong answer, so I’d expect one option to come from it.
 
-07:03.113 --> 07:05.721
-so I’d expect one option to come from it.
-
-07:06.641 --> 07:10.812
+113
+00:07:06.641 --> 00:07:10.812
 Paragraph 5 asks for the rate the curve implies for the third year.
 
-07:10.812 --> 07:14.486
+114
+00:07:10.812 --> 00:07:14.486
 A one-year rate that starts in two years is a forward rate.
 
-07:14.486 --> 07:15.607
+115
+00:07:14.486 --> 00:07:15.607
 That’s Question 2.
 
-07:16.527 --> 07:21.919
-Paragraph 6 has the trustee’s two requests: Bond A’s yield against the 3-year spot
+116
+00:07:16.527 --> 00:07:21.130
+Paragraph 6 has the trustee’s two requests: Bond A’s yield against the
 
-07:21.919 --> 07:26.194
-rate, and Bond B’s return if the forwards turn out exactly right.
+117
+00:07:21.130 --> 00:07:26.194
+3-year spot rate, and Bond B’s return if the forwards turn out exactly right.
 
-07:26.194 --> 07:31.061
+118
+00:07:26.194 --> 00:07:31.061
 That last phrase is the no-free-lunch rule, so Question 4 should be quick.
 
-07:31.981 --> 07:33.637
+119
+00:07:31.981 --> 00:07:33.637
 That is everything we need.
 
-07:33.637 --> 07:35.232
+120
+00:07:33.637 --> 00:07:35.232
 Now, question by question.
 
-07:36.802 --> 07:38.259
+121
+00:07:36.802 --> 00:07:38.259
 Question 1.
 
-07:38.259 --> 07:46.469
+122
+00:07:38.259 --> 00:07:46.469
 Using Exhibit 1, the price of Bond A is closest to: A, 103.52.
 
-07:46.469 --> 07:47.793
+123
+00:07:46.469 --> 00:07:47.793
 B, 103.59.
 
-07:47.793 --> 07:49.117
+124
+00:07:47.793 --> 00:07:49.117
 C, 106.31.
 
-07:49.737 --> 07:51.456
+125
+00:07:49.737 --> 00:07:51.456
 So what is it really asking?
 
-07:51.456 --> 07:56.120
+126
+00:07:51.456 --> 00:07:56.120
 Value a coupon bond off the spot curve: each cash flow at its own spot rate.
 
-07:56.740 --> 07:58.075
+127
+00:07:56.740 --> 00:07:58.075
 Where do we look?
 
-07:58.075 --> 08:04.356
+128
+00:07:58.075 --> 00:08:04.356
 Paragraph 3 for Bond A, 3 years, 4.50% coupon, and Exhibit 1 for the spot rates.
 
-08:04.356 --> 08:07.889
+129
+00:08:04.356 --> 00:08:07.889
 Ferris’s shortcut in paragraph 4 is the trap.
 
-08:08.509 --> 08:09.978
+130
+00:08:08.509 --> 00:08:09.978
 So, the numbers we need.
 
-08:10.598 --> 08:14.571
+131
+00:08:10.598 --> 00:08:14.571
 Coupon: 4.50 a year for 3 years, from paragraph 3.
 
-08:15.191 --> 08:23.375
+132
+00:08:15.191 --> 00:08:23.375
 S 1 , S 2 , S 3 : 2.30%, 2.85%, 3.25%, from Exhibit 1.
 
-08:24.545 --> 08:25.319
+133
+00:08:24.545 --> 00:08:25.319
 The formula.
 
-08:25.319 --> 08:30.479
+134
+00:08:25.319 --> 00:08:30.479
 Each cash flow, divided by one plus its own spot rate, to the power of its year.
 
-08:30.479 --> 08:32.736
+135
+00:08:30.479 --> 00:08:32.736
 And our numbers are right under it.
 
-08:33.356 --> 08:34.218
+136
+00:08:33.356 --> 00:08:34.218
 Your turn first.
 
-08:34.218 --> 08:38.313
+137
+00:08:34.218 --> 00:08:38.313
 Have a go with these numbers, then press play and we will check it together.
 
-08:41.433 --> 08:42.896
+138
+00:08:41.433 --> 00:08:42.896
 Right, here's how I'd work it.
 
-08:43.716 --> 08:50.266
+139
+00:08:43.716 --> 00:08:50.266
 First, Year 1: 4.5 ÷ 1.023 = 4.3988
 
-08:50.886 --> 08:58.225
+140
+00:08:50.886 --> 00:08:58.225
 Then, Year 2: 4.5 ÷ 1.0285 squared = 4.2541
 
-08:58.845 --> 09:07.176
+141
+00:08:58.845 --> 00:09:07.176
 Then, Year 3: 104.5 ÷ 1.0325 cubed = 94.9393
 
-09:08.346 --> 09:09.960
+142
+00:09:08.346 --> 00:09:09.960
 Add them up: 103.59.
 
-09:09.960 --> 09:14.720
+143
+00:09:09.960 --> 00:09:14.720
 In AOS mode you can do the whole thing in one line of keys.
 
-09:15.890 --> 09:17.124
+144
+00:09:15.890 --> 00:09:17.124
 Which one would you pick?
 
-09:17.124 --> 09:18.752
+145
+00:09:17.124 --> 00:09:18.752
 Let us check each option in turn.
 
-09:20.572 --> 09:26.369
+146
+00:09:20.572 --> 00:09:26.369
 A is incorrect because it is Ferris’s shortcut: all three cash flows at 3.25%.
 
-09:26.369 --> 09:31.126
-The early coupons should use the lower 1- and 2-year spot rates,
+147
+00:09:26.369 --> 00:09:29.714
+The early coupons should use the lower 1- and
 
-09:31.126 --> 09:33.281
-so this undervalues the bond.
+148
+00:09:29.714 --> 00:09:33.281
+2-year spot rates, so this undervalues the bond.
 
-09:33.901 --> 09:43.150
-B is correct because each cash flow is discounted at the spot rate for its own
+149
+00:09:33.901 --> 00:09:41.134
+B is correct because each cash flow is discounted at the spot
 
-09:43.150 --> 09:48.012
-year: 4.3988 + 4.2541 + 94.9393 = 103.59.
+150
+00:09:41.134 --> 00:09:48.012
+rate for its own year: 4.3988 + 4.2541 + 94.9393 = 103.59.
 
-09:48.632 --> 09:53.565
+151
+00:09:48.632 --> 00:09:53.565
 C is incorrect because it discounts everything at the 1-year rate of 2.30%,
 
-09:53.565 --> 09:56.986
+152
+00:09:53.565 --> 00:09:56.986
 as if the whole curve were flat at its lowest point.
 
-09:57.606 --> 09:58.910
+153
+00:09:57.606 --> 00:09:58.910
 So the answer is B.
 
-09:59.530 --> 10:03.194
+154
+00:09:59.530 --> 00:10:03.194
 Remember it: Each cash flow is its own zero-coupon bond,
 
-10:03.194 --> 10:05.091
+155
+00:10:03.194 --> 00:10:05.091
 so it gets its own spot rate.
 
-10:05.091 --> 10:09.540
+156
+00:10:05.091 --> 00:10:09.540
 One rate for everything is the yield shortcut, and that is the trap.
 
-10:10.160 --> 10:11.662
+157
+00:10:10.160 --> 00:10:11.662
 Time: about 90 seconds.
 
-10:11.662 --> 10:13.359
+158
+00:10:11.662 --> 00:10:13.359
 One chain of keys does it.
 
-10:13.979 --> 10:14.871
+159
+00:10:13.979 --> 00:10:14.871
 Still unsure?
 
-10:14.871 --> 10:19.398
+160
+00:10:14.871 --> 00:10:19.398
 Rewatch the Term Structure lesson on spot rates, forwards and YTM.
 
-10:21.168 --> 10:22.369
+161
+00:10:21.168 --> 00:10:22.369
 Question 2.
 
-10:22.369 --> 10:31.434
-The one-year forward rate two years from now implied by Exhibit 1 is closest to: A,
+162
+00:10:22.369 --> 00:10:27.175
+The one-year forward rate two years from now
 
-10:31.434 --> 10:32.090
-3.05%.
+163
+00:10:27.175 --> 00:10:32.090
+implied by Exhibit 1 is closest to: A, 3.05%.
 
-10:32.090 --> 10:33.073
+164
+00:10:32.090 --> 00:10:33.073
 B, 3.40%.
 
-10:33.073 --> 10:34.056
+165
+00:10:33.073 --> 00:10:34.056
 C, 4.05%.
 
-10:34.676 --> 10:36.367
+166
+00:10:34.676 --> 00:10:36.367
 So what is it really asking?
 
-10:36.367 --> 10:41.381
-Find the one-year rate that starts in two years: the forward linking the 2-year and
+167
+00:10:36.367 --> 00:10:39.267
+Find the one-year rate that starts in two years:
 
-10:41.381 --> 10:42.469
-3-year spot rates.
+168
+00:10:39.267 --> 00:10:42.469
+the forward linking the 2-year and 3-year spot rates.
 
-10:43.089 --> 10:44.558
+169
+00:10:43.089 --> 00:10:44.558
 Where do we look?
 
-10:44.558 --> 10:49.743
+170
+00:10:44.558 --> 00:10:49.743
 Exhibit 1: the 2-year, 2.85%, and 3-year, 3.25%, spot rates.
 
-10:49.743 --> 10:54.150
+171
+00:10:49.743 --> 00:10:54.150
 Paragraph 5 says it is the rate for the third year.
 
-10:54.770 --> 10:56.238
+172
+00:10:54.770 --> 00:10:56.238
 So, the numbers we need.
 
-10:56.858 --> 11:00.179
+173
+00:10:56.858 --> 00:11:00.179
 S 2 : 2.85%, from Exhibit 1.
 
-11:00.799 --> 11:04.160
+174
+00:11:00.799 --> 00:11:04.160
 S 3 : 3.25%, from Exhibit 1.
 
-11:05.330 --> 11:06.150
+175
+00:11:05.330 --> 00:11:06.150
 The formula.
 
-11:06.150 --> 11:10.248
-One plus S three, cubed, divided by one plus S two, squared,
+176
+00:11:06.150 --> 00:11:09.633
+One plus S three, cubed, divided by one plus S two,
 
-11:10.248 --> 11:12.502
-equals one plus the forward rate.
+177
+00:11:09.633 --> 00:11:12.502
+squared, equals one plus the forward rate.
 
-11:12.502 --> 11:14.893
+178
+00:11:12.502 --> 00:11:14.893
 And our numbers are right under it.
 
-11:15.513 --> 11:16.375
+179
+00:11:15.513 --> 00:11:16.375
 Your turn first.
 
-11:16.375 --> 11:20.470
+180
+00:11:16.375 --> 00:11:20.470
 Have a go with these numbers, then press play and we will check it together.
 
-11:23.590 --> 11:25.053
+181
+00:11:23.590 --> 00:11:25.053
 Right, here's how I'd work it.
 
-11:25.873 --> 11:31.199
+182
+00:11:25.873 --> 00:11:31.199
 First, three years at 3.25% must equal two years at 2.85%,
 
-11:31.199 --> 11:34.321
+183
+00:11:31.199 --> 00:11:34.321
 then one year at the forward rate.
 
-11:34.941 --> 11:49.900
+184
+00:11:34.941 --> 00:11:49.900
 Then, 1 + f = 1.0325 cubed ÷ 1.0285 squared = 1.100703 ÷ 1.057812 = 1.040547
 
-11:50.520 --> 11:54.270
+185
+00:11:50.520 --> 00:11:54.270
 And finally, f = 4.05%, above every spot rate.
 
-11:54.270 --> 11:58.509
+186
+00:11:54.270 --> 00:11:58.509
 On a rising curve, the forward is the steepest rate.
 
-11:59.679 --> 12:00.912
+187
+00:11:59.679 --> 00:12:00.912
 Which one would you pick?
 
-12:00.912 --> 12:02.541
+188
+00:12:00.912 --> 00:12:02.541
 Let us check each option in turn.
 
-12:04.361 --> 12:10.027
+189
+00:12:04.361 --> 00:12:10.027
 A is incorrect because 3.05% just averages the 2-year and 3-year spot rates.
 
-12:10.027 --> 12:15.321
+190
+00:12:10.027 --> 00:12:15.321
 A forward rate comes from dividing growth factors, not averaging rates.
 
-12:15.941 --> 12:21.379
-B is incorrect because 3.40% is the forward rate for the year starting one year
+191
+00:12:15.941 --> 00:12:20.140
+B is incorrect because 3.40% is the forward rate for the year
 
-12:21.379 --> 12:24.683
-from now, from the 1-year and 2-year spot rates.
+192
+00:12:20.140 --> 00:12:24.683
+starting one year from now, from the 1-year and 2-year spot rates.
 
-12:25.303 --> 12:32.362
+193
+00:12:25.303 --> 00:12:32.362
 C is correct because 1.0325³ ÷ 1.0285² = 1.040547,
 
-12:32.362 --> 12:39.280
+194
+00:12:32.362 --> 00:12:39.280
 so the one-year rate two years from now is 4.05%.
 
-12:39.900 --> 12:41.170
+195
+00:12:39.900 --> 00:12:41.170
 So the answer is C.
 
-12:41.790 --> 12:46.030
+196
+00:12:41.790 --> 00:12:46.030
 Remember it: The forward is your next exam mark.
 
-12:46.030 --> 12:49.827
+197
+00:12:46.030 --> 00:12:49.827
 If your average climbs from 2.85% to 3.25%,
 
-12:49.827 --> 12:54.596
+198
+00:12:49.827 --> 00:12:54.596
 the mark that pulled it up has to be well above 3.25%.
 
-12:55.216 --> 12:56.525
+199
+00:12:55.216 --> 00:12:56.525
 Time: about a minute.
 
-12:57.145 --> 12:58.037
+200
+00:12:57.145 --> 00:12:58.037
 Still unsure?
 
-12:58.037 --> 13:02.564
+201
+00:12:58.037 --> 00:13:02.564
 Rewatch the Term Structure lesson on spot rates, forwards and YTM.
 
-13:04.334 --> 13:05.107
+202
+00:13:04.334 --> 00:13:05.107
 Question 3.
 
-13:05.107 --> 13:10.799
-Compared with the 3-year spot rate, Bond A’s yield to maturity is most likely: A,
+203
+00:13:05.107 --> 00:13:10.588
+Compared with the 3-year spot rate, Bond A’s yield to maturity is most likely:
 
-13:10.799 --> 13:15.508
-lower, because Bond A’s coupons are discounted at lower spot rates.
+204
+00:13:10.588 --> 00:13:15.508
+A, lower, because Bond A’s coupons are discounted at lower spot rates.
 
-13:15.508 --> 13:18.529
+205
+00:13:15.508 --> 00:13:18.529
 B, the same, because both are 3-year rates.
 
-13:18.529 --> 13:22.254
+206
+00:13:18.529 --> 00:13:22.254
 C, higher, because the coupons add reinvestment risk.
 
-13:22.874 --> 13:24.672
+207
+00:13:22.874 --> 00:13:24.672
 So what is it really asking?
 
-13:24.672 --> 13:29.746
+208
+00:13:24.672 --> 00:13:29.746
 Compare a coupon bond’s YTM with the spot rate for its maturity, on this curve.
 
-13:30.366 --> 13:31.452
+209
+00:13:30.366 --> 00:13:31.452
 Where do we look?
 
-13:31.452 --> 13:33.688
+210
+00:13:31.452 --> 00:13:33.688
 Exhibit 1: the curve slopes upward.
 
-13:33.688 --> 13:36.116
+211
+00:13:33.688 --> 00:13:36.116
 Paragraph 6: Oyelaran’s first request.
 
-13:36.736 --> 13:38.205
+212
+00:13:36.736 --> 00:13:38.205
 So, the numbers we need.
 
-13:38.825 --> 13:43.588
+213
+00:13:38.825 --> 00:13:43.588
 Bond A price: 103.59, from your answer to Question 1.
 
-13:44.208 --> 13:48.181
+214
+00:13:44.208 --> 00:13:48.181
 Coupon: 4.50 a year for 3 years, from paragraph 3.
 
-13:48.801 --> 13:52.162
+215
+00:13:48.801 --> 00:13:52.162
 S 3 : 3.25%, from Exhibit 1.
 
-13:53.332 --> 13:54.293
+216
+00:13:53.332 --> 00:13:54.293
 The formula.
 
-13:54.293 --> 13:59.338
+217
+00:13:54.293 --> 00:13:59.338
 YTM = the one rate that gives the same price as the spot rates.
 
-13:59.338 --> 14:02.141
+218
+00:13:59.338 --> 00:14:02.141
 Rising curve: forward > spot > YTM.
 
-14:02.141 --> 14:04.944
+219
+00:14:02.141 --> 00:14:04.944
 And our numbers are right under it.
 
-14:05.564 --> 14:06.426
+220
+00:14:05.564 --> 00:14:06.426
 Your turn first.
 
-14:06.426 --> 14:10.520
+221
+00:14:06.426 --> 00:14:10.520
 Have a go with these numbers, then press play and we will check it together.
 
-14:13.640 --> 14:15.104
+222
+00:14:13.640 --> 00:14:15.104
 Right, here's how I'd work it.
 
-14:15.924 --> 14:20.233
+223
+00:14:15.924 --> 00:14:20.233
 First, Bond A is worth 103.59 (Question 1).
 
-14:20.853 --> 14:31.147
-Then, find the one rate that gives 103.59: N = 3, PMT = 4.5, FV = 100,
+224
+00:14:20.853 --> 00:14:28.059
+Then, find the one rate that gives 103.59: N = 3,
 
-14:31.147 --> 14:35.265
-PV = −103.59, so YTM = 3.22%
+225
+00:14:28.059 --> 00:14:35.265
+PMT = 4.5, FV = 100, PV = −103.59, so YTM = 3.22%
 
-14:35.885 --> 14:42.507
-And finally, 3.22% is just below the 3-year spot rate of 3.25%: the year-1 and
+226
+00:14:35.885 --> 00:14:41.233
+And finally, 3.22% is just below the 3-year spot rate of 3.25%:
 
-14:42.507 --> 14:47.430
-year-2 coupons use lower rates, which pull the blend down.
+227
+00:14:41.233 --> 00:14:47.430
+the year-1 and year-2 coupons use lower rates, which pull the blend down.
 
-14:48.600 --> 14:49.834
+228
+00:14:48.600 --> 00:14:49.834
 Which one would you pick?
 
-14:49.834 --> 14:51.462
+229
+00:14:49.834 --> 00:14:51.462
 Let us check each option in turn.
 
-14:53.282 --> 14:59.654
+230
+00:14:53.282 --> 00:14:59.654
 A is correct because the YTM is a blend of all the spot rates the bond uses.
 
-14:59.654 --> 15:04.013
+231
+00:14:59.654 --> 00:15:04.013
 On a rising curve the early coupons use lower rates,
 
-15:04.013 --> 15:09.379
+232
+00:15:04.013 --> 00:15:09.379
 so the YTM (3.22%) sits just below the 3-year spot rate (3.25%).
 
-15:09.999 --> 15:15.330
+233
+00:15:09.999 --> 00:15:15.330
 B is incorrect because only a zero-coupon bond’s yield equals its spot rate.
 
-15:15.330 --> 15:17.925
+234
+00:15:15.330 --> 00:15:17.925
 Bond A pays coupons in years 1 and 2.
 
-15:18.545 --> 15:22.875
-C is incorrect because the gap comes from the shape of the curve,
+235
+00:15:18.545 --> 00:15:21.543
+C is incorrect because the gap comes from the
 
-15:22.875 --> 15:24.674
-not from reinvestment risk.
+236
+00:15:21.543 --> 00:15:24.674
+shape of the curve, not from reinvestment risk.
 
-15:24.674 --> 15:29.736
+237
+00:15:24.674 --> 00:15:29.736
 Reinvestment risk affects the return you end up earning, not the YTM itself.
 
-15:30.356 --> 15:31.615
+238
+00:15:30.356 --> 00:15:31.615
 So the answer is A.
 
-15:32.235 --> 15:35.214
+239
+00:15:32.235 --> 00:15:35.214
 Remember it: Spot is your average so far.
 
-15:35.214 --> 15:38.775
+240
+00:15:35.214 --> 00:15:38.775
 YTM is an average that leans on your early marks.
 
-15:38.775 --> 15:42.408
+241
+00:15:38.775 --> 00:15:42.408
 Rising marks put the YTM just below the spot rate.
 
-15:43.028 --> 15:46.635
+242
+00:15:43.028 --> 00:15:46.635
 Time: 20 seconds if you know the rule, a minute if you prove it.
 
-15:48.405 --> 15:49.513
+243
+00:15:48.405 --> 00:15:49.513
 Question 4.
 
-15:49.513 --> 15:55.057
+244
+00:15:49.513 --> 00:15:55.057
 If the forward rates implied by Exhibit 1 are realized,
 
-15:55.057 --> 16:01.508
+245
+00:15:55.057 --> 00:16:01.508
 the return on Bond B over the next year is closest to: A, 2.30%.
 
-16:01.508 --> 16:02.415
+246
+00:16:01.508 --> 00:16:02.415
 B, 3.40%.
 
-16:02.415 --> 16:03.322
+247
+00:16:02.415 --> 00:16:03.322
 C, 3.55%.
 
-16:03.942 --> 16:05.545
+248
+00:16:03.942 --> 00:16:05.545
 So what is it really asking?
 
-16:05.545 --> 16:09.607
+249
+00:16:05.545 --> 00:16:09.607
 If forward rates come true, what does any bond earn over the next year?
 
-16:10.227 --> 16:11.413
+250
+00:16:10.227 --> 00:16:11.413
 Where do we look?
 
-16:11.413 --> 16:17.272
+251
+00:16:11.413 --> 00:16:17.272
 Paragraph 3 for Bond B, a 4-year zero, and Oyelaran’s second request in paragraph 6.
 
-16:17.892 --> 16:19.360
+252
+00:16:17.892 --> 00:16:19.360
 So, the numbers we need.
 
-16:19.980 --> 16:22.830
+253
+00:16:19.980 --> 00:16:22.830
 Bond B: a 4-year zero, from paragraph 3.
 
-16:23.450 --> 16:26.346
+254
+00:16:23.450 --> 00:16:26.346
 S 1 : 2.30%, from Exhibit 1.
 
-16:26.966 --> 16:30.413
+255
+00:16:26.966 --> 00:16:30.413
 S 4 : 3.55%, from Exhibit 1.
 
-16:31.583 --> 16:32.411
+256
+00:16:31.583 --> 00:16:32.411
 The formula.
 
-16:32.411 --> 16:36.139
+257
+00:16:32.411 --> 00:16:36.139
 Forwards realized: one-year return on any bond = S 1 .
 
-16:36.139 --> 16:38.555
+258
+00:16:36.139 --> 00:16:38.555
 And our numbers are right under it.
 
-16:39.175 --> 16:40.037
+259
+00:16:39.175 --> 00:16:40.037
 Your turn first.
 
-16:40.037 --> 16:44.131
+260
+00:16:40.037 --> 00:16:44.131
 Have a go with these numbers, then press play and we will check it together.
 
-16:47.251 --> 16:48.715
+261
+00:16:47.251 --> 00:16:48.715
 Right, here's how I'd work it.
 
-16:49.535 --> 16:58.196
+262
+00:16:49.535 --> 00:16:58.196
 First, Today Bond B costs 100 ÷ 1.0355 to the power of 4 = 86.98
 
-16:58.816 --> 17:03.342
+263
+00:16:58.816 --> 00:17:03.342
 Then, in a year it is a 3-year zero.
 
-17:03.342 --> 17:13.777
+264
+00:17:03.342 --> 00:17:13.777
 If the forwards come true, it is priced at 100 ÷ (1.0340 × 1.0405 × 1.0446) = 88.98
 
-17:14.397 --> 17:25.173
+265
+00:17:14.397 --> 00:17:25.173
 And finally, return = 88.98 ÷ 86.98 − 1 = 2.30%, exactly the 1-year spot rate.
 
-17:26.343 --> 17:27.576
+266
+00:17:26.343 --> 00:17:27.576
 Which one would you pick?
 
-17:27.576 --> 17:29.205
+267
+00:17:27.576 --> 00:17:29.205
 Let us check each option in turn.
 
-17:31.025 --> 17:35.368
+268
+00:17:31.025 --> 00:17:35.368
 A is correct because if forward rates come true,
 
-17:35.368 --> 17:40.074
+269
+00:17:35.368 --> 00:17:40.074
 every bond earns the 1-year spot rate over the year.
 
-17:40.074 --> 17:44.417
+270
+00:17:40.074 --> 00:17:44.417
 Bond B goes from 86.98 to 88.98, a 2.30% return.
 
-17:45.037 --> 17:49.559
-B is incorrect because 3.40% is the forward rate for next year,
+271
+00:17:45.037 --> 00:17:48.482
+B is incorrect because 3.40% is the forward rate
 
-17:49.559 --> 17:51.712
-not the return over this year.
+272
+00:17:48.482 --> 00:17:51.712
+for next year, not the return over this year.
 
-17:52.332 --> 17:57.066
+273
+00:17:52.332 --> 00:17:57.066
 C is incorrect because 3.55% is Bond B’s yield to maturity,
 
-17:57.066 --> 18:01.319
+274
+00:17:57.066 --> 00:18:01.319
 which it earns only if it is held for all four years.
 
-18:01.939 --> 18:03.198
+275
+00:18:01.939 --> 00:18:03.198
 So the answer is A.
 
-18:03.818 --> 18:08.541
-Remember it: Forwards come true means no free lunch: over one year,
+276
+00:18:03.818 --> 00:18:07.484
+Remember it: Forwards come true means no free lunch:
 
-18:08.541 --> 18:11.996
-every bond earns the same short rate, 2.30% here.
+277
+00:18:07.484 --> 00:18:11.996
+over one year, every bond earns the same short rate, 2.30% here.
 
-18:12.616 --> 18:14.479
+278
+00:18:12.616 --> 00:18:14.479
 Time: 20 seconds with the rule.
 
-18:14.479 --> 18:16.161
+279
+00:18:14.479 --> 00:18:16.161
 Do not prove it in the exam.
 
-18:16.781 --> 18:17.558
+280
+00:18:16.781 --> 00:18:17.558
 Still unsure?
 
-18:17.558 --> 18:21.922
+281
+00:18:17.558 --> 00:18:21.922
 Rewatch the Term Structure lesson on forward rates and active management.
 
-18:23.692 --> 18:24.478
+282
+00:18:23.692 --> 00:18:24.478
 That's case 1.
 
-18:24.478 --> 18:26.332
+283
+00:18:24.478 --> 00:18:26.332
 Check your answers against these.
 
-18:26.952 --> 18:28.482
+284
+00:18:26.952 --> 00:18:28.482
 Here is what this case trained.
 
-18:30.652 --> 18:32.672
+285
+00:18:30.652 --> 00:18:32.672
 Case 2: Kingsmere Insurance.
 
-18:32.672 --> 18:36.784
+286
+00:18:32.672 --> 00:18:36.784
 Questions 5 to 8, twelve points, 12 minutes at exam pace.
 
-18:37.404 --> 18:41.217
+287
+00:18:37.404 --> 00:18:41.217
 Same routine: questions first, then the case, 3 minutes a question.
 
-18:42.387 --> 18:43.721
+288
+00:18:42.387 --> 00:18:43.721
 Kingsmere Insurance.
 
-18:43.721 --> 18:46.923
+289
+00:18:43.721 --> 00:18:46.923
 An insurer needs to buy a 2-year zero in a year,
 
-18:46.923 --> 18:51.259
+290
+00:18:46.923 --> 00:18:51.259
 so you get zero prices instead of spot rates, a forward contract,
 
-18:51.259 --> 18:55.261
+291
+00:18:51.259 --> 00:18:55.261
 and a bond whose coupons will be reinvested at a lower rate.
 
-18:55.881 --> 18:57.232
+292
+00:18:55.881 --> 00:18:57.232
 Read the whole case now.
 
-18:57.232 --> 18:59.933
+293
+00:18:57.232 --> 00:18:59.933
 Pause the video if you need longer on this page.
 
-19:02.603 --> 19:03.997
+294
+00:19:02.603 --> 00:19:03.997
 And the four questions.
 
-19:03.997 --> 19:07.390
+295
+00:19:03.997 --> 00:19:07.390
 Do them now, at exam pace: about 12 minutes for the set.
 
-19:08.560 --> 19:12.166
+296
+00:19:08.560 --> 00:19:12.166
 Here is the whole case and all four questions on one screen.
 
-19:12.166 --> 19:14.871
+297
+00:19:12.166 --> 00:19:14.871
 Pause the video now and do them at exam pace.
 
-19:14.871 --> 19:18.898
+298
+00:19:14.871 --> 00:19:18.898
 Write down your answers, and how sure you are, before you carry on.
 
-19:23.518 --> 19:23.790
+299
+00:19:23.518 --> 00:19:23.790
 Done?
 
-19:23.790 --> 19:27.381
+300
+00:19:23.790 --> 00:19:27.381
 Let's go through it together, the way you'd tackle it in the exam.
 
-19:28.851 --> 19:30.517
+301
+00:19:28.851 --> 00:19:30.517
 Let's read the case together.
 
-19:30.517 --> 19:34.136
+302
+00:19:30.517 --> 00:19:34.136
 As we go, I'll mark what matters, and which question it is for.
 
-19:35.156 --> 19:37.898
+303
+00:19:35.156 --> 00:19:37.898
 Exhibit 1 gives zero prices, not rates.
 
-19:37.898 --> 19:42.328
+304
+00:19:37.898 --> 00:19:42.328
 That’s a hint: a forward price is just a ratio of these prices,
 
-19:42.328 --> 19:45.421
+305
+00:19:42.328 --> 00:19:45.421
 so Question 5 may not need any rates at all.
 
-19:46.341 --> 19:50.672
+306
+00:19:46.341 --> 00:19:50.672
 Paragraph 3: a forward contract on a 2-year zero in a year,
 
-19:50.672 --> 19:53.020
+307
+00:19:50.672 --> 00:19:53.020
 and the annual rate it locks in.
 
-19:53.020 --> 19:57.057
+308
+00:19:53.020 --> 00:19:57.057
 Questions 5 and 6, and Question 6 builds on Question 5.
 
-19:57.977 --> 20:06.229
-Paragraph 4: Bond C, a 5% coupon, price 106.565, with coupons reinvested at 1.50%,
+309
+00:19:57.977 --> 00:20:02.807
+Paragraph 4: Bond C, a 5% coupon, price 106.565,
 
-20:06.229 --> 20:08.443
-below its 2.69% yield.
+310
+00:20:02.807 --> 00:20:08.443
+with coupons reinvested at 1.50%, below its 2.69% yield.
 
-20:08.443 --> 20:16.393
+311
+00:20:08.443 --> 00:20:16.393
 Reinvesting below the yield means the realized return must come in below 2.69%.
 
-20:16.393 --> 20:18.204
+312
+00:20:16.393 --> 00:20:18.204
 That’s Question 7.
 
-20:19.124 --> 20:23.623
+313
+00:20:19.124 --> 00:20:23.623
 Statement 1 lists the conditions for earning the yield to maturity.
 
-20:23.623 --> 20:28.054
+314
+00:20:23.623 --> 00:20:28.054
 I’d check it against HRD: Hold, Reinvest at the yield, no Default.
 
-20:28.974 --> 20:32.429
+315
+00:20:28.974 --> 00:20:32.429
 Statement 2 links a lower forward price to falling rates.
 
-20:32.429 --> 20:37.338
+316
+00:20:32.429 --> 00:20:37.338
 Prices and rates move in opposite directions, so I’d be suspicious straight away.
 
-20:38.258 --> 20:39.914
+317
+00:20:38.258 --> 00:20:39.914
 That is everything we need.
 
-20:39.914 --> 20:41.510
+318
+00:20:39.914 --> 00:20:41.510
 Now, question by question.
 
-20:43.080 --> 20:44.237
+319
+00:20:43.080 --> 00:20:44.237
 Question 5.
 
-20:44.237 --> 20:48.865
+320
+00:20:44.237 --> 00:20:48.865
 The forward price, for delivery in one year,
 
-20:48.865 --> 20:54.651
+321
+00:20:48.865 --> 00:20:54.651
 of the 2-year zero-coupon bond is closest to: A, 90.27.
 
-20:54.651 --> 20:55.598
+322
+00:20:54.651 --> 00:20:55.598
 B, 94.38.
 
-20:55.598 --> 20:56.544
+323
+00:20:55.598 --> 00:20:56.544
 C, 97.34.
 
-20:57.164 --> 20:58.802
+324
+00:20:57.164 --> 00:20:58.802
 So what is it really asking?
 
-20:58.802 --> 21:03.656
+325
+00:20:58.802 --> 00:21:03.656
 Price today a 2-year zero that you will buy in one year: the forward pricing model.
 
-21:04.276 --> 21:05.411
+326
+00:21:04.276 --> 00:21:05.411
 Where do we look?
 
-21:05.411 --> 21:08.616
+327
+00:21:05.411 --> 00:21:08.616
 Exhibit 1 for the 1-year and 3-year zero prices.
 
-21:08.616 --> 21:11.153
+328
+00:21:08.616 --> 00:21:11.153
 Paragraph 3: Kowal’s forward contract.
 
-21:11.773 --> 21:13.242
+329
+00:21:11.773 --> 00:21:13.242
 So, the numbers we need.
 
-21:13.862 --> 21:17.701
+330
+00:21:13.862 --> 00:21:17.701
 1-year zero price: 97.80, from Exhibit 1.
 
-21:18.321 --> 21:22.084
+331
+00:21:18.321 --> 00:21:22.084
 3-year zero price: 92.30, from Exhibit 1.
 
-21:23.254 --> 21:24.004
+332
+00:21:23.254 --> 00:21:24.004
 The formula.
 
-21:24.004 --> 21:27.380
+333
+00:21:24.004 --> 00:21:27.380
 The forward price equals the price of the longer zero,
 
-21:27.380 --> 21:31.006
+334
+00:21:27.380 --> 00:21:31.006
 divided by the price of the shorter zero, times a hundred.
 
-21:31.006 --> 21:33.194
+335
+00:21:31.006 --> 00:21:33.194
 And our numbers are right under it.
 
-21:33.814 --> 21:34.676
+336
+00:21:33.814 --> 00:21:34.676
 Your turn first.
 
-21:34.676 --> 21:38.771
+337
+00:21:34.676 --> 00:21:38.771
 Have a go with these numbers, then press play and we will check it together.
 
-21:41.891 --> 21:43.355
+338
+00:21:41.891 --> 00:21:43.355
 Right, here's how I'd work it.
 
-21:44.175 --> 21:48.571
+339
+00:21:44.175 --> 00:21:48.571
 First, buying the 3-year zero today = buying the 1-year zero today,
 
-21:48.571 --> 21:51.983
+340
+00:21:48.571 --> 00:21:51.983
 then the 2-year zero in a year at the forward price.
 
-21:52.603 --> 22:06.220
+341
+00:21:52.603 --> 00:22:06.220
 So 92.30 = 97.80 × F ÷ 100, and F = 92.30 ÷ 97.80 × 100 = 94.38
 
-22:07.390 --> 22:08.623
+342
+00:22:07.390 --> 00:22:08.623
 Which one would you pick?
 
-22:08.623 --> 22:10.252
+343
+00:22:08.623 --> 00:22:10.252
 Let us check each option in turn.
 
-22:12.072 --> 22:21.083
-A is incorrect because it multiplies the prices (92.30 × 0.978 = 90.27) instead of
+344
+00:22:12.072 --> 00:22:17.237
+A is incorrect because it multiplies the prices
 
-22:21.083 --> 22:22.072
-dividing.
+345
+00:22:17.237 --> 00:22:22.072
+(92.30 × 0.978 = 90.27) instead of dividing.
 
-22:22.692 --> 22:31.107
-B is correct because the 3-year zero must cost the same as the 1-year zero plus a
+346
+00:22:22.692 --> 00:22:30.380
+B is correct because the 3-year zero must cost the same as the 1-year zero
 
-22:31.107 --> 22:37.860
-forward purchase of the 2-year zero: 92.30 ÷ 97.80 × 100 = 94.38.
+347
+00:22:30.380 --> 00:22:37.860
+plus a forward purchase of the 2-year zero: 92.30 ÷ 97.80 × 100 = 94.38.
 
-22:38.480 --> 22:48.513
-C is incorrect because 95.20 ÷ 97.80 × 100 = 97.34 is the forward price of a 1-year
+348
+00:22:38.480 --> 00:22:44.887
+C is incorrect because 95.20 ÷ 97.80 × 100 = 97.34 is
 
-22:48.513 --> 22:51.293
-zero, not a 2-year one.
+349
+00:22:44.887 --> 00:22:51.293
+the forward price of a 1-year zero, not a 2-year one.
 
-22:51.913 --> 22:53.217
+350
+00:22:51.913 --> 00:22:53.217
 So the answer is B.
 
-22:53.837 --> 22:57.430
+351
+00:22:53.837 --> 00:22:57.430
 Remember it: Forward price = long zero ÷ short zero.
 
-22:57.430 --> 23:01.852
+352
+00:22:57.430 --> 00:23:01.852
 The short zero is the part of the journey you have already done.
 
-23:02.472 --> 23:03.831
+353
+00:23:02.472 --> 00:23:03.831
 Time: 30 seconds.
 
-23:05.601 --> 23:06.824
+354
+00:23:05.601 --> 00:23:06.824
 Question 6.
 
-23:06.824 --> 23:15.937
-The annual rate locked in by the forward contract for the two years is closest to:
+355
+00:23:06.824 --> 00:23:12.269
+The annual rate locked in by the forward contract
 
-23:15.937 --> 23:16.937
-A, 2.71%.
+356
+00:23:12.269 --> 00:23:16.937
+for the two years is closest to: A, 2.71%.
 
-23:16.937 --> 23:17.938
+357
+00:23:16.937 --> 00:23:17.938
 B, 2.94%.
 
-23:17.938 --> 23:18.938
+358
+00:23:17.938 --> 00:23:18.938
 C, 5.96%.
 
-23:19.558 --> 23:21.191
+359
+00:23:19.558 --> 00:23:21.191
 So what is it really asking?
 
-23:21.191 --> 23:24.749
+360
+00:23:21.191 --> 00:23:24.749
 Turn the forward price into an annual rate for years 2 and 3.
 
-23:25.369 --> 23:26.394
+361
+00:23:25.369 --> 00:23:26.394
 Where do we look?
 
-23:26.394 --> 23:31.402
-Your answer to Question 5, and paragraph 3: Kowal wants the annual rate for the two
+362
+00:23:26.394 --> 00:23:28.989
+Your answer to Question 5, and paragraph 3:
 
-23:31.402 --> 23:31.764
-years.
+363
+00:23:28.989 --> 00:23:31.764
+Kowal wants the annual rate for the two years.
 
-23:32.384 --> 23:33.853
+364
+00:23:32.384 --> 00:23:33.853
 So, the numbers we need.
 
-23:34.473 --> 23:38.976
+365
+00:23:34.473 --> 00:23:38.976
 Forward price: 94.38, from your answer to Question 5.
 
-23:39.596 --> 23:42.009
+366
+00:23:39.596 --> 00:23:42.009
 Years it covers: 2, from paragraph 3.
 
-23:43.179 --> 23:44.197
+367
+00:23:43.179 --> 00:23:44.197
 The formula.
 
-23:44.197 --> 23:47.421
+368
+00:23:44.197 --> 00:23:47.421
 (1 + f) squared = 100 ÷ forward price.
 
-23:47.421 --> 23:54.038
+369
+00:23:47.421 --> 00:23:54.038
 Same as (1 + f) squared = price of the 1-year zero ÷ price of the 3-year zero.
 
-23:54.038 --> 23:57.007
+370
+00:23:54.038 --> 00:23:57.007
 And our numbers are right under it.
 
-23:57.627 --> 23:58.489
+371
+00:23:57.627 --> 00:23:58.489
 Your turn first.
 
-23:58.489 --> 24:02.584
+372
+00:23:58.489 --> 00:24:02.584
 Have a go with these numbers, then press play and we will check it together.
 
-24:05.704 --> 24:07.168
+373
+00:24:05.704 --> 00:24:07.168
 Right, here's how I'd work it.
 
-24:07.988 --> 24:15.966
+374
+00:24:07.988 --> 00:24:15.966
 First, (1 + f) squared = 100 ÷ 94.3763 = 1.059588
 
-24:16.586 --> 24:24.249
+375
+00:24:16.586 --> 00:24:24.249
 Then, f = 1.059588 to the power of a half − 1 = 2.94% a year
 
-24:24.869 --> 24:30.194
+376
+00:24:24.869 --> 00:24:30.194
 Sense check: the 1-year zero yields 2.25% and the 3-year 2.71%.
 
-24:30.194 --> 24:36.026
+377
+00:24:30.194 --> 00:24:36.026
 On a rising curve the forward for the later years must be above both.
 
-24:37.196 --> 24:38.429
+378
+00:24:37.196 --> 00:24:38.429
 Which one would you pick?
 
-24:38.429 --> 24:40.058
+379
+00:24:38.429 --> 00:24:40.058
 Let us check each option in turn.
 
-24:41.878 --> 24:46.715
-A is incorrect because 2.71% is the 3-year spot rate,
+380
+00:24:41.878 --> 00:24:48.221
+A is incorrect because 2.71% is the 3-year spot rate, (100 ÷ 92.30) to
 
-24:46.715 --> 24:53.105
-(100 ÷ 92.30) to the power of one third − 1, a rate that starts today,
+381
+00:24:48.221 --> 00:24:54.565
+the power of one third − 1, a rate that starts today, not in one year.
 
-24:53.105 --> 24:54.565
-not in one year.
-
-24:55.185 --> 25:02.583
+382
+00:24:55.185 --> 00:25:02.583
 B is correct because 100 ÷ 94.38 = 1.059588 is two years of growth,
 
-25:02.583 --> 25:06.889
+383
+00:25:02.583 --> 00:25:06.889
 and its square root gives 2.94% a year.
 
-25:07.509 --> 25:12.585
+384
+00:25:07.509 --> 00:25:12.585
 C is incorrect because 5.96% is the total return over two years.
 
-25:12.585 --> 25:14.567
+385
+00:25:12.585 --> 00:25:14.567
 It skips the square root.
 
-25:15.187 --> 25:16.491
+386
+00:25:15.187 --> 00:25:16.491
 So the answer is B.
 
-25:17.111 --> 25:20.378
+387
+00:25:17.111 --> 00:25:20.378
 Remember it: Two years of growth means take the square root.
 
-25:20.378 --> 25:23.263
+388
+00:25:20.378 --> 00:25:23.263
 If the answer looks double the others, you forgot it.
 
-25:23.883 --> 25:25.192
+389
+00:25:23.883 --> 00:25:25.192
 Time: about a minute.
 
-25:25.812 --> 25:26.704
+390
+00:25:25.812 --> 00:25:26.704
 Still unsure?
 
-25:26.704 --> 25:31.230
+391
+00:25:26.704 --> 00:25:31.230
 Rewatch the Term Structure lesson on spot rates, forwards and YTM.
 
-25:33.000 --> 25:34.265
+392
+00:25:33.000 --> 00:25:34.265
 Question 7.
 
-25:34.265 --> 25:42.309
+393
+00:25:34.265 --> 00:25:42.309
 If Kowal holds Bond C to maturity and reinvests both coupons at 1.50%,
 
-25:42.309 --> 25:48.169
+394
+00:25:42.309 --> 00:25:48.169
 his annual realized return is closest to: A, 1.50%.
 
-25:48.169 --> 25:49.204
+395
+00:25:48.169 --> 00:25:49.204
 B, 2.64%.
 
-25:49.204 --> 25:50.238
+396
+00:25:49.204 --> 00:25:50.238
 C, 2.69%.
 
-25:50.858 --> 25:52.745
+397
+00:25:50.858 --> 00:25:52.745
 So what is it really asking?
 
-25:52.745 --> 25:58.273
+398
+00:25:52.745 --> 00:25:58.273
 Work out the return actually earned when the coupons are reinvested below the YTM.
 
-25:58.893 --> 26:00.736
+399
+00:25:58.893 --> 00:26:00.736
 Where do we look?
 
-26:00.736 --> 26:08.973
+400
+00:26:00.736 --> 00:26:08.973
 Paragraph 4: price 106.565, 5% coupon, 3 years, coupons reinvested at 1.50%.
 
-26:09.593 --> 26:11.061
+401
+00:26:09.593 --> 00:26:11.061
 So, the numbers we need.
 
-26:11.681 --> 26:15.670
+402
+00:26:11.681 --> 00:26:15.670
 Price paid: 106.565, from paragraph 4.
 
-26:16.290 --> 26:19.657
+403
+00:26:16.290 --> 00:26:19.657
 Coupon: 5 a year for 3 years, from paragraph 4.
 
-26:20.277 --> 26:24.138
+404
+00:26:20.277 --> 00:26:24.138
 Reinvestment rate: 1.50%, from paragraph 4.
 
-26:25.308 --> 26:26.719
+405
+00:26:25.308 --> 00:26:26.719
 The formula.
 
-26:26.719 --> 26:33.422
+406
+00:26:26.719 --> 00:26:33.422
 (1 + r) cubed = (coupons grown at 1.50% + 105) ÷ 106.565.
 
-26:33.422 --> 26:37.538
+407
+00:26:33.422 --> 00:26:37.538
 And our numbers are right under it.
 
-26:38.158 --> 26:39.020
+408
+00:26:38.158 --> 00:26:39.020
 Your turn first.
 
-26:39.020 --> 26:43.114
+409
+00:26:39.020 --> 00:26:43.114
 Have a go with these numbers, then press play and we will check it together.
 
-26:46.234 --> 26:47.698
+410
+00:26:46.234 --> 00:26:47.698
 Right, here's how I'd work it.
 
-26:48.518 --> 26:56.478
+411
+00:26:48.518 --> 00:26:56.478
 First, year-1 coupon grows for two years: 5 × 1.015 squared = 5.1511
 
-26:57.098 --> 27:04.185
+412
+00:26:57.098 --> 00:27:04.185
 Then, year-2 coupon grows for one year: 5 × 1.015 = 5.0750
 
-27:04.805 --> 27:14.399
+413
+00:27:04.805 --> 00:27:14.399
 Then, at maturity: 5.1511 + 5.0750 + 105 = 115.2261
 
-27:15.019 --> 27:27.921
+414
+00:27:15.019 --> 00:27:27.921
 And finally, (1 + r) cubed = 115.2261 ÷ 106.565 = 1.081276, so r = 2.64%
 
-27:29.091 --> 27:30.325
+415
+00:27:29.091 --> 00:27:30.325
 Which one would you pick?
 
-27:30.325 --> 27:31.953
+416
+00:27:30.325 --> 00:27:31.953
 Let us check each option in turn.
 
-27:33.773 --> 27:38.075
+417
+00:27:33.773 --> 00:27:38.075
 A is incorrect because 1.50% is only the reinvestment rate.
 
-27:38.075 --> 27:42.814
+418
+00:27:38.075 --> 00:27:42.814
 Most of the return comes from the coupons and the 100 themselves.
 
-27:43.434 --> 27:53.675
-B is correct because reinvesting at 1.50% instead of the 2.69% yield leaves less at
+419
+00:27:43.434 --> 00:27:52.688
+B is correct because reinvesting at 1.50% instead of the 2.69% yield leaves
 
-27:53.675 --> 28:02.188
-maturity: (115.2261 ÷ 106.565) to the power of one third − 1 = 2.64%.
+420
+00:27:52.688 --> 00:28:02.188
+less at maturity: (115.2261 ÷ 106.565) to the power of one third − 1 = 2.64%.
 
-28:02.808 --> 28:07.916
+421
+00:28:02.808 --> 00:28:07.916
 C is incorrect because 2.69% is the yield to maturity,
 
-28:07.916 --> 28:12.646
+422
+00:28:07.916 --> 00:28:12.646
 which assumes every coupon is reinvested at 2.69%.
 
-28:13.266 --> 28:14.570
+423
+00:28:13.266 --> 00:28:14.570
 So the answer is B.
 
-28:15.190 --> 28:20.215
+424
+00:28:15.190 --> 00:28:20.215
 Remember it: HRD again: Hold, Reinvest at the YTM, no Default.
 
-28:20.215 --> 28:24.430
+425
+00:28:20.215 --> 00:28:24.430
 Here the R fails, so the return falls below the YTM.
 
-28:25.050 --> 28:28.249
+426
+00:28:25.050 --> 00:28:28.249
 Time: about 2 minutes: the longest question in this case.
 
-28:28.869 --> 28:29.760
+427
+00:28:28.869 --> 00:28:29.760
 Still unsure?
 
-28:29.760 --> 28:34.287
+428
+00:28:29.760 --> 00:28:34.287
 Rewatch the Term Structure lesson on spot rates, forwards and YTM.
 
-28:36.057 --> 28:36.843
+429
+00:28:36.057 --> 00:28:36.843
 Question 8.
 
-28:36.843 --> 28:39.631
+430
+00:28:36.843 --> 00:28:39.631
 Which of Kowal’s statements is correct?
 
-28:39.631 --> 28:41.061
+431
+00:28:39.631 --> 00:28:41.061
 A, Statement 1 only.
 
-28:41.061 --> 28:42.490
+432
+00:28:41.061 --> 00:28:42.490
 B, Statement 2 only.
 
-28:42.490 --> 28:43.848
+433
+00:28:42.490 --> 00:28:43.848
 C, Both statements.
 
-28:44.468 --> 28:46.355
+434
+00:28:44.468 --> 00:28:46.355
 So what is it really asking?
 
-28:46.355 --> 28:49.723
+435
+00:28:46.355 --> 00:28:49.723
 Judge two claims: when realized return equals YTM,
 
-28:49.723 --> 28:53.158
+436
+00:28:49.723 --> 00:28:53.158
 and what a forward price below today’s price means.
 
-28:53.778 --> 28:54.902
+437
+00:28:53.778 --> 00:28:54.902
 Where do we look?
 
-28:54.902 --> 28:57.478
+438
+00:28:54.902 --> 00:28:57.478
 Paragraphs 6 and 7, the two statements.
 
-28:57.478 --> 29:00.253
+439
+00:28:57.478 --> 00:29:00.253
 Exhibit 1 for the 2-year zero price today.
 
-29:00.873 --> 29:02.342
+440
+00:29:00.873 --> 00:29:02.342
 So, the numbers we need.
 
-29:02.962 --> 29:07.465
+441
+00:29:02.962 --> 00:29:07.465
 Forward price: 94.38, from your answer to Question 5.
 
-29:08.085 --> 29:12.265
+442
+00:29:08.085 --> 00:29:12.265
 2-year zero price today: 95.20, from Exhibit 1.
 
-29:13.435 --> 29:14.428
+443
+00:29:13.435 --> 00:29:14.428
 The formula.
 
-29:14.428 --> 29:17.407
+444
+00:29:14.428 --> 00:29:17.407
 Realized return = YTM only with HRD.
 
-29:17.407 --> 29:19.559
+445
+00:29:17.407 --> 00:29:19.559
 Lower price = higher rate.
 
-29:19.559 --> 29:22.455
+446
+00:29:19.559 --> 00:29:22.455
 And our numbers are right under it.
 
-29:23.075 --> 29:23.937
+447
+00:29:23.075 --> 00:29:23.937
 Your turn first.
 
-29:23.937 --> 29:28.032
+448
+00:29:23.937 --> 00:29:28.032
 Have a go with these numbers, then press play and we will check it together.
 
-29:31.152 --> 29:32.615
+449
+00:29:31.152 --> 00:29:32.615
 Right, here's how I'd work it.
 
-29:33.435 --> 29:36.874
+450
+00:29:33.435 --> 00:29:36.874
 First, Statement 1 lists the three HRD conditions.
 
-29:36.874 --> 29:37.425
+451
+00:29:36.874 --> 00:29:37.425
 Correct.
 
-29:38.045 --> 29:45.428
-Then, Statement 2: the forward price (94.38) is below today’s 2-year zero price
+452
+00:29:38.045 --> 00:29:42.998
+Then, Statement 2: the forward price (94.38) is below
 
-29:45.428 --> 29:52.625
-(95.20), so the forward 2-year rate (2.94%) is above today’s 2-year spot rate
+453
+00:29:42.998 --> 00:29:48.232
+today’s 2-year zero price (95.20), so the forward 2-year
 
-29:52.625 --> 29:53.372
-(2.49%).
+454
+00:29:48.232 --> 00:29:53.372
+rate (2.94%) is above today’s 2-year spot rate (2.49%).
 
-29:53.992 --> 29:59.374
-And finally, lower prices mean higher rates: the market is pricing rates to rise,
+455
+00:29:53.992 --> 00:29:56.915
+And finally, lower prices mean higher rates:
 
-29:59.374 --> 29:59.971
-not fall.
+456
+00:29:56.915 --> 00:29:59.971
+the market is pricing rates to rise, not fall.
 
-29:59.971 --> 30:01.367
+457
+00:29:59.971 --> 00:30:01.367
 Statement 2 is wrong.
 
-30:02.537 --> 30:03.770
+458
+00:30:02.537 --> 00:30:03.770
 Which one would you pick?
 
-30:03.770 --> 30:05.399
+459
+00:30:03.770 --> 00:30:05.399
 Let us check each option in turn.
 
-30:07.219 --> 30:12.753
-A is correct because Statement 1 gives the three conditions for realized return to
+460
+00:30:07.219 --> 00:30:11.226
+A is correct because Statement 1 gives the three conditions
 
-30:12.753 --> 30:18.221
-equal the YTM, while Statement 2 has the link between prices and rates backwards.
+461
+00:30:11.226 --> 00:30:13.738
+for realized return to equal the YTM,
 
-30:18.841 --> 30:25.378
-B is incorrect because a lower forward price means a higher forward rate (2.94%
+462
+00:30:13.738 --> 00:30:18.221
+while Statement 2 has the link between prices and rates backwards.
 
-30:25.378 --> 30:30.922
-against a 2-year spot of 2.49%), so the curve implies rising rates.
+463
+00:30:18.841 --> 00:30:24.799
+B is incorrect because a lower forward price means a higher forward rate
 
-30:31.542 --> 30:35.833
+464
+00:30:24.799 --> 00:30:30.922
+(2.94% against a 2-year spot of 2.49%), so the curve implies rising rates.
+
+465
+00:30:31.542 --> 00:30:35.833
 C is incorrect because Statement 2 is wrong, so both cannot be correct.
 
-30:36.453 --> 30:37.712
+466
+00:30:36.453 --> 00:30:37.712
 So the answer is A.
 
-30:38.332 --> 30:43.080
-Remember it: Prices and rates are a seesaw: a lower forward price is a higher
+467
+00:30:38.332 --> 00:30:40.984
+Remember it: Prices and rates are a seesaw:
 
-30:43.080 --> 30:43.882
-forward rate.
+468
+00:30:40.984 --> 00:30:43.882
+a lower forward price is a higher forward rate.
 
-30:44.502 --> 30:45.811
+469
+00:30:44.502 --> 00:30:45.811
 Time: about a minute.
 
-30:47.581 --> 30:48.367
+470
+00:30:47.581 --> 00:30:48.367
 That's case 2.
 
-30:48.367 --> 30:50.221
+471
+00:30:48.367 --> 00:30:50.221
 Check your answers against these.
 
-30:50.841 --> 30:52.371
+472
+00:30:50.841 --> 00:30:52.371
 Here is what this case trained.
 
-30:54.541 --> 30:56.286
+473
+00:30:54.541 --> 00:30:56.286
 Case 3: Selsdon Capital.
 
-30:56.286 --> 31:00.504
+474
+00:30:56.286 --> 00:31:00.504
 Questions 9 to 12, twelve points, 12 minutes at exam pace.
 
-31:01.124 --> 31:04.938
+475
+00:31:01.124 --> 00:31:04.938
 Same routine: questions first, then the case, 3 minutes a question.
 
-31:06.108 --> 31:07.108
+476
+00:31:06.108 --> 00:31:07.108
 Selsdon Capital.
 
-31:07.108 --> 31:11.986
+477
+00:31:07.108 --> 00:31:11.986
 This time the curve is inverted, so every rule from the first two cases flips.
 
-31:11.986 --> 31:12.799
+478
+00:31:11.986 --> 00:31:12.799
 Watch for it.
 
-31:13.419 --> 31:14.770
+479
+00:31:13.419 --> 00:31:14.770
 Read the whole case now.
 
-31:14.770 --> 31:17.471
+480
+00:31:14.770 --> 00:31:17.471
 Pause the video if you need longer on this page.
 
-31:20.141 --> 31:21.535
+481
+00:31:20.141 --> 00:31:21.535
 And the four questions.
 
-31:21.535 --> 31:24.928
+482
+00:31:21.535 --> 00:31:24.928
 Do them now, at exam pace: about 12 minutes for the set.
 
-31:26.098 --> 31:29.704
+483
+00:31:26.098 --> 00:31:29.704
 Here is the whole case and all four questions on one screen.
 
-31:29.704 --> 31:32.409
+484
+00:31:29.704 --> 00:31:32.409
 Pause the video now and do them at exam pace.
 
-31:32.409 --> 31:36.436
+485
+00:31:32.409 --> 00:31:36.436
 Write down your answers, and how sure you are, before you carry on.
 
-31:41.056 --> 31:41.328
+486
+00:31:41.056 --> 00:31:41.328
 Done?
 
-31:41.328 --> 31:44.919
+487
+00:31:41.328 --> 00:31:44.919
 Let's go through it together, the way you'd tackle it in the exam.
 
-31:46.389 --> 31:48.055
+488
+00:31:46.389 --> 00:31:48.055
 Let's read the case together.
 
-31:48.055 --> 31:51.674
+489
+00:31:48.055 --> 00:31:51.674
 As we go, I'll mark what matters, and which question it is for.
 
-31:52.694 --> 31:54.825
+490
+00:31:52.694 --> 00:31:54.825
 Paragraph 1: the curve has inverted.
 
-31:54.825 --> 31:59.146
+491
+00:31:54.825 --> 00:31:59.146
 I’d write that at the top of the page, because every ordering rule flips.
 
-32:00.066 --> 32:02.496
+492
+00:32:00.066 --> 00:32:02.496
 Exhibit 1, government spot rates.
 
-32:02.496 --> 32:05.957
+493
+00:32:02.496 --> 00:32:05.957
 We will need it for Questions 9, 10, 11 and 12.
 
-32:06.877 --> 32:07.832
+494
+00:32:06.877 --> 00:32:07.832
 Paragraph 3.
 
-32:07.832 --> 32:12.291
+495
+00:32:07.832 --> 00:32:12.291
 Mark: 3-year government bond with a 4.00% annual coupon.
 
-32:12.291 --> 32:14.202
+496
+00:32:12.291 --> 00:32:14.202
 That is for Question 11.
 
-32:15.122 --> 32:18.970
+497
+00:32:15.122 --> 00:32:18.970
 Paragraph 4: Blake says forwards must still be above spot rates.
 
-32:18.970 --> 32:23.059
+498
+00:32:18.970 --> 00:32:23.059
 On an inverted curve that’s backwards, and Question 10 will test it.
 
-32:23.979 --> 32:29.350
-Paragraph 5: Blake wants to value Bond D with the forwards for a more realistic
+499
+00:32:23.979 --> 00:32:26.698
+Paragraph 5: Blake wants to value Bond D
 
-32:29.350 --> 32:29.758
-price.
+500
+00:32:26.698 --> 00:32:29.758
+with the forwards for a more realistic price.
 
-32:29.758 --> 32:33.225
+501
+00:32:29.758 --> 00:32:33.225
 Forwards and spot rates always give the same price,
 
-32:33.225 --> 32:35.673
+502
+00:32:33.225 --> 00:32:35.673
 so I’d expect a trap in Question 11.
 
-32:36.593 --> 32:40.690
+503
+00:32:36.593 --> 00:32:40.690
 Paragraph 6: the economist expects rates below the forwards.
 
-32:40.690 --> 32:43.216
+504
+00:32:40.690 --> 00:32:43.216
 Below the forwards, longer bonds win.
 
-32:43.216 --> 32:44.513
+505
+00:32:43.216 --> 00:32:44.513
 That’s Question 12.
 
-32:45.433 --> 32:47.090
+506
+00:32:45.433 --> 00:32:47.090
 That is everything we need.
 
-32:47.090 --> 32:48.685
+507
+00:32:47.090 --> 00:32:48.685
 Now, question by question.
 
-32:50.255 --> 32:51.559
+508
+00:32:50.255 --> 00:32:51.559
 Question 9.
 
-32:51.559 --> 32:59.623
+509
+00:32:51.559 --> 00:32:59.623
 The one-year forward rate one year from now is closest to: A, 3.90%.
 
-32:59.623 --> 33:00.690
+510
+00:32:59.623 --> 00:33:00.690
 B, 4.25%.
 
-33:00.690 --> 33:01.757
+511
+00:33:00.690 --> 00:33:01.757
 C, 4.43%.
 
-33:02.377 --> 33:04.057
+512
+00:33:02.377 --> 00:33:04.057
 So what is it really asking?
 
-33:04.057 --> 33:07.717
+513
+00:33:04.057 --> 00:33:07.717
 Find the forward rate for year 2 on a downward-sloping curve.
 
-33:08.337 --> 33:09.883
+514
+00:33:08.337 --> 00:33:09.883
 Where do we look?
 
-33:09.883 --> 33:15.338
+515
+00:33:09.883 --> 00:33:15.338
 Exhibit 1: the 1-year, 4.60%, and 2-year, 4.25%, spot rates.
 
-33:15.958 --> 33:17.427
+516
+00:33:15.958 --> 00:33:17.427
 So, the numbers we need.
 
-33:18.047 --> 33:21.134
+517
+00:33:18.047 --> 00:33:21.134
 S 1 : 4.60%, from Exhibit 1.
 
-33:21.754 --> 33:25.117
+518
+00:33:21.754 --> 00:33:25.117
 S 2 : 4.25%, from Exhibit 1.
 
-33:26.287 --> 33:27.396
+519
+00:33:26.287 --> 00:33:27.396
 The formula.
 
-33:27.396 --> 33:31.369
+520
+00:33:27.396 --> 00:33:31.369
 (1 + S 2 ) squared ÷ (1 + S 1 ) = 1 + f 1 .
 
-33:31.369 --> 33:34.603
+521
+00:33:31.369 --> 00:33:34.603
 And our numbers are right under it.
 
-33:35.223 --> 33:36.085
+522
+00:33:35.223 --> 00:33:36.085
 Your turn first.
 
-33:36.085 --> 33:40.180
+523
+00:33:36.085 --> 00:33:40.180
 Have a go with these numbers, then press play and we will check it together.
 
-33:43.300 --> 33:44.763
+524
+00:33:43.300 --> 00:33:44.763
 Right, here's how I'd work it.
 
-33:45.583 --> 33:59.060
+525
+00:33:45.583 --> 00:33:59.060
 First, 1 + f = 1.0425 squared ÷ 1.046 = 1.086806 ÷ 1.046 = 1.039012
 
-33:59.680 --> 34:02.767
+526
+00:33:59.680 --> 00:34:02.767
 Then, f = 3.90%, below both spot rates.
 
-34:02.767 --> 34:06.487
+527
+00:34:02.767 --> 00:34:06.487
 On a falling curve the next mark is the lowest.
 
-34:07.657 --> 34:08.891
+528
+00:34:07.657 --> 00:34:08.891
 Which one would you pick?
 
-34:08.891 --> 34:10.519
+529
+00:34:08.891 --> 00:34:10.519
 Let us check each option in turn.
 
-34:12.339 --> 34:18.755
+530
+00:34:12.339 --> 00:34:18.755
 A is correct because 1.0425² ÷ 1.046 = 1.039012,
 
-34:18.755 --> 34:24.102
+531
+00:34:18.755 --> 00:34:24.102
 so the forward rate for year 2 is 3.90%.
 
-34:24.722 --> 34:30.736
+532
+00:34:24.722 --> 00:34:30.736
 B is incorrect because 4.25% is the 2-year spot rate, not the forward rate.
 
-34:31.356 --> 34:36.005
+533
+00:34:31.356 --> 00:34:36.005
 C is incorrect because 4.43% averages the two spot rates.
 
-34:36.005 --> 34:39.511
+534
+00:34:36.005 --> 00:34:39.511
 Forwards come from dividing growth factors.
 
-34:40.131 --> 34:41.390
+535
+00:34:40.131 --> 00:34:41.390
 So the answer is A.
 
-34:42.010 --> 34:48.829
+536
+00:34:42.010 --> 00:34:48.829
 Remember it: Falling marks: if your average drops from 4.60% to 4.25%,
 
-34:48.829 --> 34:52.920
+537
+00:34:48.829 --> 00:34:52.920
 your second mark must be well below 4.25%.
 
-34:53.540 --> 34:54.849
+538
+00:34:53.540 --> 00:34:54.849
 Time: about a minute.
 
-34:56.619 --> 34:57.408
+539
+00:34:56.619 --> 00:34:57.408
 Question 10.
 
-34:57.408 --> 35:01.155
+540
+00:34:57.408 --> 00:35:01.155
 For a 3-year maturity, which of the following is highest?
 
-35:01.155 --> 35:02.207
+541
+00:35:01.155 --> 00:35:02.207
 A, The par rate.
 
-35:02.207 --> 35:03.325
+542
+00:35:02.207 --> 00:35:03.325
 B, The spot rate.
 
-35:03.325 --> 35:06.480
+543
+00:35:03.325 --> 00:35:06.480
 C, The one-year forward rate two years from now.
 
-35:07.100 --> 35:08.780
+544
+00:35:07.100 --> 00:35:08.780
 So what is it really asking?
 
-35:08.780 --> 35:13.460
+545
+00:35:08.780 --> 00:35:13.460
 Rank par, spot and forward when the curve slopes down, and test Blake’s claim.
 
-35:14.080 --> 35:15.090
+546
+00:35:14.080 --> 00:35:15.090
 Where do we look?
 
-35:15.090 --> 35:19.131
+547
+00:35:15.090 --> 00:35:19.131
 Exhibit 1, falling spot rates, and Blake’s statement in paragraph 4.
 
-35:19.751 --> 35:21.220
+548
+00:35:19.751 --> 00:35:21.220
 So, the numbers we need.
 
-35:21.840 --> 35:30.194
+549
+00:35:21.840 --> 00:35:30.194
 S 1 , S 2 , S 3 : 4.60%, 4.25%, 3.95%, from Exhibit 1.
 
-35:30.814 --> 35:33.458
+550
+00:35:30.814 --> 00:35:33.458
 Shape: falling (inverted), from paragraph 1.
 
-35:34.628 --> 35:35.322
+551
+00:35:34.628 --> 00:35:35.322
 The rule.
 
-35:35.322 --> 35:38.174
+552
+00:35:35.322 --> 00:35:38.174
 Downward curve: par > spot > forward.
 
-35:38.174 --> 35:40.872
+553
+00:35:38.174 --> 00:35:40.872
 Upward curve: forward > spot > par.
 
-35:40.872 --> 35:43.570
+554
+00:35:40.872 --> 00:35:43.570
 And our numbers are right under it.
 
-35:44.190 --> 35:45.052
+555
+00:35:44.190 --> 00:35:45.052
 Your turn first.
 
-35:45.052 --> 35:49.147
+556
+00:35:45.052 --> 00:35:49.147
 Have a go with these numbers, then press play and we will check it together.
 
-35:52.267 --> 35:53.730
+557
+00:35:52.267 --> 00:35:53.730
 Right, here's how I'd work it.
 
-35:54.550 --> 36:05.114
+558
+00:35:54.550 --> 00:36:05.114
 First, forward for year 3: 1.0395 cubed ÷ 1.0425 squared − 1 = 3.35%
 
-36:05.734 --> 36:09.075
+559
+00:36:05.734 --> 00:36:09.075
 Then, 3-year spot rate: 3.95%.
 
-36:09.695 --> 36:15.963
+560
+00:36:09.695 --> 00:36:15.963
 Then, 3-year par rate: the coupon that prices a 3-year bond at 100, about 3.97%.
 
-36:15.963 --> 36:21.057
+561
+00:36:15.963 --> 00:36:21.057
 It leans on the high early rates, so it sits above the spot rate.
 
-36:21.677 --> 36:29.628
+562
+00:36:21.677 --> 00:36:29.628
 And finally, order: par 3.97% > spot 3.95% > forward 3.35%.
 
-36:29.628 --> 36:32.862
+563
+00:36:29.628 --> 00:36:32.862
 The par rate is highest.
 
-36:34.032 --> 36:35.266
+564
+00:36:34.032 --> 00:36:35.266
 Which one would you pick?
 
-36:35.266 --> 36:36.895
+565
+00:36:35.266 --> 00:36:36.895
 Let us check each option in turn.
 
-36:38.715 --> 36:43.483
-A is correct because on an inverted curve the order flips: the par rate leans on
+566
+00:36:38.715 --> 00:36:42.172
+A is correct because on an inverted curve the order flips:
 
-36:43.483 --> 36:47.238
-the high early spot rates, so it is above the 3-year spot rate,
+567
+00:36:42.172 --> 00:36:45.033
+the par rate leans on the high early spot rates,
 
-36:47.238 --> 36:48.847
-which is above the forward.
+568
+00:36:45.033 --> 00:36:48.847
+so it is above the 3-year spot rate, which is above the forward.
 
-36:49.467 --> 36:53.773
-B is incorrect because the spot rate sits in the middle: below the par rate,
+569
+00:36:49.467 --> 00:36:52.640
+B is incorrect because the spot rate sits in the middle:
 
-36:53.773 --> 36:55.076
-above the forward rate.
+570
+00:36:52.640 --> 00:36:55.076
+below the par rate, above the forward rate.
 
-36:55.696 --> 37:01.156
-C is incorrect because Blake has it backwards: on a falling curve the forward
+571
+00:36:55.696 --> 00:36:58.958
+C is incorrect because Blake has it backwards:
 
-37:01.156 --> 37:03.638
-(3.35%) is the lowest of the three.
+572
+00:36:58.958 --> 00:37:03.638
+on a falling curve the forward (3.35%) is the lowest of the three.
 
-37:04.258 --> 37:05.517
+573
+00:37:04.258 --> 00:37:05.517
 So the answer is A.
 
-37:06.137 --> 37:09.933
+574
+00:37:06.137 --> 00:37:09.933
 Remember it: Next mark, average so far, early-weighted average.
 
-37:09.933 --> 37:14.875
-When marks are falling, the early-weighted average is highest and the next mark is
+575
+00:37:09.933 --> 00:37:12.464
+When marks are falling, the early-weighted
 
-37:14.875 --> 37:15.297
-lowest.
+576
+00:37:12.464 --> 00:37:15.297
+average is highest and the next mark is lowest.
 
-37:15.917 --> 37:17.827
+577
+00:37:15.917 --> 00:37:17.827
 Time: 30 seconds with the rule.
 
-37:18.447 --> 37:19.339
+578
+00:37:18.447 --> 00:37:19.339
 Still unsure?
 
-37:19.339 --> 37:23.866
+579
+00:37:19.339 --> 00:37:23.866
 Rewatch the Term Structure lesson on spot rates, forwards and YTM.
 
-37:25.636 --> 37:26.795
+580
+00:37:25.636 --> 00:37:26.795
 Question 11.
 
-37:26.795 --> 37:34.716
-If Blake discounts Bond D’s cash flows using the one-year forward rates implied by
+581
+00:37:26.795 --> 00:37:33.074
+If Blake discounts Bond D’s cash flows using the one-year forward
 
-37:34.716 --> 37:39.836
-Exhibit 1, the price he gets is closest to: A, 98.35.
+582
+00:37:33.074 --> 00:37:39.836
+rates implied by Exhibit 1, the price he gets is closest to: A, 98.35.
 
-37:39.836 --> 37:40.802
+583
+00:37:39.836 --> 00:37:40.802
 B, 100.09.
 
-37:40.802 --> 37:41.768
+584
+00:37:40.802 --> 00:37:41.768
 C, 100.14.
 
-37:42.388 --> 37:43.917
+585
+00:37:42.388 --> 00:37:43.917
 So what is it really asking?
 
-37:43.917 --> 37:47.249
+586
+00:37:43.917 --> 00:37:47.249
 Does discounting with the chain of forwards change the price?
 
-37:47.249 --> 37:47.959
+587
+00:37:47.249 --> 00:37:47.959
 Then find it.
 
-37:48.579 --> 37:49.668
+588
+00:37:48.579 --> 00:37:49.668
 Where do we look?
 
-37:49.668 --> 37:53.450
+589
+00:37:49.668 --> 00:37:53.450
 Paragraph 3 for Bond D and Blake’s proposal in paragraph 5.
 
-37:54.070 --> 37:55.539
+590
+00:37:54.070 --> 00:37:55.539
 So, the numbers we need.
 
-37:56.159 --> 37:59.396
+591
+00:37:56.159 --> 00:37:59.396
 Coupon: 4.00 a year for 3 years, from paragraph 3.
 
-38:00.016 --> 38:08.371
+592
+00:38:00.016 --> 00:38:08.371
 S 1 , S 2 , S 3 : 4.60%, 4.25%, 3.95%, from Exhibit 1.
 
-38:09.541 --> 38:10.715
+593
+00:38:09.541 --> 00:38:10.715
 The formula.
 
-38:10.715 --> 38:16.197
+594
+00:38:10.715 --> 00:38:16.197
 Chain of forwards: 1.046 × (1 + f 1 ) = 1.0425 squared ,
 
-38:16.197 --> 38:19.427
+595
+00:38:16.197 --> 00:38:19.427
 and × (1 + f 2 ) = 1.0395 cubed .
 
-38:19.427 --> 38:23.538
+596
+00:38:19.427 --> 00:38:23.538
 So forwards and spots give the same price.
 
-38:23.538 --> 38:26.964
+597
+00:38:23.538 --> 00:38:26.964
 And our numbers are right under it.
 
-38:27.584 --> 38:28.446
+598
+00:38:27.584 --> 00:38:28.446
 Your turn first.
 
-38:28.446 --> 38:32.541
+599
+00:38:28.446 --> 00:38:32.541
 Have a go with these numbers, then press play and we will check it together.
 
-38:35.661 --> 38:37.124
+600
+00:38:35.661 --> 00:38:37.124
 Right, here's how I'd work it.
 
-38:37.944 --> 38:41.477
+601
+00:38:37.944 --> 00:38:41.477
 First, chaining the forwards rebuilds each spot rate exactly,
 
-38:41.477 --> 38:44.258
+602
+00:38:41.477 --> 00:38:44.258
 so the shortcut is to price with the spot rates.
 
-38:44.878 --> 38:58.622
+603
+00:38:44.878 --> 00:38:58.622
 Then, 4 ÷ 1.046 + 4 ÷ 1.0425 squared + 104 ÷ 1.0395 cubed = 100.09
 
-38:59.242 --> 39:13.853
-Check with the forwards: 4 ÷ 1.046 + 4 ÷ (1.046 × 1.0390) + 104 ÷ (1.046 × 1.0390 ×
+604
+00:38:59.242 --> 00:39:09.276
+Check with the forwards: 4 ÷ 1.046 + 4 ÷ (1.046 × 1.0390)
 
-39:13.853 --> 39:18.606
-1.0335) = 100.09, the same.
+605
+00:39:09.276 --> 00:39:18.606
++ 104 ÷ (1.046 × 1.0390 × 1.0335) = 100.09, the same.
 
-39:19.776 --> 39:21.010
+606
+00:39:19.776 --> 00:39:21.010
 Which one would you pick?
 
-39:21.010 --> 39:22.638
+607
+00:39:21.010 --> 00:39:22.638
 Let us check each option in turn.
 
-39:24.458 --> 39:29.807
+608
+00:39:24.458 --> 00:39:29.807
 A is incorrect because it discounts everything at the 1-year rate of 4.60%.
 
-39:30.427 --> 39:36.063
-B is correct because a chain of one-year forwards rebuilds the spot rates exactly,
+609
+00:39:30.427 --> 00:39:34.688
+B is correct because a chain of one-year forwards rebuilds the
 
-39:36.063 --> 39:39.087
-so the price is the same either way: 100.09.
+610
+00:39:34.688 --> 00:39:39.087
+spot rates exactly, so the price is the same either way: 100.09.
 
-39:39.707 --> 39:46.454
-C is incorrect because it discounts everything at the 3-year spot rate of 3.95%,
+611
+00:39:39.707 --> 00:39:44.767
+C is incorrect because it discounts everything at the 3-year
 
-39:46.454 --> 39:49.575
-the one-rate shortcut, giving 100.14.
+612
+00:39:44.767 --> 00:39:49.575
+spot rate of 3.95%, the one-rate shortcut, giving 100.14.
 
-39:50.195 --> 39:51.499
+613
+00:39:50.195 --> 00:39:51.499
 So the answer is B.
 
-39:52.119 --> 39:55.106
+614
+00:39:52.119 --> 00:39:55.106
 Remember it: Chain the forwards, rebuild the spot.
 
-39:55.106 --> 39:59.229
+615
+00:39:55.106 --> 00:39:59.229
 “More realistic” is a trap: it is the same curve in a different form.
 
-39:59.849 --> 40:02.747
+616
+00:39:59.849 --> 00:40:02.747
 Time: about 90 seconds, using the spot rates.
 
-40:04.517 --> 40:05.612
+617
+00:40:04.517 --> 00:40:05.605
 Question 12.
 
-40:05.612 --> 40:09.533
-If the economist’s forecast proves correct,
+618
+00:40:05.605 --> 00:40:11.136
+If the economist’s forecast proves correct, the return on the
 
-40:09.533 --> 40:16.098
-the return on the 3-year zero over the next year will most likely be: A,
+619
+00:40:11.136 --> 00:40:17.210
+3-year zero over the next year will most likely be: A, below 4.60%.
 
-40:16.098 --> 40:17.193
-below 4.60%.
-
-40:17.193 --> 40:18.834
+620
+00:40:17.210 --> 00:40:18.842
 B, equal to 4.60%.
 
-40:18.834 --> 40:20.202
+621
+00:40:18.842 --> 00:40:20.202
 C, above 4.60%.
 
-40:20.822 --> 40:22.462
+622
+00:40:20.822 --> 00:40:22.462
 So what is it really asking?
 
-40:22.462 --> 40:26.914
-What happens to a longer bond’s one-year return when rates come in below the
+623
+00:40:22.462 --> 00:40:24.805
+What happens to a longer bond’s one-year
 
-40:26.914 --> 40:27.442
-forwards?
+624
+00:40:24.805 --> 00:40:27.442
+return when rates come in below the forwards?
 
-40:28.062 --> 40:29.107
+625
+00:40:28.062 --> 00:40:29.107
 Where do we look?
 
-40:29.107 --> 40:32.244
+626
+00:40:29.107 --> 00:40:32.244
 Paragraph 6: one-year rates below today’s forwards,
 
-40:32.244 --> 40:34.582
+627
+00:40:32.244 --> 00:40:34.582
 and the 3-year zero held for one year.
 
-40:35.202 --> 40:36.670
+628
+00:40:35.202 --> 00:40:36.670
 So, the numbers we need.
 
-40:37.290 --> 40:40.377
+629
+00:40:37.290 --> 00:40:40.377
 S 1 : 4.60%, from Exhibit 1.
 
-40:40.997 --> 40:44.328
+630
+00:40:40.997 --> 00:40:44.328
 Her forecast: rates below the forwards, from paragraph 6.
 
-40:44.948 --> 40:47.753
+631
+00:40:44.948 --> 00:40:47.753
 Holding period: 1 year, from paragraph 6.
 
-40:48.923 --> 40:49.923
+632
+00:40:48.923 --> 00:40:49.923
 The formula.
 
-40:49.923 --> 40:53.255
+633
+00:40:49.923 --> 00:40:53.255
 Forwards realized: return = S 1 = 4.60%.
 
-40:53.255 --> 40:58.835
+634
+00:40:53.255 --> 00:40:58.835
 Rates below forwards: price higher than expected, so return > S 1 .
 
-40:58.835 --> 41:01.750
+635
+00:40:58.835 --> 00:41:01.750
 And our numbers are right under it.
 
-41:02.370 --> 41:03.232
+636
+00:41:02.370 --> 00:41:03.232
 Your turn first.
 
-41:03.232 --> 41:07.327
+637
+00:41:03.232 --> 00:41:07.327
 Have a go with these numbers, then press play and we will check it together.
 
-41:10.447 --> 41:11.911
+638
+00:41:10.447 --> 00:41:11.911
 Right, here's how I'd work it.
 
-41:12.731 --> 41:18.555
-First, if the forwards came true, the zero would earn exactly the 1-year rate,
+639
+00:41:12.731 --> 00:41:15.195
+First, if the forwards came true,
 
-41:18.555 --> 41:19.003
-4.60%.
+640
+00:41:15.195 --> 00:41:19.003
+the zero would earn exactly the 1-year rate, 4.60%.
 
-41:19.623 --> 41:23.067
+641
+00:41:19.623 --> 00:41:23.067
 Then, the economist expects rates below the forwards.
 
-41:23.067 --> 41:28.202
-In a year the zero is a 2-year bond discounted at lower rates than the forwards
+642
+00:41:23.067 --> 00:41:26.057
+In a year the zero is a 2-year bond discounted
 
-41:28.202 --> 41:28.592
-imply.
+643
+00:41:26.057 --> 00:41:28.592
+at lower rates than the forwards imply.
 
-41:29.212 --> 41:35.038
+644
+00:41:29.212 --> 00:41:35.038
 And finally, lower rates mean a higher sale price, so the return is above 4.60%.
 
-41:36.208 --> 41:37.442
+645
+00:41:36.208 --> 00:41:37.442
 Which one would you pick?
 
-41:37.442 --> 41:39.070
+646
+00:41:37.442 --> 00:41:39.070
 Let us check each option in turn.
 
-41:40.890 --> 41:45.494
+647
+00:41:40.890 --> 00:41:45.494
 A is incorrect because rates below the forwards push the sale price up, not down.
 
-41:46.114 --> 41:52.531
+648
+00:41:46.114 --> 00:41:52.531
 B is incorrect because 4.60% is the return only if the forwards come true exactly.
 
-41:53.151 --> 41:58.105
-C is correct because rates below the forwards mean the zero sells for more than the
+649
+00:41:53.151 --> 00:41:57.031
+C is correct because rates below the forwards mean the zero sells
 
-41:58.105 --> 42:01.208
-forwards imply, so its return beats the 1-year rate.
+650
+00:41:57.031 --> 00:42:01.208
+for more than the forwards imply, so its return beats the 1-year rate.
 
-42:01.828 --> 42:03.098
+651
+00:42:01.828 --> 00:42:03.098
 So the answer is C.
 
-42:03.718 --> 42:08.411
+652
+00:42:03.718 --> 00:42:08.411
 Remember it: Rates below forecast means prices above forecast, so you win.
 
-42:08.411 --> 42:09.997
+653
+00:42:08.411 --> 00:42:09.997
 Above forecast, you lose.
 
-42:10.617 --> 42:11.976
+654
+00:42:10.617 --> 00:42:11.976
 Time: 30 seconds.
 
-42:12.596 --> 42:13.373
+655
+00:42:12.596 --> 00:42:13.373
 Still unsure?
 
-42:13.373 --> 42:17.737
+656
+00:42:13.373 --> 00:42:17.737
 Rewatch the Term Structure lesson on forward rates and active management.
 
-42:19.507 --> 42:20.306
+657
+00:42:19.507 --> 00:42:20.306
 That's case 3.
 
-42:20.306 --> 42:22.190
+658
+00:42:20.306 --> 00:42:22.190
 Check your answers against these.
 
-42:22.810 --> 42:24.339
+659
+00:42:22.810 --> 00:42:24.339
 Here is what this case trained.
 
-42:26.509 --> 42:29.214
+660
+00:42:26.509 --> 00:42:29.214
 Each cash flow gets its own spot rate.
 
-42:29.214 --> 42:33.557
+661
+00:42:29.214 --> 00:42:33.557
 One rate for everything is the YTM, and it is the usual trap.
 
-42:34.177 --> 42:40.601
+662
+00:42:34.177 --> 00:42:40.601
 Forward = next mark, spot = average so far, par = early-weighted average.
 
-42:40.601 --> 42:43.681
+663
+00:42:40.601 --> 00:42:43.681
 Rising curve: forward > spot > par.
 
-42:43.681 --> 42:46.849
+664
+00:42:43.681 --> 00:42:46.849
 Falling curve: par > spot > forward.
 
-42:47.469 --> 42:52.991
+665
+00:42:47.469 --> 00:42:52.991
 Forward rates and forward prices are one idea in two forms.
 
-42:52.991 --> 42:57.296
+666
+00:42:52.991 --> 00:42:57.296
 (1 + S 3 ) cubed ÷ (1 + S 2 ) squared = 1 + f,
 
-42:57.296 --> 43:01.695
+667
+00:42:57.296 --> 00:43:01.695
 and forward price = longer zero ÷ shorter zero.
 
-43:02.315 --> 43:06.756
+668
+00:43:02.315 --> 00:43:06.756
 If forwards come true, every bond earns the 1-year rate.
 
-43:06.756 --> 43:12.784
+669
+00:43:06.756 --> 00:43:12.784
 The YTM is your return only with HRD: Hold, Reinvest at the YTM, no Default.
 
-43:13.404 --> 43:17.157
+670
+00:43:13.404 --> 00:43:17.157
 Next: LOS 2, bootstrapping spot rates from par rates.
