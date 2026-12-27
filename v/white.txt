@@ -12,3 +12,10 @@ cd-l99
 ts-eitemsetaokafor
 ts-eitemsetbbramley
 ts-p2
+cd-p1
+cd-p2
+cd-p3
+cd-p4
+cd-x01
+cd-x02
+ts-p3

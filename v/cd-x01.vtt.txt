@@ -1,0 +1,1593 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.395
+Credit Default Swaps, LOS 1: exam cases.
+
+2
+00:00:04.015 --> 00:00:09.729
+The LOS: describe credit default swaps (CDS), single-name and index CDS,
+
+3
+00:00:09.729 --> 00:00:13.776
+and the parameters that define a given CDS product.
+
+4
+00:00:14.396 --> 00:00:19.371
+In plain words: a CDS is insurance-like protection on a borrower’s credit.
+
+5
+00:00:19.371 --> 00:00:21.590
+The buyer pays a standard coupon;
+
+6
+00:00:21.590 --> 00:00:25.085
+the seller pays the loss if there is a credit event.
+
+7
+00:00:25.085 --> 00:00:28.783
+Know who is long and short what, which debt is covered,
+
+8
+00:00:28.783 --> 00:00:32.883
+the standard terms, and how an index CDS handles one default.
+
+9
+00:00:33.503 --> 00:00:38.187
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+10
+00:00:38.187 --> 00:00:42.936
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+11
+00:00:42.936 --> 00:00:47.815
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+12
+00:00:49.785 --> 00:00:51.874
+Payout on a single-name CDS.
+
+13
+00:00:51.874 --> 00:00:55.455
+One minus the recovery rate is the payout ratio.
+
+14
+00:00:56.075 --> 00:00:58.012
+Index CDS after one default.
+
+15
+00:00:58.012 --> 00:01:00.918
+The seller pays on that name’s share only,
+
+16
+00:01:00.918 --> 00:01:04.031
+and the index carries on with one fewer name.
+
+17
+00:01:04.651 --> 00:01:05.532
+The coupon.
+
+18
+00:01:05.532 --> 00:01:10.417
+In North America: 1% for investment grade, 5% for high yield.
+
+19
+00:01:11.587 --> 00:01:13.981
+The protection buyer pays the coupon,
+
+20
+00:01:13.981 --> 00:01:17.153
+receives the payout and gains when spreads widen.
+
+21
+00:01:17.153 --> 00:01:18.382
+It is short credit.
+
+22
+00:01:18.382 --> 00:01:21.424
+To remember it: Long the CDS, short the credit.
+
+23
+00:01:22.044 --> 00:01:24.649
+The protection seller receives the coupon,
+
+24
+00:01:24.649 --> 00:01:27.565
+pays the payout and gains when spreads tighten.
+
+25
+00:01:27.565 --> 00:01:31.411
+It is long credit, like owning the bond without paying for it.
+
+26
+00:01:31.411 --> 00:01:35.380
+To remember it: Selling protection is owning the bond, unfunded.
+
+27
+00:01:36.000 --> 00:01:39.495
+A CDS covers the reference entity’s debt of the same
+
+28
+00:01:39.495 --> 00:01:42.855
+or higher seniority than the reference obligation.
+
+29
+00:01:42.855 --> 00:01:45.275
+To remember it: Same rank or better.
+
+30
+00:01:45.895 --> 00:01:49.707
+Standard terms: a 1% or 5% coupon paid quarterly,
+
+31
+00:01:49.707 --> 00:01:53.909
+and maturity on 20 March, June, September or December.
+
+32
+00:01:53.909 --> 00:01:56.243
+Five years is the most traded.
+
+33
+00:01:56.243 --> 00:01:59.277
+To remember it: 1 for good, 5 for junk.
+
+34
+00:02:00.447 --> 00:02:02.643
+An index CDS is equally weighted.
+
+35
+00:02:02.643 --> 00:02:06.104
+If one name defaults, the seller pays on that name’s
+
+36
+00:02:06.104 --> 00:02:09.764
+share and the index carries on with a smaller notional.
+
+37
+00:02:09.764 --> 00:02:12.892
+To remember it: One name, one share, one fewer.
+
+38
+00:02:13.512 --> 00:02:17.180
+Higher default correlation makes index protection dearer.
+
+39
+00:02:17.180 --> 00:02:22.136
+Counterparty risk, the seller failing to pay, is reduced by central clearing.
+
+40
+00:02:22.136 --> 00:02:25.868
+To remember it: Defaults in clusters can’t be diversified.
+
+41
+00:02:27.038 --> 00:02:30.639
+When it says “is long the CDS”: Bought protection: short credit.
+
+42
+00:02:31.259 --> 00:02:33.431
+When it says “which debt is covered”:
+
+43
+00:02:33.431 --> 00:02:36.601
+Same seniority as the reference obligation, or higher.
+
+44
+00:02:37.221 --> 00:02:42.707
+When it says “the annual coupon on an investment-grade CDS”: 1% of the notional.
+
+45
+00:02:43.327 --> 00:02:46.964
+When it says “one name in the index defaults”:
+
+46
+00:02:46.964 --> 00:02:51.629
+Notional ÷ N × (1 − RR); the notional shrinks by one share.
+
+47
+00:02:52.249 --> 00:02:56.053
+When it says “if correlation rises”: Index protection costs more.
+
+48
+00:02:56.673 --> 00:02:59.433
+When it says “the seller may not be able to pay”:
+
+49
+00:02:59.433 --> 00:03:02.081
+Counterparty risk; central clearing reduces it.
+
+50
+00:03:03.251 --> 00:03:09.154
+Credit (FI2 LOS 1): the payout ratio, 1 − recovery, is the loss given default.
+
+51
+00:03:09.774 --> 00:03:13.477
+Credit (FI2 LOS 8): a tranche CDS slices a basket
+
+52
+00:03:13.477 --> 00:03:17.105
+of names the way a securitisation slices a pool.
+
+53
+00:03:17.725 --> 00:03:20.351
+LOS 3: the upfront payment settles the gap
+
+54
+00:03:20.351 --> 00:03:23.351
+between the fair spread and the standard coupon.
+
+55
+00:03:23.971 --> 00:03:26.642
+Term Structure (FI1 LOS 5): like a swap,
+
+56
+00:03:26.642 --> 00:03:30.381
+a CDS is priced so that its two legs are worth the same.
+
+57
+00:03:31.551 --> 00:03:33.502
+Case 1: Linfield Logistics.
+
+58
+00:03:33.502 --> 00:03:37.621
+Questions 1 to 4, twelve points, 10 minutes at exam pace.
+
+59
+00:03:38.241 --> 00:03:41.208
+Read the four questions first, so you know what to hunt for.
+
+60
+00:03:41.828 --> 00:03:45.453
+Then read the case once, marking the numbers each question needs.
+
+61
+00:03:46.073 --> 00:03:47.976
+Budget 3 minutes a question.
+
+62
+00:03:47.976 --> 00:03:52.664
+A long calculation can take 4; a concept question should take 1 or 2.
+
+63
+00:03:53.284 --> 00:03:54.605
+Stuck after 4 minutes?
+
+64
+00:03:54.605 --> 00:03:56.648
+Pick your best answer and move on.
+
+65
+00:03:56.648 --> 00:03:58.990
+There is no penalty for a wrong answer.
+
+66
+00:04:00.160 --> 00:04:01.443
+Linfield Logistics.
+
+67
+00:04:01.443 --> 00:04:05.089
+One single-name CDS: the coupon, which debt it covers,
+
+68
+00:04:05.089 --> 00:04:09.005
+who is long what, and the risk that the seller cannot pay.
+
+69
+00:04:09.625 --> 00:04:10.975
+Read the whole case now.
+
+70
+00:04:10.975 --> 00:04:13.677
+Pause the video if you need longer on this page.
+
+71
+00:04:16.347 --> 00:04:17.746
+And the four questions.
+
+72
+00:04:17.746 --> 00:04:21.154
+Do them now, at exam pace: about 10 minutes for the set.
+
+73
+00:04:22.324 --> 00:04:25.930
+Here is the whole case and all four questions on one screen.
+
+74
+00:04:25.930 --> 00:04:28.635
+Pause the video now and do them at exam pace.
+
+75
+00:04:28.635 --> 00:04:32.662
+Write down your answers, and how sure you are, before you carry on.
+
+76
+00:04:37.282 --> 00:04:37.554
+Done?
+
+77
+00:04:37.554 --> 00:04:41.145
+Let's go through it together, the way you'd tackle it in the exam.
+
+78
+00:04:42.615 --> 00:04:44.281
+Let's read the case together.
+
+79
+00:04:44.281 --> 00:04:47.900
+As we go, I'll mark what matters, and which question it is for.
+
+80
+00:04:48.920 --> 00:04:51.995
+Paragraph 1: investment grade, $20 million,
+
+81
+00:04:51.995 --> 00:04:56.285
+standard coupon, and the reference bond is senior unsecured.
+
+82
+00:04:57.205 --> 00:05:01.115
+Paragraph 2: Kinloch bought protection without owning bonds.
+
+83
+00:05:01.115 --> 00:05:03.526
+That’s a naked CDS, and it’s allowed.
+
+84
+00:05:04.446 --> 00:05:06.589
+Paragraph 3: three kinds of debt.
+
+85
+00:05:06.589 --> 00:05:10.290
+Which ones rank the same or higher than senior unsecured?
+
+86
+00:05:11.210 --> 00:05:12.120
+Paragraph 5.
+
+87
+00:05:12.120 --> 00:05:16.063
+Mark: long the CDS and short Linfield’s credit risk.
+
+88
+00:05:16.063 --> 00:05:17.808
+That is for Question 3.
+
+89
+00:05:18.728 --> 00:05:19.562
+Paragraph 6.
+
+90
+00:05:19.562 --> 00:05:22.830
+Mark: gain if Linfield’s credit spread narrows.
+
+91
+00:05:22.830 --> 00:05:24.430
+That is for Question 3.
+
+92
+00:05:25.350 --> 00:05:27.836
+Paragraph 7: the seller might not pay.
+
+93
+00:05:27.836 --> 00:05:29.473
+That’s counterparty risk.
+
+94
+00:05:30.393 --> 00:05:32.049
+That is everything we need.
+
+95
+00:05:32.049 --> 00:05:33.644
+Now, question by question.
+
+96
+00:05:35.214 --> 00:05:36.357
+Question 1.
+
+97
+00:05:36.357 --> 00:05:40.721
+The total coupon Kinloch pays each year on
+
+98
+00:05:40.721 --> 00:05:45.188
+the Linfield CDS is closest to: A, $50,000.
+
+99
+00:05:45.188 --> 00:05:46.435
+B, $200,000.
+
+100
+00:05:46.435 --> 00:05:47.890
+C, $1,000,000.
+
+101
+00:05:48.510 --> 00:05:50.097
+So what is it really asking?
+
+102
+00:05:50.097 --> 00:05:52.761
+Which standard coupon applies, and on how much?
+
+103
+00:05:53.381 --> 00:05:54.557
+Where do we look?
+
+104
+00:05:54.557 --> 00:05:59.746
+Paragraph 1: investment grade, $20 million, standard North American coupon.
+
+105
+00:06:00.366 --> 00:06:01.835
+So, the numbers we need.
+
+106
+00:06:02.455 --> 00:06:06.773
+Rating: investment grade, so a 1% coupon, from paragraph 1.
+
+107
+00:06:07.393 --> 00:06:10.407
+Notional: $20 million, from paragraph 1.
+
+108
+00:06:11.577 --> 00:06:12.480
+The formula.
+
+109
+00:06:12.480 --> 00:06:16.319
+Annual coupon = 1% × notional for investment grade.
+
+110
+00:06:16.319 --> 00:06:18.954
+And our numbers are right under it.
+
+111
+00:06:19.574 --> 00:06:20.436
+Your turn first.
+
+112
+00:06:20.436 --> 00:06:24.530
+Have a go with these numbers, then press play and we will check it together.
+
+113
+00:06:27.650 --> 00:06:29.114
+Right, here's how I'd work it.
+
+114
+00:06:29.934 --> 00:06:35.118
+First, investment grade in North America: the standard coupon is 1% a year.
+
+115
+00:06:35.738 --> 00:06:43.875
+Then, 1% × $20 million = $200,000 a year, paid as $50,000 each quarter.
+
+116
+00:06:45.045 --> 00:06:46.278
+Which one would you pick?
+
+117
+00:06:46.278 --> 00:06:47.907
+Let us check each option in turn.
+
+118
+00:06:49.727 --> 00:06:54.988
+A is incorrect because $50,000 is one quarterly payment, not the year’s total.
+
+119
+00:06:55.608 --> 00:06:59.583
+B is correct because the standard investment-grade
+
+120
+00:06:59.583 --> 00:07:03.240
+coupon is 1% of the notional: $200,000 a year.
+
+121
+00:07:03.860 --> 00:07:10.413
+C is incorrect because $1,000,000 uses the 5% coupon, which is for high-yield names.
+
+122
+00:07:11.033 --> 00:07:12.337
+So the answer is B.
+
+123
+00:07:12.957 --> 00:07:15.476
+Remember it: 1 for good, 5 for junk.
+
+124
+00:07:16.096 --> 00:07:17.545
+Time: 15 seconds.
+
+125
+00:07:19.315 --> 00:07:20.139
+Question 2.
+
+126
+00:07:20.139 --> 00:07:22.460
+If Linfield had a credit event,
+
+127
+00:07:22.460 --> 00:07:26.428
+the CDS would cover: A, the 2031 reference bond only.
+
+128
+00:07:26.428 --> 00:07:29.423
+B, all three classes of Linfield’s debt.
+
+129
+00:07:29.423 --> 00:07:33.765
+C, the senior unsecured bonds and the senior secured loan,
+
+130
+00:07:33.765 --> 00:07:36.086
+but not the subordinated notes.
+
+131
+00:07:36.706 --> 00:07:38.395
+So what is it really asking?
+
+132
+00:07:38.395 --> 00:07:42.318
+Which debt ranks the same as, or above, the reference obligation?
+
+133
+00:07:42.938 --> 00:07:43.947
+Where do we look?
+
+134
+00:07:43.947 --> 00:07:48.342
+Paragraph 1 for the reference obligation, paragraph 3 for Linfield’s debt.
+
+135
+00:07:48.962 --> 00:07:50.566
+So, what we need from the case.
+
+136
+00:07:51.186 --> 00:07:55.020
+Reference obligation: senior unsecured, from paragraph 1.
+
+137
+00:07:55.640 --> 00:08:00.842
+Linfield’s debt: secured loan, senior bonds, subordinated notes, from paragraph 3.
+
+138
+00:08:02.012 --> 00:08:02.576
+The rule.
+
+139
+00:08:02.576 --> 00:08:06.519
+Covered: same seniority as the reference obligation, or higher.
+
+140
+00:08:06.519 --> 00:08:08.710
+And our numbers are right under it.
+
+141
+00:08:09.330 --> 00:08:10.192
+Your turn first.
+
+142
+00:08:10.192 --> 00:08:14.287
+Have a go with these numbers, then press play and we will check it together.
+
+143
+00:08:17.407 --> 00:08:18.870
+Right, here's how I'd work it.
+
+144
+00:08:19.690 --> 00:08:23.011
+First, the reference obligation is senior unsecured.
+
+145
+00:08:23.631 --> 00:08:26.756
+Then, the secured loan ranks higher and the other
+
+146
+00:08:26.756 --> 00:08:29.690
+senior unsecured bonds rank the same: covered.
+
+147
+00:08:29.690 --> 00:08:32.688
+The subordinated notes rank lower: not covered.
+
+148
+00:08:33.858 --> 00:08:35.092
+Which one would you pick?
+
+149
+00:08:35.092 --> 00:08:36.720
+Let us check each option in turn.
+
+150
+00:08:38.541 --> 00:08:42.947
+A is incorrect because the CDS is not limited to the reference bond:
+
+151
+00:08:42.947 --> 00:08:46.382
+other debt of the same or higher rank is covered too.
+
+152
+00:08:47.002 --> 00:08:50.019
+B is incorrect because the subordinated notes rank
+
+153
+00:08:50.019 --> 00:08:53.397
+below the reference obligation, so they are not covered.
+
+154
+00:08:54.018 --> 00:08:58.281
+C is correct because the CDS covers debt ranking the same as,
+
+155
+00:08:58.281 --> 00:09:01.915
+or above, the senior unsecured reference obligation.
+
+156
+00:09:02.535 --> 00:09:03.805
+So the answer is C.
+
+157
+00:09:04.425 --> 00:09:06.381
+Remember it: Same rank or better.
+
+158
+00:09:07.001 --> 00:09:08.360
+Time: 30 seconds.
+
+159
+00:09:10.130 --> 00:09:10.933
+Question 3.
+
+160
+00:09:10.933 --> 00:09:13.854
+Which of the analyst’s notes is correct?
+
+161
+00:09:13.854 --> 00:09:14.950
+A, Note 1 only.
+
+162
+00:09:14.950 --> 00:09:16.045
+B, Note 2 only.
+
+163
+00:09:16.045 --> 00:09:17.068
+C, Both notes.
+
+164
+00:09:17.688 --> 00:09:19.250
+So what is it really asking?
+
+165
+00:09:19.250 --> 00:09:22.709
+Which way does a protection buyer face, and when does it gain?
+
+166
+00:09:23.329 --> 00:09:24.418
+Where do we look?
+
+167
+00:09:24.418 --> 00:09:26.790
+Paragraphs 5 and 6, with paragraph 2.
+
+168
+00:09:27.410 --> 00:09:29.015
+So, what we need from the case.
+
+169
+00:09:29.635 --> 00:09:32.258
+Kinloch: bought protection, from paragraph 2.
+
+170
+00:09:32.878 --> 00:09:37.638
+Notes: long the CDS; gains if spreads narrow, from paragraphs 5 and 6.
+
+171
+00:09:38.808 --> 00:09:39.391
+The rule.
+
+172
+00:09:39.391 --> 00:09:43.151
+Buyer: long the CDS, short credit, gains as spreads widen.
+
+173
+00:09:43.151 --> 00:09:45.420
+And our numbers are right under it.
+
+174
+00:09:46.040 --> 00:09:46.902
+Your turn first.
+
+175
+00:09:46.902 --> 00:09:50.996
+Have a go with these numbers, then press play and we will check it together.
+
+176
+00:09:54.116 --> 00:09:55.580
+Right, here's how I'd work it.
+
+177
+00:09:56.400 --> 00:10:00.196
+First, note 1: buying protection is being long the CDS,
+
+178
+00:10:00.196 --> 00:10:02.888
+and it pays off when credit gets worse.
+
+179
+00:10:02.888 --> 00:10:03.440
+Correct.
+
+180
+00:10:04.060 --> 00:10:08.615
+Then, note 2: protection is worth more when the spread widens, not narrows.
+
+181
+00:10:08.615 --> 00:10:09.222
+Incorrect.
+
+182
+00:10:10.392 --> 00:10:11.626
+Which one would you pick?
+
+183
+00:10:11.626 --> 00:10:13.254
+Let us check each option in turn.
+
+184
+00:10:15.074 --> 00:10:18.239
+A is correct because a protection buyer is long the
+
+185
+00:10:18.239 --> 00:10:21.528
+CDS and short credit, so it gains when spreads widen.
+
+186
+00:10:22.148 --> 00:10:25.447
+B is incorrect because Note 2 has the direction wrong:
+
+187
+00:10:25.447 --> 00:10:28.501
+a narrower spread makes the protection worth less.
+
+188
+00:10:29.121 --> 00:10:31.510
+C is incorrect because Note 2 is wrong.
+
+189
+00:10:32.130 --> 00:10:33.388
+So the answer is A.
+
+190
+00:10:34.008 --> 00:10:36.676
+Remember it: Long the CDS, short the credit.
+
+191
+00:10:37.296 --> 00:10:38.655
+Time: 30 seconds.
+
+192
+00:10:39.275 --> 00:10:40.248
+Still unsure?
+
+193
+00:10:40.248 --> 00:10:44.963
+Rewatch the CDS lesson on what a CDS is, single-name and index.
+
+194
+00:10:46.733 --> 00:10:47.559
+Question 4.
+
+195
+00:10:47.559 --> 00:10:53.116
+Which of the following would most reduce Kinloch’s exposure to Halcyon Re?
+
+196
+00:10:53.116 --> 00:10:57.096
+A, Clearing the trade through a central counterparty.
+
+197
+00:10:57.096 --> 00:11:00.625
+B, Switching to protection on a 125-name index.
+
+198
+00:11:00.625 --> 00:11:04.079
+C, Buying protection with a 5% coupon instead.
+
+199
+00:11:04.699 --> 00:11:06.447
+So what is it really asking?
+
+200
+00:11:06.447 --> 00:11:09.755
+What is the risk in paragraph 7, and what reduces it?
+
+201
+00:11:10.375 --> 00:11:11.461
+Where do we look?
+
+202
+00:11:11.461 --> 00:11:12.675
+Paragraphs 2 and 7.
+
+203
+00:11:13.295 --> 00:11:14.899
+So, what we need from the case.
+
+204
+00:11:15.519 --> 00:11:18.643
+Seller: Halcyon Re, an insurer, from paragraph 2.
+
+205
+00:11:19.263 --> 00:11:22.215
+Worry: the seller cannot pay, from paragraph 7.
+
+206
+00:11:23.385 --> 00:11:23.900
+The rule.
+
+207
+00:11:23.900 --> 00:11:26.245
+Protection is only as good as the seller.
+
+208
+00:11:26.245 --> 00:11:28.248
+And our numbers are right under it.
+
+209
+00:11:28.868 --> 00:11:29.730
+Your turn first.
+
+210
+00:11:29.730 --> 00:11:33.824
+Have a go with these numbers, then press play and we will check it together.
+
+211
+00:11:36.944 --> 00:11:38.408
+Right, here's how I'd work it.
+
+212
+00:11:39.228 --> 00:11:43.681
+First, the worry is counterparty risk: the seller failing to pay when it matters.
+
+213
+00:11:44.301 --> 00:11:49.513
+Then, A central counterparty stands between buyer and seller and collects margin.
+
+214
+00:11:49.513 --> 00:11:50.542
+That reduces it.
+
+215
+00:11:51.712 --> 00:11:52.946
+Which one would you pick?
+
+216
+00:11:52.946 --> 00:11:54.574
+Let us check each option in turn.
+
+217
+00:11:56.394 --> 00:11:59.797
+A is correct because central clearing puts a clearing house,
+
+218
+00:11:59.797 --> 00:12:02.576
+backed by margin, between Kinloch and the seller.
+
+219
+00:12:03.196 --> 00:12:07.890
+B is incorrect because an index CDS still depends on whoever sold it;
+
+220
+00:12:07.890 --> 00:12:11.428
+it changes the credit covered, not the counterparty.
+
+221
+00:12:12.048 --> 00:12:14.874
+C is incorrect because the coupon changes how the
+
+222
+00:12:14.874 --> 00:12:17.814
+payments are split, not whether the seller can pay.
+
+223
+00:12:18.434 --> 00:12:19.693
+So the answer is A.
+
+224
+00:12:20.313 --> 00:12:23.133
+Remember it: Protection is only as good as the seller.
+
+225
+00:12:23.753 --> 00:12:25.131
+Time: 20 seconds.
+
+226
+00:12:26.901 --> 00:12:27.688
+That's case 1.
+
+227
+00:12:27.688 --> 00:12:29.541
+Check your answers against these.
+
+228
+00:12:30.161 --> 00:12:31.691
+Here is what this case trained.
+
+229
+00:12:33.861 --> 00:12:35.620
+Case 2: Seaforth Capital.
+
+230
+00:12:35.620 --> 00:12:39.633
+Questions 5 to 8, twelve points, 10 minutes at exam pace.
+
+231
+00:12:40.253 --> 00:12:44.066
+Same routine: questions first, then the case, 3 minutes a question.
+
+232
+00:12:45.236 --> 00:12:46.418
+Seaforth Capital.
+
+233
+00:12:46.418 --> 00:12:48.921
+An index CDS, one default inside it,
+
+234
+00:12:48.921 --> 00:12:52.537
+a shrinking notional, and the effect of correlation.
+
+235
+00:12:53.157 --> 00:12:54.508
+Read the whole case now.
+
+236
+00:12:54.508 --> 00:12:57.209
+Pause the video if you need longer on this page.
+
+237
+00:12:59.879 --> 00:13:01.279
+And the four questions.
+
+238
+00:13:01.279 --> 00:13:04.686
+Do them now, at exam pace: about 10 minutes for the set.
+
+239
+00:13:05.856 --> 00:13:09.462
+Here is the whole case and all four questions on one screen.
+
+240
+00:13:09.462 --> 00:13:12.167
+Pause the video now and do them at exam pace.
+
+241
+00:13:12.167 --> 00:13:16.194
+Write down your answers, and how sure you are, before you carry on.
+
+242
+00:13:20.814 --> 00:13:21.086
+Done?
+
+243
+00:13:21.086 --> 00:13:24.677
+Let's go through it together, the way you'd tackle it in the exam.
+
+244
+00:13:26.147 --> 00:13:27.813
+Let's read the case together.
+
+245
+00:13:27.813 --> 00:13:31.432
+As we go, I'll mark what matters, and which question it is for.
+
+246
+00:13:32.452 --> 00:13:39.004
+Paragraph 1: $75 million on a 125-name index, 1% coupon.
+
+247
+00:13:39.924 --> 00:13:43.723
+Paragraph 2: one name defaults with 35% recovery.
+
+248
+00:13:43.723 --> 00:13:45.584
+Payout and new notional.
+
+249
+00:13:46.504 --> 00:13:49.685
+Paragraph 3: correlation is expected to rise.
+
+250
+00:13:50.605 --> 00:13:51.432
+Paragraph 5.
+
+251
+00:13:51.432 --> 00:13:54.255
+Mark: weighted by their debt outstanding.
+
+252
+00:13:54.255 --> 00:13:55.838
+That is for Question 8.
+
+253
+00:13:56.758 --> 00:13:57.641
+Paragraph 6.
+
+254
+00:13:57.641 --> 00:14:00.363
+Mark: only losses between set levels.
+
+255
+00:14:00.363 --> 00:14:02.055
+That is for Question 8.
+
+256
+00:14:02.975 --> 00:14:04.632
+That is everything we need.
+
+257
+00:14:04.632 --> 00:14:06.227
+Now, question by question.
+
+258
+00:14:07.797 --> 00:14:09.077
+Question 5.
+
+259
+00:14:09.077 --> 00:14:13.731
+The payment Seaforth receives because of
+
+260
+00:14:13.731 --> 00:14:18.852
+Garrow’s default is closest to: A, $210,000.
+
+261
+00:14:18.852 --> 00:14:20.248
+B, $390,000.
+
+262
+00:14:20.248 --> 00:14:21.644
+C, $600,000.
+
+263
+00:14:22.264 --> 00:14:23.931
+So what is it really asking?
+
+264
+00:14:23.931 --> 00:14:27.204
+Garrow’s share of the notional, times the payout ratio.
+
+265
+00:14:27.824 --> 00:14:28.832
+Where do we look?
+
+266
+00:14:28.832 --> 00:14:29.959
+Paragraphs 1 and 2.
+
+267
+00:14:30.579 --> 00:14:32.048
+So, the numbers we need.
+
+268
+00:14:32.668 --> 00:14:38.116
+Notional: $75 million on 125 names, from paragraph 1.
+
+269
+00:14:38.736 --> 00:14:44.739
+Recovery rate: 35%, so payout ratio 65%, from paragraph 2.
+
+270
+00:14:45.909 --> 00:14:47.222
+The formula.
+
+271
+00:14:47.222 --> 00:14:51.162
+Payout = notional ÷ 125 × (1 − 35%).
+
+272
+00:14:51.162 --> 00:14:54.992
+And our numbers are right under it.
+
+273
+00:14:55.612 --> 00:14:56.474
+Your turn first.
+
+274
+00:14:56.474 --> 00:15:00.569
+Have a go with these numbers, then press play and we will check it together.
+
+275
+00:15:03.689 --> 00:15:05.153
+Right, here's how I'd work it.
+
+276
+00:15:05.973 --> 00:15:13.567
+First, garrow’s share: $75 million ÷ 125 = $600,000
+
+277
+00:15:14.187 --> 00:15:21.558
+Then, payout: $600,000 × 0.65 = $390,000
+
+278
+00:15:22.728 --> 00:15:23.961
+Which one would you pick?
+
+279
+00:15:23.961 --> 00:15:25.590
+Let us check each option in turn.
+
+280
+00:15:27.410 --> 00:15:32.135
+A is incorrect because $210,000 multiplies by the
+
+281
+00:15:32.135 --> 00:15:36.958
+35% recovery rate instead of the 65% payout ratio.
+
+282
+00:15:37.578 --> 00:15:46.174
+B is correct because Seaforth is paid 65% of Garrow’s $600,000 share: $390,000.
+
+283
+00:15:46.794 --> 00:15:50.856
+C is incorrect because $600,000 is Garrow’s whole share,
+
+284
+00:15:50.856 --> 00:15:52.959
+as if nothing were recovered.
+
+285
+00:15:53.579 --> 00:15:54.883
+So the answer is B.
+
+286
+00:15:55.503 --> 00:15:58.034
+Remember it: One name, one share, one fewer.
+
+287
+00:15:58.654 --> 00:16:00.013
+Time: 30 seconds.
+
+288
+00:16:01.783 --> 00:16:03.320
+Question 6.
+
+289
+00:16:03.320 --> 00:16:14.219
+After the default, the annual coupon Seaforth pays is closest to: A, $744,000.
+
+290
+00:16:14.219 --> 00:16:15.896
+B, $746,100.
+
+291
+00:16:15.896 --> 00:16:17.573
+C, $750,000.
+
+292
+00:16:18.193 --> 00:16:19.961
+So what is it really asking?
+
+293
+00:16:19.961 --> 00:16:23.874
+What is the new notional, and what does the 1% coupon come to?
+
+294
+00:16:24.494 --> 00:16:25.522
+Where do we look?
+
+295
+00:16:25.522 --> 00:16:28.061
+Paragraph 1 and your answer to Question 5.
+
+296
+00:16:28.681 --> 00:16:30.150
+So, the numbers we need.
+
+297
+00:16:30.770 --> 00:16:36.003
+Notional and coupon: $75 million, 1%, from paragraph 1.
+
+298
+00:16:36.623 --> 00:16:40.251
+Garrow’s share: $600,000, from Question 5.
+
+299
+00:16:41.421 --> 00:16:42.570
+The formula.
+
+300
+00:16:42.570 --> 00:16:49.179
+New notional = notional − notional ÷ 125; coupon = 1% × new notional.
+
+301
+00:16:49.179 --> 00:16:52.531
+And our numbers are right under it.
+
+302
+00:16:53.151 --> 00:16:54.013
+Your turn first.
+
+303
+00:16:54.013 --> 00:16:58.108
+Have a go with these numbers, then press play and we will check it together.
+
+304
+00:17:01.228 --> 00:17:02.691
+Right, here's how I'd work it.
+
+305
+00:17:03.511 --> 00:17:11.810
+First, new notional: $75 million − $600,000 = $74.4 million
+
+306
+00:17:12.430 --> 00:17:20.754
+Then, coupon: 1% × $74.4 million = $744,000 a year
+
+307
+00:17:21.924 --> 00:17:23.158
+Which one would you pick?
+
+308
+00:17:23.158 --> 00:17:24.786
+Let us check each option in turn.
+
+309
+00:17:26.606 --> 00:17:32.575
+A is correct because the index carries on with 124 names
+
+310
+00:17:32.575 --> 00:17:38.650
+and a $74.4 million notional, and 1% of that is $744,000.
+
+311
+00:17:39.270 --> 00:17:45.432
+B is incorrect because $746,100 takes the $390,000 payout
+
+312
+00:17:45.432 --> 00:17:51.702
+off the notional instead of Garrow’s whole $600,000 share.
+
+313
+00:17:52.322 --> 00:17:57.186
+C is incorrect because the coupon does not stay at $750,000:
+
+314
+00:17:57.186 --> 00:18:00.024
+it is paid on the smaller notional.
+
+315
+00:18:00.644 --> 00:18:01.902
+So the answer is A.
+
+316
+00:18:02.522 --> 00:18:06.027
+Remember it: The whole share leaves the index, not just the payout.
+
+317
+00:18:06.647 --> 00:18:08.006
+Time: 30 seconds.
+
+318
+00:18:09.776 --> 00:18:10.587
+Question 7.
+
+319
+00:18:10.587 --> 00:18:14.348
+If default correlation among the index names rises,
+
+320
+00:18:14.348 --> 00:18:19.436
+the cost of buying protection on the index will most likely: A, fall.
+
+321
+00:18:19.436 --> 00:18:20.689
+B, stay the same.
+
+322
+00:18:20.689 --> 00:18:21.279
+C, rise.
+
+323
+00:18:21.899 --> 00:18:23.499
+So what is it really asking?
+
+324
+00:18:23.499 --> 00:18:27.043
+Do clustered defaults make index protection dearer or cheaper?
+
+325
+00:18:27.663 --> 00:18:28.737
+Where do we look?
+
+326
+00:18:28.737 --> 00:18:29.495
+Paragraph 3.
+
+327
+00:18:30.115 --> 00:18:31.720
+So, what we need from the case.
+
+328
+00:18:32.340 --> 00:18:35.531
+Correlation: expected to rise, from paragraph 3.
+
+329
+00:18:36.701 --> 00:18:37.244
+The rule.
+
+330
+00:18:37.244 --> 00:18:39.898
+Higher correlation: dearer index protection.
+
+331
+00:18:39.898 --> 00:18:42.009
+And our numbers are right under it.
+
+332
+00:18:42.629 --> 00:18:43.491
+Your turn first.
+
+333
+00:18:43.491 --> 00:18:47.585
+Have a go with these numbers, then press play and we will check it together.
+
+334
+00:18:50.705 --> 00:18:52.169
+Right, here's how I'd work it.
+
+335
+00:18:52.989 --> 00:18:57.127
+First, higher correlation means defaults are more likely to come together.
+
+336
+00:18:57.747 --> 00:19:00.908
+Then, losses that arrive in clusters cannot be
+
+337
+00:19:00.908 --> 00:19:04.068
+diversified away, so protection is worth more.
+
+338
+00:19:04.068 --> 00:19:04.687
+It rises.
+
+339
+00:19:05.857 --> 00:19:07.090
+Which one would you pick?
+
+340
+00:19:07.090 --> 00:19:08.719
+Let us check each option in turn.
+
+341
+00:19:10.539 --> 00:19:14.279
+A is incorrect because higher correlation makes clustered losses
+
+342
+00:19:14.279 --> 00:19:17.786
+more likely, which makes protection more valuable, not less.
+
+343
+00:19:18.406 --> 00:19:21.519
+B is incorrect because the curriculum’s rule is that
+
+344
+00:19:21.519 --> 00:19:24.691
+correlation does change the cost of index protection.
+
+345
+00:19:25.311 --> 00:19:29.459
+C is correct because when defaults are more likely to come together,
+
+346
+00:19:29.459 --> 00:19:33.302
+the risk cannot be diversified, so index protection costs more.
+
+347
+00:19:33.922 --> 00:19:35.192
+So the answer is C.
+
+348
+00:19:35.812 --> 00:19:39.271
+Remember it: Defaults in clusters can’t be diversified.
+
+349
+00:19:39.891 --> 00:19:41.340
+Time: 15 seconds.
+
+350
+00:19:43.110 --> 00:19:43.917
+Question 8.
+
+351
+00:19:43.917 --> 00:19:46.999
+Which of Avonmore’s statements is correct?
+
+352
+00:19:46.999 --> 00:19:48.466
+A, Statement 1 only.
+
+353
+00:19:48.466 --> 00:19:49.934
+B, Statement 2 only.
+
+354
+00:19:49.934 --> 00:19:51.328
+C, Both statements.
+
+355
+00:19:51.948 --> 00:19:53.833
+So what is it really asking?
+
+356
+00:19:53.833 --> 00:19:55.785
+How is an index CDS weighted?
+
+357
+00:19:55.785 --> 00:19:58.073
+And what does a tranche CDS cover?
+
+358
+00:19:58.693 --> 00:19:59.838
+Where do we look?
+
+359
+00:19:59.838 --> 00:20:01.118
+Paragraphs 5 and 6.
+
+360
+00:20:01.738 --> 00:20:03.343
+So, what we need from the case.
+
+361
+00:20:03.963 --> 00:20:07.808
+Statement 1: weighted by debt outstanding, from paragraph 5.
+
+362
+00:20:08.428 --> 00:20:11.918
+Statement 2: tranche covers set levels, from paragraph 6.
+
+363
+00:20:13.088 --> 00:20:13.660
+The rule.
+
+364
+00:20:13.660 --> 00:20:15.186
+Index: equally weighted.
+
+365
+00:20:15.186 --> 00:20:17.411
+Tranche: losses between set levels.
+
+366
+00:20:17.411 --> 00:20:19.636
+And our numbers are right under it.
+
+367
+00:20:20.256 --> 00:20:21.118
+Your turn first.
+
+368
+00:20:21.118 --> 00:20:25.213
+Have a go with these numbers, then press play and we will check it together.
+
+369
+00:20:28.333 --> 00:20:29.796
+Right, here's how I'd work it.
+
+370
+00:20:30.616 --> 00:20:37.422
+First, Statement 1: every name in an index CDS has the same weight: one in 125 here.
+
+371
+00:20:37.422 --> 00:20:38.232
+Incorrect.
+
+372
+00:20:38.852 --> 00:20:42.270
+Then, Statement 2: a tranche CDS covers a slice
+
+373
+00:20:42.270 --> 00:20:45.542
+of the basket’s losses, such as the first 3%.
+
+374
+00:20:45.542 --> 00:20:46.124
+Correct.
+
+375
+00:20:47.294 --> 00:20:48.528
+Which one would you pick?
+
+376
+00:20:48.528 --> 00:20:50.156
+Let us check each option in turn.
+
+377
+00:20:51.976 --> 00:20:54.920
+A is incorrect because Statement 1 is wrong:
+
+378
+00:20:54.920 --> 00:20:59.669
+index CDS names are equally weighted, not weighted by debt outstanding.
+
+379
+00:21:00.289 --> 00:21:03.806
+B is correct because index names are equally weighted,
+
+380
+00:21:03.806 --> 00:21:07.584
+while a tranche CDS covers only losses between set levels.
+
+381
+00:21:08.204 --> 00:21:10.719
+C is incorrect because Statement 1 is wrong.
+
+382
+00:21:11.339 --> 00:21:12.643
+So the answer is B.
+
+383
+00:21:13.263 --> 00:21:16.848
+Remember it: Equal weights in the index; slices in a tranche.
+
+384
+00:21:17.468 --> 00:21:18.827
+Time: 30 seconds.
+
+385
+00:21:19.447 --> 00:21:20.420
+Still unsure?
+
+386
+00:21:20.420 --> 00:21:25.135
+Rewatch the CDS lesson on what a CDS is, single-name and index.
+
+387
+00:21:26.905 --> 00:21:27.691
+That's case 2.
+
+388
+00:21:27.691 --> 00:21:29.545
+Check your answers against these.
+
+389
+00:21:30.165 --> 00:21:31.695
+Here is what this case trained.
+
+390
+00:21:33.865 --> 00:21:36.106
+Long the CDS is short the credit.
+
+391
+00:21:36.106 --> 00:21:40.997
+The buyer gains when spreads widen; the seller is long credit, unfunded.
+
+392
+00:21:41.617 --> 00:21:43.598
+Same rank or better is covered.
+
+393
+00:21:43.598 --> 00:21:46.345
+Debt below the reference obligation is not.
+
+394
+00:21:46.965 --> 00:21:48.565
+1 for good, 5 for junk.
+
+395
+00:21:48.565 --> 00:21:50.929
+Paid quarterly, on standard dates.
+
+396
+00:21:51.549 --> 00:21:53.510
+One name, one share, one fewer.
+
+397
+00:21:53.510 --> 00:21:56.864
+And higher correlation makes index protection dearer.
+
+398
+00:21:57.484 --> 00:22:00.385
+Next: LOS 2, credit events and settlement.

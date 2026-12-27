@@ -1,0 +1,397 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.812
+These are practice questions on credit default swaps, with brand new numbers.
+
+2
+00:00:04.812 --> 00:00:08.833
+Each one stands on its own, and the routine is the same as always.
+
+3
+00:00:09.453 --> 00:00:11.281
+Answer before you see anything.
+
+4
+00:00:11.281 --> 00:00:12.636
+Name the pattern first.
+
+5
+00:00:12.636 --> 00:00:13.874
+Say how sure you are.
+
+6
+00:00:13.874 --> 00:00:16.467
+And learn the trap behind each wrong answer.
+
+7
+00:00:17.087 --> 00:00:18.610
+Five quick ones to start.
+
+8
+00:00:19.980 --> 00:00:20.915
+Question one.
+
+9
+00:00:20.915 --> 00:00:26.962
+A pension fund owns bonds issued by Lorne Water, and buys C D S protection on Lorne.
+
+10
+00:00:26.962 --> 00:00:29.698
+The fund's C D S position, on its own,
+
+11
+00:00:29.698 --> 00:00:33.298
+is best described as: A, long Lorne's credit risk.
+
+12
+00:00:33.298 --> 00:00:35.385
+B, short Lorne's credit risk.
+
+13
+00:00:35.385 --> 00:00:38.049
+Or C, neutral to Lorne's credit risk.
+
+14
+00:00:38.669 --> 00:00:40.745
+First, what type of question is this?
+
+15
+00:00:40.745 --> 00:00:41.698
+Name the pattern.
+
+16
+00:00:46.838 --> 00:00:50.026
+Now solve it, and say how sure you are: one, two or three.
+
+17
+00:00:57.816 --> 00:01:00.257
+This is the long or short credit pattern.
+
+18
+00:01:00.257 --> 00:01:03.592
+The protection buyer gains if Lorne's credit gets worse.
+
+19
+00:01:04.212 --> 00:01:07.421
+Gaining when credit worsens means being short credit.
+
+20
+00:01:07.421 --> 00:01:08.389
+The answer is B.
+
+21
+00:01:09.009 --> 00:01:12.059
+A mixes up long the C D S with long credit.
+
+22
+00:01:12.059 --> 00:01:17.449
+C is the trap for the whole portfolio: bonds plus C D S together are hedged,
+
+23
+00:01:17.449 --> 00:01:20.925
+but the question asks about the C D S on its own.
+
+24
+00:01:22.295 --> 00:01:23.171
+Question two.
+
+25
+00:01:23.171 --> 00:01:25.867
+An investor has sold twenty-five million
+
+26
+00:01:25.867 --> 00:01:28.967
+dollars of protection on a hundred-name index.
+
+27
+00:01:28.967 --> 00:01:32.674
+One name defaults, with a twenty percent recovery rate.
+
+28
+00:01:32.674 --> 00:01:36.246
+Her payment is closest to: A, fifty thousand dollars.
+
+29
+00:01:36.246 --> 00:01:37.863
+B, two hundred thousand.
+
+30
+00:01:37.863 --> 00:01:39.278
+Or C, twenty million.
+
+31
+00:01:39.898 --> 00:01:41.401
+What type of question is it?
+
+32
+00:01:46.541 --> 00:01:47.310
+Now solve it.
+
+33
+00:01:47.310 --> 00:01:48.316
+How sure are you?
+
+34
+00:01:58.106 --> 00:02:00.042
+This is the index payout pattern.
+
+35
+00:02:00.042 --> 00:02:03.033
+The seller only pays on the defaulted name's share.
+
+36
+00:02:03.653 --> 00:02:06.758
+Each name's share is twenty-five million over a hundred:
+
+37
+00:02:06.758 --> 00:02:08.477
+two hundred and fifty thousand.
+
+38
+00:02:09.097 --> 00:02:13.051
+She loses eighty percent of that: two hundred thousand dollars.
+
+39
+00:02:13.051 --> 00:02:14.055
+The answer is B.
+
+40
+00:02:14.055 --> 00:02:18.886
+The index carries on with a notional of twenty-four point seven five million.
+
+41
+00:02:19.506 --> 00:02:21.723
+A uses the twenty percent recovered.
+
+42
+00:02:21.723 --> 00:02:23.509
+C pays on the whole notional.
+
+43
+00:02:24.879 --> 00:02:25.918
+Question three.
+
+44
+00:02:25.918 --> 00:02:29.660
+A borrower has a constant hazard rate of five percent.
+
+45
+00:02:29.660 --> 00:02:34.997
+The probability that it survives four years is closest to: A, eighty percent.
+
+46
+00:02:34.997 --> 00:02:37.076
+B, eighty-one point four five.
+
+47
+00:02:37.076 --> 00:02:38.878
+Or C, four point two nine.
+
+48
+00:02:39.498 --> 00:02:41.000
+What type of question is it?
+
+49
+00:02:46.140 --> 00:02:46.909
+Now solve it.
+
+50
+00:02:46.909 --> 00:02:47.915
+How sure are you?
+
+51
+00:02:57.705 --> 00:03:00.938
+This is the survival pattern: one minus the hazard rate,
+
+52
+00:03:00.938 --> 00:03:03.016
+to the power of the number of years.
+
+53
+00:03:03.636 --> 00:03:06.333
+Surviving one year is nought point nine five.
+
+54
+00:03:06.953 --> 00:03:10.701
+Four years in a row is nought point nine five to the fourth:
+
+55
+00:03:10.701 --> 00:03:12.887
+eighty-one point four five percent.
+
+56
+00:03:12.887 --> 00:03:13.887
+The answer is B.
+
+57
+00:03:14.507 --> 00:03:18.238
+A subtracts four lots of five percent, but survival compounds.
+
+58
+00:03:18.238 --> 00:03:22.691
+C is the chance of defaulting in year four, which is a different question.
+
+59
+00:03:24.061 --> 00:03:25.000
+Question four.
+
+60
+00:03:25.000 --> 00:03:29.497
+A five-year investment-grade C D S has a credit spread of one point
+
+61
+00:03:29.497 --> 00:03:34.329
+seven five percent and an effective spread duration of four point eight.
+
+62
+00:03:34.329 --> 00:03:38.691
+Its price per hundred is closest to: A, ninety-six point four oh.
+
+63
+00:03:38.691 --> 00:03:40.771
+B, ninety-eight point two five.
+
+64
+00:03:40.771 --> 00:03:43.389
+Or C, a hundred and three point six oh.
+
+65
+00:03:44.009 --> 00:03:45.511
+What type of question is it?
+
+66
+00:03:50.651 --> 00:03:51.420
+Now solve it.
+
+67
+00:03:51.420 --> 00:03:52.426
+How sure are you?
+
+68
+00:04:04.216 --> 00:04:05.773
+This is upfront and price.
+
+69
+00:04:05.773 --> 00:04:07.987
+The question doesn't give the coupon,
+
+70
+00:04:07.987 --> 00:04:11.399
+so you need to know it: one percent for investment grade.
+
+71
+00:04:12.019 --> 00:04:14.927
+The upfront is one point seven five minus one,
+
+72
+00:04:14.927 --> 00:04:17.962
+times four point eight: three point six percent.
+
+73
+00:04:18.582 --> 00:04:23.021
+The price is a hundred minus three point six: ninety-six point four.
+
+74
+00:04:23.021 --> 00:04:24.066
+The answer is A.
+
+75
+00:04:24.686 --> 00:04:26.712
+B takes the spread off a hundred.
+
+76
+00:04:26.712 --> 00:04:30.028
+C adds the upfront, but the spread's above the coupon,
+
+77
+00:04:30.028 --> 00:04:33.161
+so the buyer pays and the price is below a hundred.
+
+78
+00:04:34.531 --> 00:04:35.501
+Question five.
+
+79
+00:04:35.501 --> 00:04:39.175
+Which of the following is least likely to be a credit
+
+80
+00:04:39.175 --> 00:04:42.919
+event under a standard North American corporate C D S?
+
+81
+00:04:42.919 --> 00:04:46.455
+A, failure to pay, once the grace period has ended.
+
+82
+00:04:46.455 --> 00:04:48.049
+B, a bankruptcy filing.
+
+83
+00:04:48.049 --> 00:04:50.406
+Or C, a restructuring of the debt.
+
+84
+00:04:51.026 --> 00:04:52.528
+What type of question is it?
+
+85
+00:04:57.668 --> 00:04:58.438
+Now solve it.
+
+86
+00:04:58.438 --> 00:04:59.444
+How sure are you?
+
+87
+00:05:07.234 --> 00:05:10.655
+This is the credit events pattern, with a regional twist.
+
+88
+00:05:10.655 --> 00:05:15.037
+The three credit events are bankruptcy, failure to pay and restructuring.
+
+89
+00:05:15.657 --> 00:05:20.639
+But standard North American corporate C D S usually leave restructuring out,
+
+90
+00:05:20.639 --> 00:05:24.704
+because American companies restructure through Chapter eleven.
+
+91
+00:05:24.704 --> 00:05:25.950
+So the answer is C.
+
+92
+00:05:26.570 --> 00:05:31.470
+Failure to pay counts once the grace period is over, and bankruptcy always counts.
+
+93
+00:05:32.840 --> 00:05:33.356
+To recap.
+
+94
+00:05:33.356 --> 00:05:37.489
+Buying protection makes you short credit, even when it's hedging a bond.
+
+95
+00:05:38.109 --> 00:05:42.377
+An index default pays on that name's share, times one minus recovery.
+
+96
+00:05:42.997 --> 00:05:45.698
+Survival is one minus h, to the power t,
+
+97
+00:05:45.698 --> 00:05:49.954
+and the upfront is the spread minus the coupon, times duration.
+
+98
+00:05:50.574 --> 00:05:54.576
+And North American C D S usually leave restructuring out.
+
+99
+00:05:54.576 --> 00:05:57.033
+Next up, practice two, an item set.
