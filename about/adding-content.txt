@@ -39,6 +39,9 @@ Adding a module that has been built
     Order inside each cat is the order the site shows them in.
  3. A new mixed or midpoint QBank goes in the top-level "mixed" list instead.
     Ethics sets go in the top-level "ethics" list: they show on every Ethics module and in Practice.
+    The current Ethics sets (Dec 2026) are qb/ethics2-sets1..8.html, 32 item sets with new firms; the
+    older sets were retired because they had been done. Titles containing "exam" keep the timer
+    running when the page is left; all other test pages pause it. Every timer can be paused by tapping it.
  4. Set "updated" to today's date. Commit the files and content.json together, then push.
 
 Videos
