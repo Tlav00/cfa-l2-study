@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ethics item sets 1</title>
+<meta name="claude:search" content="CFA Level II Ethics practice: Ethics item sets 1, in the official Level II item-set layout.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#ffffff,#141516);--ink:light-dark(#111111,#ececec);--mut:light-dark(#595959,#a9a9a9);--rule:light-dark(#1a1a1a,#cfcfcf);--line:light-dark(#9c9c9c,#575757);--pick:light-dark(#eef2f7,#222a33);--pickb:light-dark(#2b4c7e,#8fb3e8);--ok:light-dark(#0c6b3a,#72d39e);--okbg:light-dark(#e7f4ec,#15301f);--no:light-dark(#a3271c,#ff9b8f);--nobg:light-dark(#fbebe9,#3a1c19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Calibri,Carlito,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+body.noscroll{overflow:hidden}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:1240px;margin:0 auto}.doc{max-width:860px;margin:0 auto}
+h1,h2,h3{line-height:1.15;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pickb);outline-offset:2px}
+.scroll{overflow-x:auto}.m{color:var(--mut)}
+[hidden]{display:none!important}
+mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{padding-bottom:10px}
+.hd h1{font-size:clamp(26px,3.6vw,36px);font-weight:700;text-align:center;line-height:1.2}
+.rule{border:0;border-top:1.5px solid var(--rule);margin:14px 0 18px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;color:var(--mut);margin:0 0 14px;padding:0;list-style:none}
+.how p{margin:0 0 8px}
+.bar{position:sticky;top:0;z-index:30;background:var(--bg);border-block:1px solid var(--line)}
+.barin{display:flex;align-items:center;gap:10px;padding:6px max(5vw,16px)}
+#prog{flex:1 1 auto;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#timerbtn,.go{flex:none}
+@media(max-width:600px){#timerbtn,.go{padding:6px 12px;font-size:15px}}
+#timerbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+#timerbtn.on{border-color:var(--pickb);color:var(--pickb);font-variant-numeric:tabular-nums}
+#timerbtn.over{border-color:var(--no);color:var(--no)}
+@media(max-width:600px){.barin:has(#treset:not([hidden])) .aw{display:none}}
+#timerbtn .ti{display:none;vertical-align:-1px;margin-right:8px}#timerbtn.on .ti{display:inline-block;width:9px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor}#timerbtn.paused{border-color:var(--pickb);color:var(--pickb);background:var(--pick);font-variant-numeric:tabular-nums}#timerbtn.paused .ti{display:inline-block;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:10px solid currentColor}#treset{flex:none;background:none;border:0;color:var(--mut);text-decoration:underline;padding:8px 4px;min-height:44px;font:inherit}@media(max-width:600px){#timerbtn .lw,#timerbtn .pw{display:none}#treset{padding:8px 2px}}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+</style>
+<header class="band hd"><div class="doc">
+<h1>CFA Level II Practice<br>Item-Set Questions</h1>
+<hr class="rule">
+<ul class="facts"><li>Ethical and Professional Standards</li><li>4 item sets</li><li>16 questions</li><li>48 minutes at exam pace</li></ul>
+<div class="how">
+<p>Read each vignette, then choose A, B or C for every question. Nothing is marked until you submit at the end, and your answers stay in this browser until then.</p>
+<p class="m">To highlight, select words in a vignette, exhibit or question and tap <b>Highlight</b>; tap a highlight to remove it. On a wide screen the vignette stays beside its questions. On a phone, tap <b>Vignette</b> at the bottom of the screen to read it again.</p>
+</div>
+</div></header>
+<div class="bar"><div class="barin"><span id="prog" aria-live="polite">Answered 0 of 16</span><button type="button" id="timerbtn" title="Start a 48-minute timer"><span class="ti" aria-hidden="true"></span><span id="tt">Start timer</span></button><button type="button" id="treset" hidden>Reset</button><a class="go" id="golink" href="#submit">Submit</a></div></div>
+
+<style>
+.set{border-bottom:1px solid var(--line)}
+.setlbl{font-size:15px;font-weight:700;color:var(--mut);margin:0 0 12px}
+.topic{color:var(--mut);font-size:15.5px;line-height:1.35;margin:0 0 18px}
+.vig p{margin:0 0 14px}.vig ul{margin:0 0 14px;padding-left:1.4em}.vig li{margin:0 0 5px}
+.ex{margin:4px 0 20px}
+.ex figcaption{text-align:center;margin:0 0 6px}.ex figcaption b{display:block}
+.ex table{border-collapse:collapse;width:100%;font-size:15.5px}
+.ex th,.ex td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.ex th{font-weight:700}.ex .n{text-align:right;white-space:nowrap}.ex th.n{white-space:normal}.ex .tot td{font-weight:700}
+.qrule{border:0;border-top:1.5px solid var(--rule);margin:4px 0 22px}
+.q{margin:0 0 28px}
+.stem{margin:0 0 10px}.qn{font-weight:700;margin-right:6px}
+.opts{display:grid;gap:6px;margin-left:clamp(0px,2vw,22px)}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid transparent;border-radius:8px;min-height:44px;cursor:pointer}
+.opt:hover{background:var(--pick)}
+.opt input{margin:4px 0 0;width:18px;height:18px;flex:none;accent-color:var(--pickb)}
+.opt .L{font-weight:700;flex:none;width:1.5em}
+.opt.picked{background:var(--pick);border-color:var(--pickb)}
+.locked .opt{cursor:default}.locked .opt:hover{background:none}
+.locked .opt.picked{background:var(--pick)}
+.opt.is-ans{background:var(--okbg)!important;border-color:var(--ok)}
+.opt.is-wrong{background:var(--nobg)!important;border-color:var(--no)}
+.mk{margin:8px 0 0 clamp(0px,2vw,22px);font-weight:700}.mk.ok{color:var(--ok)}.mk.no{color:var(--no)}
+.casefab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+@media(min-width:1080px){.sgrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start}.ccol{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding-right:28px}.qcol{border-left:1.5px solid var(--rule);padding-left:28px}.qrule{display:none}.casefab{display:none!important}}
+@media(max-width:600px){.ex table{font-size:14px}.ex th,.ex td{padding:4px 6px}}
+</style>
+
+<section class="band set" id="set-1" data-set="1"><div class="w">
+<h2 class="setlbl">Item set 1 of 4</h2>
+<div class="sgrid"><div class="ccol" id="ccol-1"><div class="cin" id="cin-1">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 1 vignette" id="hb-1-c0">Kilnworth Infrastructure Credit (Kilnworth) is a London asset manager. In January, it launches the Kilnworth Clean Power Debt Fund, which makes senior secured loans to operating solar and wind projects in Africa and South Asia. Rufus Penhallow, Kilnworth's chief investment officer, asks Adaeze Nwankwo, CFA, to run the fund. Nwankwo has managed listed equity portfolios for nine years but has never worked on project finance loans.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c1">Before accepting, Nwankwo completes a two-week project finance modelling course and agrees with Penhallow that Dev Malhotra, a credit analyst who spent six years as a project finance lender, will build and run the cash flow models. She also arranges for an independent technical adviser to review each project's energy yield. She reviews every model with Malhotra before it goes to the investment committee and tells Penhallow she will not sign off any loan whose structure she does not understand.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c2">Kilnworth's parent company owns 20% of Sunvale Developments, which built several of the projects the fund plans to lend to. The fund's 60-page offering memorandum mentions the stake in a footnote to Annex 7, which sets out related-party matters in legal wording. When Tobias Rennert, a prospective investor from a pension scheme, asks Nwankwo whether the fund has any conflicts of interest, she refers him to Annex 7.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c3">Exhibit 1 shows extracts from the fund's pitch book, which Nwankwo uses with all prospective investors.</p><figure class="ex" data-hl data-hll="Item set 1, Exhibit 1" id="hb-1-x0"><figcaption><b>Exhibit 1</b>Extracts from the Kilnworth Clean Power Debt Fund pitch book</figcaption><div class="scroll"><table><thead><tr><th>Statement</th><th>Text</th></tr></thead><tbody><tr><td class="n">1</td><td>“We lend only to projects that have operated for at least 12 months, with loans sized to a minimum debt service coverage ratio of 1.30x.”</td></tr><tr><td class="n">2</td><td>“Fees: a management fee of 0.75% a year on committed capital.”</td></tr><tr><td class="n">3</td><td>“Tariffs in some markets are paid in local currency. Currency moves, grid curtailment and weaker wind or solar resource can all reduce project cash flows and the fund's returns.”</td></tr></tbody></table></div></figure><p data-hl data-hll="Item set 1 vignette" id="hb-1-c4">The fund also pays Kilnworth Monitoring Services, an affiliate, 0.20% of loans outstanding each year for portfolio monitoring. This fee is charged to the fund and appears only in the fund's audited annual accounts.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c5">In March, Penhallow tells Nwankwo that Sunvale has offered to pay her a personal fee of 0.10% of each loan the fund makes to a Sunvale project, as thanks for “bringing institutional capital to African renewables.” Penhallow says Kilnworth is happy to give its written consent.</p>
+</div></div></div><div class="qcol" id="qcol-1"><hr class="qrule">
+<div class="q" id="q-1" data-n="1" data-set="1">
+<p class="stem" data-hl data-hll="Question 1" id="hb-1-s1"><span class="qn">1.</span>In taking on the fund, did Nwankwo most likely violate Standard I(E) Competence?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s1"><label class="opt" id="o-1-0"><input type="radio" name="q1" id="r1a" value="0"><span class="L">A.</span><span class="ot">No.</span></label><label class="opt" id="o-1-1"><input type="radio" name="q1" id="r1b" value="1"><span class="L">B.</span><span class="ot">Yes, because she had no project finance experience when she accepted the role.</span></label><label class="opt" id="o-1-2"><input type="radio" name="q1" id="r1c" value="2"><span class="L">C.</span><span class="ot">Yes, because she relies on Malhotra and an outside adviser for parts of the analysis.</span></label></div>
+<p class="mk" id="mk-1" hidden></p></div>
+<div class="q" id="q-2" data-n="2" data-set="1">
+<p class="stem" data-hl data-hll="Question 2" id="hb-1-s2"><span class="qn">2.</span>Is the fund's disclosure of the Sunvale stake consistent with Standard VI(A) Avoid or Disclose Conflicts?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s2"><label class="opt" id="o-2-0"><input type="radio" name="q2" id="r2a" value="0"><span class="L">A.</span><span class="ot">Yes, because the stake is disclosed in writing in the offering memorandum.</span></label><label class="opt" id="o-2-1"><input type="radio" name="q2" id="r2b" value="1"><span class="L">B.</span><span class="ot">No, because the fund must avoid lending to Sunvale projects.</span></label><label class="opt" id="o-2-2"><input type="radio" name="q2" id="r2c" value="2"><span class="L">C.</span><span class="ot">No, because the disclosure is not prominent or written in plain language.</span></label></div>
+<p class="mk" id="mk-2" hidden></p></div>
+<div class="q" id="q-3" data-n="3" data-set="1">
+<p class="stem" data-hl data-hll="Question 3" id="hb-1-s3"><span class="qn">3.</span>Which statement in Exhibit 1 is least consistent with Standard V(B) Communication with Clients and Prospective Clients?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s3"><label class="opt" id="o-3-0"><input type="radio" name="q3" id="r3a" value="0"><span class="L">A.</span><span class="ot">Statement 1</span></label><label class="opt" id="o-3-1"><input type="radio" name="q3" id="r3b" value="1"><span class="L">B.</span><span class="ot">Statement 2</span></label><label class="opt" id="o-3-2"><input type="radio" name="q3" id="r3c" value="2"><span class="L">C.</span><span class="ot">Statement 3</span></label></div>
+<p class="mk" id="mk-3" hidden></p></div>
+<div class="q" id="q-4" data-n="4" data-set="1">
+<p class="stem" data-hl data-hll="Question 4" id="hb-1-s4"><span class="qn">4.</span>To comply with the Code and Standards, Nwankwo's best response to Sunvale's offer is to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s4"><label class="opt" id="o-4-0"><input type="radio" name="q4" id="r4a" value="0"><span class="L">A.</span><span class="ot">accept the fee, because Kilnworth will give written consent.</span></label><label class="opt" id="o-4-1"><input type="radio" name="q4" id="r4b" value="1"><span class="L">B.</span><span class="ot">accept the fee and disclose it to the fund's investors.</span></label><label class="opt" id="o-4-2"><input type="radio" name="q4" id="r4c" value="2"><span class="L">C.</span><span class="ot">decline the fee.</span></label></div>
+<p class="mk" id="mk-4" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-2" data-set="2"><div class="w">
+<h2 class="setlbl">Item set 2 of 4</h2>
+<div class="sgrid"><div class="ccol" id="ccol-2"><div class="cin" id="cin-2">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 2 vignette" id="hb-2-c0">Wen Jie Koh, CFA, is a retail analyst at Haldane Morrow Securities (Haldane), a broker in Singapore. She covers Orchid Bay Retail, a listed chain of 300 convenience stores. Haldane subscribes to a data service that sells anonymised card-spending data from a payments app. The app's terms allow the sale of anonymised data, and the service is sold on the same terms to any investor who pays the subscription. The data covers about 3% of Orchid Bay's transactions, and the provider warns that weekly figures are noisy.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c1">In the last week of the quarter, the card data shows Orchid Bay's same-store spending down 6% on the year. Koh combines this with her own visits to 40 stores, which show empty shelves in a third of them, and with a trade-press report that one of Orchid Bay's main suppliers has stopped shipping because of unpaid invoices. She concludes that Orchid Bay will miss its sales guidance and cuts her rating from Buy to Sell.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c2">Two days before the rating change, Koh has dinner with Kenneth Lau, Orchid Bay's chief financial officer, at an industry conference. Lau tells her that the company's lenders have agreed to waive a covenant breach, which will be announced with the quarterly results in three weeks. Koh does not include this in her report and does not mention it to anyone at Haldane.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c3">Farah Iskandar, CFA, is Haldane's head of equities and supervises both research and sales. Haldane's policy is to publish rating changes on its client portal at 7:00 a.m. and email them at the same time to every client who has asked for coverage of the sector. Gideon Tan, a Haldane salesperson and a Level III candidate in the CFA Program, reads Koh's draft report the evening before publication and calls his three largest hedge fund clients to say, “I'd be cautious on Orchid Bay tomorrow morning.” Iskandar learns of the calls the next day.</p>
+</div></div></div><div class="qcol" id="qcol-2"><hr class="qrule">
+<div class="q" id="q-5" data-n="5" data-set="2">
+<p class="stem" data-hl data-hll="Question 5" id="hb-2-s5"><span class="qn">5.</span>In cutting her rating to Sell, did Koh most likely violate Standard II(A) Material Nonpublic Information?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s5"><label class="opt" id="o-5-0"><input type="radio" name="q5" id="r5a" value="0"><span class="L">A.</span><span class="ot">No.</span></label><label class="opt" id="o-5-1"><input type="radio" name="q5" id="r5b" value="1"><span class="L">B.</span><span class="ot">Yes, because the card data is not freely available to all investors.</span></label><label class="opt" id="o-5-2"><input type="radio" name="q5" id="r5c" value="2"><span class="L">C.</span><span class="ot">Yes, because her conclusion that the company will miss guidance is material and was not public.</span></label></div>
+<p class="mk" id="mk-5" hidden></p></div>
+<div class="q" id="q-6" data-n="6" data-set="2">
+<p class="stem" data-hl data-hll="Question 6" id="hb-2-s6"><span class="qn">6.</span>Regarding the information Lau gave her at dinner, Koh's most appropriate action is to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s6"><label class="opt" id="o-6-0"><input type="radio" name="q6" id="r6a" value="0"><span class="L">A.</span><span class="ot">use it in her report, because it supports a less negative view of Orchid Bay.</span></label><label class="opt" id="o-6-1"><input type="radio" name="q6" id="r6b" value="1"><span class="L">B.</span><span class="ot">pass it to Iskandar so that Haldane can decide whether the rating should change.</span></label><label class="opt" id="o-6-2"><input type="radio" name="q6" id="r6c" value="2"><span class="L">C.</span><span class="ot">not act on it, and encourage Orchid Bay to make it public.</span></label></div>
+<p class="mk" id="mk-6" hidden></p></div>
+<div class="q" id="q-7" data-n="7" data-set="2">
+<p class="stem" data-hl data-hll="Question 7" id="hb-2-s7"><span class="qn">7.</span>By making the three calls, did Tan violate Standard III(B) Fair Dealing?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s7"><label class="opt" id="o-7-0"><input type="radio" name="q7" id="r7a" value="0"><span class="L">A.</span><span class="ot">Yes, because he gave some clients advance notice of a rating change.</span></label><label class="opt" id="o-7-1"><input type="radio" name="q7" id="r7b" value="1"><span class="L">B.</span><span class="ot">No, because he did not reveal Koh's new rating.</span></label><label class="opt" id="o-7-2"><input type="radio" name="q7" id="r7c" value="2"><span class="L">C.</span><span class="ot">No, because the three clients are Haldane's largest and most active in the sector.</span></label></div>
+<p class="mk" id="mk-7" hidden></p></div>
+<div class="q" id="q-8" data-n="8" data-set="2">
+<p class="stem" data-hl data-hll="Question 8" id="hb-2-s8"><span class="qn">8.</span>When Iskandar learns of Tan's calls, her most appropriate action under Standard IV(C) Responsibilities of Supervisors is to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s8"><label class="opt" id="o-8-0"><input type="radio" name="q8" id="r8a" value="0"><span class="L">A.</span><span class="ot">remind Tan of the policy and rely on him not to do it again.</span></label><label class="opt" id="o-8-1"><input type="radio" name="q8" id="r8b" value="1"><span class="L">B.</span><span class="ot">promptly investigate, and limit or closely monitor Tan's activities while she does.</span></label><label class="opt" id="o-8-2"><input type="radio" name="q8" id="r8c" value="2"><span class="L">C.</span><span class="ot">report Tan to the CFA Institute Professional Conduct Program before taking any internal action.</span></label></div>
+<p class="mk" id="mk-8" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-3" data-set="3"><div class="w">
+<h2 class="setlbl">Item set 3 of 4</h2>
+<div class="sgrid"><div class="ccol" id="ccol-3"><div class="cin" id="cin-3">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 3 vignette" id="hb-3-c0">Benedict Oyelaran, CFA, is a discretionary portfolio manager at Quarry Hill Wealth Partners (Quarry Hill) in Leeds. His 60 client accounts include one for his mother, Comfort Oyelaran, who pays Quarry Hill's standard fees and in whose account he has no financial interest. He also has a joint account at the firm with his wife. Quarry Hill's policy treats employees' own and joint accounts as personal accounts, which must be pre-cleared and may trade only after client orders in the same security are complete.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c1">In May, Quarry Hill is allocated 40,000 shares in the oversubscribed initial public offering of Northdown Robotics. Oyelaran decides the shares are suitable for 25 of his accounts, including his mother's account and the joint account. He allocates the 40,000 shares pro rata across the 23 client accounts other than his mother's and the joint account, telling compliance that “family shouldn't get hot issues.”</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c2">After the listing, Oyelaran buys Northdown shares in the market for 12 client accounts over two days. He plans to buy Northdown for four more client accounts the following week, when cash from maturing bonds arrives in those accounts. On the afternoon of the second day, after all the client orders placed so far are filled, he pre-clears and buys 1,000 shares for the joint account.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c3">In June, Hilary Strode, a 74-year-old client whose investment policy statement sets a low risk tolerance and a need for steady income, asks Oyelaran to buy £15,000 of shares in a speculative mining company her nephew has recommended. Her portfolio is worth £1.2 million. Oyelaran tells her the shares are unsuitable for her objectives and explains why, but she insists. He places the order and records the conversation in her file.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c4">In September, a client who runs a property business tells Oyelaran she will give him two tickets to a tennis final, worth about £2,000, if her portfolio beats its benchmark this year. The same day, Oyelaran emails his line manager, who is authorised under Quarry Hill's policy to approve such matters, describing the offer and its value. She replies approving it.</p>
+</div></div></div><div class="qcol" id="qcol-3"><hr class="qrule">
+<div class="q" id="q-9" data-n="9" data-set="3">
+<p class="stem" data-hl data-hll="Question 9" id="hb-3-s9"><span class="qn">9.</span>In allocating the Northdown Robotics IPO shares, Oyelaran most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s9"><label class="opt" id="o-9-0"><input type="radio" name="q9" id="r9a" value="0"><span class="L">A.</span><span class="ot">complied with the Standards.</span></label><label class="opt" id="o-9-1"><input type="radio" name="q9" id="r9b" value="1"><span class="L">B.</span><span class="ot">violated the Standards by excluding his mother's account.</span></label><label class="opt" id="o-9-2"><input type="radio" name="q9" id="r9c" value="2"><span class="L">C.</span><span class="ot">violated the Standards by excluding the joint account.</span></label></div>
+<p class="mk" id="mk-9" hidden></p></div>
+<div class="q" id="q-10" data-n="10" data-set="3">
+<p class="stem" data-hl data-hll="Question 10" id="hb-3-s10"><span class="qn">10.</span>In placing Strode's order for the mining shares, did Oyelaran violate Standard III(C) Suitability?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s10"><label class="opt" id="o-10-0"><input type="radio" name="q10" id="r10a" value="0"><span class="L">A.</span><span class="ot">No.</span></label><label class="opt" id="o-10-1"><input type="radio" name="q10" id="r10b" value="1"><span class="L">B.</span><span class="ot">Yes, because he carried out a trade he believed was unsuitable.</span></label><label class="opt" id="o-10-2"><input type="radio" name="q10" id="r10c" value="2"><span class="L">C.</span><span class="ot">Yes, because he should first have had Strode update her investment policy statement.</span></label></div>
+<p class="mk" id="mk-10" hidden></p></div>
+<div class="q" id="q-11" data-n="11" data-set="3">
+<p class="stem" data-hl data-hll="Question 11" id="hb-3-s11"><span class="qn">11.</span>Regarding the tennis tickets, Oyelaran:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s11"><label class="opt" id="o-11-0"><input type="radio" name="q11" id="r11a" value="0"><span class="L">A.</span><span class="ot">violated Standard IV(B), because benefits that depend on performance must be refused.</span></label><label class="opt" id="o-11-1"><input type="radio" name="q11" id="r11b" value="1"><span class="L">B.</span><span class="ot">complied with the Standards.</span></label><label class="opt" id="o-11-2"><input type="radio" name="q11" id="r11c" value="2"><span class="L">C.</span><span class="ot">violated Standard I(B), because accepting a gift from a client compromises his independence.</span></label></div>
+<p class="mk" id="mk-11" hidden></p></div>
+<div class="q" id="q-12" data-n="12" data-set="3">
+<p class="stem" data-hl data-hll="Question 12" id="hb-3-s12"><span class="qn">12.</span>Is the 1,000-share purchase for the joint account consistent with Standard VI(B) Priority of Transactions?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s12"><label class="opt" id="o-12-0"><input type="radio" name="q12" id="r12a" value="0"><span class="L">A.</span><span class="ot">No, because Oyelaran knew more client purchases of Northdown were coming.</span></label><label class="opt" id="o-12-1"><input type="radio" name="q12" id="r12b" value="1"><span class="L">B.</span><span class="ot">Yes, because all the client orders placed so far had been filled and the trade was pre-cleared.</span></label><label class="opt" id="o-12-2"><input type="radio" name="q12" id="r12c" value="2"><span class="L">C.</span><span class="ot">No, because a personal account may not hold a security that clients also hold.</span></label></div>
+<p class="mk" id="mk-12" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-4" data-set="4"><div class="w">
+<h2 class="setlbl">Item set 4 of 4</h2>
+<div class="sgrid"><div class="ccol" id="ccol-4"><div class="cin" id="cin-4">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 4 vignette" id="hb-4-c0">Imogen Wardle, CFA, has managed the Global Credit strategy at Cresswell Banner Investors (Cresswell) for seven years. Her employment contract has no non-compete or non-solicitation clause. In February, she decides to leave and set up her own firm, Wardle Ashby Capital, with Raj Ashby, a Cresswell analyst who is not a CFA Institute member.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c1">While still at Cresswell, Wardle registers the new company, signs an office lease and interviews compliance providers in the evenings. She also asks Cresswell's IT team for a file of the strategy's monthly returns and holdings since launch, saying she needs it for a client review, and emails the file to her personal address. Over lunch, she tells two Cresswell clients that she is “planning something of my own” and would “love to keep working with them.”</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c2">Wardle resigns on 1 April. In May, she phones former clients whose names and contact details she remembers. Wardle Ashby's pitch book, which Wardle wrote, shows a seven-year track record headed “Wardle Ashby Global Credit: Composite Returns,” using the Cresswell figures she emailed to herself. A footnote reads, “Includes performance achieved by the portfolio manager at a previous firm.” Wardle Ashby has no other records supporting the returns.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c3">The pitch book's team page reads: “Imogen Wardle, CFA, is a CFA charterholder and passed all three levels of the CFA Program on the first attempt. Raj Ashby is a CFA Level III candidate.” Ashby passed Level II in 2025 and has not registered for Level III.</p>
+</div></div></div><div class="qcol" id="qcol-4"><hr class="qrule">
+<div class="q" id="q-13" data-n="13" data-set="4">
+<p class="stem" data-hl data-hll="Question 13" id="hb-4-s13"><span class="qn">13.</span>Before she resigned, which of Wardle's actions violated Standard IV(A) Loyalty?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s13"><label class="opt" id="o-13-0"><input type="radio" name="q13" id="r13a" value="0"><span class="L">A.</span><span class="ot">Emailing herself the returns and holdings file only.</span></label><label class="opt" id="o-13-1"><input type="radio" name="q13" id="r13b" value="1"><span class="L">B.</span><span class="ot">Talking to the two Cresswell clients about her plans only.</span></label><label class="opt" id="o-13-2"><input type="radio" name="q13" id="r13c" value="2"><span class="L">C.</span><span class="ot">Both.</span></label></div>
+<p class="mk" id="mk-13" hidden></p></div>
+<div class="q" id="q-14" data-n="14" data-set="4">
+<p class="stem" data-hl data-hll="Question 14" id="hb-4-s14"><span class="qn">14.</span>Wardle's phone calls to former clients in May are:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s14"><label class="opt" id="o-14-0"><input type="radio" name="q14" id="r14a" value="0"><span class="L">A.</span><span class="ot">a violation, because she must wait until Cresswell has told its clients she has left.</span></label><label class="opt" id="o-14-1"><input type="radio" name="q14" id="r14b" value="1"><span class="L">B.</span><span class="ot">a violation, because client names she learnt at Cresswell are confidential information.</span></label><label class="opt" id="o-14-2"><input type="radio" name="q14" id="r14c" value="2"><span class="L">C.</span><span class="ot">consistent with the Standards.</span></label></div>
+<p class="mk" id="mk-14" hidden></p></div>
+<div class="q" id="q-15" data-n="15" data-set="4">
+<p class="stem" data-hl data-hll="Question 15" id="hb-4-s15"><span class="qn">15.</span>Is the track record in Wardle Ashby's pitch book consistent with Standard III(D) Performance Presentation?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s15"><label class="opt" id="o-15-0"><input type="radio" name="q15" id="r15a" value="0"><span class="L">A.</span><span class="ot">Yes, because the footnote discloses that the returns were achieved at a previous firm.</span></label><label class="opt" id="o-15-1"><input type="radio" name="q15" id="r15b" value="1"><span class="L">B.</span><span class="ot">No, because it presents Cresswell's returns as Wardle Ashby's composite and the firm has no records supporting them.</span></label><label class="opt" id="o-15-2"><input type="radio" name="q15" id="r15c" value="2"><span class="L">C.</span><span class="ot">No, because performance achieved at a previous firm can never be shown.</span></label></div>
+<p class="mk" id="mk-15" hidden></p></div>
+<div class="q" id="q-16" data-n="16" data-set="4">
+<p class="stem" data-hl data-hll="Question 16" id="hb-4-s16"><span class="qn">16.</span>Does the team page, which Wardle wrote, violate Standard VII(B) Reference to CFA Institute, the CFA Designation, and the CFA Program?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s16"><label class="opt" id="o-16-0"><input type="radio" name="q16" id="r16a" value="0"><span class="L">A.</span><span class="ot">Yes, the statement about Ashby only.</span></label><label class="opt" id="o-16-1"><input type="radio" name="q16" id="r16b" value="1"><span class="L">B.</span><span class="ot">No.</span></label><label class="opt" id="o-16-2"><input type="radio" name="q16" id="r16c" value="2"><span class="L">C.</span><span class="ot">Yes, both statements.</span></label></div>
+<p class="mk" id="mk-16" hidden></p></div>
+</div></div></div></section>
+<style>
+.subsec .doc{text-align:left}
+.sbtns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+#submitbtn{background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:14px 26px;min-height:52px;font-weight:700;font-size:17px}
+#submitbtn.warn{background:var(--no);color:#fff}
+#restartbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;color:var(--mut)}
+</style>
+<section class="band subsec" id="submit"><div class="doc">
+<h2>End of test</h2>
+<p id="submitmsg">When you have answered all 16 questions, submit. Your score and the answers appear below once you do.</p>
+<div class="sbtns"><button type="button" id="submitbtn">Submit all answers</button><button type="button" id="restartbtn" hidden>Clear my answers and start again</button></div>
+</div></section>
+<style>
+#results{border-top:1.5px solid var(--rule)}
+#results h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}
+.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.big{font-size:clamp(44px,7vw,60px);font-weight:700;line-height:1}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,160px) 3em;gap:12px;align-items:center;margin:6px 0}
+.tr{height:10px;background:var(--pick);border-radius:999px;overflow:hidden}.fl{height:100%;background:var(--ok)}
+.kh{margin-top:34px!important}
+.ka{border-top:1px solid var(--line);padding:18px 0 8px}
+.ka p{margin:0 0 10px}
+.kopt{display:flex;gap:8px;margin:0 0 4px clamp(0px,2vw,22px)}
+.kopt .L{font-weight:700;flex:none;width:1.5em}
+.kopt.ok{color:var(--ok);font-weight:700}.kopt.no{color:var(--no)}
+.tag{font-size:13px;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 8px;margin-left:8px;white-space:nowrap}
+.ans{margin-top:12px!important}
+.calc{border-collapse:collapse;margin:2px 0 12px;font-size:15.5px;width:100%;max-width:680px}
+.calc td{border:1px solid var(--line);padding:5px 10px;vertical-align:top}.calc td+td{text-align:right}
+.keys{font-size:15px}
+.copy{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+#copybtn{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700}
+#copytext{width:100%;margin-top:10px;padding:10px;font:14px/1.45 Consolas,ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.hls{margin-top:26px}.hls ul{padding-left:20px}.hls li{margin:6px 0}
+.hltool{position:fixed;z-index:70;left:0;top:0}
+.hltool button{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap}
+.shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4)}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.shhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.shhead p{margin:0;font-weight:700}
+#sheetx{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+.shbody{overflow:auto;overscroll-behavior:contain;padding:14px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+</style>
+<section class="band" id="results" hidden><div class="doc">
+<h2>Your results</h2>
+<p class="score"><span class="big" id="score"></span><span id="pct" class="m"></span></p>
+<div id="bysets"></div>
+<h2 class="kh">Answers to the item-set questions</h2>
+<div id="key"></div>
+<div class="copy"><button type="button" id="copybtn">Copy my results for Claude</button><span id="copymsg" class="m" aria-live="polite"></span></div>
+<textarea id="copytext" rows="9" hidden aria-label="Your results as text"></textarea>
+<div class="hls"><h3>Your highlights</h3><ul id="hllist"></ul></div>
+</div></section>
+<div class="hltool" id="hltool" hidden><button type="button" id="hlbtn">Highlight</button></div>
+<button type="button" class="casefab" id="casefab" hidden aria-haspopup="dialog">Vignette</button>
+<div class="shade" id="shade" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+<div class="shhead"><p id="sheett">Vignette</p><button type="button" id="sheetx">Close</button></div>
+<div class="shbody" id="shbody"></div>
+</div>
+
+<script>
+{
+
+const ENC = 'eyJ0aXRsZSI6ICJFdGhpY3MgaXRlbSBzZXRzIDEiLCAic2V0cyI6IFt7Im5hbWUiOiAiS2lsbndvcnRoIEluZnJhc3RydWN0dXJlIENyZWRpdCIsICJxcyI6IFsxLCAyLCAzLCA0XX0sIHsibmFtZSI6ICJIYWxkYW5lIE1vcnJvdyBTZWN1cml0aWVzIiwgInFzIjogWzUsIDYsIDcsIDhdfSwgeyJuYW1lIjogIlF1YXJyeSBIaWxsIFdlYWx0aCBQYXJ0bmVycyIsICJxcyI6IFs5LCAxMCwgMTEsIDEyXX0sIHsibmFtZSI6ICJDcmVzc3dlbGwgQmFubmVyIEludmVzdG9ycyIsICJxcyI6IFsxMywgMTQsIDE1LCAxNl19XSwgInFzIjogeyIxIjogeyJhbnMiOiAwLCAidGFnIjogIkkoRSkgQ29tcGV0ZW5jZSIsICJ0cmFwcyI6IFsiIiwgIlRob3VnaHQgZXhwZXJpZW5jZSB3YXMgcmVxdWlyZWQiLCAiVGhvdWdodCB1c2luZyBleHBlcnRzIGJyZWFrcyBpdCJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBTdGFuZGFyZCBJKEUpIHJlcXVpcmVzIG1lbWJlcnMgdG8gYWN0IHdpdGgsIGFuZCBrZWVwLCB0aGUgY29tcGV0ZW5jZSB0aGVpciByb2xlIG5lZWRzLCBub3QgdG8gaGF2ZSBldmVyeSBza2lsbCBvbiBkYXkgb25lLiBOd2Fua3dvIGJ1aWx0IHRoZSBrbm93bGVkZ2Ugc2hlIG5lZWRlZCB0aHJvdWdoIHRoZSBjb3Vyc2UsIHB1dCBhbiBleHBlcmllbmNlZCBsZW5kZXIgb24gdGhlIG1vZGVsbGluZywgaGlyZWQgYSB0ZWNobmljYWwgYWR2aXNlciBhbmQgcmV2aWV3cyBldmVyeSBtb2RlbCBoZXJzZWxmLCBzbyBzaGUgY2FuIGNhcnJ5IG91dCB0aGUgcm9sZSBjb21wZXRlbnRseS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBhIGxhY2sgb2YgcGFzdCBleHBlcmllbmNlIGlzIG5vdCBhIHZpb2xhdGlvbiBvbiBpdHMgb3duLiBUaGUgU3RhbmRhcmQgaXMgYWJvdXQgaGF2aW5nIHRoZSBjb21wZXRlbmNlIHdoZW4gc2hlIGFjdHMsIGFuZCBzaGUgdG9vayByZWFzb25hYmxlIHN0ZXBzIHRvIGdhaW4gaXQgYmVmb3JlIHNoZSBzdGFydGVkLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIHJlbHlpbmcgb24gcXVhbGlmaWVkIGNvbGxlYWd1ZXMgYW5kIG91dHNpZGUgZXhwZXJ0cyBpcyBhIG5vcm1hbCB3YXkgdG8gY292ZXIgZ2FwcywgcHJvdmlkZWQgc2hlIHVuZGVyc3RhbmRzIGFuZCByZXZpZXdzIHRoZWlyIHdvcmssIHdoaWNoIHNoZSBkb2VzLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjIiOiB7ImFucyI6IDIsICJ0YWciOiAiVkkoQSkgQXZvaWQgb3IgRGlzY2xvc2UgQ29uZmxpY3RzIiwgInRyYXBzIjogWyJUaG91Z2h0IHdyaXR0ZW4gbWVhbnQgZW5vdWdoIiwgIlRob3VnaHQgYXZvaWRpbmcgaXMgcmVxdWlyZWQiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgYmVpbmcgaW4gd3JpdGluZyBzb21ld2hlcmUgaW4gdGhlIGRvY3VtZW50cyBpcyBub3QgZW5vdWdoLiBUaGUgZGlzY2xvc3VyZSBoYXMgdG8gYmUgcHJvbWluZW50IGFuZCBjbGVhciwgYW5kIGEgZm9vdG5vdGUgaW4gYW4gYW5uZXggd3JpdHRlbiBpbiBsZWdhbCB3b3JkaW5nIGlzIG5laXRoZXIuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIFN0YW5kYXJkIGdpdmVzIGEgY2hvaWNlOiBhdm9pZCB0aGUgY29uZmxpY3Qgb3IgZGlzY2xvc2UgaXQgZnVsbHkgYW5kIGZhaXJseS4gQXZvaWRpbmcgaXQgaXMgYmVzdCBwcmFjdGljZSBidXQgbm90IHJlcXVpcmVkLCBzbyB0aGUgZnVuZCBtYXkgbGVuZCB0byBTdW52YWxlIHByb2plY3RzIGlmIHRoZSBzdGFrZSBpcyBwcm9wZXJseSBkaXNjbG9zZWQuIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlIFN0YW5kYXJkIFZJKEEpIHJlcXVpcmVzIG1lbWJlcnMgdG8gYXZvaWQgY29uZmxpY3RzIG9yIG1ha2UgZnVsbCBhbmQgZmFpciBkaXNjbG9zdXJlLCBhbmQgdGhlIGRpc2Nsb3N1cmUgbXVzdCBiZSBwcm9taW5lbnQsIGluIHBsYWluIGxhbmd1YWdlIGFuZCBjb21tdW5pY2F0ZSB0aGUgY29uZmxpY3QgZWZmZWN0aXZlbHkuIEEgZm9vdG5vdGUgdG8gQW5uZXggNyBpbiBsZWdhbCB3b3JkaW5nIGRvZXMgbm90IG1lZXQgdGhhdCBiYXIsIGFuZCBwb2ludGluZyBSZW5uZXJ0IHRvIGl0IGRvZXMgbm90IGZpeCBpdC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIzIjogeyJhbnMiOiAxLCAidGFnIjogIlYoQikgQ29tbXVuaWNhdGlvbiB3aXRoIENsaWVudHMgYW5kIFByb3NwZWN0aXZlIENsaWVudHMiLCAidHJhcHMiOiBbIlByb2Nlc3MgZGVzY3JpcHRpb24gaXMgZmluZSIsICIiLCAiUmlzayBkaXNjbG9zdXJlIGlzIGZpbmUiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBTdGF0ZW1lbnQgMSBkZXNjcmliZXMgdGhlIGJhc2ljIGZvcm1hdCBvZiB0aGUgbGVuZGluZyBwcm9jZXNzIChzZWFzb25lZCBwcm9qZWN0cyBhbmQgYSBtaW5pbXVtIGNvdmVyYWdlIHJhdGlvKSwgd2hpY2ggaXMgd2hhdCBWKEIpIGFza3MgbWVtYmVycyB0byBkaXNjbG9zZS4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgVihCKSByZXF1aXJlcyBtZW1iZXJzIHRvIGRpc2Nsb3NlIHRoZSBuYXR1cmUgb2YgdGhlaXIgc2VydmljZXMgYW5kIGluZm9ybWF0aW9uIGFib3V0IHRoZSBjb3N0cyBjbGllbnRzIGJlYXIgZm9yIHRoZW0uIFRoZSBwaXRjaCBib29rIGdpdmVzIHRoZSAwLjc1JSBtYW5hZ2VtZW50IGZlZSBidXQgbGVhdmVzIG91dCB0aGUgMC4yMCUgbW9uaXRvcmluZyBmZWUgdGhlIGZ1bmQgYWxzbyBwYXlzLCB3aGljaCBpbnZlc3RvcnMgd291bGQgb25seSBzZWUgbGF0ZXIgaW4gdGhlIGF1ZGl0ZWQgYWNjb3VudHMuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgU3RhdGVtZW50IDMgc2V0cyBvdXQgdGhlIHN0cmF0ZWd5J3Mgc2lnbmlmaWNhbnQgcmlza3MgaW4gcGxhaW4gd29yZHMsIHdoaWNoIFYoQikgcmVxdWlyZXMuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiNCI6IHsiYW5zIjogMiwgInRhZyI6ICJJKEIpIEluZGVwZW5kZW5jZSBhbmQgT2JqZWN0aXZpdHkiLCAidHJhcHMiOiBbIlRob3VnaHQgd3JpdHRlbiBjb25zZW50IGN1cmVzIGl0IiwgIlRob3VnaHQgZGlzY2xvc3VyZSBjdXJlcyBpdCIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSB3cml0dGVuIGNvbnNlbnQgZnJvbSBLaWxud29ydGggZGVhbHMgd2l0aCBoZXIgZHV0eSB0byBoZXIgZW1wbG95ZXIgdW5kZXIgU3RhbmRhcmQgSVYoQiksIGJ1dCBpdCBkb2VzIG5vdCBzdG9wIHRoZSBmZWUgZnJvbSBiaWFzaW5nIGhlciBsZW5kaW5nIGRlY2lzaW9ucyBmb3IgdGhlIGZ1bmQncyBpbnZlc3RvcnMuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgZGlzY2xvc3VyZSBtYW5hZ2VzIG1hbnkgY29uZmxpY3RzLCBidXQgYSBwZXItbG9hbiBwYXltZW50IGZyb20gdGhlIGJvcnJvd2VyIGlzIHRoZSBraW5kIG9mIGJlbmVmaXQgU3RhbmRhcmQgSShCKSBzYXlzIG1lbWJlcnMgbXVzdCBub3QgYWNjZXB0IGF0IGFsbC4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgYSBwYXltZW50IGZyb20gYSBib3Jyb3dlciwgdGllZCB0byBlYWNoIGxvYW4gdGhlIGZ1bmQgbWFrZXMgdG8gdGhhdCBib3Jyb3dlciwgY291bGQgcmVhc29uYWJseSBiZSBleHBlY3RlZCB0byBjb21wcm9taXNlIGhlciBpbmRlcGVuZGVuY2UgYW5kIG9iamVjdGl2aXR5IHdoZW4gZGVjaWRpbmcgd2hldGhlciB0byBsZW5kLiBTdGFuZGFyZCBJKEIpIHByb2hpYml0cyBhY2NlcHRpbmcgaXQsIGFuZCBuZWl0aGVyIGNvbnNlbnQgbm9yIGRpc2Nsb3N1cmUgcmVtb3ZlcyB0aGUgcHJvYmxlbS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI1IjogeyJhbnMiOiAwLCAidGFnIjogIklJKEEpIE1hdGVyaWFsIE5vbnB1YmxpYyBJbmZvcm1hdGlvbiIsICJ0cmFwcyI6IFsiIiwgIlRob3VnaHQgcGFpZCBkYXRhIGlzIG5vbnB1YmxpYyIsICJUaG91Z2h0IGhlciBvd24gY29uY2x1c2lvbiBpcyBNTlBJIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIEtvaCB1c2VkIHRoZSBtb3NhaWMgdGhlb3J5LiBUaGUgY2FyZCBkYXRhIGlzIGEgbm9pc3kgc2FtcGxlIHNvbGQgb24gdGhlIHNhbWUgdGVybXMgdG8gYW55IGludmVzdG9yLCB0aGUgc3RvcmUgdmlzaXRzIGFyZSBoZXIgb3duIHdvcmsgYW5kIHRoZSBzdXBwbGllciBzdG9yeSBpcyBwdWJsaWMuIENvbWJpbmluZyBwdWJsaWMgYW5kIG5vbm1hdGVyaWFsIG5vbnB1YmxpYyBwaWVjZXMgaW50byBhIG1hdGVyaWFsIGNvbmNsdXNpb24gaXMgYWxsb3dlZCB1bmRlciBJSShBKS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpbmZvcm1hdGlvbiBkb2VzIG5vdCBoYXZlIHRvIGJlIGZyZWUgdG8gY291bnQgYXMgYXZhaWxhYmxlIHRvIHRoZSBtYXJrZXQuIEEgY29tbWVyY2lhbCBkYXRhIHNlcnZpY2UgdGhhdCBhbnkgaW52ZXN0b3IgY2FuIGJ1eSwgY29sbGVjdGVkIHdpdGggdXNlcnMnIGNvbnNlbnQsIGlzIG5vdCBpbnNpZGUgaW5mb3JtYXRpb24sIGFuZCBvbiBpdHMgb3duIHRoaXMgc2FtcGxlIGlzIG5vdCBtYXRlcmlhbC4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBhbiBhbmFseXN0J3Mgb3duIG1hdGVyaWFsIGNvbmNsdXNpb24sIGJ1aWx0IGZyb20gcHVibGljIGFuZCBub25tYXRlcmlhbCBwaWVjZXMsIGlzIGV4YWN0bHkgd2hhdCB0aGUgbW9zYWljIHRoZW9yeSBwZXJtaXRzLiBJSShBKSBkb2VzIG5vdCBzdG9wIGhlciBhY3Rpbmcgb24gaGVyIG93biBhbmFseXNpcy4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI2IjogeyJhbnMiOiAyLCAidGFnIjogIklJKEEpIE1hdGVyaWFsIE5vbnB1YmxpYyBJbmZvcm1hdGlvbiIsICJ0cmFwcyI6IFsiVGhvdWdodCBoZWxwZnVsIG5ld3MgaXMgZmluZSIsICJUaG91Z2h0IHNoYXJpbmcgaXQgaW5zaWRlIHRoZSBmaXJtIGlzIGZpbmUiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgaXQgbWFrZXMgbm8gZGlmZmVyZW5jZSB3aGV0aGVyIHRoZSBpbmZvcm1hdGlvbiBoZWxwcyBvciBodXJ0cyB0aGUgc3RvY2suIFB1dHRpbmcgaXQgaW50byBhIHB1Ymxpc2hlZCByYXRpbmcgaXMgYWN0aW5nIG9uIG1hdGVyaWFsIG5vbnB1YmxpYyBpbmZvcm1hdGlvbi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBwYXNzaW5nIGl0IG9uIHNvIHRoZSBmaXJtIGNhbiByZWNvbnNpZGVyIHRoZSByYXRpbmcgaXMgY2F1c2luZyBvdGhlcnMgdG8gYWN0IG9uIGl0LiBUaGUgb25seSBpbnRlcm5hbCBkaXNjbG9zdXJlIElJKEEpIGFsbG93cyBpcyB0byBkZXNpZ25hdGVkIGNvbXBsaWFuY2Ugc3RhZmYsIGFuZCBub3Qgc28gdGhhdCBhbiBpbnZlc3RtZW50IGRlY2lzaW9uIGNhbiBiZSBtYWRlLiIsICJDIGlzIGNvcnJlY3QgYmVjYXVzZSBhIHdhaXZlciBvZiBhIGNvdmVuYW50IGJyZWFjaCByZW1vdmVzIGEgZGVmYXVsdCByaXNrLCBzbyBpdCBpcyBtYXRlcmlhbCwgYW5kIGl0IGlzIG5vbnB1YmxpYyB1bnRpbCB0aGUgcmVzdWx0cy4gVW5kZXIgSUkoQSksIEtvaCBtdXN0IG5vdCBhY3Qgb3IgY2F1c2Ugb3RoZXJzIHRvIGFjdCBvbiBpdCwgYW5kIHNoZSBzaG91bGQgdHJ5IHRvIGdldCB0aGUgY29tcGFueSB0byBwdWJsaXNoIGl0LiBJZiB0aGF0IGZhaWxzLCBzaGUgc2hvdWxkIHRlbGwgb25seSBIYWxkYW5lJ3MgY29tcGxpYW5jZSBzdGFmZi4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI3IjogeyJhbnMiOiAwLCAidGFnIjogIklJSShCKSBGYWlyIERlYWxpbmciLCAidHJhcHMiOiBbIiIsICJUaG91Z2h0IGEgaGludCBpcyBub3QgZGlzY2xvc3VyZSIsICJUaG91Z2h0IGJpZyBjbGllbnRzIGNhbiBnbyBmaXJzdCJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSB0ZWxsaW5nIHRocmVlIGNsaWVudHMgdG8gYmUg4oCcY2F1dGlvdXMgdG9tb3Jyb3figJ0gYmVmb3JlIHRoZSA3OjAwIGEubS4gcmVsZWFzZSBnaXZlcyB0aGVtIHRoZSBzdWJzdGFuY2Ugb2YgYW4gdW5wdWJsaXNoZWQgY2hhbmdlIGVhcmx5LiBJSUkoQikgcmVxdWlyZXMgYSBmaXJtJ3MgcmVjb21tZW5kYXRpb24gY2hhbmdlcyB0byByZWFjaCBhbGwgdGhlIGNsaWVudHMgd2hvIHNob3VsZCBnZXQgdGhlbSBhdCB0aGUgc2FtZSB0aW1lLCBzbyB0aGlzIGRpc2FkdmFudGFnZXMgZXZlcnlvbmUgZWxzZS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBoZSBkaWQgbm90IG5lZWQgdG8gc2F5IHRoZSB3b3JkIOKAnFNlbGwu4oCdIFRoZSBoaW50IGdpdmVzIGF3YXkgdGhlIGRpcmVjdGlvbiBvZiBhbiB1bnB1Ymxpc2hlZCBjaGFuZ2UsIHdoaWNoIGlzIHRoZSBhZHZhbmNlIG5vdGljZSBJSUkoQikgcHJvaGliaXRzLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGZpcm1zIG1heSBvZmZlciBkaWZmZXJlbnQgbGV2ZWxzIG9mIHNlcnZpY2UsIGJ1dCBub3QgYnkgZ2l2aW5nIHNvbWUgY2xpZW50cyBhIGhlYWQgc3RhcnQgb24gcmF0aW5nIGNoYW5nZXMuIFRoZSBzaXplIG9mIHRoZSBjbGllbnQgZG9lcyBub3QgbWFrZSBpdCBmYWlyLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjgiOiB7ImFucyI6IDEsICJ0YWciOiAiSVYoQykgUmVzcG9uc2liaWxpdGllcyBvZiBTdXBlcnZpc29ycyIsICJ0cmFwcyI6IFsiVGhvdWdodCBhIHJlbWluZGVyIGlzIGVub3VnaCIsICIiLCAiVGhvdWdodCByZXBvcnRpbmcgY29tZXMgZmlyc3QiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBhIHJlbWluZGVyIGFsb25lIGlzIG5vdCBhIHJlYXNvbmFibGUgcmVzcG9uc2UgdG8gYSBrbm93biBicmVhY2guIEEgc3VwZXJ2aXNvciBtdXN0IGludmVzdGlnYXRlIGFuZCBwdXQgY29udHJvbHMgaW4gcGxhY2UuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIHVuZGVyIElWKEMpLCBhIHN1cGVydmlzb3Igd2hvIGxlYXJucyBvZiBhIHBvc3NpYmxlIHZpb2xhdGlvbiBtdXN0IHJlc3BvbmQgcHJvbXB0bHk6IGludmVzdGlnYXRlLCBhbmQgdGFrZSBzdGVwcyB0byBzdG9wIGl0IGhhcHBlbmluZyBhZ2Fpbiwgc3VjaCBhcyBsaW1pdGluZyB0aGUgcGVyc29uJ3MgYWN0aXZpdGllcyBvciBpbmNyZWFzaW5nIG1vbml0b3Jpbmcgd2hpbGUgdGhlIGludmVzdGlnYXRpb24gcnVucy4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgU3RhbmRhcmRzIGRvIG5vdCByZXF1aXJlIGEgcmVwb3J0IHRvIHRoZSBQcm9mZXNzaW9uYWwgQ29uZHVjdCBQcm9ncmFtLCBhbmQgYSByZXBvcnQgd291bGQgbm90IHJlcGxhY2UgaGVyIG93biBkdXR5IHRvIGludmVzdGlnYXRlIGFuZCBhY3QgaW5zaWRlIHRoZSBmaXJtLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjkiOiB7ImFucyI6IDEsICJ0YWciOiAiSUlJKEIpIEZhaXIgRGVhbGluZyIsICJ0cmFwcyI6IFsiVGhvdWdodCBib3RoIGV4Y2x1c2lvbnMgd2VyZSBmaW5lIiwgIiIsICJNaXhlZCB1cCB0aGUgdHdvIGZhbWlseSBhY2NvdW50cyJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGxlYXZpbmcgb3V0IHRoZSBqb2ludCBhY2NvdW50IHdhcyByaWdodCwgYnV0IGxlYXZpbmcgb3V0IGhpcyBtb3RoZXIncyBhY2NvdW50IHdhcyBub3QuIEZhbWlseSBhY2NvdW50cyB0aGF0IGFyZSBvcmRpbmFyeSBjbGllbnQgYWNjb3VudHMgbXVzdCBub3QgYmUgdHJlYXRlZCB3b3JzZSB0aGFuIG90aGVyIGNsaWVudHMuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIGhpcyBtb3RoZXIncyBhY2NvdW50IGlzIGEgZmVlLXBheWluZyBjbGllbnQgYWNjb3VudCBpbiB3aGljaCBoZSBoYXMgbm8gYmVuZWZpY2lhbCBpbnRlcmVzdCwgc28gaXQgbXVzdCBiZSB0cmVhdGVkIGxpa2UgYW55IG90aGVyIGNsaWVudCBhY2NvdW50LiBFeGNsdWRpbmcgaXQgZnJvbSBhbiBhbGxvY2F0aW9uIHRoYXQgd2FzIHN1aXRhYmxlIGZvciBpdCBkaXNhZHZhbnRhZ2VzIHRoYXQgY2xpZW50LCB3aGljaCBnb2VzIGFnYWluc3QgZmFpciBkZWFsaW5nIChJSUkoQikpIGFuZCB0aGUgZ3VpZGFuY2Ugb24gZmFtaWx5IGFjY291bnRzIHVuZGVyIFZJKEIpLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGhlIGhhcyBhIGJlbmVmaWNpYWwgaW50ZXJlc3QgaW4gdGhlIGpvaW50IGFjY291bnQsIHNvIGl0IGNvdW50cyBhcyBoaXMgcGVyc29uYWwgYWNjb3VudC4gQ2xpZW50cyBjb21lIGZpcnN0IGluIGFuIG92ZXJzdWJzY3JpYmVkIElQTywgc28gZXhjbHVkaW5nIGl0IHdhcyBjb3JyZWN0LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjEwIjogeyJhbnMiOiAwLCAidGFnIjogIklJSShDKSBTdWl0YWJpbGl0eSIsICJ0cmFwcyI6IFsiIiwgIlRob3VnaHQgdW5zdWl0YWJsZSB0cmFkZXMgYXJlIGJhbm5lZCIsICJUaG91Z2h0IGFuIElQUyBjaGFuZ2UgaXMgYWx3YXlzIG5lZWRlZCJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSwgZm9yIGFuIHVuc29saWNpdGVkIHJlcXVlc3QgdGhlIG1lbWJlciB0aGlua3MgaXMgdW5zdWl0YWJsZSwgSUlJKEMpIGV4cGVjdHMgdGhlIG1lbWJlciB0byBleHBsYWluIHdoeSBiZWZvcmUgY2FycnlpbmcgaXQgb3V0LiBUaGUgb3JkZXIgaXMgYWJvdXQgMS4yNSUgb2YgaGVyIHBvcnRmb2xpbywgc28gaXRzIGVmZmVjdCBvbiBoZXIgb3ZlcmFsbCByaXNrIGlzIHNtYWxsLCBhbmQgT3llbGFyYW4gZXhwbGFpbmVkIHRoZSBwcm9ibGVtIGFuZCByZWNvcmRlZCB0aGUgY29udmVyc2F0aW9uLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIG1lbWJlcnMgbWF5IGNhcnJ5IG91dCB1bnNvbGljaXRlZCBjbGllbnQgcmVxdWVzdHMgdGhhdCBsb29rIHVuc3VpdGFibGUgb25jZSB0aGV5IGhhdmUgZGlzY3Vzc2VkIGl0IHdpdGggdGhlIGNsaWVudCwgcGFydGljdWxhcmx5IHdoZW4gdGhlIGVmZmVjdCBvbiB0aGUgd2hvbGUgcG9ydGZvbGlvIGlzIHNtYWxsLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGFuIHVwZGF0ZWQgSVBTLCBvciB0aGUgY2xpZW50J3Mgd3JpdHRlbiBhY2tub3dsZWRnbWVudCwgaXMgZXhwZWN0ZWQgd2hlbiBhbiB1bnNvbGljaXRlZCB0cmFkZSB3b3VsZCBjaGFuZ2UgdGhlIHBvcnRmb2xpbyBtYXRlcmlhbGx5LiBBIDEuMjUlIHBvc2l0aW9uIGRvZXMgbm90IHJlYWNoIHRoYXQgcG9pbnQuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTEiOiB7ImFucyI6IDEsICJ0YWciOiAiSVYoQikgQWRkaXRpb25hbCBDb21wZW5zYXRpb24gQXJyYW5nZW1lbnRzIiwgInRyYXBzIjogWyJUaG91Z2h0IGNvbmRpdGlvbmFsIGdpZnRzIGFyZSBiYW5uZWQiLCAiIiwgIlRyZWF0ZWQgYSBjbGllbnQgZ2lmdCBsaWtlIGFuIGlzc3VlciBnaWZ0Il0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgcGVyZm9ybWFuY2UtbGlua2VkIG9mZmVycyBmcm9tIGNsaWVudHMgYXJlIG5vdCBiYW5uZWQuIFRoZXkgbmVlZCBwcm9tcHQgd3JpdHRlbiBkaXNjbG9zdXJlIG9mIHRoZSB0ZXJtcyBhbmQgd3JpdHRlbiBjb25zZW50IGJlZm9yZSB0aGV5IGFyZSBhY2NlcHRlZCwgd2hpY2ggaGUgb2J0YWluZWQuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIGEgY2xpZW50J3Mgb2ZmZXIgb2YgYSBiZW5lZml0IGxpbmtlZCB0byBwZXJmb3JtYW5jZSBpcyBhZGRpdGlvbmFsIGNvbXBlbnNhdGlvbiB0aGF0IGNvdWxkIGNvbmZsaWN0IHdpdGggaGlzIGVtcGxveWVyJ3MgaW50ZXJlc3RzLCBzbyBJVihCKSByZXF1aXJlcyB3cml0dGVuIGNvbnNlbnQgZnJvbSBhbGwgcGFydGllcyBiZWZvcmUgYWNjZXB0aW5nLiBIZSByZXBvcnRlZCB0aGUgdGVybXMgaW4gd3JpdGluZyB0aGUgc2FtZSBkYXkgYW5kIGdvdCB3cml0dGVuIGFwcHJvdmFsIGZyb20gdGhlIHBlcnNvbiBhdXRob3Jpc2VkIHRvIGdpdmUgaXQuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgZ2lmdHMgZnJvbSBjbGllbnRzIGFyZSB0cmVhdGVkIGRpZmZlcmVudGx5IGZyb20gZ2lmdHMgZnJvbSBpc3N1ZXJzIG9yIGJyb2tlcnMgc2Vla2luZyBidXNpbmVzcy4gVGhleSBhcmUgbGVzcyBsaWtlbHkgdG8gY29tcHJvbWlzZSBpbmRlcGVuZGVuY2UsIGFuZCB0aGUgU3RhbmRhcmRzIGRlYWwgd2l0aCB0aGVtIHRocm91Z2ggZGlzY2xvc3VyZSB0bywgYW5kIGNvbnNlbnQgZnJvbSwgdGhlIGVtcGxveWVyLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjEyIjogeyJhbnMiOiAwLCAidGFnIjogIlZJKEIpIFByaW9yaXR5IG9mIFRyYW5zYWN0aW9ucyIsICJ0cmFwcyI6IFsiIiwgIlRob3VnaHQgcHJlLWNsZWFyYW5jZSBzZXR0bGVzIGl0IiwgIlRob3VnaHQgb3duaW5nIHRoZSBzYW1lIHN0b2NrIGlzIGJhbm5lZCJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBWSShCKSByZXF1aXJlcyBjbGllbnQgdHJhbnNhY3Rpb25zIHRvIHRha2UgcHJpb3JpdHkgb3ZlciBwZXJzb25hbCBvbmVzLiBIZSBhbHJlYWR5IHBsYW5uZWQgbW9yZSBjbGllbnQgcHVyY2hhc2VzIHRoZSBmb2xsb3dpbmcgd2Vlaywgc28gYnV5aW5nIGZvciBoaXMgb3duIGpvaW50IGFjY291bnQgbm93IHB1dHMgaGlzIHRyYWRlIGFoZWFkIG9mIGtub3duIGNsaWVudCB0cmFkZXMgaW4gdGhlIHNhbWUgc3RvY2suIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgcHJlLWNsZWFyYW5jZSBhbmQgZmluaXNoaW5nIHRoZSBvcmRlcnMgcGxhY2VkIHNvIGZhciBkbyBub3Qgc2V0dGxlIGl0LiBQcmlvcml0eSBjb3ZlcnMgY2xpZW50IHRyYWRlcyB0aGUgbWVtYmVyIGFscmVhZHkga25vd3MgYXJlIGNvbWluZy4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBtZW1iZXJzIG1heSBvd24gc2VjdXJpdGllcyB0aGVpciBjbGllbnRzIG93bi4gVGhlIFN0YW5kYXJkIGlzIGFib3V0IHRoZSBvcmRlciBvZiB0cmFkZXMgYW5kIG5vdCBkaXNhZHZhbnRhZ2luZyBjbGllbnRzLCBub3QgYSBiYW4gb24gaG9sZGluZyB0aGUgc2FtZSBzdG9jay4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxMyI6IHsiYW5zIjogMiwgInRhZyI6ICJJVihBKSBMb3lhbHR5IiwgInRyYXBzIjogWyJNaXNzZWQgdGhlIGNsaWVudCBzb2xpY2l0YXRpb24iLCAiTWlzc2VkIHRha2luZyB0aGUgcmVjb3JkcyIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGF0IGlzIG9uZSB2aW9sYXRpb24sIGJ1dCBub3QgdGhlIG9ubHkgb25lLiBUZWxsaW5nIGNsaWVudHMgc2hlIHdvdWxkIOKAnGxvdmUgdG8ga2VlcCB3b3JraW5nIHdpdGggdGhlbeKAnSB3aGlsZSBzdGlsbCBlbXBsb3llZCBpcyBzb2xpY2l0aW5nIHRoZW0uIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhhdCBpcyBvbmUgdmlvbGF0aW9uLCBidXQgdGFraW5nIHRoZSByZXR1cm5zIGFuZCBob2xkaW5ncyBmaWxlIGlzIGFsc28gYSBicmVhY2ggb2YgaGVyIGR1dHkgb2YgbG95YWx0eSwgd2hhdGV2ZXIgc2hlIHBsYW5uZWQgdG8gdXNlIGl0IGZvci4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgbWVtYmVycyBtYXkgcHJlcGFyZSB0byBjb21wZXRlIGJlZm9yZSBsZWF2aW5nLCBmb3IgZXhhbXBsZSBieSByZWdpc3RlcmluZyBhIGNvbXBhbnkgYW5kIGxlYXNpbmcgYW4gb2ZmaWNlLCBidXQgdW5kZXIgSVYoQSkgdGhleSBtdXN0IG5vdCBzb2xpY2l0IHRoZSBlbXBsb3llcidzIGNsaWVudHMgYmVmb3JlIHRoZXkgbGVhdmUgb3IgdGFrZSB0aGUgZW1wbG95ZXIncyByZWNvcmRzLiBTaGUgZGlkIGJvdGguIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTQiOiB7ImFucyI6IDIsICJ0YWciOiAiSVYoQSkgTG95YWx0eSIsICJ0cmFwcyI6IFsiSW52ZW50ZWQgYSB3YWl0aW5nIHJ1bGUiLCAiVGhvdWdodCByZW1lbWJlcmVkIG5hbWVzIGFyZSBjb25maWRlbnRpYWwiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIFN0YW5kYXJkcyBkbyBub3QgcmVxdWlyZSBoZXIgdG8gd2FpdCBmb3IgaGVyIG9sZCBmaXJtIHRvIHRlbGwgaXRzIGNsaWVudHMuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2Uga25vd2luZyBmb3JtZXIgY2xpZW50cycgbmFtZXMgaXMgbm90IHRyZWF0ZWQgYXMgY29uZmlkZW50aWFsIHVubGVzcyBhbiBhZ3JlZW1lbnQgb3IgdGhlIGxhdyBzYXlzIHNvLiBUaGUgcHJvYmxlbSB3b3VsZCBiZSB1c2luZyBDcmVzc3dlbGwncyBjbGllbnQgbGlzdHMgb3IgZmlsZXMsIHdoaWNoIHNoZSBkb2VzIG5vdCBkbyBmb3IgdGhlc2UgY2FsbHMuIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlLCB3aXRoIG5vIG5vbi1jb21wZXRlIG9yIG5vbi1zb2xpY2l0YXRpb24gYWdyZWVtZW50LCBzaGUgbWF5IGNvbnRhY3QgZm9ybWVyIGNsaWVudHMgb25jZSBzaGUgaGFzIGxlZnQsIHByb3ZpZGVkIHNoZSBkb2VzIG5vdCB1c2UgQ3Jlc3N3ZWxsJ3MgcmVjb3Jkcy4gS25vd2luZyBjbGllbnRzJyBuYW1lcyBhbmQgaG93IHRvIHJlYWNoIHRoZW0gZnJvbSBtZW1vcnkgaXMgZ2VuZXJhbGx5IG5vdCBjb25maWRlbnRpYWwgZW1wbG95ZXIgaW5mb3JtYXRpb24gdW5kZXIgSVYoQSkuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTUiOiB7ImFucyI6IDEsICJ0YWciOiAiSUlJKEQpIFBlcmZvcm1hbmNlIFByZXNlbnRhdGlvbiIsICJ0cmFwcyI6IFsiVGhvdWdodCBhIGZvb3Rub3RlIGlzIGVub3VnaCIsICIiLCAiVGhvdWdodCBwcmlvci1maXJtIHJlc3VsdHMgYXJlIGJhbm5lZCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGEgZm9vdG5vdGUgY2Fubm90IGN1cmUgYSBtaXNsZWFkaW5nIGhlYWRsaW5lLiBUaGUgcmVjb3JkIGlzIG5vdCB0aGUgbmV3IGZpcm0ncyBjb21wb3NpdGUsIGFuZCB0aGUgcHJlc2VudGF0aW9uIHN1Z2dlc3RzIGl0IGlzLiIsICJCIGlzIGNvcnJlY3QgYmVjYXVzZSBJSUkoRCkgcmVxdWlyZXMgcGVyZm9ybWFuY2UgdG8gYmUgZmFpciwgYWNjdXJhdGUgYW5kIGNvbXBsZXRlLiBIZWFkbGluaW5nIENyZXNzd2VsbCdzIHNldmVuLXllYXIgcmVjb3JkIGFzIFdhcmRsZSBBc2hieSdzIGNvbXBvc2l0ZSBzdWdnZXN0cyB0aGUgbmV3IGZpcm0gZWFybmVkIGl0LCBhbmQgdGhlIGZpcm0gaGFzIG5vIHJlY29yZHMgb2YgaXRzIG93biB0byBzdXBwb3J0IHRoZSBmaWd1cmVzLCB3aGljaCBjYW1lIGZyb20gYSBmaWxlIFdhcmRsZSBzaG91bGQgbm90IGhhdmUgdGFrZW4uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgcGFzdCBwZXJmb3JtYW5jZSBmcm9tIGFub3RoZXIgZmlybSBjYW4gYmUgc2hvd24gaWYgaXQgaXMgY2xlYXJseSBpZGVudGlmaWVkIGFzIHN1Y2gsIHJlZmxlY3RzIHRoZSBtZW1iZXIncyBvd24gbWFuYWdlbWVudCBhbmQgY2FuIGJlIHN1cHBvcnRlZC4gVGhlIHByb2JsZW0gaGVyZSBpcyBob3cgaXQgaXMgcHJlc2VudGVkIGFuZCBzdXBwb3J0ZWQuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTYiOiB7ImFucyI6IDAsICJ0YWciOiAiVklJKEIpIFJlZmVyZW5jZSB0byBDRkEgSW5zdGl0dXRlLCB0aGUgQ0ZBIERlc2lnbmF0aW9uLCBhbmQgdGhlIENGQSBQcm9ncmFtIiwgInRyYXBzIjogWyIiLCAiTWlzc2VkIHRoZSBjYW5kaWRhdGUgcnVsZSIsICJUaG91Z2h0IGZpcnN0LWF0dGVtcHQgY2xhaW1zIGFyZSBiYW5uZWQiXSwgImV4cCI6IFsiQSBpcyBjb3JyZWN0IGJlY2F1c2UgQXNoYnkgaXMgbm90IHJlZ2lzdGVyZWQgZm9yIExldmVsIElJSSwgc28gaGUgY2Fubm90IGJlIGRlc2NyaWJlZCBhcyBhIExldmVsIElJSSBjYW5kaWRhdGUsIGFuZCDigJxDRkEgTGV2ZWwgSUlJ4oCdIHdyb25nbHkgc3VnZ2VzdHMgYSBwYXJ0aWFsIGRlc2lnbmF0aW9uLiBIZSBjb3VsZCBzYXkgaGUgaGFzIHBhc3NlZCBMZXZlbCBJSSBvZiB0aGUgQ0ZBIFByb2dyYW0uIFdhcmRsZSdzIGRlc2NyaXB0aW9uIGlzIGZpbmU6IHNoZSB1c2VzIHRoZSBkZXNpZ25hdGlvbiBjb3JyZWN0bHksIGFuZCBwYXNzaW5nIGFsbCB0aHJlZSBsZXZlbHMgZmlyc3QgdGltZSBpcyBhIGZhY3R1YWwgc3RhdGVtZW50LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSBkZXNjcmlwdGlvbiBvZiBBc2hieSBicmVha3MgVklJKEIpIGluIHR3byB3YXlzLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIHNheWluZyBzaGUgcGFzc2VkIGFsbCB0aHJlZSBsZXZlbHMgb24gdGhlIGZpcnN0IGF0dGVtcHQgaXMgYWxsb3dlZC4gSXQgaXMgZmFjdHVhbCBhbmQgZG9lcyBub3QgY2xhaW0gc3VwZXJpb3IgYWJpbGl0eS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn19fQ==';
+const CFG = { key: 'ethics2-sets1-v1', mins: 48 };
+let state = {};
+try { state = JSON.parse(localStorage.getItem(CFG.key) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(CFG.key, JSON.stringify(state)); } catch (e) {} };
+const hot = window.claude && window.claude.hot;
+let started = false;
+function go(d) { if (started) return; started = true; start(d || {}); }
+function start(d) {
+if (!state.p && d && d.p) state = d;
+if (!state.p || typeof state.p !== 'object') state.p = {};
+if (hot && hot.snapshot) { try { hot.snapshot(() => state); } catch (e) {} }
+const DATA = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(ENC), c => c.charCodeAt(0))));
+const L = 'ABC';
+const cards = [...document.querySelectorAll('.q')];
+const total = cards.length;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const done = () => !!state.sub;
+const pick = n => (state.p[n] == null ? null : +state.p[n]);
+const answered = () => cards.filter(q => pick(q.dataset.n) != null).length;
+const right = () => cards.filter(q => pick(q.dataset.n) === DATA.qs[q.dataset.n].ans).length;
+const golink = $('golink'), prog = $('prog'), sbtn = $('submitbtn'), smsg = $('submitmsg'), rbtn = $('restartbtn'), res = $('results'), tbtn = $('timerbtn');
+const MSG = smsg.textContent;
+
+function syncPicks() {
+  cards.forEach(q => {
+    const p = pick(q.dataset.n);
+    q.querySelectorAll('input').forEach(r => { r.checked = p === +r.value; r.closest('.opt').classList.toggle('picked', r.checked); });
+  });
+}
+function progress() {
+  prog.innerHTML = done() ? 'Score: ' + right() + '/' + total : '<span class="aw">Answered </span>' + answered() + ' of ' + total;
+}
+cards.forEach(q => q.querySelectorAll('input').forEach(r => r.addEventListener('change', () => {
+  if (done()) { syncPicks(); return; }
+  state.p[q.dataset.n] = +r.value; save(); syncPicks(); progress();
+  if (armed) { armed = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG; }
+})));
+
+function mark(on) {
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n), mk = $('mk-' + n);
+    q.classList.toggle('locked', on);
+    q.querySelectorAll('input').forEach(r => { r.disabled = on; });
+    q.querySelectorAll('.opt').forEach((o, i) => { o.classList.toggle('is-ans', on && i === K.ans); o.classList.toggle('is-wrong', on && p === i && p !== K.ans); });
+    mk.hidden = !on; mk.className = 'mk';
+    if (on) {
+      mk.classList.add(p === K.ans ? 'ok' : 'no');
+      mk.textContent = p === K.ans ? 'Correct: ' + L[K.ans] + '.' : (p == null ? 'Not answered. ' : 'Your answer: ' + L[p] + '. ') + (p === K.ans ? '' : 'Correct answer: ' + L[K.ans] + '.');
+    }
+  });
+}
+function renderKey() {
+  const bys = $('bysets'); bys.textContent = '';
+  DATA.sets.forEach((S, i) => {
+    const r = S.qs.filter(n => pick(n) === DATA.qs[n].ans).length;
+    const row = el('div', 'row'); row.append(el('span', null, 'Item set ' + (i + 1) + ': ' + S.name + ' (Questions ' + S.qs[0] + ' to ' + S.qs[S.qs.length - 1] + ')'));
+    const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (100 * r / S.qs.length) + '%'; tr.append(fl); row.append(tr);
+    row.append(el('span', null, r + '/' + S.qs.length)); bys.append(row);
+  });
+  const c = right();
+  $('score').textContent = c + '/' + total;
+  $('pct').textContent = Math.round(100 * c / total) + '% correct';
+  const out = [];
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    const stem = q.querySelector('.stem').textContent.replace(/^\s*\d+\.\s*/, '');
+    const opts = [...q.querySelectorAll('.ot')].map(o => o.textContent);
+    let h = '<div class="ka" id="ka-' + n + '"><p><span class="qn">' + n + '.</span>' + esc(stem) + '</p>';
+    opts.forEach((t, i) => {
+      const cls = i === K.ans ? ' ok' : (i === p ? ' no' : '');
+      h += '<div class="kopt' + cls + '"><span class="L">' + L[i] + '.</span><span>' + esc(t) +
+        (i === K.ans ? '<span class="tag">Correct</span>' : '') + (i === p ? '<span class="tag">Your answer</span>' : '') + '</span></div>';
+    });
+    h += '<p class="ans"><b>Answer: ' + L[K.ans] + '</b>' + (p == null ? ' <span class="m">(not answered)</span>' : '') + '</p>';
+    h += '<p>' + K.exp[K.ans] + '</p>';
+    if (K.calc.length) h += '<table class="calc"><tbody>' + K.calc.map(r => '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>').join('') + '</tbody></table>';
+    if (K.keys) h += '<p class="keys m">' + K.keys + '</p>';
+    [0, 1, 2].filter(i => i !== K.ans).forEach(i => { h += '<p>' + K.exp[i] + '</p>'; });
+    out.push(h + '</div>');
+  });
+  $('key').innerHTML = out.join('');
+}
+let th = 0;
+const tt = $('tt'), treset = $('treset');
+const EXAM = /exam/i.test(document.title);
+function mmss(ms) { const s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+function tlabel() {
+  treset.hidden = !state.tLeft;
+  if (state.tLeft) { tbtn.className = 'paused'; tt.innerHTML = mmss(state.tLeft) + '<span class="lw"> left</span><span class="pw"> \u00b7 paused</span>'; tbtn.title = 'Paused. Tap to carry on'; return; }
+  if (!state.tEnd) { tbtn.className = ''; tt.textContent = 'Start timer'; tbtn.title = 'Start a ' + CFG.mins + '-minute timer'; return; }
+  const left = state.tEnd - Date.now();
+  if (left <= 0) { clearInterval(th); th = 0; tbtn.className = 'over'; tt.textContent = 'Time\u2019s up'; tbtn.title = 'Tap to reset the timer'; return; }
+  tbtn.className = 'on'; tbtn.title = 'Tap to pause'; tt.innerHTML = mmss(left) + '<span class="lw"> left</span>';
+}
+function runTimer() { clearInterval(th); th = 0; if (state.tEnd && Date.now() < state.tEnd) th = setInterval(tlabel, 1000); tlabel(); }
+function pauseTimer() { if (state.tEnd && Date.now() < state.tEnd && !done()) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; save(); runTimer(); } }
+tbtn.addEventListener('click', () => {
+  if (done()) return;
+  if (state.tLeft) { state.tEnd = Date.now() + state.tLeft; state.tLeft = 0; }
+  else if (state.tEnd && Date.now() < state.tEnd) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; }
+  else if (state.tEnd) state.tEnd = 0;
+  else state.tEnd = Date.now() + CFG.mins * 60000;
+  save(); runTimer();
+});
+treset.addEventListener('click', () => { state.tEnd = 0; state.tLeft = 0; save(); runTimer(); });
+// practice sets pause by themselves when you leave; the exam-mode ones keep running, like the real exam
+window.__pauseTimer = EXAM ? () => {} : pauseTimer;
+if (!EXAM) { document.addEventListener('visibilitychange', () => { if (document.hidden) pauseTimer(); }); window.addEventListener('pagehide', pauseTimer); }
+function applySubmitted(scroll) {
+  state.tEnd = 0; state.tLeft = 0; runTimer(); tbtn.disabled = true; tt.textContent = 'Timer off';
+  mark(true); renderKey();
+  sbtn.hidden = true; rbtn.hidden = false; res.hidden = false; golink.textContent = 'Results'; golink.href = '#results';
+  smsg.textContent = 'Submitted. Your score and the answers are below.';
+  progress(); renderHL();
+  if (scroll) res.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+let armed = false;
+sbtn.addEventListener('click', () => {
+  if (done()) return;
+  const un = total - answered();
+  if (un && !armed) {
+    armed = true; sbtn.classList.add('warn'); sbtn.textContent = 'Submit anyway';
+    smsg.textContent = 'You have ' + un + ' unanswered question' + (un > 1 ? 's' : '') + '. There is no penalty for guessing in the exam, so answer ' + (un > 1 ? 'them' : 'it') + ' first, or tap Submit anyway.';
+    return;
+  }
+  state.sub = true; save(); applySubmitted(true); report();
+});
+let rarmed = false;
+rbtn.addEventListener('click', () => {
+  if (!rarmed) { rarmed = true; rbtn.textContent = 'Tap again to clear every answer'; return; }
+  rarmed = false; rbtn.textContent = 'Clear my answers and start again';
+  state.p = {}; state.sub = false; state.tEnd = 0; state.tLeft = 0; save();
+  mark(false); syncPicks(); $('key').textContent = '';
+  armed = false; sbtn.hidden = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG;
+  rbtn.hidden = true; res.hidden = true; tbtn.disabled = false; golink.textContent = 'Submit'; golink.href = '#submit'; runTimer(); progress();
+  $('set-1').scrollIntoView({ block: 'start' });
+});
+function summary() {
+  const c = right(), lines = [DATA.title + ': my results', 'Score ' + c + '/' + total + ' (' + Math.round(100 * c / total) + '%)'];
+  DATA.sets.forEach((S, i) => lines.push('Item set ' + (i + 1) + ' (' + S.name + '): ' + S.qs.filter(n => pick(n) === DATA.qs[n].ans).length + '/' + S.qs.length));
+  lines.push('');
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    lines.push('Q' + n + ' [' + K.tag + ']: ' + (p == null ? 'not answered (answer ' + L[K.ans] + ')' :
+      'picked ' + L[p] + (p === K.ans ? ' (right)' : ' (wrong, answer ' + L[K.ans] + (K.traps[p] ? '; trap: ' + K.traps[p] : '') + ')')));
+  });
+  const hs = hlItems();
+  if (hs.length) { lines.push('', 'My highlights:'); hs.forEach(h => lines.push('- ' + h.label + ': \u201c' + h.text + '\u201d')); }
+  return lines.join('\n');
+}
+function report() {
+  try {
+    const sets = DATA.sets.map(S => ({ name: S.name, c: S.qs.filter(n => pick(n) === DATA.qs[n].ans).length, n: S.qs.length }));
+    const qs = cards.map(q => { const n = q.dataset.n, K = DATA.qs[n], p = pick(n); return { n: +n, tag: K.tag || '', ok: p === K.ans }; });
+    if (window.parent !== window) window.parent.postMessage({ kind: 'cfa-result', key: CFG.key, title: DATA.title, c: right(), n: total, sets, qs, summary: summary() }, location.origin);
+  } catch (e) {}
+}
+$('copybtn').addEventListener('click', () => {
+  const t = summary(), ta = $('copytext'), msg = $('copymsg');
+  ta.value = t;
+  const fallback = () => { ta.hidden = false; ta.focus(); ta.select(); msg.textContent = 'Copy the text below, then paste it into the chat.'; };
+  try { navigator.clipboard.writeText(t).then(() => { msg.textContent = 'Copied. Paste it into the chat with Claude.'; ta.hidden = false; }, fallback); } catch (e) { fallback(); }
+});
+/* ---------- highlighting ---------- */
+if (!state._hl || typeof state._hl !== 'object') state._hl = {};
+const HL = state._hl;
+const tool = document.getElementById('hltool'), hbtn = document.getElementById('hlbtn');
+const BAD = /^(TABLE|THEAD|TBODY|TR|OL|UL)$/;
+function texts(block) {
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), a = []; let n;
+  while ((n = w.nextNode())) if (!BAD.test(n.parentNode.nodeName)) a.push(n);
+  return a;
+}
+function offsetIn(block, node, off) {
+  const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off);
+  return r.toString().length;
+}
+function unwrap(block) {
+  block.querySelectorAll('mark.hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+  block.normalize();
+}
+function paint(block) {
+  unwrap(block);
+  const rs = HL[block.id]; if (!rs || !rs.length) return;
+  rs.forEach(([s, e]) => {
+    let pos = 0;
+    texts(block).forEach(n => {
+      const len = n.length, a = Math.max(s, pos) - pos, b = Math.min(e, pos + len) - pos; pos += len;
+      if (a >= b || !n.data.slice(a, b).trim()) return;
+      let mid = n; if (a > 0) mid = n.splitText(a); if (b - a < mid.length) mid.splitText(b - a);
+      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.insertBefore(m, mid); m.append(mid);
+    });
+  });
+}
+function addRange(id, s, e) {
+  const rs = (HL[id] || []).concat([[s, e]]).sort((x, y) => x[0] - y[0]), out = [];
+  rs.forEach(r => { const last = out[out.length - 1]; if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else out.push([r[0], r[1]]); });
+  HL[id] = out;
+}
+let pend = null, hideT = 0;
+function hideTool() { tool.hidden = true; pend = null; }
+function place(rect) {
+  tool.hidden = false;
+  const w = tool.offsetWidth || 130, h = tool.offsetHeight || 46;
+  let x = rect.left + rect.width / 2 - w / 2, y = rect.bottom + 10;
+  if (y + h > innerHeight - 8) y = rect.top - h - 10;
+  x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(8, Math.min(innerHeight - h - 8, y));
+  tool.style.left = x + 'px'; tool.style.top = y + 'px';
+}
+function blockOf(node) { const e = node.nodeType === 1 ? node : node.parentNode; return e && e.closest ? e.closest('[data-hl]') : null; }
+function onSel() {
+  const sel = getSelection();
+  if (!sel || !sel.rangeCount || sel.isCollapsed) { if (pend && pend.add) { clearTimeout(hideT); hideT = setTimeout(hideTool, 450); } return; }
+  const r = sel.getRangeAt(0), b = blockOf(r.startContainer);
+  if (!b || b !== blockOf(r.endContainer) || !b.id) { hideTool(); return; }
+  let s = offsetIn(b, r.startContainer, r.startOffset), e = offsetIn(b, r.endContainer, r.endOffset);
+  const txt = b.textContent;
+  while (s < e && /\s/.test(txt[s])) s++;
+  while (e > s && /\s/.test(txt[e - 1])) e--;
+  if (e - s < 1) { hideTool(); return; }
+  clearTimeout(hideT);
+  pend = { add: true, block: b, s, e };
+  hbtn.textContent = 'Highlight';
+  place(r.getBoundingClientRect());
+}
+let selT = 0;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSel, 140); });
+tool.addEventListener('pointerdown', ev => { ev.preventDefault(); clearTimeout(hideT); });
+tool.addEventListener('mousedown', ev => ev.preventDefault());
+hbtn.addEventListener('click', () => {
+  if (!pend) return;
+  const b = pend.block;
+  if (pend.add) addRange(b.id, pend.s, pend.e);
+  else HL[b.id] = (HL[b.id] || []).filter(r => !(r[0] <= pend.at && pend.at < r[1]));
+  if (HL[b.id] && !HL[b.id].length) delete HL[b.id];
+  paint(b); save();
+  try { getSelection().removeAllRanges(); } catch (e) {}
+  hideTool(); renderHL();
+});
+document.addEventListener('click', ev => {
+  const m = ev.target.closest && ev.target.closest('mark.hl');
+  if (!m) { if (pend && !pend.add && !tool.contains(ev.target)) hideTool(); return; }
+  const sel = getSelection(); if (sel && !sel.isCollapsed) return;
+  const b = blockOf(m); if (!b) return;
+  pend = { add: false, block: b, mark: m, at: offsetIn(b, m.firstChild || m, 0) };
+  hbtn.textContent = 'Remove highlight';
+  place(m.getBoundingClientRect());
+});
+addEventListener('scroll', () => {
+  if (tool.hidden || !pend) return;
+  if (pend.add) { onSel(); return; }
+  const r = pend.mark && pend.mark.isConnected ? pend.mark.getBoundingClientRect() : null;
+  if (!r || r.bottom < 0 || r.top > innerHeight) hideTool(); else place(r);
+}, { passive: true });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !tool.hidden) hideTool(); });
+function hlItems() {
+  const out = [];
+  document.querySelectorAll('[data-hl]').forEach(b => (HL[b.id] || []).forEach(([s, e]) => {
+    let pos = 0, t = '', last = null;
+    texts(b).forEach(n => {
+      const L = n.length, a0 = Math.max(s, pos) - pos, b0 = Math.min(e, pos + L) - pos; pos += L;
+      const seg = n.data.slice(a0, b0);
+      if (a0 >= b0 || !seg.trim()) return;
+      const box = n.parentNode.closest('td,th,li,p,h4,figcaption,div');
+      t += (last && box !== last ? ' \u00b7 ' : '') + seg; last = box;
+    });
+    t = t.replace(/\s+/g, ' ').trim(); if (t.length > 160) t = t.slice(0, 157) + '\u2026';
+    out.push({ label: b.dataset.hll || b.id, text: t, id: b.id });
+  }));
+  return out;
+}
+function renderHL() {
+  const ul = document.getElementById('hllist'); if (!ul) return;
+  ul.textContent = '';
+  const hs = hlItems();
+  if (!hs.length) { ul.append(el('li', 'm', 'None. Select any words in a vignette, exhibit or question, then tap Highlight.')); return; }
+  hs.forEach(h => { const li = el('li'); li.append(el('b', null, h.label + ': '), el('mark', 'hl', h.text)); ul.append(li); });
+}
+document.querySelectorAll('[data-hl]').forEach(b => { if (HL[b.id]) paint(b); });
+Object.keys(HL).forEach(id => { if (!document.getElementById(id)) delete HL[id]; });
+document.querySelectorAll('.hlreset').forEach(btn => btn.addEventListener('click', () => {
+  const pre = 'hb-' + btn.dataset.set + '-';
+  Object.keys(HL).filter(id => id.startsWith(pre)).forEach(id => { delete HL[id]; const b = document.getElementById(id); if (b) paint(b); });
+  save(); renderHL();
+}));
+
+/* ---------- case sheet on narrow screens ---------- */
+const wideMQ = matchMedia('(min-width: 1080px)');
+const fab = document.getElementById('casefab'), sheet = document.getElementById('sheet'), shade = document.getElementById('shade');
+const shbody = document.getElementById('shbody'), sheett = document.getElementById('sheett'), sheetx = document.getElementById('sheetx');
+let curSet = null, openSet = null;
+const visQ = new Set(), visC = new Set();
+function updFab() {
+  if (wideMQ.matches || openSet) { fab.hidden = true; return; }
+  const ns = [...visQ].sort((a, b) => a - b);
+  curSet = ns.length ? ns[0] : null;
+  fab.hidden = !curSet || visC.has(curSet);
+  if (curSet) fab.textContent = 'Vignette \u00b7 set ' + curSet;
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      const n = +en.target.id.split('-')[1], bag = en.target.classList.contains('qcol') ? visQ : visC;
+      if (en.isIntersecting) bag.add(n); else bag.delete(n);
+    });
+    updFab();
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  document.querySelectorAll('.qcol,.ccol').forEach(x => io.observe(x));
+}
+function openSheet(n) {
+  const cin = document.getElementById('cin-' + n), col = document.getElementById('ccol-' + n);
+  col.style.minHeight = col.offsetHeight + 'px';
+  shbody.append(cin); openSet = n;
+  sheett.textContent = document.querySelector('#set-' + n + ' h2').textContent;
+  sheet.hidden = false; shade.hidden = false; fab.hidden = true;
+  document.body.classList.add('noscroll');
+  shbody.scrollTop = 0; sheetx.focus();
+}
+function closeSheet() {
+  if (!openSet) return;
+  const n = openSet, col = document.getElementById('ccol-' + n);
+  col.append(document.getElementById('cin-' + n)); col.style.minHeight = '';
+  openSet = null; sheet.hidden = true; shade.hidden = true;
+  document.body.classList.remove('noscroll');
+  hideTool(); updFab(); if (!fab.hidden) fab.focus();
+}
+fab.addEventListener('click', () => { if (curSet) openSheet(curSet); });
+sheetx.addEventListener('click', closeSheet);
+shade.addEventListener('click', closeSheet);
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && openSet) closeSheet(); });
+const onMQ = () => { if (wideMQ.matches) closeSheet(); updFab(); };
+if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
+
+syncPicks(); progress(); runTimer();
+if (done()) applySubmitted(false); else renderHL();
+}
+if (hot && hot.ready) { try { hot.ready(go); } catch (e) { go({}); } setTimeout(() => go({}), 1500); } else go({});
+}
+</script>
+</body>
+</html>
