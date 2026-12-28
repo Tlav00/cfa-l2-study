@@ -498,9 +498,12 @@
       cs.appendChild(el('h3', '', set.title));
       var bar = el('div', 'setbar');
       var tm = el('span', 'timer', fmtTime(set.mins * 60)); tm.id = 'timer' + set.id;
-      var tb = el('button', 'ghost', timers[set.id] ? 'Stop timer' : 'Start ' + set.mins + '-minute timer');
+      var tb = el('button', 'ghost', timers[set.id] ? (timers[set.id].paused ? 'Carry on' : 'Pause timer') : 'Start ' + set.mins + '-minute timer');
       tb.onclick = function () { toggleTimer(set, tm, tb); };
-      if (!st.submitted) { bar.appendChild(tm); bar.appendChild(tb); }
+      var rb = el('button', 'ghost', 'Reset'); rb.hidden = !timers[set.id];
+      rb.onclick = function () { stopTimer(set.id); tm.textContent = fmtTime(set.mins * 60); tm.classList.remove('low'); tb.textContent = 'Start ' + set.mins + '-minute timer'; rb.hidden = true; };
+      tb.rb = rb;
+      if (!st.submitted) { bar.appendChild(tm); bar.appendChild(tb); bar.appendChild(rb); }
       cs.appendChild(bar);
       var body = el('div', ''); body.innerHTML = set.caseHtml; body.style.marginTop = '12px'; cs.appendChild(body);
       sec.appendChild(cs);
@@ -571,17 +574,29 @@
     });
   }
   function fmtTime(s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+  function runFrom(set, ms) { timers[set.id] = { end: Date.now() + ms, h: setInterval(function () { updateTimer(set, document.getElementById('timer' + set.id)); }, 500) }; }
+  function pauseOne(id) { var t = timers[id]; if (t && !t.paused) { clearInterval(t.h); timers[id] = { paused: true, left: Math.max(0, t.end - Date.now()) }; } }
   function toggleTimer(set, tm, tb) {
-    if (timers[set.id]) { stopTimer(set.id); tm.textContent = fmtTime(set.mins * 60); tm.classList.remove('low'); tb.textContent = 'Start ' + set.mins + '-minute timer'; return; }
-    timers[set.id] = { end: Date.now() + set.mins * 60000, h: setInterval(function () { updateTimer(set, document.getElementById('timer' + set.id)); }, 500) };
-    tb.textContent = 'Stop timer'; updateTimer(set, tm);
+    var t = timers[set.id];
+    if (t && !t.paused) { pauseOne(set.id); tb.textContent = 'Carry on'; }
+    else if (t && t.paused) { runFrom(set, t.left); tb.textContent = 'Pause timer'; }
+    else { runFrom(set, set.mins * 60000); tb.textContent = 'Pause timer'; }
+    if (tb.rb) tb.rb.hidden = false;
+    updateTimer(set, tm);
   }
   function updateTimer(set, tm) {
     if (!tm || !timers[set.id]) return;
-    var left = (timers[set.id].end - Date.now()) / 1000;
-    tm.textContent = left > 0 ? fmtTime(left) : 'Time\'s up';
+    var t = timers[set.id], left = (t.paused ? t.left : t.end - Date.now()) / 1000;
+    tm.textContent = left > 0 ? fmtTime(left) + (t.paused ? ' paused' : '') : 'Time\'s up';
     tm.classList.toggle('low', left < 120);
   }
+  // leaving the page pauses every running timer
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) return;
+    var any = false;
+    Object.keys(timers).forEach(function (id) { if (timers[id] && !timers[id].paused) { pauseOne(id); any = true; } });
+    if (any) renderSets();
+  });
   function stopTimer(id) { if (timers[id]) { clearInterval(timers[id].h); delete timers[id]; } }
 
   // ------------------------------------------------------------------ summary + export

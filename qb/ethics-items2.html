@@ -42,6 +42,8 @@ mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;p
 #timerbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
 #timerbtn.on{border-color:var(--pickb);color:var(--pickb);font-variant-numeric:tabular-nums}
 #timerbtn.over{border-color:var(--no);color:var(--no)}
+@media(max-width:600px){.barin:has(#treset:not([hidden])) .aw{display:none}}
+#timerbtn .ti{display:none;vertical-align:-1px;margin-right:8px}#timerbtn.on .ti{display:inline-block;width:9px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor}#timerbtn.paused{border-color:var(--pickb);color:var(--pickb);background:var(--pick);font-variant-numeric:tabular-nums}#timerbtn.paused .ti{display:inline-block;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:10px solid currentColor}#treset{flex:none;background:none;border:0;color:var(--mut);text-decoration:underline;padding:8px 4px;min-height:44px;font:inherit}@media(max-width:600px){#timerbtn .lw,#timerbtn .pw{display:none}#treset{padding:8px 2px}}
 .go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
 </style>
 <header class="band hd"><div class="doc">
@@ -53,7 +55,7 @@ mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;p
 <p class="m">To highlight, select words in a vignette, exhibit or question and tap <b>Highlight</b>; tap a highlight to remove it. On a wide screen the vignette stays beside its questions. On a phone, tap <b>Vignette</b> at the bottom of the screen to read it again.</p>
 </div>
 </div></header>
-<div class="bar"><div class="barin"><span id="prog" aria-live="polite">Answered 0 of 20</span><button type="button" id="timerbtn" title="Start a 60-minute timer">Start timer</button><a class="go" id="golink" href="#submit">Submit</a></div></div>
+<div class="bar"><div class="barin"><span id="prog" aria-live="polite">Answered 0 of 20</span><button type="button" id="timerbtn" title="Start a 60-minute timer"><span class="ti" aria-hidden="true"></span><span id="tt">Start timer</span></button><button type="button" id="treset" hidden>Reset</button><a class="go" id="golink" href="#submit">Submit</a></div></div>
 
 <style>
 .set{border-bottom:1px solid var(--line)}
@@ -296,7 +298,7 @@ function syncPicks() {
   });
 }
 function progress() {
-  prog.textContent = done() ? 'Score: ' + right() + '/' + total : 'Answered ' + answered() + ' of ' + total;
+  prog.innerHTML = done() ? 'Score: ' + right() + '/' + total : '<span class="aw">Answered </span>' + answered() + ' of ' + total;
 }
 cards.forEach(q => q.querySelectorAll('input').forEach(r => r.addEventListener('change', () => {
   if (done()) { syncPicks(); return; }
@@ -349,19 +351,33 @@ function renderKey() {
   $('key').innerHTML = out.join('');
 }
 let th = 0;
+const tt = $('tt'), treset = $('treset');
+const EXAM = /exam/i.test(document.title);
+function mmss(ms) { const s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
 function tlabel() {
-  if (!state.tEnd) { tbtn.className = ''; tbtn.textContent = 'Start timer'; tbtn.title = 'Start a ' + CFG.mins + '-minute timer'; return; }
-  const left = Math.max(0, Math.round((state.tEnd - Date.now()) / 1000));
-  if (left === 0) { clearInterval(th); th = 0; tbtn.className = 'over'; tbtn.textContent = 'Time\u2019s up'; tbtn.title = 'Tap to reset the timer'; return; }
-  tbtn.className = 'on'; tbtn.title = 'Tap to stop the timer'; tbtn.textContent = Math.floor(left / 60) + ':' + String(left % 60).padStart(2, '0') + ' left';
+  treset.hidden = !state.tLeft;
+  if (state.tLeft) { tbtn.className = 'paused'; tt.innerHTML = mmss(state.tLeft) + '<span class="lw"> left</span><span class="pw"> \u00b7 paused</span>'; tbtn.title = 'Paused. Tap to carry on'; return; }
+  if (!state.tEnd) { tbtn.className = ''; tt.textContent = 'Start timer'; tbtn.title = 'Start a ' + CFG.mins + '-minute timer'; return; }
+  const left = state.tEnd - Date.now();
+  if (left <= 0) { clearInterval(th); th = 0; tbtn.className = 'over'; tt.textContent = 'Time\u2019s up'; tbtn.title = 'Tap to reset the timer'; return; }
+  tbtn.className = 'on'; tbtn.title = 'Tap to pause'; tt.innerHTML = mmss(left) + '<span class="lw"> left</span>';
 }
 function runTimer() { clearInterval(th); th = 0; if (state.tEnd && Date.now() < state.tEnd) th = setInterval(tlabel, 1000); tlabel(); }
+function pauseTimer() { if (state.tEnd && Date.now() < state.tEnd && !done()) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; save(); runTimer(); } }
 tbtn.addEventListener('click', () => {
   if (done()) return;
-  state.tEnd = state.tEnd ? 0 : Date.now() + CFG.mins * 60000; save(); runTimer();
+  if (state.tLeft) { state.tEnd = Date.now() + state.tLeft; state.tLeft = 0; }
+  else if (state.tEnd && Date.now() < state.tEnd) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; }
+  else if (state.tEnd) state.tEnd = 0;
+  else state.tEnd = Date.now() + CFG.mins * 60000;
+  save(); runTimer();
 });
+treset.addEventListener('click', () => { state.tEnd = 0; state.tLeft = 0; save(); runTimer(); });
+// practice sets pause by themselves when you leave; the exam-mode ones keep running, like the real exam
+window.__pauseTimer = EXAM ? () => {} : pauseTimer;
+if (!EXAM) { document.addEventListener('visibilitychange', () => { if (document.hidden) pauseTimer(); }); window.addEventListener('pagehide', pauseTimer); }
 function applySubmitted(scroll) {
-  state.tEnd = 0; runTimer(); tbtn.disabled = true; tbtn.textContent = 'Timer off';
+  state.tEnd = 0; state.tLeft = 0; runTimer(); tbtn.disabled = true; tt.textContent = 'Timer off';
   mark(true); renderKey();
   sbtn.hidden = true; rbtn.hidden = false; res.hidden = false; golink.textContent = 'Results'; golink.href = '#results';
   smsg.textContent = 'Submitted. Your score and the answers are below.';
@@ -383,7 +399,7 @@ let rarmed = false;
 rbtn.addEventListener('click', () => {
   if (!rarmed) { rarmed = true; rbtn.textContent = 'Tap again to clear every answer'; return; }
   rarmed = false; rbtn.textContent = 'Clear my answers and start again';
-  state.p = {}; state.sub = false; state.tEnd = 0; save();
+  state.p = {}; state.sub = false; state.tEnd = 0; state.tLeft = 0; save();
   mark(false); syncPicks(); $('key').textContent = '';
   armed = false; sbtn.hidden = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG;
   rbtn.hidden = true; res.hidden = true; tbtn.disabled = false; golink.textContent = 'Submit'; golink.href = '#submit'; runTimer(); progress();
