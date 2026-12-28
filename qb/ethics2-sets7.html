@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ethics exam-mode sets 1</title>
+<meta name="claude:search" content="CFA Level II Ethics practice: Ethics exam-mode sets 1, in the official Level II item-set layout.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#ffffff,#141516);--ink:light-dark(#111111,#ececec);--mut:light-dark(#595959,#a9a9a9);--rule:light-dark(#1a1a1a,#cfcfcf);--line:light-dark(#9c9c9c,#575757);--pick:light-dark(#eef2f7,#222a33);--pickb:light-dark(#2b4c7e,#8fb3e8);--ok:light-dark(#0c6b3a,#72d39e);--okbg:light-dark(#e7f4ec,#15301f);--no:light-dark(#a3271c,#ff9b8f);--nobg:light-dark(#fbebe9,#3a1c19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Calibri,Carlito,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+body.noscroll{overflow:hidden}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:1240px;margin:0 auto}.doc{max-width:860px;margin:0 auto}
+h1,h2,h3{line-height:1.15;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pickb);outline-offset:2px}
+.scroll{overflow-x:auto}.m{color:var(--mut)}
+[hidden]{display:none!important}
+mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{padding-bottom:10px}
+.hd h1{font-size:clamp(26px,3.6vw,36px);font-weight:700;text-align:center;line-height:1.2}
+.rule{border:0;border-top:1.5px solid var(--rule);margin:14px 0 18px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;color:var(--mut);margin:0 0 14px;padding:0;list-style:none}
+.how p{margin:0 0 8px}
+.bar{position:sticky;top:0;z-index:30;background:var(--bg);border-block:1px solid var(--line)}
+.barin{display:flex;align-items:center;gap:10px;padding:6px max(5vw,16px)}
+#prog{flex:1 1 auto;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#timerbtn,.go{flex:none}
+@media(max-width:600px){#timerbtn,.go{padding:6px 12px;font-size:15px}}
+#timerbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+#timerbtn.on{border-color:var(--pickb);color:var(--pickb);font-variant-numeric:tabular-nums}
+#timerbtn.over{border-color:var(--no);color:var(--no)}
+@media(max-width:600px){.barin:has(#treset:not([hidden])) .aw{display:none}}
+#timerbtn .ti{display:none;vertical-align:-1px;margin-right:8px}#timerbtn.on .ti{display:inline-block;width:9px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor}#timerbtn.paused{border-color:var(--pickb);color:var(--pickb);background:var(--pick);font-variant-numeric:tabular-nums}#timerbtn.paused .ti{display:inline-block;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:10px solid currentColor}#treset{flex:none;background:none;border:0;color:var(--mut);text-decoration:underline;padding:8px 4px;min-height:44px;font:inherit}@media(max-width:600px){#timerbtn .lw,#timerbtn .pw{display:none}#treset{padding:8px 2px}}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+</style>
+<header class="band hd"><div class="doc">
+<h1>CFA Level II Practice<br>Item-Set Questions</h1>
+<hr class="rule">
+<ul class="facts"><li>Ethical and Professional Standards</li><li>4 item sets</li><li>16 questions</li><li>48 minutes at exam pace</li></ul>
+<div class="how">
+<p>Read each vignette, then choose A, B or C for every question. Nothing is marked until you submit at the end, and your answers stay in this browser until then.</p>
+<p class="m">To highlight, select words in a vignette, exhibit or question and tap <b>Highlight</b>; tap a highlight to remove it. On a wide screen the vignette stays beside its questions. On a phone, tap <b>Vignette</b> at the bottom of the screen to read it again.</p>
+</div>
+</div></header>
+<div class="bar"><div class="barin"><span id="prog" aria-live="polite">Answered 0 of 16</span><button type="button" id="timerbtn" title="Start a 48-minute timer"><span class="ti" aria-hidden="true"></span><span id="tt">Start timer</span></button><button type="button" id="treset" hidden>Reset</button><a class="go" id="golink" href="#submit">Submit</a></div></div>
+
+<style>
+.set{border-bottom:1px solid var(--line)}
+.setlbl{font-size:15px;font-weight:700;color:var(--mut);margin:0 0 12px}
+.topic{color:var(--mut);font-size:15.5px;line-height:1.35;margin:0 0 18px}
+.vig p{margin:0 0 14px}.vig ul{margin:0 0 14px;padding-left:1.4em}.vig li{margin:0 0 5px}
+.ex{margin:4px 0 20px}
+.ex figcaption{text-align:center;margin:0 0 6px}.ex figcaption b{display:block}
+.ex table{border-collapse:collapse;width:100%;font-size:15.5px}
+.ex th,.ex td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.ex th{font-weight:700}.ex .n{text-align:right;white-space:nowrap}.ex th.n{white-space:normal}.ex .tot td{font-weight:700}
+.qrule{border:0;border-top:1.5px solid var(--rule);margin:4px 0 22px}
+.q{margin:0 0 28px}
+.stem{margin:0 0 10px}.qn{font-weight:700;margin-right:6px}
+.opts{display:grid;gap:6px;margin-left:clamp(0px,2vw,22px)}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid transparent;border-radius:8px;min-height:44px;cursor:pointer}
+.opt:hover{background:var(--pick)}
+.opt input{margin:4px 0 0;width:18px;height:18px;flex:none;accent-color:var(--pickb)}
+.opt .L{font-weight:700;flex:none;width:1.5em}
+.opt.picked{background:var(--pick);border-color:var(--pickb)}
+.locked .opt{cursor:default}.locked .opt:hover{background:none}
+.locked .opt.picked{background:var(--pick)}
+.opt.is-ans{background:var(--okbg)!important;border-color:var(--ok)}
+.opt.is-wrong{background:var(--nobg)!important;border-color:var(--no)}
+.mk{margin:8px 0 0 clamp(0px,2vw,22px);font-weight:700}.mk.ok{color:var(--ok)}.mk.no{color:var(--no)}
+.casefab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+@media(min-width:1080px){.sgrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start}.ccol{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding-right:28px}.qcol{border-left:1.5px solid var(--rule);padding-left:28px}.qrule{display:none}.casefab{display:none!important}}
+@media(max-width:600px){.ex table{font-size:14px}.ex th,.ex td{padding:4px 6px}}
+</style>
+
+<section class="band set" id="set-1" data-set="1"><div class="w">
+<h2 class="setlbl">Item set 1 of 4</h2>
+<div class="sgrid"><div class="ccol" id="ccol-1"><div class="cin" id="cin-1">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 1 vignette" id="hb-1-c0">Tavira Capital (Tavira) is an asset manager in Porto. Duarte Sequeira, CFA, a senior portfolio manager, volunteers each year as a grader for the Level III exam in the CFA Program. Beatriz Lobo, an analyst on his team, passed Level I in September and has registered for the Level II exam in May.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c1">At a team lunch, Sequeira tells colleagues who are candidates, “This year graders were told to give no credit on the essay questions unless the formula was written out, so always write the formula.” Lobo posts on a professional networking site, “This sitting had loads of questions on lease accounting and almost nothing on derivatives, so prioritise leases.”</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c2">Lobo's profile on the same site describes her as “Beatriz Lobo, CFA Level I (passed).”</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c3">In his annual Professional Conduct Statement, Sequeira discloses that the Portuguese securities regulator has opened an inquiry into late regulatory filings by a fund he managed. Separately, in July he was arrested and later fined for blocking a road during a peaceful climate protest on a weekend.</p>
+</div></div></div><div class="qcol" id="qcol-1"><hr class="qrule">
+<div class="q" id="q-1" data-n="1" data-set="1">
+<p class="stem" data-hl data-hll="Question 1" id="hb-1-s1"><span class="qn">1.</span>Which of the comments violate Standard VII(A) Conduct as Participants in CFA Institute Programs?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s1"><label class="opt" id="o-1-0"><input type="radio" name="q1" id="r1a" value="0"><span class="L">A.</span><span class="ot">Sequeira's comment only.</span></label><label class="opt" id="o-1-1"><input type="radio" name="q1" id="r1b" value="1"><span class="L">B.</span><span class="ot">Lobo's post only.</span></label><label class="opt" id="o-1-2"><input type="radio" name="q1" id="r1c" value="2"><span class="L">C.</span><span class="ot">Both comments.</span></label></div>
+<p class="mk" id="mk-1" hidden></p></div>
+<div class="q" id="q-2" data-n="2" data-set="1">
+<p class="stem" data-hl data-hll="Question 2" id="hb-1-s2"><span class="qn">2.</span>After Sequeira's disclosure of the regulator's inquiry, which statement about the Professional Conduct Program is most accurate?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s2"><label class="opt" id="o-2-0"><input type="radio" name="q2" id="r2a" value="0"><span class="L">A.</span><span class="ot">Professional conduct staff must refer every self-disclosed matter to a hearing panel.</span></label><label class="opt" id="o-2-1"><input type="radio" name="q2" id="r2b" value="1"><span class="L">B.</span><span class="ot">Professional conduct staff may close the inquiry with no sanction, issue a cautionary letter, or continue proceedings to discipline him.</span></label><label class="opt" id="o-2-2"><input type="radio" name="q2" id="r2c" value="2"><span class="L">C.</span><span class="ot">CFA Institute cannot look into the matter until the regulator has finished its inquiry.</span></label></div>
+<p class="mk" id="mk-2" hidden></p></div>
+<div class="q" id="q-3" data-n="3" data-set="1">
+<p class="stem" data-hl data-hll="Question 3" id="hb-1-s3"><span class="qn">3.</span>Does Sequeira's arrest at the climate protest violate Standard I(D) Misconduct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s3"><label class="opt" id="o-3-0"><input type="radio" name="q3" id="r3a" value="0"><span class="L">A.</span><span class="ot">No.</span></label><label class="opt" id="o-3-1"><input type="radio" name="q3" id="r3b" value="1"><span class="L">B.</span><span class="ot">Yes, because he broke the law.</span></label><label class="opt" id="o-3-2"><input type="radio" name="q3" id="r3c" value="2"><span class="L">C.</span><span class="ot">Yes, because it must be disclosed on his Professional Conduct Statement.</span></label></div>
+<p class="mk" id="mk-3" hidden></p></div>
+<div class="q" id="q-4" data-n="4" data-set="1">
+<p class="stem" data-hl data-hll="Question 4" id="hb-1-s4"><span class="qn">4.</span>Which description of Lobo would be consistent with Standard VII(B)?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s4"><label class="opt" id="o-4-0"><input type="radio" name="q4" id="r4a" value="0"><span class="L">A.</span><span class="ot">“Beatriz Lobo, CFA (Level I)”</span></label><label class="opt" id="o-4-1"><input type="radio" name="q4" id="r4b" value="1"><span class="L">B.</span><span class="ot">“Beatriz Lobo, CFA Level I (passed)”, as on her profile</span></label><label class="opt" id="o-4-2"><input type="radio" name="q4" id="r4c" value="2"><span class="L">C.</span><span class="ot">“Beatriz Lobo, Level II candidate in the CFA Program”</span></label></div>
+<p class="mk" id="mk-4" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-2" data-set="2"><div class="w">
+<h2 class="setlbl">Item set 2 of 4</h2>
+<div class="sgrid"><div class="ccol" id="ccol-2"><div class="cin" id="cin-2">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 2 vignette" id="hb-2-c0">Penarth & Wye Wealth (Penarth) is a wealth manager in Cardiff. Gwen Llewellyn, CFA, has been an adviser there for six years. Rhys Morgan, CFA, is the managing director and her line manager. Penarth has a compliance officer, Sian Pugh, who reports to Penarth's board.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c1">Owain Bevan, a former client of Llewellyn's, has complained to CFA Institute about advice she gave him in 2023. The Professional Conduct Program writes to Llewellyn asking for copies of the notes and records relating to Bevan's account. Llewellyn is unsure whether she can provide them because of her duty of confidentiality.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c2">In October, Llewellyn accepts a job at a rival firm, starting in January. Her new employer asks her for a list of her current Penarth clients with the value of each portfolio, “so we can plan capacity.”</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c3">In November, Llewellyn finds that Morgan has been charging 40 client accounts a fee of 1.25% a year instead of the 0.90% in their agreements. When Morgan cuts her bonus in December, she tells him she will give the story to a journalist unless her bonus is restored.</p>
+</div></div></div><div class="qcol" id="qcol-2"><hr class="qrule">
+<div class="q" id="q-5" data-n="5" data-set="2">
+<p class="stem" data-hl data-hll="Question 5" id="hb-2-s5"><span class="qn">5.</span>If Llewellyn sends the Professional Conduct Program copies of Bevan's records, she will:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s5"><label class="opt" id="o-5-0"><input type="radio" name="q5" id="r5a" value="0"><span class="L">A.</span><span class="ot">violate Standard III(E), because Bevan is a former client.</span></label><label class="opt" id="o-5-1"><input type="radio" name="q5" id="r5b" value="1"><span class="L">B.</span><span class="ot">comply with the Standards.</span></label><label class="opt" id="o-5-2"><input type="radio" name="q5" id="r5c" value="2"><span class="L">C.</span><span class="ot">violate Standard III(E), unless Bevan gives his written permission first.</span></label></div>
+<p class="mk" id="mk-5" hidden></p></div>
+<div class="q" id="q-6" data-n="6" data-set="2">
+<p class="stem" data-hl data-hll="Question 6" id="hb-2-s6"><span class="qn">6.</span>If Llewellyn gives her new employer the list it asks for, she will most likely violate:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s6"><label class="opt" id="o-6-0"><input type="radio" name="q6" id="r6a" value="0"><span class="L">A.</span><span class="ot">Standard III(E) Preservation of Confidentiality only.</span></label><label class="opt" id="o-6-1"><input type="radio" name="q6" id="r6b" value="1"><span class="L">B.</span><span class="ot">Standard IV(A) Loyalty only.</span></label><label class="opt" id="o-6-2"><input type="radio" name="q6" id="r6c" value="2"><span class="L">C.</span><span class="ot">both Standard III(E) and Standard IV(A).</span></label></div>
+<p class="mk" id="mk-6" hidden></p></div>
+<div class="q" id="q-7" data-n="7" data-set="2">
+<p class="stem" data-hl data-hll="Question 7" id="hb-2-s7"><span class="qn">7.</span>When she finds the overcharging, Llewellyn's most appropriate first step is to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s7"><label class="opt" id="o-7-0"><input type="radio" name="q7" id="r7a" value="0"><span class="L">A.</span><span class="ot">raise it with Pugh, Penarth's compliance officer.</span></label><label class="opt" id="o-7-1"><input type="radio" name="q7" id="r7b" value="1"><span class="L">B.</span><span class="ot">contact the 40 clients herself to tell them.</span></label><label class="opt" id="o-7-2"><input type="radio" name="q7" id="r7c" value="2"><span class="L">C.</span><span class="ot">report it to CFA Institute's Professional Conduct Program.</span></label></div>
+<p class="mk" id="mk-7" hidden></p></div>
+<div class="q" id="q-8" data-n="8" data-set="2">
+<p class="stem" data-hl data-hll="Question 8" id="hb-2-s8"><span class="qn">8.</span>Llewellyn's threat to go to the press unless her bonus is restored:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s8"><label class="opt" id="o-8-0"><input type="radio" name="q8" id="r8a" value="0"><span class="L">A.</span><span class="ot">is acceptable whistleblowing, because the overcharging harms clients.</span></label><label class="opt" id="o-8-1"><input type="radio" name="q8" id="r8b" value="1"><span class="L">B.</span><span class="ot">violates Standard IV(A) Loyalty.</span></label><label class="opt" id="o-8-2"><input type="radio" name="q8" id="r8c" value="2"><span class="L">C.</span><span class="ot">is acceptable, because the information is true.</span></label></div>
+<p class="mk" id="mk-8" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-3" data-set="3"><div class="w">
+<h2 class="setlbl">Item set 3 of 4</h2>
+<div class="sgrid"><div class="ccol" id="ccol-3"><div class="cin" id="cin-3">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 3 vignette" id="hb-3-c0">Oakhurst Meridian Asset Management (Oakhurst) runs equity and bond portfolios for institutions in Toronto. Priscilla Nkemelu, CFA, manages both a hedge fund that pays Oakhurst a 20% performance fee and several long-only accounts that pay a flat fee. Ezra Cohen, a trader, is not a CFA Institute member.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c1">In March, Cohen mistakenly buys 50,000 shares of Aldridge Mining for a client's account instead of selling them. By the time the error is found, Aldridge's shares have fallen 6%. Nkemelu, who manages the account, moves the purchase into another of her discretionary accounts, whose investment policy permits Aldridge, “so the client who was wronged doesn't lose out.”</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c2">Nkemelu often buys a stock for both the hedge fund and the long-only accounts in one block order through the day. She allocates the shares after the market closes, giving the hedge fund the fills at the lowest prices.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c3">In June, one of Nkemelu's long-only clients ends its mandate, and she sells a corporate bond from its account into another client's account at the average of three independent dealer quotes. Oakhurst's policy on such trades is disclosed to all clients.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c4">In September, Nkemelu holds a thinly traded bond in the hedge fund. On the last day of the month, she enters a high bid for the bond on an electronic trading platform and cancels it after the month-end prices are taken. Oakhurst's month-end valuations use the best bid on the platform.</p>
+</div></div></div><div class="qcol" id="qcol-3"><hr class="qrule">
+<div class="q" id="q-9" data-n="9" data-set="3">
+<p class="stem" data-hl data-hll="Question 9" id="hb-3-s9"><span class="qn">9.</span>Moving the Aldridge purchase into another discretionary account is:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s9"><label class="opt" id="o-9-0"><input type="radio" name="q9" id="r9a" value="0"><span class="L">A.</span><span class="ot">acceptable, because the second account's investment policy permits Aldridge.</span></label><label class="opt" id="o-9-1"><input type="radio" name="q9" id="r9b" value="1"><span class="L">B.</span><span class="ot">acceptable, because it protects the client whose order was wrong.</span></label><label class="opt" id="o-9-2"><input type="radio" name="q9" id="r9c" value="2"><span class="L">C.</span><span class="ot">a violation of Standard III(A) Loyalty, Prudence, and Care.</span></label></div>
+<p class="mk" id="mk-9" hidden></p></div>
+<div class="q" id="q-10" data-n="10" data-set="3">
+<p class="stem" data-hl data-hll="Question 10" id="hb-3-s10"><span class="qn">10.</span>Nkemelu's method of allocating block trades:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s10"><label class="opt" id="o-10-0"><input type="radio" name="q10" id="r10a" value="0"><span class="L">A.</span><span class="ot">violates Standard III(B) Fair Dealing.</span></label><label class="opt" id="o-10-1"><input type="radio" name="q10" id="r10b" value="1"><span class="L">B.</span><span class="ot">is acceptable, because all the accounts receive shares in the same stock.</span></label><label class="opt" id="o-10-2"><input type="radio" name="q10" id="r10c" value="2"><span class="L">C.</span><span class="ot">is acceptable, because the hedge fund's investors pay higher fees.</span></label></div>
+<p class="mk" id="mk-10" hidden></p></div>
+<div class="q" id="q-11" data-n="11" data-set="3">
+<p class="stem" data-hl data-hll="Question 11" id="hb-3-s11"><span class="qn">11.</span>Is the June sale of the bond between client accounts consistent with the Standards?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s11"><label class="opt" id="o-11-0"><input type="radio" name="q11" id="r11a" value="0"><span class="L">A.</span><span class="ot">No, because members may never trade between client accounts.</span></label><label class="opt" id="o-11-1"><input type="radio" name="q11" id="r11b" value="1"><span class="L">B.</span><span class="ot">Yes.</span></label><label class="opt" id="o-11-2"><input type="radio" name="q11" id="r11c" value="2"><span class="L">C.</span><span class="ot">No, because the bond should first have been offered to outside buyers.</span></label></div>
+<p class="mk" id="mk-11" hidden></p></div>
+<div class="q" id="q-12" data-n="12" data-set="3">
+<p class="stem" data-hl data-hll="Question 12" id="hb-3-s12"><span class="qn">12.</span>Nkemelu's month-end bid for the thinly traded bond most likely violated:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s12"><label class="opt" id="o-12-0"><input type="radio" name="q12" id="r12a" value="0"><span class="L">A.</span><span class="ot">no Standard, because she did not trade.</span></label><label class="opt" id="o-12-1"><input type="radio" name="q12" id="r12b" value="1"><span class="L">B.</span><span class="ot">Standard III(D) Performance Presentation only.</span></label><label class="opt" id="o-12-2"><input type="radio" name="q12" id="r12c" value="2"><span class="L">C.</span><span class="ot">Standard II(B) Market Manipulation.</span></label></div>
+<p class="mk" id="mk-12" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-4" data-set="4"><div class="w">
+<h2 class="setlbl">Item set 4 of 4</h2>
+<div class="sgrid"><div class="ccol" id="ccol-4"><div class="cin" id="cin-4">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 4 vignette" id="hb-4-c0">Stonechat Research (Stonechat) writes research on small listed companies, paid for by the companies themselves. Its reports are published free on its website. Alana Whitlock, CFA, is a senior analyst, and Jacob Ferris is Stonechat's commercial director, who is not a CFA Institute member.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c1">Ferris agrees a contract with Moorgate Optics under which Moorgate pays Stonechat £20,000 for an initiation report, plus £10,000 more if the report is published with a Buy rating. Whitlock is assigned to write the report.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c2">Stonechat's reports state on the front page, in the same type size as the rest of the summary: “This report was commissioned and paid for by the company. See page 14 for details.” Page 14 sets out the fee.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c3">Stonechat publishes a four-page summary of each report on its website, which states that the full 30-page report, including the valuation model, is available free from Stonechat on request.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c4">To save time, Whitlock uses a generative AI tool to draft the industry section of the Moorgate report. She publishes the section after reading it for style, without checking its figures. One market-size figure in the section turns out to be invented by the tool.</p>
+</div></div></div><div class="qcol" id="qcol-4"><hr class="qrule">
+<div class="q" id="q-13" data-n="13" data-set="4">
+<p class="stem" data-hl data-hll="Question 13" id="hb-4-s13"><span class="qn">13.</span>Is the Moorgate contract consistent with Standard I(B) Independence and Objectivity?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s13"><label class="opt" id="o-13-0"><input type="radio" name="q13" id="r13a" value="0"><span class="L">A.</span><span class="ot">Yes, because the fee is disclosed on the report's front page.</span></label><label class="opt" id="o-13-1"><input type="radio" name="q13" id="r13b" value="1"><span class="L">B.</span><span class="ot">No, because part of the fee depends on the rating.</span></label><label class="opt" id="o-13-2"><input type="radio" name="q13" id="r13c" value="2"><span class="L">C.</span><span class="ot">Yes, because issuer-paid research is permitted.</span></label></div>
+<p class="mk" id="mk-13" hidden></p></div>
+<div class="q" id="q-14" data-n="14" data-set="4">
+<p class="stem" data-hl data-hll="Question 14" id="hb-4-s14"><span class="qn">14.</span>Setting aside the terms of the Moorgate contract, does the front-page wording meet the requirements of Standard VI(A) Avoid or Disclose Conflicts?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s14"><label class="opt" id="o-14-0"><input type="radio" name="q14" id="r14a" value="0"><span class="L">A.</span><span class="ot">No, because the full fee details are on page 14.</span></label><label class="opt" id="o-14-1"><input type="radio" name="q14" id="r14b" value="1"><span class="L">B.</span><span class="ot">Yes.</span></label><label class="opt" id="o-14-2"><input type="radio" name="q14" id="r14c" value="2"><span class="L">C.</span><span class="ot">No, because issuer-paid research must be published only to institutional investors.</span></label></div>
+<p class="mk" id="mk-14" hidden></p></div>
+<div class="q" id="q-15" data-n="15" data-set="4">
+<p class="stem" data-hl data-hll="Question 15" id="hb-4-s15"><span class="qn">15.</span>Is Stonechat's practice of publishing a summary with the full report available on request consistent with Standard V(B)?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s15"><label class="opt" id="o-15-0"><input type="radio" name="q15" id="r15a" value="0"><span class="L">A.</span><span class="ot">No, because every reader must receive the full report.</span></label><label class="opt" id="o-15-1"><input type="radio" name="q15" id="r15b" value="1"><span class="L">B.</span><span class="ot">No, because the valuation model must be in the summary.</span></label><label class="opt" id="o-15-2"><input type="radio" name="q15" id="r15c" value="2"><span class="L">C.</span><span class="ot">Yes.</span></label></div>
+<p class="mk" id="mk-15" hidden></p></div>
+<div class="q" id="q-16" data-n="16" data-set="4">
+<p class="stem" data-hl data-hll="Question 16" id="hb-4-s16"><span class="qn">16.</span>In publishing the industry section, Whitlock most likely violated:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s16"><label class="opt" id="o-16-0"><input type="radio" name="q16" id="r16a" value="0"><span class="L">A.</span><span class="ot">Standard V(A) Diligence and Reasonable Basis.</span></label><label class="opt" id="o-16-1"><input type="radio" name="q16" id="r16b" value="1"><span class="L">B.</span><span class="ot">Standard I(C) Misrepresentation, but only if the invented figure was material to the rating.</span></label><label class="opt" id="o-16-2"><input type="radio" name="q16" id="r16c" value="2"><span class="L">C.</span><span class="ot">no Standard, because the error came from the tool, not from her.</span></label></div>
+<p class="mk" id="mk-16" hidden></p></div>
+</div></div></div></section>
+<style>
+.subsec .doc{text-align:left}
+.sbtns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+#submitbtn{background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:14px 26px;min-height:52px;font-weight:700;font-size:17px}
+#submitbtn.warn{background:var(--no);color:#fff}
+#restartbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;color:var(--mut)}
+</style>
+<section class="band subsec" id="submit"><div class="doc">
+<h2>End of test</h2>
+<p id="submitmsg">When you have answered all 16 questions, submit. Your score and the answers appear below once you do.</p>
+<div class="sbtns"><button type="button" id="submitbtn">Submit all answers</button><button type="button" id="restartbtn" hidden>Clear my answers and start again</button></div>
+</div></section>
+<style>
+#results{border-top:1.5px solid var(--rule)}
+#results h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}
+.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.big{font-size:clamp(44px,7vw,60px);font-weight:700;line-height:1}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,160px) 3em;gap:12px;align-items:center;margin:6px 0}
+.tr{height:10px;background:var(--pick);border-radius:999px;overflow:hidden}.fl{height:100%;background:var(--ok)}
+.kh{margin-top:34px!important}
+.ka{border-top:1px solid var(--line);padding:18px 0 8px}
+.ka p{margin:0 0 10px}
+.kopt{display:flex;gap:8px;margin:0 0 4px clamp(0px,2vw,22px)}
+.kopt .L{font-weight:700;flex:none;width:1.5em}
+.kopt.ok{color:var(--ok);font-weight:700}.kopt.no{color:var(--no)}
+.tag{font-size:13px;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 8px;margin-left:8px;white-space:nowrap}
+.ans{margin-top:12px!important}
+.calc{border-collapse:collapse;margin:2px 0 12px;font-size:15.5px;width:100%;max-width:680px}
+.calc td{border:1px solid var(--line);padding:5px 10px;vertical-align:top}.calc td+td{text-align:right}
+.keys{font-size:15px}
+.copy{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+#copybtn{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700}
+#copytext{width:100%;margin-top:10px;padding:10px;font:14px/1.45 Consolas,ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.hls{margin-top:26px}.hls ul{padding-left:20px}.hls li{margin:6px 0}
+.hltool{position:fixed;z-index:70;left:0;top:0}
+.hltool button{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap}
+.shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4)}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.shhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.shhead p{margin:0;font-weight:700}
+#sheetx{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+.shbody{overflow:auto;overscroll-behavior:contain;padding:14px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+</style>
+<section class="band" id="results" hidden><div class="doc">
+<h2>Your results</h2>
+<p class="score"><span class="big" id="score"></span><span id="pct" class="m"></span></p>
+<div id="bysets"></div>
+<h2 class="kh">Answers to the item-set questions</h2>
+<div id="key"></div>
+<div class="copy"><button type="button" id="copybtn">Copy my results for Claude</button><span id="copymsg" class="m" aria-live="polite"></span></div>
+<textarea id="copytext" rows="9" hidden aria-label="Your results as text"></textarea>
+<div class="hls"><h3>Your highlights</h3><ul id="hllist"></ul></div>
+</div></section>
+<div class="hltool" id="hltool" hidden><button type="button" id="hlbtn">Highlight</button></div>
+<button type="button" class="casefab" id="casefab" hidden aria-haspopup="dialog">Vignette</button>
+<div class="shade" id="shade" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+<div class="shhead"><p id="sheett">Vignette</p><button type="button" id="sheetx">Close</button></div>
+<div class="shbody" id="shbody"></div>
+</div>
+
+<script>
+{
+
+const ENC = 'eyJ0aXRsZSI6ICJFdGhpY3MgZXhhbS1tb2RlIHNldHMgMSIsICJzZXRzIjogW3sibmFtZSI6ICJUYXZpcmEgQ2FwaXRhbCIsICJxcyI6IFsxLCAyLCAzLCA0XX0sIHsibmFtZSI6ICJQZW5hcnRoICYgV3llIFdlYWx0aCIsICJxcyI6IFs1LCA2LCA3LCA4XX0sIHsibmFtZSI6ICJPYWtodXJzdCBNZXJpZGlhbiBBc3NldCBNYW5hZ2VtZW50IiwgInFzIjogWzksIDEwLCAxMSwgMTJdfSwgeyJuYW1lIjogIlN0b25lY2hhdCBSZXNlYXJjaCIsICJxcyI6IFsxMywgMTQsIDE1LCAxNl19XSwgInFzIjogeyIxIjogeyJhbnMiOiAyLCAidGFnIjogIlZJSShBKSBDb25kdWN0IGFzIFBhcnRpY2lwYW50cyBpbiBDRkEgSW5zdGl0dXRlIFByb2dyYW1zIiwgInRyYXBzIjogWyJNaXNzZWQgdGhlIHRvcGljIHdlaWdodHMiLCAiTWlzc2VkIHRoZSBncmFkaW5nIGd1aWRlbGluZXMiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgTG9ibydzIHBvc3QgYWxzbyBicmVha3MgVklJKEEpLiBTYXlpbmcgd2hpY2ggdG9waWNzIHdlcmUgdGVzdGVkIGhlYXZpbHkgYW5kIHdoaWNoIGhhcmRseSBhdCBhbGwgcmV2ZWFscyBjb25maWRlbnRpYWwgaW5mb3JtYXRpb24gYWJvdXQgdGhlIGV4YW0ncyBjb250ZW50LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIFNlcXVlaXJhJ3MgY29tbWVudCBhbHNvIGJyZWFrcyBWSUkoQSkuIEFzIGEgZ3JhZGVyLCBoZSBtdXN0IGtlZXAgZ3JhZGluZyBndWlkZWxpbmVzIGNvbmZpZGVudGlhbCwgYW5kIHBhc3NpbmcgdGhlbSB0byBjYW5kaWRhdGVzIGdpdmVzIHRoZW0gYW4gdW5mYWlyIGFkdmFudGFnZS4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgYm90aCByZXZlYWwgY29uZmlkZW50aWFsIGV4YW0gaW5mb3JtYXRpb24uIEdyYWRpbmcgZ3VpZGVsaW5lcyBhcmUgY29uZmlkZW50aWFsIHRvIHZvbHVudGVlcnMsIGFuZCBjYW5kaWRhdGVzIG11c3Qgbm90IGRpc2Nsb3NlIHdoaWNoIHRvcGljcyB3ZXJlIG9yIHdlcmUgbm90IHRlc3RlZC4gQm90aCBjb21tZW50cyBjb3VsZCBoZWxwIGZ1dHVyZSBjYW5kaWRhdGVzIGFuZCB1bmRlcm1pbmUgdGhlIGV4YW0uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMiI6IHsiYW5zIjogMSwgInRhZyI6ICJQcm9mZXNzaW9uYWwgQ29uZHVjdCBQcm9ncmFtIiwgInRyYXBzIjogWyJUaG91Z2h0IGV2ZXJ5IGNhc2UgZ29lcyB0byBhIHBhbmVsIiwgIiIsICJUaG91Z2h0IENGQSBJbnN0aXR1dGUgbXVzdCB3YWl0Il0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgYSBoZWFyaW5nIHBhbmVsIGlzIGludm9sdmVkIG9ubHkgaWYgc3RhZmYgcHJvcG9zZSBhIHNhbmN0aW9uIGFuZCB0aGUgbWVtYmVyIHJlamVjdHMgaXQuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlLCBhZnRlciBpbnZlc3RpZ2F0aW5nLCBwcm9mZXNzaW9uYWwgY29uZHVjdCBzdGFmZiBtYXkgY29uY2x1ZGUgd2l0aCBubyBkaXNjaXBsaW5hcnkgc2FuY3Rpb24sIGlzc3VlIGEgY2F1dGlvbmFyeSBsZXR0ZXIsIG9yIGNvbnRpbnVlIHByb2NlZWRpbmdzIHRvIGRpc2NpcGxpbmUgdGhlIG1lbWJlci4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBDRkEgSW5zdGl0dXRlIHJ1bnMgaXRzIG93biBwcm9jZXNzLiBBIHNlbGYtZGlzY2xvc3VyZSBvbiB0aGUgUHJvZmVzc2lvbmFsIENvbmR1Y3QgU3RhdGVtZW50IGlzIG9uZSBvZiB0aGUgd2F5cyBhbiBpbnF1aXJ5IGNhbiBzdGFydCwgd2hhdGV2ZXIgdGhlIHJlZ3VsYXRvciBpcyBkb2luZy4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIzIjogeyJhbnMiOiAwLCAidGFnIjogIkkoRCkgTWlzY29uZHVjdCIsICJ0cmFwcyI6IFsiIiwgIlRob3VnaHQgYW55IG9mZmVuY2UgaXMgbWlzY29uZHVjdCIsICJNaXhlZCB1cCBkaXNjbG9zdXJlIGFuZCBtaXNjb25kdWN0Il0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIEkoRCkgaXMgYWltZWQgYXQgY29uZHVjdCBpbnZvbHZpbmcgZGlzaG9uZXN0eSwgZnJhdWQgb3IgZGVjZWl0LCBvciBjb25kdWN0IHRoYXQgcmVmbGVjdHMgYWR2ZXJzZWx5IG9uIGEgbWVtYmVyJ3MgcHJvZmVzc2lvbmFsIHJlcHV0YXRpb24sIGludGVncml0eSBvciBjb21wZXRlbmNlLiBBIHBlYWNlZnVsIHByb3Rlc3Qgb2ZmZW5jZSBpbiBoaXMgb3duIHRpbWUgc2F5cyBub3RoaW5nIGFib3V0IGhpcyBob25lc3R5IG9yIHByb2Zlc3Npb25hbCBhYmlsaXR5LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIG5vdCBldmVyeSBvZmZlbmNlIGlzIHByb2Zlc3Npb25hbCBtaXNjb25kdWN0LiBUaGUgdGVzdCBpcyB3aGV0aGVyIGl0IHJlZmxlY3RzIG9uIGhpcyBpbnRlZ3JpdHksIHRydXN0d29ydGhpbmVzcyBvciBjb21wZXRlbmNlLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIHdoZXRoZXIgYSBtYXR0ZXIgaXMgZGlzY2xvc2VkIG9uIHRoZSBzdGF0ZW1lbnQgaXMgYSBzZXBhcmF0ZSBxdWVzdGlvbiBmcm9tIHdoZXRoZXIgdGhlIGNvbmR1Y3QgYnJlYWtzIEkoRCkuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiNCI6IHsiYW5zIjogMiwgInRhZyI6ICJWSUkoQikgUmVmZXJlbmNlIHRvIENGQSBJbnN0aXR1dGUsIHRoZSBDRkEgRGVzaWduYXRpb24sIGFuZCB0aGUgQ0ZBIFByb2dyYW0iLCAidHJhcHMiOiBbIkltcGxpZWQgYSBkZXNpZ25hdGlvbiIsICJUaG91Z2h0IGhlciBwcm9maWxlIGlzIGZpbmUiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgcGxhY2luZyDigJxDRkHigJ0gYWZ0ZXIgaGVyIG5hbWUgaW1wbGllcyBzaGUgaG9sZHMgdGhlIGRlc2lnbmF0aW9uLCBhbmQgdGhlcmUgaXMgbm8gcGFydGlhbCBkZXNpZ25hdGlvbiBmb3IgcGFzc2luZyBhIGxldmVsLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIOKAnENGQSBMZXZlbCBJ4oCdIHdyb25nbHkgc3VnZ2VzdHMgYSBwYXJ0aWFsIGRlc2lnbmF0aW9uLiBTaGUgbWF5IHNheSBzaGUgcGFzc2VkIExldmVsIEkgb2YgdGhlIENGQSBQcm9ncmFtLiIsICJDIGlzIGNvcnJlY3QgYmVjYXVzZSBzaGUgaXMgcmVnaXN0ZXJlZCBmb3IgdGhlIExldmVsIElJIGV4YW0sIHNvIHNoZSBtYXkgZGVzY3JpYmUgaGVyc2VsZiBhcyBhIExldmVsIElJIGNhbmRpZGF0ZSBpbiB0aGUgQ0ZBIFByb2dyYW0uIFRoYXQgaXMgYWNjdXJhdGUgYW5kIGRvZXMgbm90IGltcGx5IGEgZGVzaWduYXRpb24uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiNSI6IHsiYW5zIjogMSwgInRhZyI6ICJJSUkoRSkgUHJlc2VydmF0aW9uIG9mIENvbmZpZGVudGlhbGl0eSIsICJ0cmFwcyI6IFsiVGhvdWdodCBmb3JtZXIgY2xpZW50cyBibG9jayBpdCIsICIiLCAiVGhvdWdodCBjbGllbnQgcGVybWlzc2lvbiBpcyBuZWVkZWQiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBjb25maWRlbnRpYWxpdHkgZG9lcyBleHRlbmQgdG8gZm9ybWVyIGNsaWVudHMsIGJ1dCBjb29wZXJhdGluZyB3aXRoIGEgUHJvZmVzc2lvbmFsIENvbmR1Y3QgUHJvZ3JhbSBpbnZlc3RpZ2F0aW9uIGlzIG5vdCBhIGJyZWFjaCBvZiBJSUkoRSkuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSBndWlkYW5jZSB1bmRlciBJSUkoRSkgc3RhdGVzIHRoYXQgbWVtYmVycyBtYXkgc2hhcmUgY29uZmlkZW50aWFsIGNsaWVudCBpbmZvcm1hdGlvbiB3aXRoIHRoZSBQcm9mZXNzaW9uYWwgQ29uZHVjdCBQcm9ncmFtIGluIGFuIGludmVzdGlnYXRpb24sIGFuZCBDRkEgSW5zdGl0dXRlIGtlZXBzIGl0IGNvbmZpZGVudGlhbC4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBubyBwZXJtaXNzaW9uIGlzIG5lZWRlZCB0byBjb29wZXJhdGUgd2l0aCBhIFByb2Zlc3Npb25hbCBDb25kdWN0IFByb2dyYW0gaW52ZXN0aWdhdGlvbi4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI2IjogeyJhbnMiOiAyLCAidGFnIjogIklJSShFKSBQcmVzZXJ2YXRpb24gb2YgQ29uZmlkZW50aWFsaXR5IiwgInRyYXBzIjogWyJNaXNzZWQgdGhlIGxveWFsdHkgYnJlYWNoIiwgIk1pc3NlZCBjbGllbnQgY29uZmlkZW50aWFsaXR5IiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSBsaXN0IGlzIGFsc28gUGVuYXJ0aCdzIGNvbmZpZGVudGlhbCBidXNpbmVzcyBpbmZvcm1hdGlvbiwgYW5kIHRha2luZyBpdCB3aGlsZSBzdGlsbCBlbXBsb3llZCBicmVhY2hlcyBoZXIgZHV0eSBvZiBsb3lhbHR5IHRvIFBlbmFydGguIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIHBvcnRmb2xpbyB2YWx1ZXMgYXJlIGNvbmZpZGVudGlhbCBpbmZvcm1hdGlvbiBhYm91dCBjbGllbnRzLCB3aGljaCBJSUkoRSkgcHJvdGVjdHMuIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSBjbGllbnRzJyBpZGVudGl0aWVzIGFuZCBwb3J0Zm9saW8gdmFsdWVzIGFyZSBjb25maWRlbnRpYWwgdW5kZXIgSUlJKEUpLCBhbmQgaGFuZGluZyBoZXIgY3VycmVudCBlbXBsb3llcidzIGNsaWVudCBpbmZvcm1hdGlvbiB0byBhIGNvbXBldGl0b3IgYmVmb3JlIHNoZSBsZWF2ZXMgYnJlYWNoZXMgSVYoQSkuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiNyI6IHsiYW5zIjogMCwgInRhZyI6ICJJKEEpIEtub3dsZWRnZSBvZiB0aGUgTGF3IiwgInRyYXBzIjogWyIiLCAiU2tpcHBlZCB0aGUgaW50ZXJuYWwgcm91dGUiLCAiVGhvdWdodCByZXBvcnRpbmcgY29tZXMgZmlyc3QiXSwgImV4cCI6IFsiQSBpcyBjb3JyZWN0IGJlY2F1c2UgYSBtZW1iZXIgd2hvIGxlYXJucyBvZiBhIHZpb2xhdGlvbiBzaG91bGQgZmlyc3QgcmFpc2UgaXQgd2l0aGluIHRoZSBmaXJtLiBNb3JnYW4gaXMgaW52b2x2ZWQsIHNvIGdvaW5nIHRvIHRoZSBjb21wbGlhbmNlIG9mZmljZXIsIHdobyByZXBvcnRzIHRvIHRoZSBib2FyZCwgaXMgdGhlIHJpZ2h0IHJvdXRlLiBJZiBub3RoaW5nIGlzIGRvbmUsIHNoZSBtdXN0IGRpc3NvY2lhdGUgYW5kIG1heSBjb25zaWRlciBvdGhlciBzdGVwcy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBjb250YWN0aW5nIGNsaWVudHMgaGVyc2VsZiwgYmVmb3JlIHRoZSBmaXJtIGhhcyBhIGNoYW5jZSB0byBpbnZlc3RpZ2F0ZSBhbmQgcHV0IHRoaW5ncyByaWdodCwgaXMgbm90IHRoZSBleHBlY3RlZCBmaXJzdCBzdGVwIGFuZCBtYXkgYnJlYWNoIGhlciBkdXRpZXMgdG8gaGVyIGVtcGxveWVyLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIG1lbWJlcnMgYXJlIG5vdCByZXF1aXJlZCB0byByZXBvcnQgdG8gQ0ZBIEluc3RpdHV0ZSwgYW5kIGRvaW5nIHNvIGRvZXMgbm90IHJlcGxhY2UgcmFpc2luZyBpdCBpbnNpZGUgdGhlIGZpcm0uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiOCI6IHsiYW5zIjogMSwgInRhZyI6ICJJVihBKSBMb3lhbHR5IiwgInRyYXBzIjogWyJNaXNzZWQgdGhlIHBlcnNvbmFsLWdhaW4gdGVzdCIsICIiLCAiVGhvdWdodCB0cnV0aCBtYWtlcyBpdCBhY2NlcHRhYmxlIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2Ugd2hpc3RsZWJsb3dpbmcgaXMgcHJvdGVjdGVkIG9ubHkgd2hlbiBpdCBpcyBkb25lIHRvIHByb3RlY3QgY2xpZW50cyBvciB0aGUgaW50ZWdyaXR5IG9mIHRoZSBtYXJrZXQsIG5vdCBmb3IgcGVyc29uYWwgZ2Fpbi4gU2hlIGlzIHVzaW5nIHRoZSBpbmZvcm1hdGlvbiB0byB3aW4gYmFjayBoZXIgYm9udXMuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIHRocmVhdGVuaW5nIHRvIGhhcm0gaGVyIGVtcGxveWVyIHVubGVzcyBzaGUgaXMgcGFpZCBtb3JlIHB1dHMgaGVyIG93biBpbnRlcmVzdCBmaXJzdC4gVGhlIGd1aWRhbmNlIHVuZGVyIElWKEEpIGFsbG93cyBhY3Rpb24gYWdhaW5zdCBhbiBlbXBsb3llciB0byBwcm90ZWN0IGNsaWVudHMgb3IgbWFya2V0IGludGVncml0eSwgYnV0IG5vdCBmb3IgcGVyc29uYWwgZ2Fpbi4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgdHJ1dGggb2YgdGhlIGluZm9ybWF0aW9uIGRvZXMgbm90IGNoYW5nZSB0aGUgcHVycG9zZSBvZiB0aGUgdGhyZWF0LCB3aGljaCBpcyBoZXIgYm9udXMuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiOSI6IHsiYW5zIjogMiwgInRhZyI6ICJJSUkoQSkgTG95YWx0eSwgUHJ1ZGVuY2UsIGFuZCBDYXJlIiwgInRyYXBzIjogWyJUaG91Z2h0IGEgcGVybWl0dGVkIHN0b2NrIG1ha2VzIGl0IGZpbmUiLCAiVGhvdWdodCBwcm90ZWN0aW5nIG9uZSBjbGllbnQgaXMgZW5vdWdoIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGEgc2VjdXJpdHkgYmVpbmcgcGVybWl0dGVkIGRvZXMgbm90IG1ha2UgaXQgcmlnaHQgdG8gZHVtcCBhIGxvc2luZyB0cmFkZSBvbiBhIGNsaWVudCB3aG8gZGlkIG5vdCBvcmRlciBpdC4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBwcm90ZWN0aW5nIG9uZSBjbGllbnQgYnkgcGFzc2luZyB0aGUgbG9zcyB0byBhbm90aGVyIGlzIG5vdCBhY3RpbmcgaW4gdGhlIHNlY29uZCBjbGllbnQncyBiZXN0IGludGVyZXN0cy4gVGhlIGZpcm0gc2hvdWxkIGJlYXIgdGhlIGNvc3Qgb2YgaXRzIG93biBlcnJvci4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgSUlJKEEpIHJlcXVpcmVzIG1lbWJlcnMgdG8gYWN0IGZvciB0aGUgYmVuZWZpdCBvZiBlYWNoIGNsaWVudC4gU2hpZnRpbmcgYSBsb3NzIGZyb20gYW4gZXJyb3IgaW50byBhbm90aGVyIGNsaWVudCdzIGFjY291bnQgaGFybXMgdGhhdCBjbGllbnQgdG8gcHJvdGVjdCB0aGUgZmlybSBhbmQgdGhlIGZpcnN0IGNsaWVudC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxMCI6IHsiYW5zIjogMCwgInRhZyI6ICJJSUkoQikgRmFpciBEZWFsaW5nIiwgInRyYXBzIjogWyIiLCAiVGhvdWdodCBzYW1lIHN0b2NrIG1lYW5zIGZhaXIiLCAiVGhvdWdodCBoaWdoZXIgZmVlcyBqdXN0aWZ5IGl0Il0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIGFsbG9jYXRpbmcgYWZ0ZXIgdGhlIGNsb3NlLCBvbmNlIHNoZSBjYW4gc2VlIHdoaWNoIGZpbGxzIHdlcmUgYmVzdCwgYW5kIGdpdmluZyB0aGUgYmVzdCBvbmVzIHRvIHRoZSBhY2NvdW50IHRoYXQgcGF5cyBhIHBlcmZvcm1hbmNlIGZlZSBmYXZvdXJzIHRoYXQgYWNjb3VudC4gSUlJKEIpIHJlcXVpcmVzIGZhaXIgYWxsb2NhdGlvbiwgZm9yIGV4YW1wbGUgYXQgYW4gYXZlcmFnZSBwcmljZSBwcm8gcmF0YSwgZGVjaWRlZCBiZWZvcmUgb3Igd2l0aG91dCByZWdhcmQgdG8gdGhlIHJlc3VsdHMuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgcmVjZWl2aW5nIHRoZSBzYW1lIHN0b2NrIGF0IHdvcnNlIHByaWNlcyBpcyBzdGlsbCB1bmZhaXIgdHJlYXRtZW50LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGhpZ2hlciBmZWVzIGRvIG5vdCBqdXN0aWZ5IGdpdmluZyBvbmUgY2xpZW50IGJldHRlciBwcmljZXMgdGhhbiBhbm90aGVyIGluIHRoZSBzYW1lIHRyYWRlLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjExIjogeyJhbnMiOiAxLCAidGFnIjogIklJSShBKSBMb3lhbHR5LCBQcnVkZW5jZSwgYW5kIENhcmUiLCAidHJhcHMiOiBbIlRob3VnaHQgY3Jvc3MgdHJhZGVzIGFyZSBiYW5uZWQiLCAiIiwgIkludmVudGVkIGEgbWFya2V0LWZpcnN0IHJ1bGUiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgU3RhbmRhcmRzIGRvIG5vdCBiYW4gdHJhZGVzIGJldHdlZW4gY2xpZW50IGFjY291bnRzLiBUaGV5IHJlcXVpcmUgZWFjaCBjbGllbnQgdG8gYmUgdHJlYXRlZCBmYWlybHkuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSB0cmFkZSB3YXMgbWFkZSBhdCBhIGZhaXIgcHJpY2Ugc2V0IGJ5IGluZGVwZW5kZW50IHF1b3RlcywgdW5kZXIgYSBwb2xpY3kgZGlzY2xvc2VkIHRvIGFsbCBjbGllbnRzLiBOZWl0aGVyIGNsaWVudCB3YXMgZGlzYWR2YW50YWdlZCwgc28gaXQgaXMgY29uc2lzdGVudCB3aXRoIHRoZSBkdXRpZXMgdG8gYm90aCBjbGllbnRzLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZXJlIGlzIG5vIHJlcXVpcmVtZW50IHRvIGdvIHRvIHRoZSBtYXJrZXQgZmlyc3Qgd2hlbiBhIGZhaXIsIGluZGVwZW5kZW50bHkgc2V0IHByaWNlIGlzIHVzZWQgYW5kIHRoZSBwb2xpY3kgaXMgZGlzY2xvc2VkLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjEyIjogeyJhbnMiOiAyLCAidGFnIjogIklJKEIpIE1hcmtldCBNYW5pcHVsYXRpb24iLCAidHJhcHMiOiBbIlRob3VnaHQgbm8gdHJhZGUgbWVhbnMgbm8gbWFuaXB1bGF0aW9uIiwgIlBpY2tlZCB0aGUgZm9sbG93LW9uIFN0YW5kYXJkIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGVudGVyaW5nIGEgYmlkIHNoZSBoYWQgbm8gaW50ZW50aW9uIG9mIGhvbm91cmluZywgdG8gbW92ZSBhIHB1Ymxpc2hlZCBwcmljZSwgY2FuIGJlIG1hbmlwdWxhdGlvbiBldmVuIHdpdGhvdXQgYSB0cmFkZS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgY29yZSBwcm9ibGVtIGlzIGNyZWF0aW5nIGEgZmFsc2UgcHJpY2UgaW4gdGhlIG1hcmtldC4gQW55IG1pc3N0YXRlbWVudCBvZiB0aGUgZnVuZCdzIHZhbHVlIGZvbGxvd3MgZnJvbSB0aGF0LiIsICJDIGlzIGNvcnJlY3QgYmVjYXVzZSBlbnRlcmluZyBhIGhpZ2ggYmlkIHNoZSBkaWQgbm90IG1lYW4gdG8gdHJhZGUgb24sIHRvIHJhaXNlIHRoZSBwcmljZSB1c2VkIGluIG1vbnRoLWVuZCB2YWx1YXRpb25zLCBjcmVhdGVzIGEgZmFsc2UgcGljdHVyZSBvZiB0aGUgYm9uZCdzIHByaWNlLiBUaGF0IGlzIHRyYW5zYWN0aW9uLWJhc2VkIG1hbmlwdWxhdGlvbiB1bmRlciBJSShCKS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxMyI6IHsiYW5zIjogMSwgInRhZyI6ICJJKEIpIEluZGVwZW5kZW5jZSBhbmQgT2JqZWN0aXZpdHkiLCAidHJhcHMiOiBbIlRob3VnaHQgZGlzY2xvc3VyZSBmaXhlcyBpdCIsICIiLCAiVGhvdWdodCBhbGwgaXNzdWVyLXBhaWQgcmVzZWFyY2ggaXMgZmluZSJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGRpc2Nsb3N1cmUgZG9lcyBub3QgZml4IGEgZmVlIHRoYXQgZGVwZW5kcyBvbiB0aGUgY29uY2x1c2lvbi4gVGhlIGV4dHJhIMKjMTAsMDAwIGdpdmVzIFN0b25lY2hhdCBhIHJlYXNvbiB0byBpc3N1ZSBhIEJ1eS4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgaXNzdWVyLXBhaWQgcmVzZWFyY2ggaXMgYWNjZXB0YWJsZSBvbmx5IGlmIHRoZSBmZWUgaXMgYSBmbGF0IGFtb3VudCBzZXQgaW4gYWR2YW5jZSBhbmQgbm90IGxpbmtlZCB0byB0aGUgY29uY2x1c2lvbnMuIEEgYm9udXMgZm9yIGEgQnV5IHJhdGluZyBkaXJlY3RseSB0aHJlYXRlbnMgdGhlIGFuYWx5c3QncyBvYmplY3Rpdml0eS4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBpc3N1ZXItcGFpZCByZXNlYXJjaCBpcyBwZXJtaXR0ZWQgb25seSB3aGVuIHRoZSBwYXltZW50IGRvZXMgbm90IGRlcGVuZCBvbiB0aGUgY29udGVudCBvciByYXRpbmcuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTQiOiB7ImFucyI6IDEsICJ0YWciOiAiVkkoQSkgQXZvaWQgb3IgRGlzY2xvc2UgQ29uZmxpY3RzIiwgInRyYXBzIjogWyJUaG91Z2h0IGRldGFpbHMgbXVzdCBiZSBvbiBwYWdlIDEiLCAiIiwgIkludmVudGVkIGFuIGF1ZGllbmNlIHJ1bGUiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgZnJvbnQgcGFnZSBjbGVhcmx5IGFuZCBwcm9taW5lbnRseSB0ZWxscyByZWFkZXJzIHRoZSBjb21wYW55IHBhaWQgZm9yIHRoZSByZXBvcnQsIGluIHBsYWluIHdvcmRzLCBhbmQgcG9pbnRzIHRvIHRoZSBkZXRhaWxzLiBUaGF0IG1lZXRzIHRoZSByZXF1aXJlbWVudCBmb3IgcHJvbWluZW50LCBwbGFpbi1sYW5ndWFnZSBkaXNjbG9zdXJlLiIsICJCIGlzIGNvcnJlY3QgYmVjYXVzZSBWSShBKSByZXF1aXJlcyBjb25mbGljdHMgdG8gYmUgZGlzY2xvc2VkIHByb21pbmVudGx5LCBpbiBwbGFpbiBsYW5ndWFnZSBhbmQgZWZmZWN0aXZlbHkuIEEgY2xlYXIgc3RhdGVtZW50IG9uIHRoZSBmcm9udCBwYWdlIHRoYXQgdGhlIGNvbXBhbnkgY29tbWlzc2lvbmVkIGFuZCBwYWlkIGZvciB0aGUgcmVwb3J0LCB3aXRoIGEgcmVmZXJlbmNlIHRvIHRoZSBmdWxsIGRldGFpbHMsIGRvZXMgdGhpcy4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGVyZSBpcyBubyBzdWNoIHJlc3RyaWN0aW9uIGluIHRoZSBTdGFuZGFyZHMuIFRoZSByZXF1aXJlbWVudCBpcyBkaXNjbG9zdXJlLCBub3QgbGltaXRpbmcgd2hvIG1heSByZWFkIGl0LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjE1IjogeyJhbnMiOiAyLCAidGFnIjogIlYoQikgQ29tbXVuaWNhdGlvbiB3aXRoIENsaWVudHMgYW5kIFByb3NwZWN0aXZlIENsaWVudHMiLCAidHJhcHMiOiBbIlRob3VnaHQgdGhlIGZ1bGwgcmVwb3J0IG11c3QgZ28gdG8gYWxsIiwgIlRob3VnaHQgdGhlIG1vZGVsIG11c3QgYmUgaW4gdGhlIHN1bW1hcnkiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgbWVtYmVycyBtYXkgZGVjaWRlIGhvdyBtdWNoIGRldGFpbCB0byBpbmNsdWRlIGluIGEgY29tbXVuaWNhdGlvbiwgYXMgbG9uZyBhcyB0aGUgZnVsbCByZXNlYXJjaCBpcyBhdmFpbGFibGUgdG8gdGhvc2Ugd2hvIHdhbnQgaXQuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgYSBzdW1tYXJ5IGRvZXMgbm90IGhhdmUgdG8gY29udGFpbiB0aGUgd2hvbGUgbW9kZWwgaWYgdGhlIGZ1bGwgcmVwb3J0LCBpbmNsdWRpbmcgdGhlIG1vZGVsLCBpcyBhdmFpbGFibGUuIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSBndWlkYW5jZSB1bmRlciBWKEIpIGFsbG93cyBhIHN1bW1hcnkgb2YgcmVzZWFyY2gsIHByb3ZpZGVkIHRoZSBmdWxsIHJlcG9ydCwgd2l0aCB0aGUgc3VwcG9ydGluZyBhbmFseXNpcywgaXMgYXZhaWxhYmxlIHRvIGNsaWVudHMgb24gcmVxdWVzdC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxNiI6IHsiYW5zIjogMCwgInRhZyI6ICJWKEEpIERpbGlnZW5jZSBhbmQgUmVhc29uYWJsZSBCYXNpcyIsICJ0cmFwcyI6IFsiIiwgIk1hZGUgaXQgZGVwZW5kIG9uIG1hdGVyaWFsaXR5IiwgIkJsYW1lZCB0aGUgdG9vbCJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBWKEEpIHJlcXVpcmVzIG1lbWJlcnMgdG8gZXhlcmNpc2UgZGlsaWdlbmNlIGFuZCB0aG9yb3VnaG5lc3MgYW5kIHRvIGhhdmUgYSByZWFzb25hYmxlIGJhc2lzIGZvciB3aGF0IHRoZXkgcHVibGlzaC4gUHVibGlzaGluZyBmaWd1cmVzIGZyb20gYSB0b29sIHdpdGhvdXQgY2hlY2tpbmcgdGhlbSBmYWxscyBzaG9ydCwgd2hvZXZlciBvciB3aGF0ZXZlciBkcmFmdGVkIHRoZW0uIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIG1haW4gZmFpbHVyZSBpcyBub3QgY2hlY2tpbmcgdGhlIGNvbnRlbnQgYmVmb3JlIHB1Ymxpc2hpbmcgaXQuIEhlciBkdXR5IHRvIHZlcmlmeSBkb2VzIG5vdCBkZXBlbmQgb24gd2hldGhlciBhIHBhcnRpY3VsYXIgZmlndXJlIHR1cm5lZCBvdXQgdG8gbWF0dGVyIHRvIHRoZSByYXRpbmcuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgbWVtYmVycyBhcmUgcmVzcG9uc2libGUgZm9yIHRoZSByZXNlYXJjaCB0aGV5IHB1Ymxpc2guIFVzaW5nIGEgdG9vbCBkb2VzIG5vdCBtb3ZlIHRoYXQgcmVzcG9uc2liaWxpdHkgdG8gdGhlIHRvb2wuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9fX0=';
+const CFG = { key: 'ethics2-exam1-v1', mins: 48 };
+let state = {};
+try { state = JSON.parse(localStorage.getItem(CFG.key) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(CFG.key, JSON.stringify(state)); } catch (e) {} };
+const hot = window.claude && window.claude.hot;
+let started = false;
+function go(d) { if (started) return; started = true; start(d || {}); }
+function start(d) {
+if (!state.p && d && d.p) state = d;
+if (!state.p || typeof state.p !== 'object') state.p = {};
+if (hot && hot.snapshot) { try { hot.snapshot(() => state); } catch (e) {} }
+const DATA = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(ENC), c => c.charCodeAt(0))));
+const L = 'ABC';
+const cards = [...document.querySelectorAll('.q')];
+const total = cards.length;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const done = () => !!state.sub;
+const pick = n => (state.p[n] == null ? null : +state.p[n]);
+const answered = () => cards.filter(q => pick(q.dataset.n) != null).length;
+const right = () => cards.filter(q => pick(q.dataset.n) === DATA.qs[q.dataset.n].ans).length;
+const golink = $('golink'), prog = $('prog'), sbtn = $('submitbtn'), smsg = $('submitmsg'), rbtn = $('restartbtn'), res = $('results'), tbtn = $('timerbtn');
+const MSG = smsg.textContent;
+
+function syncPicks() {
+  cards.forEach(q => {
+    const p = pick(q.dataset.n);
+    q.querySelectorAll('input').forEach(r => { r.checked = p === +r.value; r.closest('.opt').classList.toggle('picked', r.checked); });
+  });
+}
+function progress() {
+  prog.innerHTML = done() ? 'Score: ' + right() + '/' + total : '<span class="aw">Answered </span>' + answered() + ' of ' + total;
+}
+cards.forEach(q => q.querySelectorAll('input').forEach(r => r.addEventListener('change', () => {
+  if (done()) { syncPicks(); return; }
+  state.p[q.dataset.n] = +r.value; save(); syncPicks(); progress();
+  if (armed) { armed = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG; }
+})));
+
+function mark(on) {
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n), mk = $('mk-' + n);
+    q.classList.toggle('locked', on);
+    q.querySelectorAll('input').forEach(r => { r.disabled = on; });
+    q.querySelectorAll('.opt').forEach((o, i) => { o.classList.toggle('is-ans', on && i === K.ans); o.classList.toggle('is-wrong', on && p === i && p !== K.ans); });
+    mk.hidden = !on; mk.className = 'mk';
+    if (on) {
+      mk.classList.add(p === K.ans ? 'ok' : 'no');
+      mk.textContent = p === K.ans ? 'Correct: ' + L[K.ans] + '.' : (p == null ? 'Not answered. ' : 'Your answer: ' + L[p] + '. ') + (p === K.ans ? '' : 'Correct answer: ' + L[K.ans] + '.');
+    }
+  });
+}
+function renderKey() {
+  const bys = $('bysets'); bys.textContent = '';
+  DATA.sets.forEach((S, i) => {
+    const r = S.qs.filter(n => pick(n) === DATA.qs[n].ans).length;
+    const row = el('div', 'row'); row.append(el('span', null, 'Item set ' + (i + 1) + ': ' + S.name + ' (Questions ' + S.qs[0] + ' to ' + S.qs[S.qs.length - 1] + ')'));
+    const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (100 * r / S.qs.length) + '%'; tr.append(fl); row.append(tr);
+    row.append(el('span', null, r + '/' + S.qs.length)); bys.append(row);
+  });
+  const c = right();
+  $('score').textContent = c + '/' + total;
+  $('pct').textContent = Math.round(100 * c / total) + '% correct';
+  const out = [];
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    const stem = q.querySelector('.stem').textContent.replace(/^\s*\d+\.\s*/, '');
+    const opts = [...q.querySelectorAll('.ot')].map(o => o.textContent);
+    let h = '<div class="ka" id="ka-' + n + '"><p><span class="qn">' + n + '.</span>' + esc(stem) + '</p>';
+    opts.forEach((t, i) => {
+      const cls = i === K.ans ? ' ok' : (i === p ? ' no' : '');
+      h += '<div class="kopt' + cls + '"><span class="L">' + L[i] + '.</span><span>' + esc(t) +
+        (i === K.ans ? '<span class="tag">Correct</span>' : '') + (i === p ? '<span class="tag">Your answer</span>' : '') + '</span></div>';
+    });
+    h += '<p class="ans"><b>Answer: ' + L[K.ans] + '</b>' + (p == null ? ' <span class="m">(not answered)</span>' : '') + '</p>';
+    h += '<p>' + K.exp[K.ans] + '</p>';
+    if (K.calc.length) h += '<table class="calc"><tbody>' + K.calc.map(r => '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>').join('') + '</tbody></table>';
+    if (K.keys) h += '<p class="keys m">' + K.keys + '</p>';
+    [0, 1, 2].filter(i => i !== K.ans).forEach(i => { h += '<p>' + K.exp[i] + '</p>'; });
+    out.push(h + '</div>');
+  });
+  $('key').innerHTML = out.join('');
+}
+let th = 0;
+const tt = $('tt'), treset = $('treset');
+const EXAM = /exam/i.test(document.title);
+function mmss(ms) { const s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+function tlabel() {
+  treset.hidden = !state.tLeft;
+  if (state.tLeft) { tbtn.className = 'paused'; tt.innerHTML = mmss(state.tLeft) + '<span class="lw"> left</span><span class="pw"> \u00b7 paused</span>'; tbtn.title = 'Paused. Tap to carry on'; return; }
+  if (!state.tEnd) { tbtn.className = ''; tt.textContent = 'Start timer'; tbtn.title = 'Start a ' + CFG.mins + '-minute timer'; return; }
+  const left = state.tEnd - Date.now();
+  if (left <= 0) { clearInterval(th); th = 0; tbtn.className = 'over'; tt.textContent = 'Time\u2019s up'; tbtn.title = 'Tap to reset the timer'; return; }
+  tbtn.className = 'on'; tbtn.title = 'Tap to pause'; tt.innerHTML = mmss(left) + '<span class="lw"> left</span>';
+}
+function runTimer() { clearInterval(th); th = 0; if (state.tEnd && Date.now() < state.tEnd) th = setInterval(tlabel, 1000); tlabel(); }
+function pauseTimer() { if (state.tEnd && Date.now() < state.tEnd && !done()) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; save(); runTimer(); } }
+tbtn.addEventListener('click', () => {
+  if (done()) return;
+  if (state.tLeft) { state.tEnd = Date.now() + state.tLeft; state.tLeft = 0; }
+  else if (state.tEnd && Date.now() < state.tEnd) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; }
+  else if (state.tEnd) state.tEnd = 0;
+  else state.tEnd = Date.now() + CFG.mins * 60000;
+  save(); runTimer();
+});
+treset.addEventListener('click', () => { state.tEnd = 0; state.tLeft = 0; save(); runTimer(); });
+// practice sets pause by themselves when you leave; the exam-mode ones keep running, like the real exam
+window.__pauseTimer = EXAM ? () => {} : pauseTimer;
+if (!EXAM) { document.addEventListener('visibilitychange', () => { if (document.hidden) pauseTimer(); }); window.addEventListener('pagehide', pauseTimer); }
+function applySubmitted(scroll) {
+  state.tEnd = 0; state.tLeft = 0; runTimer(); tbtn.disabled = true; tt.textContent = 'Timer off';
+  mark(true); renderKey();
+  sbtn.hidden = true; rbtn.hidden = false; res.hidden = false; golink.textContent = 'Results'; golink.href = '#results';
+  smsg.textContent = 'Submitted. Your score and the answers are below.';
+  progress(); renderHL();
+  if (scroll) res.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+let armed = false;
+sbtn.addEventListener('click', () => {
+  if (done()) return;
+  const un = total - answered();
+  if (un && !armed) {
+    armed = true; sbtn.classList.add('warn'); sbtn.textContent = 'Submit anyway';
+    smsg.textContent = 'You have ' + un + ' unanswered question' + (un > 1 ? 's' : '') + '. There is no penalty for guessing in the exam, so answer ' + (un > 1 ? 'them' : 'it') + ' first, or tap Submit anyway.';
+    return;
+  }
+  state.sub = true; save(); applySubmitted(true); report();
+});
+let rarmed = false;
+rbtn.addEventListener('click', () => {
+  if (!rarmed) { rarmed = true; rbtn.textContent = 'Tap again to clear every answer'; return; }
+  rarmed = false; rbtn.textContent = 'Clear my answers and start again';
+  state.p = {}; state.sub = false; state.tEnd = 0; state.tLeft = 0; save();
+  mark(false); syncPicks(); $('key').textContent = '';
+  armed = false; sbtn.hidden = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG;
+  rbtn.hidden = true; res.hidden = true; tbtn.disabled = false; golink.textContent = 'Submit'; golink.href = '#submit'; runTimer(); progress();
+  $('set-1').scrollIntoView({ block: 'start' });
+});
+function summary() {
+  const c = right(), lines = [DATA.title + ': my results', 'Score ' + c + '/' + total + ' (' + Math.round(100 * c / total) + '%)'];
+  DATA.sets.forEach((S, i) => lines.push('Item set ' + (i + 1) + ' (' + S.name + '): ' + S.qs.filter(n => pick(n) === DATA.qs[n].ans).length + '/' + S.qs.length));
+  lines.push('');
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    lines.push('Q' + n + ' [' + K.tag + ']: ' + (p == null ? 'not answered (answer ' + L[K.ans] + ')' :
+      'picked ' + L[p] + (p === K.ans ? ' (right)' : ' (wrong, answer ' + L[K.ans] + (K.traps[p] ? '; trap: ' + K.traps[p] : '') + ')')));
+  });
+  const hs = hlItems();
+  if (hs.length) { lines.push('', 'My highlights:'); hs.forEach(h => lines.push('- ' + h.label + ': \u201c' + h.text + '\u201d')); }
+  return lines.join('\n');
+}
+function report() {
+  try {
+    const sets = DATA.sets.map(S => ({ name: S.name, c: S.qs.filter(n => pick(n) === DATA.qs[n].ans).length, n: S.qs.length }));
+    const qs = cards.map(q => { const n = q.dataset.n, K = DATA.qs[n], p = pick(n); return { n: +n, tag: K.tag || '', ok: p === K.ans }; });
+    if (window.parent !== window) window.parent.postMessage({ kind: 'cfa-result', key: CFG.key, title: DATA.title, c: right(), n: total, sets, qs, summary: summary() }, location.origin);
+  } catch (e) {}
+}
+$('copybtn').addEventListener('click', () => {
+  const t = summary(), ta = $('copytext'), msg = $('copymsg');
+  ta.value = t;
+  const fallback = () => { ta.hidden = false; ta.focus(); ta.select(); msg.textContent = 'Copy the text below, then paste it into the chat.'; };
+  try { navigator.clipboard.writeText(t).then(() => { msg.textContent = 'Copied. Paste it into the chat with Claude.'; ta.hidden = false; }, fallback); } catch (e) { fallback(); }
+});
+/* ---------- highlighting ---------- */
+if (!state._hl || typeof state._hl !== 'object') state._hl = {};
+const HL = state._hl;
+const tool = document.getElementById('hltool'), hbtn = document.getElementById('hlbtn');
+const BAD = /^(TABLE|THEAD|TBODY|TR|OL|UL)$/;
+function texts(block) {
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), a = []; let n;
+  while ((n = w.nextNode())) if (!BAD.test(n.parentNode.nodeName)) a.push(n);
+  return a;
+}
+function offsetIn(block, node, off) {
+  const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off);
+  return r.toString().length;
+}
+function unwrap(block) {
+  block.querySelectorAll('mark.hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+  block.normalize();
+}
+function paint(block) {
+  unwrap(block);
+  const rs = HL[block.id]; if (!rs || !rs.length) return;
+  rs.forEach(([s, e]) => {
+    let pos = 0;
+    texts(block).forEach(n => {
+      const len = n.length, a = Math.max(s, pos) - pos, b = Math.min(e, pos + len) - pos; pos += len;
+      if (a >= b || !n.data.slice(a, b).trim()) return;
+      let mid = n; if (a > 0) mid = n.splitText(a); if (b - a < mid.length) mid.splitText(b - a);
+      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.insertBefore(m, mid); m.append(mid);
+    });
+  });
+}
+function addRange(id, s, e) {
+  const rs = (HL[id] || []).concat([[s, e]]).sort((x, y) => x[0] - y[0]), out = [];
+  rs.forEach(r => { const last = out[out.length - 1]; if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else out.push([r[0], r[1]]); });
+  HL[id] = out;
+}
+let pend = null, hideT = 0;
+function hideTool() { tool.hidden = true; pend = null; }
+function place(rect) {
+  tool.hidden = false;
+  const w = tool.offsetWidth || 130, h = tool.offsetHeight || 46;
+  let x = rect.left + rect.width / 2 - w / 2, y = rect.bottom + 10;
+  if (y + h > innerHeight - 8) y = rect.top - h - 10;
+  x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(8, Math.min(innerHeight - h - 8, y));
+  tool.style.left = x + 'px'; tool.style.top = y + 'px';
+}
+function blockOf(node) { const e = node.nodeType === 1 ? node : node.parentNode; return e && e.closest ? e.closest('[data-hl]') : null; }
+function onSel() {
+  const sel = getSelection();
+  if (!sel || !sel.rangeCount || sel.isCollapsed) { if (pend && pend.add) { clearTimeout(hideT); hideT = setTimeout(hideTool, 450); } return; }
+  const r = sel.getRangeAt(0), b = blockOf(r.startContainer);
+  if (!b || b !== blockOf(r.endContainer) || !b.id) { hideTool(); return; }
+  let s = offsetIn(b, r.startContainer, r.startOffset), e = offsetIn(b, r.endContainer, r.endOffset);
+  const txt = b.textContent;
+  while (s < e && /\s/.test(txt[s])) s++;
+  while (e > s && /\s/.test(txt[e - 1])) e--;
+  if (e - s < 1) { hideTool(); return; }
+  clearTimeout(hideT);
+  pend = { add: true, block: b, s, e };
+  hbtn.textContent = 'Highlight';
+  place(r.getBoundingClientRect());
+}
+let selT = 0;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSel, 140); });
+tool.addEventListener('pointerdown', ev => { ev.preventDefault(); clearTimeout(hideT); });
+tool.addEventListener('mousedown', ev => ev.preventDefault());
+hbtn.addEventListener('click', () => {
+  if (!pend) return;
+  const b = pend.block;
+  if (pend.add) addRange(b.id, pend.s, pend.e);
+  else HL[b.id] = (HL[b.id] || []).filter(r => !(r[0] <= pend.at && pend.at < r[1]));
+  if (HL[b.id] && !HL[b.id].length) delete HL[b.id];
+  paint(b); save();
+  try { getSelection().removeAllRanges(); } catch (e) {}
+  hideTool(); renderHL();
+});
+document.addEventListener('click', ev => {
+  const m = ev.target.closest && ev.target.closest('mark.hl');
+  if (!m) { if (pend && !pend.add && !tool.contains(ev.target)) hideTool(); return; }
+  const sel = getSelection(); if (sel && !sel.isCollapsed) return;
+  const b = blockOf(m); if (!b) return;
+  pend = { add: false, block: b, mark: m, at: offsetIn(b, m.firstChild || m, 0) };
+  hbtn.textContent = 'Remove highlight';
+  place(m.getBoundingClientRect());
+});
+addEventListener('scroll', () => {
+  if (tool.hidden || !pend) return;
+  if (pend.add) { onSel(); return; }
+  const r = pend.mark && pend.mark.isConnected ? pend.mark.getBoundingClientRect() : null;
+  if (!r || r.bottom < 0 || r.top > innerHeight) hideTool(); else place(r);
+}, { passive: true });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !tool.hidden) hideTool(); });
+function hlItems() {
+  const out = [];
+  document.querySelectorAll('[data-hl]').forEach(b => (HL[b.id] || []).forEach(([s, e]) => {
+    let pos = 0, t = '', last = null;
+    texts(b).forEach(n => {
+      const L = n.length, a0 = Math.max(s, pos) - pos, b0 = Math.min(e, pos + L) - pos; pos += L;
+      const seg = n.data.slice(a0, b0);
+      if (a0 >= b0 || !seg.trim()) return;
+      const box = n.parentNode.closest('td,th,li,p,h4,figcaption,div');
+      t += (last && box !== last ? ' \u00b7 ' : '') + seg; last = box;
+    });
+    t = t.replace(/\s+/g, ' ').trim(); if (t.length > 160) t = t.slice(0, 157) + '\u2026';
+    out.push({ label: b.dataset.hll || b.id, text: t, id: b.id });
+  }));
+  return out;
+}
+function renderHL() {
+  const ul = document.getElementById('hllist'); if (!ul) return;
+  ul.textContent = '';
+  const hs = hlItems();
+  if (!hs.length) { ul.append(el('li', 'm', 'None. Select any words in a vignette, exhibit or question, then tap Highlight.')); return; }
+  hs.forEach(h => { const li = el('li'); li.append(el('b', null, h.label + ': '), el('mark', 'hl', h.text)); ul.append(li); });
+}
+document.querySelectorAll('[data-hl]').forEach(b => { if (HL[b.id]) paint(b); });
+Object.keys(HL).forEach(id => { if (!document.getElementById(id)) delete HL[id]; });
+document.querySelectorAll('.hlreset').forEach(btn => btn.addEventListener('click', () => {
+  const pre = 'hb-' + btn.dataset.set + '-';
+  Object.keys(HL).filter(id => id.startsWith(pre)).forEach(id => { delete HL[id]; const b = document.getElementById(id); if (b) paint(b); });
+  save(); renderHL();
+}));
+
+/* ---------- case sheet on narrow screens ---------- */
+const wideMQ = matchMedia('(min-width: 1080px)');
+const fab = document.getElementById('casefab'), sheet = document.getElementById('sheet'), shade = document.getElementById('shade');
+const shbody = document.getElementById('shbody'), sheett = document.getElementById('sheett'), sheetx = document.getElementById('sheetx');
+let curSet = null, openSet = null;
+const visQ = new Set(), visC = new Set();
+function updFab() {
+  if (wideMQ.matches || openSet) { fab.hidden = true; return; }
+  const ns = [...visQ].sort((a, b) => a - b);
+  curSet = ns.length ? ns[0] : null;
+  fab.hidden = !curSet || visC.has(curSet);
+  if (curSet) fab.textContent = 'Vignette \u00b7 set ' + curSet;
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      const n = +en.target.id.split('-')[1], bag = en.target.classList.contains('qcol') ? visQ : visC;
+      if (en.isIntersecting) bag.add(n); else bag.delete(n);
+    });
+    updFab();
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  document.querySelectorAll('.qcol,.ccol').forEach(x => io.observe(x));
+}
+function openSheet(n) {
+  const cin = document.getElementById('cin-' + n), col = document.getElementById('ccol-' + n);
+  col.style.minHeight = col.offsetHeight + 'px';
+  shbody.append(cin); openSet = n;
+  sheett.textContent = document.querySelector('#set-' + n + ' h2').textContent;
+  sheet.hidden = false; shade.hidden = false; fab.hidden = true;
+  document.body.classList.add('noscroll');
+  shbody.scrollTop = 0; sheetx.focus();
+}
+function closeSheet() {
+  if (!openSet) return;
+  const n = openSet, col = document.getElementById('ccol-' + n);
+  col.append(document.getElementById('cin-' + n)); col.style.minHeight = '';
+  openSet = null; sheet.hidden = true; shade.hidden = true;
+  document.body.classList.remove('noscroll');
+  hideTool(); updFab(); if (!fab.hidden) fab.focus();
+}
+fab.addEventListener('click', () => { if (curSet) openSheet(curSet); });
+sheetx.addEventListener('click', closeSheet);
+shade.addEventListener('click', closeSheet);
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && openSet) closeSheet(); });
+const onMQ = () => { if (wideMQ.matches) closeSheet(); updFab(); };
+if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
+
+syncPicks(); progress(); runTimer();
+if (done()) applySubmitted(false); else renderHL();
+}
+if (hot && hot.ready) { try { hot.ready(go); } catch (e) { go({}); } setTimeout(() => go({}), 1500); } else go({});
+}
+</script>
+</body>
+</html>
