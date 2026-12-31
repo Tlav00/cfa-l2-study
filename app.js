@@ -102,6 +102,29 @@ var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
     if (t.learnt === "Yes") return ["Learnt", "acc"];
     if (t.status && t.status !== "Not started") return [t.status, "warn"];
     return ["Not started", ""];
+  }, ext2 = function(t, hash) {
+    return hereT(t) ? "#" + hash : (siteOf(t) || HUB()) + "#" + hash;
+  }, topicHref2 = function(t) {
+    if (C.scope === t) return "#home";
+    if (hereT(t)) return "#t-" + t;
+    return siteOf(t) ? siteOf(t) + "#home" : HUB() + "#t-" + t;
+  }, redirectFor2 = function(h) {
+    const [k, id] = [h.slice(0, 2), h.slice(2)];
+    if (k === "m-" || k === "f-") {
+      const m = MOD[id];
+      return m && !hereT(m.topic) ? ext2(m.topic, h) : null;
+    }
+    if (k === "v-") {
+      const v = VID[id];
+      return v && !hereT(topicOfMod(v.mod)) ? ext2(topicOfMod(v.mod), h) : null;
+    }
+    if (k === "p-") {
+      const p = PAGE[id];
+      return p && !hereT(pageTopic(p)) ? ext2(pageTopic(p), h) : null;
+    }
+    if (k === "t-") return TOP[id] && !hereT(id) ? topicHref2(id) : null;
+    if (C.scope && (h === "tracker" || h === "next")) return HUB() + "#" + h;
+    return null;
   }, vidProgress2 = function(v) {
     const w = S.watch[v.id];
     if (!w) return 0;
@@ -128,7 +151,13 @@ var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
       leave = null;
     }
     live.clear();
-    const h = decodeURIComponent(location.hash.slice(1)) || "home";
+    let h = decodeURIComponent(location.hash.slice(1)) || "home";
+    const red = redirectFor2(h);
+    if (red) {
+      location.replace(red);
+      return;
+    }
+    if (C.scope && h === "t-" + C.scope) h = "home";
     const top = h.startsWith("m-") || h.startsWith("t-") || h === "next" ? "study" : h.startsWith("v-") ? "study" : h.startsWith("p-") ? "practice" : h.startsWith("f-") ? "formulas" : h;
     $$(".nav a").forEach((a) => a.classList.toggle("on", a.dataset.n === top));
     try {
@@ -167,6 +196,7 @@ var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
     const ws = Object.entries(S.watch).filter(([id, w]) => VID[id] && !w.done && (w.pos || 0) > 15).sort((a, b) => b[1].t - a[1].t);
     return ws.length ? VID[ws[0][0]] : null;
   }, home2 = function() {
+    if (C.scope) return topicView2(C.scope);
     const days = Math.max(0, daysBetween(today(), examDate2()));
     const wk = thisWeekRow2(), tr = S.tracker, nm = nextModule2(), cv = continueVideo2();
     const kpi = tr && tr.kpi || {};
@@ -187,7 +217,7 @@ var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
  <div><div class="big">${days}</div><h1>days to Level II</h1><p>Exam window from ${esc(fmtDate(examDate2()))}. ${tr ? `You've logged <b>${esc(fmtNum2(kpi["Hours logged"]))} hours</b> in your tracker.` : "Import your tracker to see your hours here."}</p></div>
  <div class="wk">${wk ? `<p class="small mute" style="margin:0 0 4px">This week, from ${esc(fmtShort(wk.wk))}</p><h3>${esc(wk.what || "No module planned")}</h3>
   <p class="small">Target ${esc(fmtNum2(wk.tgt))} h \xB7 logged ${esc(fmtNum2(wk.act))} h \xB7 on the site ${hrs(siteWeekSecs2(weekStart(today())))} h</p>${wk.dates ? `<p class="small">${esc(wk.dates)}</p>` : ""}` : `<h3>${tr ? "Nothing planned this week" : "Bring in your tracker"}</h3><p class="small">${tr ? "Your weekly plan has no row for this week." : "Upload your Excel tracker once and this page shows your plan, hours and reviews due, on your phone too."}</p>`}
-  <div class="row" style="margin-top:12px">${cv ? `<a class="btn solid" href="#v-${esc(cv.id)}">Resume ${esc(shortTitle2(cv))}</a>` : ""}<a class="btn" href="#tracker">${tr ? "Tracker" : "Import tracker"}</a></div></div>
+  <div class="row" style="margin-top:12px">${cv ? `<a class="btn solid" href="${esc(ext2(topicOfMod(cv.mod), "v-" + cv.id))}">Resume ${esc(shortTitle2(cv))}</a>` : ""}<a class="btn" href="#tracker">${tr ? "Tracker" : "Import tracker"}</a></div></div>
 </div></section>
 ${tr ? `<div class="kp">${[["Hours logged", fmtNum2(kpi["Hours logged"])], ["Behind plan by", kpi["Behind plan by"]], ["This week's target", kpi["This week's target"]], ["Modules learnt", kpi["Modules learnt"]], ["Reviews due", due.length], ["Still stuck", stuckList2().length]].map(([a, b]) => `<div><b>${esc(b != null ? b : "\u2013")}</b><span>${esc(a)}</span></div>`).join("")}</div>` : '<div style="height:22px"></div>'}
 <div class="grid">
@@ -209,15 +239,17 @@ ${tr ? `<div class="kp">${[["Hours logged", fmtNum2(kpi["Hours logged"])], ["Beh
     if (!m) return "";
     const built = !!m.videos, p = built ? modProgress2(m) : null;
     return `<p style="margin-bottom:4px"><span class="tag">${esc(topicName(m.topic))}</span> ${STAT(m)}</p><p><b>${esc(m.name)}</b><br><span class="small mute">${m.los.length} LOS${m.week ? " \xB7 planned " + esc(fmtShort(m.week)) : ""}</span></p>
-  ${built ? `<div class="bar" aria-hidden="true"><i style="width:${p.total ? Math.round(100 * p.done / p.total) : 0}%"></i></div><p class="tiny mute" style="margin-top:6px">${p.done} of ${p.total} videos watched</p><a class="btn sm solid" href="#m-${esc(m.id)}">Open module</a>` : `<p class="small mute">Not built yet. Copy the prompt, paste it into a chat with Claude, and the full set lands here.</p><button class="btn sm solid" data-prompt="${esc(m.id)}">Copy the prompt</button> <a class="btn sm" href="#m-${esc(m.id)}">See the LOS</a>`}`;
+  ${built ? `<div class="bar" aria-hidden="true"><i style="width:${p.total ? Math.round(100 * p.done / p.total) : 0}%"></i></div><p class="tiny mute" style="margin-top:6px">${p.done} of ${p.total} videos watched</p><a class="btn sm solid" href="${esc(ext2(m.topic, "m-" + m.id))}">Open module</a>` : `<p class="small mute">Not built yet. Copy the prompt, paste it into a chat with Claude, and the full set lands here.</p><button class="btn sm solid" data-prompt="${esc(m.id)}">Copy the prompt</button> <a class="btn sm" href="${esc(ext2(m.topic, "m-" + m.id))}">See the LOS</a>`}`;
   }, study2 = function() {
-    const tops = C.topics.map((t) => __spreadProps(__spreadValues({}, t), { mods: C.modules.filter((m) => m.topic === t.id) }));
-    const nb = C.modules.filter((m) => m.videos).length;
+    const tops = C.topics.filter((t) => !C.scope || t.id === C.scope).map((t) => __spreadProps(__spreadValues({}, t), { mods: C.modules.filter((m) => m.topic === t.id) }));
+    const nb = C.modules.filter((m) => m.videos && (!C.scope || m.topic === C.scope)).length;
+    if (C.scope) studyTopic = "all";
     V.innerHTML = `<style>.mrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:14px;border-radius:8px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink)}.mrow:hover{background:var(--card2)}.mrow .n{font-weight:600}.mrow .x{grid-column:1/-1}.tsec{margin:28px 0}</style>
-<div style="padding:28px 0 8px"><h1>Curriculum</h1><p class="mute">All 10 topics and ${C.modules.length} modules, in your tracker's order. ${nb} modules have full sets so far; the rest have a ready-made prompt to build them.</p>
+${C.scope ? `<div style="padding:28px 0 8px"><h1>Modules</h1><p class="mute">${esc(TOP[C.scope].full)}: ${tops[0].mods.length} modules, in your tracker's order. ${nb} built so far. <a href="${esc(HUB())}#study">The whole curriculum</a> is on the hub.</p>` : `<div style="padding:28px 0 8px"><h1>Curriculum</h1><p class="mute">All 10 topics and ${C.modules.length} modules, in your tracker's order. ${nb} modules have full sets so far; the rest have a ready-made prompt to build them.</p>
 <div class="chips" role="group" aria-label="Topic">${[["all", "All"]].concat(C.topics.map((t) => [t.id, t.name])).map(([id, n]) => `<button class="chip${studyTopic === id ? " on" : ""}" data-topic="${id}">${esc(n)}</button>`).join("")}</div>
-<p style="margin-top:14px"><a class="btn sm" href="#next">Prompts for the next modules</a></p></div>
-${tops.filter((t) => studyTopic === "all" || t.id === studyTopic).map((t) => `<section class="tsec"><div class="row"><h2 class="sp"><a class="tlink" href="#t-${esc(t.id)}">${esc(t.full)}</a></h2><span class="tag">${esc(t.weight)} of the exam</span></div><div class="list">${t.mods.map(modRow2).join("")}</div></section>`).join("")}`;
+`}
+${C.scope ? "" : '<p style="margin-top:14px"><a class="btn sm" href="#next">Prompts for the next modules</a></p>'}</div>
+${tops.filter((t) => studyTopic === "all" || t.id === studyTopic).map((t) => `<section class="tsec"><div class="row"><h2 class="sp"><a class="tlink" href="${esc(topicHref2(t.id))}">${esc(t.full)}</a></h2><span class="tag">${esc(t.weight)} of the exam</span></div><div class="list">${t.mods.map(modRow2).join("")}</div></section>`).join("")}`;
     $$("[data-topic]").forEach((b) => b.addEventListener("click", () => {
       studyTopic = b.dataset.topic;
       study2();
@@ -225,7 +257,7 @@ ${tops.filter((t) => studyTopic === "all" || t.id === studyTopic).map((t) => `<s
     onData2(study2);
   }, modRow2 = function(m) {
     const built = !!m.videos, p = built ? modProgress2(m) : null, qb = built ? (m.practice || []).find((x) => x.kind === "qbank") : null, best = qb ? bestPct2(qb.key) : null;
-    return `<a class="mrow" href="#m-${esc(m.id)}"><span><span class="n">${esc(m.name)}</span><br><span class="small mute">${m.los.length} LOS${m.week ? " \xB7 week of " + esc(fmtShort(m.week)) : ""}${built ? ` \xB7 ${p.done}/${p.total} videos` : ""}${best != null ? ` \xB7 QBank best ${best}%` : ""}</span></span>
+    return `<a class="mrow" href="${esc(ext2(m.topic, "m-" + m.id))}"><span><span class="n">${esc(m.name)}</span><br><span class="small mute">${m.los.length} LOS${m.week ? " \xB7 week of " + esc(fmtShort(m.week)) : ""}${built ? ` \xB7 ${p.done}/${p.total} videos` : ""}${best != null ? ` \xB7 QBank best ${best}%` : ""}</span></span>
   <span class="row" style="gap:6px;justify-content:flex-end">${STAT(m)}${built ? '<span class="tag acc">Full set</span>' : ethSets(m) ? '<span class="tag">Practice sets</span>' : '<span class="tag">To build</span>'}</span>
   ${built ? `<span class="x bar" aria-hidden="true"><i style="width:${p.total ? Math.round(100 * p.done / p.total) : 0}%"></i></span>` : ""}</a>`;
   }, topicSets2 = function(tid) {
@@ -243,19 +275,20 @@ ${tops.filter((t) => studyTopic === "all" || t.id === studyTopic).map((t) => `<s
     return `<div class="tgrid">${C.topics.map((t) => {
       const s = topicStats2(t), pct = s.vids.length ? Math.round(100 * s.watched / s.vids.length) : 0;
       const what = s.built.length ? `${s.built.length} of ${s.mods.length} modules built` : s.sets.all.length ? `${s.sets.all.length} practice sets` : "Not built yet";
-      return `<a class="tcard" href="#t-${esc(t.id)}"><b>${esc(t.name)}</b><span class="small mute">${esc(t.weight)} \xB7 ${esc(what)}</span>${s.vids.length ? `<span class="bar" aria-label="${pct}% of videos watched"><i style="width:${pct}%"></i></span>` : ""}</a>`;
+      return `<a class="tcard" href="${esc(topicHref2(t.id))}"><b>${esc(t.name)}</b><span class="small mute">${esc(t.weight)} \xB7 ${esc(what)}</span>${s.vids.length ? `<span class="bar" aria-label="${pct}% of videos watched"><i style="width:${pct}%"></i></span>` : ""}</a>`;
     }).join("")}</div>`;
   }, topicView2 = function(id) {
     const t = TOP[id];
     if (!t) return study2();
     curTopic = id;
     const s = topicStats2(t), g = s.sets;
-    V.innerHTML = `<div style="padding:26px 0 0"><p class="small"><a href="#study">Curriculum</a></p><h1>${esc(t.full)}</h1>
-<p class="mute">${esc(t.weight)} of the exam \xB7 ${s.built.length} of ${s.mods.length} modules built${s.vids.length ? ` \xB7 ${s.watched} of ${s.vids.length} videos watched` : ""}${g.all.length ? ` \xB7 ${s.tried} of ${g.all.length} practice sets tried` : ""}</p></div>
+    const own = C.scope === id, cvAll = continueVideo2(), cvT = cvAll && topicOfMod(cvAll.mod) === id ? cvAll : null;
+    V.innerHTML = `<div style="padding:26px 0 0"><p class="small">${own ? `<a href="${esc(HUB())}#home">All topics</a> \xB7 CFA Level II` : '<a href="#study">Curriculum</a>'}</p><h1>${esc(t.full)}</h1>
+<p class="mute">${esc(t.weight)} of the exam \xB7 ${s.built.length} of ${s.mods.length} modules built${s.vids.length ? ` \xB7 ${s.watched} of ${s.vids.length} videos watched` : ""}${g.all.length ? ` \xB7 ${s.tried} of ${g.all.length} practice sets tried` : ""}</p>${cvT ? `<p><a class="btn solid sm" href="#v-${esc(cvT.id)}">Resume ${esc(shortTitle2(cvT))}</a></p>` : ""}</div>
 <section class="tsec"><h2>Modules</h2><div class="list">${s.mods.map(modRow2).join("")}</div></section>
 <section class="tsec"><h2>Practice</h2>${g.mods.length || g.eth.length ? `<div class="grid" style="align-items:start">${g.mods.map((m) => pcard(m.short, m.practice)).join("")}${g.eth.length ? pcard("Item sets", g.eth) : ""}</div>` : `<p class="mute">Nothing yet. Each module's QBank, item sets and drills land here as it is built.</p>`}</section>
 <section class="tsec"><h2>Mocks</h2>${g.mocks.length || g.exams.length ? `<div class="grid" style="align-items:start">${g.mocks.length ? pcard(`Mixed ${t.name} QBanks`, g.mocks) : ""}${g.exams.length ? `<section class="card"><h3>End-of-module exam videos</h3><div class="list">${g.exams.map((v) => videoItem2(__spreadProps(__spreadValues({}, v), { title: (MOD[v.mod] || {}).short || v.title }))).join("")}</div></section>` : ""}</div>` : '<p class="mute">Mocks for this topic, mixing its modules, come once two or more modules are built.</p>'}</section>
-${s.built.some((m) => m.formulas) ? `<section class="tsec"><h2>Formulas</h2><div class="row" style="flex-wrap:wrap;gap:8px">${s.built.filter((m) => m.formulas).map((m) => `<a class="btn sm" href="#f-${esc(m.id)}">${esc(m.short)}</a>`).join("")}</div></section>` : ""}`;
+${s.built.some((m) => m.formulas) ? `<section class="tsec"><h2>Formulas</h2><div class="row" style="flex-wrap:wrap;gap:8px">${s.built.filter((m) => m.formulas).map((m) => `<a class="btn sm" href="${esc(ext2(m.topic, "f-" + m.id))}">${esc(m.short)}</a>`).join("")}</div></section>` : ""}`;
     onData2(topicRender);
   }, moduleView2 = function(id) {
     const m = MOD[id];
@@ -299,11 +332,11 @@ ${built ? "" : es ? `<div class="card" style="margin:18px 0"><h3>Videos</h3><p c
   }, videoItem2 = function(v) {
     const p = vidProgress2(v), w = S.watch[v.id], done = w && w.done;
     if (!v.ready) return `<div class="item vi" aria-disabled="true"><span class="tick"></span><span class="sp"><span class="t">${esc(v.title)}</span><br><span class="s">${mins(v.dur)} \xB7 being added</span></span></div>`;
-    return `<a class="item vi" href="#v-${esc(v.id)}"><span class="tick${done ? " on" : ""}" aria-label="${done ? "Watched" : "Not watched"}">${done ? "\u2713" : ""}</span><span class="sp"><span class="t">${esc(v.title)}</span><span class="s"><span>${mins(v.dur)}${v.ch.length ? " \xB7 " + v.ch.length + " chapters" : ""}</span>${p > 0 && !done ? `<span class="bar"><i style="width:${Math.round(p * 100)}%"></i></span>` : ""}</span></span></a>`;
+    return `<a class="item vi" href="${esc(ext2(topicOfMod(v.mod), "v-" + v.id))}"><span class="tick${done ? " on" : ""}" aria-label="${done ? "Watched" : "Not watched"}">${done ? "\u2713" : ""}</span><span class="sp"><span class="t">${esc(v.title)}</span><span class="s"><span>${mins(v.dur)}${v.ch.length ? " \xB7 " + v.ch.length + " chapters" : ""}</span>${p > 0 && !done ? `<span class="bar"><i style="width:${Math.round(p * 100)}%"></i></span>` : ""}</span></span></a>`;
   }, practiceList2 = function(list) {
     return `<div class="list">${list.map((p) => {
       const as = p.key ? attemptsFor2(p.key) : [], last = as[0], best = p.key ? bestPct2(p.key) : null, st = pstateT(p.key);
-      return `<a class="item" href="#p-${esc(p.id)}"><span class="sp"><span class="t">${esc(p.title)}</span><br><span class="s">${esc(p.sub || KIND[p.kind] || "")}${last ? ` \xB7 last ${last.c}/${last.n} on ${esc(fmtShort(isoOf(new Date(last.t))))}` : st ? ` \xB7 worked on ${esc(fmtShort(isoOf(new Date(st))))}` : ""}</span></span>${best != null ? `<span class="tag ${best >= 70 ? "ok" : "warn"}">Best ${best}%</span>` : ""}</a>`;
+      return `<a class="item" href="${esc(ext2(pageTopic(p), "p-" + p.id))}"><span class="sp"><span class="t">${esc(p.title)}</span><br><span class="s">${esc(p.sub || KIND[p.kind] || "")}${last ? ` \xB7 last ${last.c}/${last.n} on ${esc(fmtShort(isoOf(new Date(last.t))))}` : st ? ` \xB7 worked on ${esc(fmtShort(isoOf(new Date(st))))}` : ""}</span></span>${best != null ? `<span class="tag ${best >= 70 ? "ok" : "warn"}">Best ${best}%</span>` : ""}</a>`;
     }).join("")}</div>`;
   }, losList2 = function(m) {
     const vs = m.videos || [];
@@ -325,7 +358,7 @@ ${built ? "" : es ? `<div class="card" style="margin:18px 0"><h3>Videos</h3><p c
 .chap button{display:flex;gap:10px;text-align:left;background:transparent;border:0;border-radius:10px;padding:9px 10px;color:var(--ink);min-height:44px;align-items:baseline}
 .chap button:hover{background:var(--card2)}.chap button.on{background:var(--card2);font-weight:600}.chap time{color:var(--mute);font-size:13px;min-width:44px;font-variant-numeric:tabular-nums}
 @media(max-width:900px){.player{grid-template-columns:minmax(0,1fr)}.chap{max-height:none}}</style>
-<div style="padding-top:20px"><p class="small"><a href="#m-${esc(m.id)}">${esc(m.short)}</a> \xB7 ${esc((CAT.find((c) => c[0] === v.cat) || [])[1] || "")}</p><h2>${esc(v.title)}</h2></div>
+<div style="padding-top:20px"><p class="small"><a href="${esc(ext2(m.topic, "m-" + m.id))}">${esc(m.short)}</a> \xB7 ${esc((CAT.find((c) => c[0] === v.cat) || [])[1] || "")}</p><h2>${esc(v.title)}</h2></div>
 <div class="player"><div>
  <div class="vbox"><video id="vp" controls playsinline preload="metadata" src="${esc(vurl(v, ".mp4"))}">${v.cc ? '<track kind="subtitles" srclang="en" label="English" id="trk">' : ""}</video></div>
  <div class="ctl" role="group" aria-label="Playback"><span class="small mute">Speed</span>${[1, 1.25, 1.5, 1.75, 2].map((r) => `<button class="chip${r === rate ? " on" : ""}" data-rate="${r}">${r}\xD7</button>`).join("")}
@@ -439,8 +472,8 @@ ${built ? "" : es ? `<div class="card" style="margin:18px 0"><h3>Videos</h3><p c
       vp.pause();
     };
   }, practice2 = function() {
-    const groups = C.topics.map((t) => __spreadValues({ t }, topicSets2(t.id))).filter((gr) => gr.all.length), empty = C.topics.filter((t) => !groups.some((gr) => gr.t.id === t.id));
-    const all = Object.values(S.attempts).sort((a, b) => b.t - a.t);
+    const groups = C.topics.filter((t) => !C.scope || t.id === C.scope).map((t) => __spreadValues({ t }, topicSets2(t.id))).filter((gr) => gr.all.length), empty = C.scope ? [] : C.topics.filter((t) => !groups.some((gr) => gr.t.id === t.id));
+    const all = Object.values(S.attempts).filter((a) => !C.scope || KEY2PAGE[a.key] && pageTopic(KEY2PAGE[a.key]) === C.scope).sort((a, b) => b.t - a.t);
     const tags = {};
     all.forEach((a) => (a.qs || []).forEach((q) => {
       if (!q.tag) return;
@@ -451,9 +484,9 @@ ${built ? "" : es ? `<div class="card" style="margin:18px 0"><h3>Videos</h3><p c
     const weak = Object.entries(tags).filter(([, t]) => t.n >= 2).map(([k, t]) => [k, t.r / t.n, t]).sort((a, b) => a[1] - b[1]).slice(0, 8);
     V.innerHTML = `<div style="padding:28px 0 10px"><h1>Practice</h1><p class="mute">QBanks in the official item-set layout, item sets with highlighting, and drills. Answers save as you go; scores save when you submit, on every device.</p></div>
 ${groups.length > 1 ? `<div class="chips" role="group" aria-label="Jump to a topic">${groups.map((gr) => `<button class="chip" data-jump="pt-${esc(gr.t.id)}">${esc(gr.t.name)}</button>`).join("")}</div>` : ""}
-${groups.map((gr) => `<section class="tsec" id="pt-${esc(gr.t.id)}"><div class="row"><h2 class="sp"><a class="tlink" href="#t-${esc(gr.t.id)}">${esc(gr.t.name)}</a></h2><span class="tag">${esc(gr.t.weight)} of the exam</span></div>
+${groups.map((gr) => `<section class="tsec" id="pt-${esc(gr.t.id)}"><div class="row"><h2 class="sp"><a class="tlink" href="${esc(topicHref2(gr.t.id))}">${esc(gr.t.name)}</a></h2><span class="tag">${esc(gr.t.weight)} of the exam</span></div>
 <div class="grid" style="align-items:start">${gr.mods.map((m) => pcard(m.short, m.practice)).join("")}${gr.eth.length ? pcard("Item sets", gr.eth) : ""}${gr.mocks.length ? pcard(`${gr.t.name} mocks`, gr.mocks) : ""}</div></section>`).join("")}
-${empty.length ? `<p class="small mute">Not built yet: ${empty.map((t) => `<a href="#t-${esc(t.id)}">${esc(t.name)}</a>`).join(", ")}. Each topic gets its own section here as its sets are made.</p>` : ""}
+${empty.length ? `<p class="small mute">Not built yet: ${empty.map((t) => `<a href="${esc(topicHref2(t.id))}">${esc(t.name)}</a>`).join(", ")}. Each topic gets its own section here as its sets are made.</p>` : ""}
 <section style="margin:34px 0"><div class="row"><h2 class="sp">Your attempts</h2>${all.some((a) => !a.logged) ? '<a class="btn sm" href="#tracker">Copy new scores for your tracker</a>' : ""}</div>
 ${all.length ? `<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>QBank</th><th>Score</th><th>By item set</th><th></th></tr></thead><tbody>${all.slice(0, 60).map((a) => `<tr><td>${esc(fmtShort(isoOf(new Date(a.t))))}</td><td>${esc(a.title)}</td><td><b>${a.c}/${a.n}</b> (${Math.round(100 * a.c / a.n)}%)</td><td class="small">${(a.sets || []).map((s) => `${esc(s.name)} ${s.c}/${s.n}`).join(" \xB7 ")}</td><td>${a.summary ? `<button class="chip" data-copy="${esc(Object.keys(S.attempts).find((k) => S.attempts[k] === a))}">Copy for Claude</button>` : ""}</td></tr>`).join("")}</tbody></table></div>` : '<p class="mute">No attempts yet. Submit a QBank and it appears here.</p>'}</section>
 ${weak.length ? `<section style="margin:0 0 40px"><h2>Weak spots</h2><p class="mute">The question patterns you miss most across your attempts.</p><div class="list">${weak.map(([k, r, t]) => `<div class="row"><span class="sp small">${esc(k)}</span><span class="small mute">${t.r}/${t.n}</span><span class="bar" style="width:120px"><i style="width:${Math.round(r * 100)}%"></i></span></div>`).join("")}</div></section>` : ""}`;
@@ -473,7 +506,15 @@ ${weak.length ? `<section style="margin:0 0 40px"><h2>Weak spots</h2><p class="m
   }, blockText2 = function(b) {
     return b.m || (b.p ? runsText(b.p) : b.li ? b.li.map(runsText).join(" ") : b.ol ? b.ol.map(runsText).join(" ") : b.tb ? b.tb.r.map((r) => r.map(runsText).join(" ")).join(" ") : "");
   }, formulas2 = function(mod) {
-    const mods = C.modules.filter((m) => m.formulas);
+    const mods = C.modules.filter((m) => m.formulas && hereT(m.topic));
+    if (!mods.length) {
+      const away = C.modules.filter((m) => m.formulas);
+      V.innerHTML = `<div style="padding:28px 0 6px"><h1>Formula bank</h1><p class="mute">Each topic's formula bank lives in that topic's own site.</p></div>${C.topics.map((t) => {
+        const ms = away.filter((m) => m.topic === t.id);
+        return ms.length ? `<section class="tsec"><h2>${esc(t.full)}</h2><div class="row" style="flex-wrap:wrap;gap:8px">${ms.map((m) => `<a class="btn sm" href="${esc(ext2(m.topic, "f-" + m.id))}">${esc(m.short)}</a>`).join("")}</div></section>` : "";
+      }).join("") || '<p class="mute">No formula banks yet.</p>'}`;
+      return;
+    }
     mod = mod && MOD[mod] && MOD[mod].formulas ? mod : lsGet("fmod") || mods[mods.length - 1].id;
     if (!MOD[mod] || !MOD[mod].formulas) mod = mods[0].id;
     lsSet("fmod", mod);
@@ -670,7 +711,7 @@ ${m.los.map((l, i) => `${i + 1}. ${l.charAt(0).toUpperCase() + l.slice(1)}`).joi
     V.innerHTML = `<div style="padding:28px 0 6px"><h1>Build the next modules</h1><p class="mute">Each button copies a prompt that asks Claude for the full set (study guide, videos, QBank, formula notebook, drills) and tells it to add everything to this site. Paste it into a new chat. The order follows your tracker.</p></div>
 <div class="list" style="margin:16px 0 40px">${todo.map((m) => `<div class="item"><span class="sp"><span class="t">${esc(m.name)}</span><br><span class="s">${esc(topicName(m.topic))} \xB7 ${m.los.length} LOS${m.week ? " \xB7 week of " + esc(fmtShort(m.week)) : ""}</span></span>${STAT(m)}<button class="btn sm solid" data-prompt="${esc(m.id)}">Copy prompt</button></div>`).join("")}</div>`;
   };
-  var loadCss = loadCss2, loadLib = loadLib2, toast = toast2, put = put2, saveColl = saveColl2, saveDoc = saveDoc2, onData = onData2, changed = changed2, studyStart = studyStart2, studyPulse = studyPulse2, studyStop = studyStop2, flushStudy = flushStudy2, examDate = examDate2, trackMod = trackMod2, statusOf = statusOf2, vidProgress = vidProgress2, modProgress = modProgress2, attemptsFor = attemptsFor2, bestPct = bestPct2, go = go2, route = route2, thisWeekRow = thisWeekRow2, siteWeekSecs = siteWeekSecs2, nextModule = nextModule2, continueVideo = continueVideo2, home = home2, fmtNum = fmtNum2, shortTitle = shortTitle2, modCardBody = modCardBody2, study = study2, modRow = modRow2, topicSets = topicSets2, topicStats = topicStats2, topicCards = topicCards2, topicView = topicView2, moduleView = moduleView2, videoLists = videoLists2, videoItem = videoItem2, practiceList = practiceList2, losList = losList2, watch = watch2, practice = practice2, blockHtml = blockHtml2, blockText = blockText2, formulas = formulas2, tableRows = tableRows2, stuckList = stuckList2, reviewsDue = reviewsDue2, tracker = tracker2, logModule = logModule2, trackerBody = trackerBody2, mergeProgress = mergeProgress2, moveSection = moveSection2, bindMove = bindMove2, promptFor = promptFor2, nextView = nextView2;
+  var loadCss = loadCss2, loadLib = loadLib2, toast = toast2, put = put2, saveColl = saveColl2, saveDoc = saveDoc2, onData = onData2, changed = changed2, studyStart = studyStart2, studyPulse = studyPulse2, studyStop = studyStop2, flushStudy = flushStudy2, examDate = examDate2, trackMod = trackMod2, statusOf = statusOf2, ext = ext2, topicHref = topicHref2, redirectFor = redirectFor2, vidProgress = vidProgress2, modProgress = modProgress2, attemptsFor = attemptsFor2, bestPct = bestPct2, go = go2, route = route2, thisWeekRow = thisWeekRow2, siteWeekSecs = siteWeekSecs2, nextModule = nextModule2, continueVideo = continueVideo2, home = home2, fmtNum = fmtNum2, shortTitle = shortTitle2, modCardBody = modCardBody2, study = study2, modRow = modRow2, topicSets = topicSets2, topicStats = topicStats2, topicCards = topicCards2, topicView = topicView2, moduleView = moduleView2, videoLists = videoLists2, videoItem = videoItem2, practiceList = practiceList2, losList = losList2, watch = watch2, practice = practice2, blockHtml = blockHtml2, blockText = blockText2, formulas = formulas2, tableRows = tableRows2, stuckList = stuckList2, reviewsDue = reviewsDue2, tracker = tracker2, logModule = logModule2, trackerBody = trackerBody2, mergeProgress = mergeProgress2, moveSection = moveSection2, bindMove = bindMove2, promptFor = promptFor2, nextView = nextView2;
   "use strict";
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = (s) => String(s != null ? s : "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -817,7 +858,12 @@ ${m.los.map((l, i) => `${i + 1}. ${l.charAt(0).toUpperCase() + l.slice(1)}`).joi
     const s = statusOf2(m);
     return s ? `<span class="tag ${s[1]}">${esc(s[0])}</span>` : "";
   };
-  const vurl = (v, ext) => (v.vb || "v/") + v.id + ext;
+  const vurl = (v, ext3) => (v.vb || "v/") + v.id + ext3;
+  const HUB = () => C && C.hub || "/cfa-l2-study/";
+  const siteOf = (t) => (C && C.sites || {})[t] || null;
+  const hereT = (t) => C.scope ? t === C.scope : !siteOf(t);
+  const topicOfMod = (id) => (MOD[id] || {}).topic;
+  const pageTopic = (p) => p.topic || topicOfMod(p.mod) || "fi";
   const KIND = { qbank: "QBank \xB7 24 questions \xB7 official layout", itemsets: "Item sets \xB7 20 questions \xB7 official layout", eoc: "Questions by LOS", drill: "Quick-fire recall" };
   const CAT = [["lesson", "Lessons"], ["eoc", "End of chapter"], ["practice", "Practice videos"], ["exam", "LOS exam cases"]];
   let leave = null;
@@ -1056,6 +1102,18 @@ ${secs.length ? secs.map((s) => `<section style="margin:0 0 26px"><h2>${esc(s.ti
     C.topics.forEach((t) => {
       TOP[t.id] = t;
     });
+    if (C.scope && TOP[C.scope]) {
+      const t = TOP[C.scope];
+      document.title = `${t.full} \xB7 CFA Level II`;
+      const bs = $(".brand span");
+      if (bs) bs.textContent = t.name;
+      const tr = $('.nav a[data-n="tracker"]');
+      if (tr) {
+        tr.href = HUB() + "#home";
+        tr.dataset.n = "hub";
+        tr.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>All topics';
+      }
+    }
     C.modules.forEach((m) => {
       MOD[m.id] = m;
       (m.videos || []).forEach((v) => {
