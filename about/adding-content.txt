@@ -11,7 +11,8 @@ change the files, commit, and push to main. Pages updates a minute or two later.
 What lives where
   content.json         The 10 topics, the 51 modules in his tracker's order (with their LOS),
                        and the materials of every module that has been built.
-  v/<id>.mp4           Small web copies of the videos (each under 31 MiB; see "Videos").
+  v/<id>.mp4           Small web copies of the videos (each under 31 MiB; see "Videos"). Videos can also
+                       live in a topic's own video repo (see "Where videos live" below).
   v/<id>.vtt.txt       Subtitles for a video (WebVTT, saved with .txt on the end). Optional.
   qb/<key>.html        QBanks in the official Level II item-set layout.
   practice/<id>.html   Item-set pages, drills, end-of-chapter question pages.
@@ -43,6 +44,17 @@ Adding a module that has been built
     older sets were retired because they had been done. Titles containing "exam" keep the timer
     running when the page is left; all other test pages pause it. Every timer can be paused by tapping it.
  4. Set "updated" to today's date. Commit the files and content.json together, then push.
+
+Where videos live
+  Each GitHub Pages site may be no larger than 1 GB, so videos are kept in separate repos, one per topic,
+  all owned by Tlav00 and so all served from tlav00.github.io. Same address means progress, scores and
+  subtitles work across them with no extra setup. This repo (cfa-l2-study) holds the app, every QBank,
+  item set, drill and formula bank, and stays small.
+  A video repo is named cfa-l2-<topic> (for example cfa-l2-fixed-income), is public, has Pages turned on
+  (deploy from the main branch, root folder), a .nojekyll file and the videos in v/. Keep each one under
+  about 950 MB, roughly four or five modules; when a topic outgrows it, add cfa-l2-<topic>-2 for the later
+  modules. In content.json a video that lives in a video repo has "vb": "/cfa-l2-<topic>/v/"; a video
+  without vb is served from v/ in this repo.
 
 Videos
   Look: plain white background (#FFFFFF), dark text, navy accents, white cards with a thin grey
