@@ -344,7 +344,7 @@ ${built ? "" : es ? `<div class="card" style="margin:18px 0"><h3>Videos</h3><p c
     return `<ol class="los">${m.los.map((l, i) => {
       const lv = find("lesson", i + 1), xv = find("exam", i + 1);
       return `<li><span>${esc(l.charAt(0).toUpperCase() + l.slice(1))}</span>${lv.length || xv.length ? `<br><span class="small">${lv.map((v) => `<a href="#v-${esc(v.id)}">Lesson ${esc(v.title.split(":")[0].replace("LOS ", ""))}</a>`).join(" \xB7 ")}${lv.length && xv.length ? " \xB7 " : ""}${xv.map((v) => `<a href="#v-${esc(v.id)}">Exam cases</a>`).join("")}</span>` : ""}</li>`;
-    }).join("")}</ol>`;
+    }).join("")}</ol>${(m.links || []).length ? `<section class="tsec"><h2>Notes</h2><div class="list">${m.links.map((l) => `<a class="item" href="${esc(l.url)}" target="_blank" rel="noopener"><span class="sp"><span class="t">${esc(l.title)}</span><br><span class="s">Opens on claude.ai</span></span></a>`).join("")}</div></section>` : ""}`;
   }, watch2 = function(id) {
     const v = VID[id];
     if (!v) return home2();
@@ -944,7 +944,7 @@ ${m.los.map((l, i) => `${i + 1}. ${l.charAt(0).toUpperCase() + l.slice(1)}`).joi
     if (!p) return practice2();
     const m = MOD[p.mod];
     const back = m ? ["#m-" + m.id, m.short] : p.topic && TOP[p.topic] ? ["#t-" + p.topic, TOP[p.topic].name] : ["#practice", "Practice"];
-    V.innerHTML = `<style>.pbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 0}.pf{width:100%;height:calc(100vh - 140px);height:calc(100dvh - 140px);border:1px solid var(--line);border-radius:8px;background:#fff}@media(max-width:860px){.pf{height:calc(100dvh - 210px)}}</style>
+    V.innerHTML = `<style>.pbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 0}.pf{width:100%;height:calc(100vh - 140px);height:calc(100dvh - 140px);border:1px solid var(--line);border-radius:8px;background:#fff}@media(max-width:860px){.pf{height:calc(100dvh - 210px)}.pbar>.small{flex-basis:100%}}</style>
 <div class="pbar"><a class="btn sm" href="${esc(back[0])}">\u2190 ${esc(back[1])}</a><b class="sp">${esc(p.title)}</b><span class="small mute">${p.kind === "qbank" ? "Answers sync as you go; your score saves when you submit." : "Your answers save as you go, on every device."}</span></div>
 <iframe class="pf" id="pf" title="${esc(p.title)}"></iframe>`;
     await syncIn(p.key);
