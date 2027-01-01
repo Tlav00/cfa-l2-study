@@ -90,8 +90,13 @@ var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
     tick.acc = { v: 0, p: 0 };
   }, examDate2 = function() {
     return S.settings.exam || C && C.exam || "2027-05-20";
+  }, TR2 = function() {
+    const a = S.tracker, b = C && C.trackerSnap;
+    if (!a) return b || null;
+    if (!b) return a;
+    return (a.mod || a.at || 0) >= (b.mod || 0) ? a : __spreadProps(__spreadValues({}, b), { errs: a.errs, qlog: a.qlog, dates: a.dates });
   }, trackMod2 = function(m) {
-    const t = S.tracker;
+    const t = TR2();
     if (!t || !t.mods) return null;
     return t.mods.find((x) => x.module === m.name) || null;
   }, statusOf2 = function(m) {
@@ -178,7 +183,7 @@ var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
     }
     window.scrollTo(0, 0);
   }, thisWeekRow2 = function() {
-    const t = S.tracker;
+    const t = TR2();
     if (!t || !t.weeks) return null;
     const ws = weekStart(today());
     return t.weeks.find((w) => w.wk === ws) || t.weeks.find((w) => w.wk <= today() && addDays(w.wk, 7) > today()) || null;
@@ -189,7 +194,7 @@ var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
   }, nextModule2 = function() {
     for (const m of C.modules) {
       const t = trackMod2(m);
-      if (S.tracker ? !(t && t.learnt === "Yes") : m.week && m.week >= weekStart(today())) return m;
+      if (TR2() ? !(t && t.learnt === "Yes") : m.week && m.week >= weekStart(today())) return m;
     }
     return C.modules[0];
   }, continueVideo2 = function() {
@@ -198,7 +203,7 @@ var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
   }, home2 = function() {
     if (C.scope) return topicView2(C.scope);
     const days = Math.max(0, daysBetween(today(), examDate2()));
-    const wk = thisWeekRow2(), tr = S.tracker, nm = nextModule2(), cv = continueVideo2();
+    const wk = thisWeekRow2(), tr = TR2(), nm = nextModule2(), cv = continueVideo2();
     const kpi = tr && tr.kpi || {};
     const recent = Object.values(S.attempts).sort((a, b) => b.t - a.t).slice(0, 4);
     const due = reviewsDue2();
@@ -219,6 +224,7 @@ var __spreadProps = (a, b) => __defProps(a, __getOwnPropDescs(b));
   <p class="small">Target ${esc(fmtNum2(wk.tgt))} h \xB7 logged ${esc(fmtNum2(wk.act))} h \xB7 on the site ${hrs(siteWeekSecs2(weekStart(today())))} h</p>${wk.dates ? `<p class="small">${esc(wk.dates)}</p>` : ""}` : `<h3>${tr ? "Nothing planned this week" : "Bring in your tracker"}</h3><p class="small">${tr ? "Your weekly plan has no row for this week." : "Upload your Excel tracker once and this page shows your plan, hours and reviews due, on your phone too."}</p>`}
   <div class="row" style="margin-top:12px">${cv ? `<a class="btn solid" href="${esc(ext2(topicOfMod(cv.mod), "v-" + cv.id))}">Resume ${esc(shortTitle2(cv))}</a>` : ""}<a class="btn" href="#tracker">${tr ? "Tracker" : "Import tracker"}</a></div></div>
 </div></section>
+${whereCard2()}
 ${tr ? `<div class="kp">${[["Hours logged", fmtNum2(kpi["Hours logged"])], ["Behind plan by", kpi["Behind plan by"]], ["This week's target", kpi["This week's target"]], ["Modules learnt", kpi["Modules learnt"]], ["Reviews due", due.length], ["Still stuck", stuckList2().length]].map(([a, b]) => `<div><b>${esc(b != null ? b : "\u2013")}</b><span>${esc(a)}</span></div>`).join("")}</div>` : '<div style="height:22px"></div>'}
 <div class="grid">
  <div class="card"><h3>Next up</h3>${modCardBody2(nm)}</div>
@@ -240,6 +246,60 @@ ${tr ? `<div class="kp">${[["Hours logged", fmtNum2(kpi["Hours logged"])], ["Beh
     const built = !!m.videos, p = built ? modProgress2(m) : null;
     return `<p style="margin-bottom:4px"><span class="tag">${esc(topicName(m.topic))}</span> ${STAT(m)}</p><p><b>${esc(m.name)}</b><br><span class="small mute">${m.los.length} LOS${m.week ? " \xB7 planned " + esc(fmtShort(m.week)) : ""}</span></p>
   ${built ? `<div class="bar" aria-hidden="true"><i style="width:${p.total ? Math.round(100 * p.done / p.total) : 0}%"></i></div><p class="tiny mute" style="margin-top:6px">${p.done} of ${p.total} videos watched</p><a class="btn sm solid" href="${esc(ext2(m.topic, "m-" + m.id))}">Open module</a>` : `<p class="small mute">Not built yet. Copy the prompt, paste it into a chat with Claude, and the full set lands here.</p><button class="btn sm solid" data-prompt="${esc(m.id)}">Copy the prompt</button> <a class="btn sm" href="${esc(ext2(m.topic, "m-" + m.id))}">See the LOS</a>`}`;
+  }, whereNow2 = function() {
+    const t = TR2();
+    if (!t || !t.mods) return null;
+    const main = C.modules.filter((m) => m.topic !== "ethics"), eth = C.modules.filter((m) => m.topic === "ethics");
+    const cur = main.find((m) => !learntM(m)) || null, ecur = eth.find((m) => !learntM(m)) || null;
+    const nxt = cur ? main.slice(main.indexOf(cur) + 1).find((m) => !learntM(m)) || null : null;
+    return { t, cur, ecur, nxt, done: C.modules.filter(learntM).length, total: C.modules.length };
+  }, planNote2 = function(m) {
+    if (!m || !m.week) return "";
+    const d = daysBetween(weekStart(today()), m.week), w = Math.round(Math.abs(d) / 7);
+    return d < 0 ? `planned for the week of ${fmtShort(m.week)}: ${w} week${w === 1 ? "" : "s"} behind plan` : d === 0 ? "planned for this week: on plan" : `planned for the week of ${fmtShort(m.week)}: ${w} week${w === 1 ? "" : "s"} ahead of plan`;
+  }, untilNote2 = function(m) {
+    if (!m || !m.week) return "";
+    const d = daysBetween(today(), m.week);
+    return d > 0 ? `starts ${fmtShort(m.week)}, in ${d} day${d === 1 ? "" : "s"}` : d === 0 ? "starts today" : `was planned from ${fmtShort(m.week)}`;
+  }, journey2 = function(scope) {
+    const tops = C.topics.filter((t) => !scope || t.id === scope);
+    const w = whereNow2();
+    return `<div class="jmap">${tops.map((t) => {
+      const ms = C.modules.filter((m) => m.topic === t.id);
+      if (!ms.length) return "";
+      const dn = ms.filter(learntM).length;
+      return `<div class="jrow"><a class="jt" href="${esc(ext2(t.id, "t-" + t.id))}">${esc(t.name)}</a><span class="jd">${ms.map((m) => {
+        const tm = trackMod2(m), cls = tm && (tm.practised === "Yes" || tm.revised === "Yes") ? "p" : learntM(m) ? "l" : w && (m === w.cur || m === w.ecur) ? "c" : m.videos ? "b" : "";
+        return `<a class="jq ${cls}" href="${esc(ext2(m.topic, "m-" + m.id))}" title="${esc(m.name)}${STATtxt(m)}" aria-label="${esc(m.name)}"></a>`;
+      }).join("")}</span><span class="tiny mute">${dn} of ${ms.length}</span></div>`;
+    }).join("")}
+  <p class="tiny mute jkey"><i class="jq p"></i> practised <i class="jq l"></i> learnt <i class="jq c"></i> you are here <i class="jq b"></i> ready on the site <i class="jq"></i> not built yet</p></div>`;
+  }, whereCard2 = function(scope) {
+    const w = whereNow2();
+    const css = `<style>.where{margin:22px 0 0;border:2px solid var(--acc);border-radius:12px;padding:18px 20px;background:#fff}.where h2{margin:.15em 0 .2em}
+.jmap{margin:16px 0 0}.jrow{display:grid;grid-template-columns:minmax(90px,150px) 1fr auto;gap:10px;align-items:center;padding:4px 0}.jt{font-size:14px;font-weight:600;color:var(--ink);text-decoration:none}
+.jd{display:flex;flex-wrap:wrap;gap:4px}.jq{display:inline-block;width:16px;height:16px;border-radius:4px;background:#e6e8ec;border:1px solid #d5d8de;vertical-align:middle}
+.jq.b{background:#fff;border:2px solid #1f4e8c}.jq.l{background:#8fc79f;border-color:#8fc79f}.jq.p{background:#1e6b3b;border-color:#1e6b3b}
+.jq.c{background:#bf5a12;border-color:#bf5a12;box-shadow:0 0 0 3px rgba(191,90,18,.25)}.jkey{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}.jkey .jq{margin-right:4px}</style>`;
+    if (!w) return `${css}<section class="where"><span class="tag acc">Where you are</span><h2>Bring in your tracker</h2><p class="small">Import your Excel tracker and every page opens on where you are and what's next.</p><a class="btn sm solid" href="${esc(C.scope ? HUB() + "#tracker" : "#tracker")}">Import tracker</a></section>`;
+    const src = w.t.built ? `from ${w.t.file}` : `from ${w.t.file}, imported ${fmtShort(isoOf(new Date(w.t.at)))}`;
+    const cur = w.cur, here = !scope || cur && cur.topic === scope;
+    let body;
+    if (!cur) body = `<h2>Every module learnt</h2><p>Revision and mocks from here.</p>`;
+    else if (here) {
+      const inT = C.modules.filter((m) => m.topic === cur.topic && m.topic !== "ethics"), pos = inT.indexOf(cur) + 1;
+      body = `<p class="small mute" style="margin:0">You are here</p><h2>${esc(topicName(cur.topic))} \xB7 ${esc(cur.short || cur.name)}</h2>
+<p class="small">Module ${pos} of ${inT.length} in ${esc(topicName(cur.topic))} \xB7 ${w.done} of ${w.total} modules learnt overall \xB7 ${esc(planNote2(cur))}</p>
+<div class="row" style="margin-top:10px;flex-wrap:wrap;gap:8px"><a class="btn solid" href="${esc(ext2(cur.topic, "m-" + cur.id))}">Open ${esc(cur.short || cur.name)}</a>
+${w.nxt ? `<a class="btn" href="${esc(ext2(w.nxt.topic, "m-" + w.nxt.id))}">Next: ${esc(topicName(w.nxt.topic))} \xB7 ${esc(w.nxt.short || w.nxt.name)}${w.nxt.week ? " (" + esc(untilNote2(w.nxt)) + ")" : ""}</a>` : ""}</div>`;
+    } else {
+      const first = C.modules.find((m) => m.topic === scope && !learntM(m));
+      body = `<p class="small mute" style="margin:0">You are on</p><h2>${esc(topicName(cur.topic))} \xB7 ${esc(cur.short || cur.name)}</h2>
+<p class="small">${first ? `${esc(topicName(scope))} comes next with ${esc(first.short || first.name)}, which ${esc(untilNote2(first))}.` : `Everything in ${esc(topicName(scope))} is learnt.`} ${w.done} of ${w.total} modules learnt overall.</p>
+<div class="row" style="margin-top:10px;flex-wrap:wrap;gap:8px"><a class="btn solid" href="${esc(ext2(cur.topic, "m-" + cur.id))}">Go to ${esc(cur.short || cur.name)}</a>${first ? `<a class="btn" href="#m-${esc(first.id)}">Look ahead: ${esc(first.short || first.name)}</a>` : ""}</div>`;
+    }
+    const eth = w.ecur ? `<p class="small" style="margin:12px 0 0">On the train: <a href="${esc(ext2("ethics", "m-" + w.ecur.id))}">Ethics \xB7 ${esc(w.ecur.short || w.ecur.name)}</a></p>` : "";
+    return `${css}<section class="where"><div class="row"><span class="tag acc">Where you are</span><span class="tiny mute sp" style="text-align:right">${esc(src)} \xB7 <a href="${esc(C.scope ? HUB() + "#tracker" : "#tracker")}">update</a></span></div>${body}${eth}${journey2(scope)}</section>`;
   }, study2 = function() {
     const tops = C.topics.filter((t) => !C.scope || t.id === C.scope).map((t) => __spreadProps(__spreadValues({}, t), { mods: C.modules.filter((m) => m.topic === t.id) }));
     const nb = C.modules.filter((m) => m.videos && (!C.scope || m.topic === C.scope)).length;
@@ -285,6 +345,7 @@ ${tops.filter((t) => studyTopic === "all" || t.id === studyTopic).map((t) => `<s
     const own = C.scope === id, cvAll = continueVideo2(), cvT = cvAll && topicOfMod(cvAll.mod) === id ? cvAll : null;
     V.innerHTML = `<div style="padding:26px 0 0"><p class="small">${own ? `<a href="${esc(HUB())}#home">All topics</a> \xB7 CFA Level II` : '<a href="#study">Curriculum</a>'}</p><h1>${esc(t.full)}</h1>
 <p class="mute">${esc(t.weight)} of the exam \xB7 ${s.built.length} of ${s.mods.length} modules built${s.vids.length ? ` \xB7 ${s.watched} of ${s.vids.length} videos watched` : ""}${g.all.length ? ` \xB7 ${s.tried} of ${g.all.length} practice sets tried` : ""}</p>${cvT ? `<p><a class="btn solid sm" href="#v-${esc(cvT.id)}">Resume ${esc(shortTitle2(cvT))}</a></p>` : ""}</div>
+${whereCard2(own ? id : null)}
 <section class="tsec"><h2>Modules</h2><div class="list">${s.mods.map(modRow2).join("")}</div></section>
 <section class="tsec"><h2>Practice</h2>${g.mods.length || g.eth.length ? `<div class="grid" style="align-items:start">${g.mods.map((m) => pcard(m.short, m.practice)).join("")}${g.eth.length ? pcard("Item sets", g.eth) : ""}</div>` : `<p class="mute">Nothing yet. Each module's QBank, item sets and drills land here as it is built.</p>`}</section>
 <section class="tsec"><h2>Mocks</h2>${g.mocks.length || g.exams.length ? `<div class="grid" style="align-items:start">${g.mocks.length ? pcard(`Mixed ${t.name} QBanks`, g.mocks) : ""}${g.exams.length ? `<section class="card"><h3>End-of-module exam videos</h3><div class="list">${g.exams.map((v) => videoItem2(__spreadProps(__spreadValues({}, v), { title: (MOD[v.mod] || {}).short || v.title }))).join("")}</div></section>` : ""}</div>` : '<p class="mute">Mocks for this topic, mixing its modules, come once two or more modules are built.</p>'}</section>
@@ -548,10 +609,10 @@ ${weak.length ? `<section style="margin:0 0 40px"><h2>Weak spots</h2><p class="m
       return o;
     });
   }, stuckList2 = function() {
-    const t = S.tracker;
+    const t = TR2();
     return t && t.errs ? t.errs.filter((e) => e.r2 !== "Yes" && isStuck(e)) : [];
   }, reviewsDue2 = function() {
-    const t = S.tracker;
+    const t = TR2();
     if (!t || !t.errs) return [];
     const lim = addDays(today(), 7), out = [];
     t.errs.forEach((e) => {
@@ -571,7 +632,7 @@ ${weak.length ? `<section style="margin:0 0 40px"><h2>Weak spots</h2><p class="m
     }
     const maxW = Math.max(1, ...weeksSite.map((x) => x[1]));
     V.innerHTML = `<style>.wkbars{display:grid;gap:8px}.wkb{display:grid;grid-template-columns:72px minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:14px}.wkb .tr{height:12px;background:var(--card2);border-radius:9px;position:relative;overflow:hidden}.wkb .tr i{position:absolute;left:0;top:0;bottom:0;border-radius:9px}.wkb .tr .a{background:var(--acc)}.wkb .tr .g{background:color-mix(in srgb,var(--ink) 22%,transparent)}</style>
-<div style="padding:28px 0 6px"><h1>Tracker</h1><p class="mute">This page reads your Excel tracker. It never changes the file: you keep updating it yourself, and bring the new copy in here when you want the site to catch up.</p>
+<div style="padding:28px 0 6px"><h1>Tracker</h1><p class="mute">This page reads your Excel tracker. It never changes the file: you keep updating it yourself, and bring the new copy in here when you want the site to catch up.${C.trackerSnap ? ` The site also carries ${esc(C.trackerSnap.file)}, and uses whichever copy is newer to show where you are.` : ""}</p>
 <div class="card" style="margin:16px 0"><div class="row"><span class="sp">${t ? `<b>Last imported:</b> ${esc(t.file)} on ${esc(fmtDate(isoOf(new Date(t.at))))}` : "<b>No tracker yet.</b> Choose your Excel copy of the study tracker."}</span>
 <label class="btn solid" style="position:relative">${t ? "Import a newer copy" : "Import my tracker"}<input id="tfile" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" style="position:absolute;inset:0;opacity:0;cursor:pointer"></label>
 <a class="btn sm" href="${esc(C.tracker)}" target="_blank" rel="noopener">Tracker sheet \u2197</a></div><p id="tmsg" class="small" role="status"></p>
@@ -711,7 +772,7 @@ ${m.los.map((l, i) => `${i + 1}. ${l.charAt(0).toUpperCase() + l.slice(1)}`).joi
     V.innerHTML = `<div style="padding:28px 0 6px"><h1>Build the next modules</h1><p class="mute">Each button copies a prompt that asks Claude for the full set (study guide, videos, QBank, formula notebook, drills) and tells it to add everything to this site. Paste it into a new chat. The order follows your tracker.</p></div>
 <div class="list" style="margin:16px 0 40px">${todo.map((m) => `<div class="item"><span class="sp"><span class="t">${esc(m.name)}</span><br><span class="s">${esc(topicName(m.topic))} \xB7 ${m.los.length} LOS${m.week ? " \xB7 week of " + esc(fmtShort(m.week)) : ""}</span></span>${STAT(m)}<button class="btn sm solid" data-prompt="${esc(m.id)}">Copy prompt</button></div>`).join("")}</div>`;
   };
-  var loadCss = loadCss2, loadLib = loadLib2, toast = toast2, put = put2, saveColl = saveColl2, saveDoc = saveDoc2, onData = onData2, changed = changed2, studyStart = studyStart2, studyPulse = studyPulse2, studyStop = studyStop2, flushStudy = flushStudy2, examDate = examDate2, trackMod = trackMod2, statusOf = statusOf2, ext = ext2, topicHref = topicHref2, redirectFor = redirectFor2, vidProgress = vidProgress2, modProgress = modProgress2, attemptsFor = attemptsFor2, bestPct = bestPct2, go = go2, route = route2, thisWeekRow = thisWeekRow2, siteWeekSecs = siteWeekSecs2, nextModule = nextModule2, continueVideo = continueVideo2, home = home2, fmtNum = fmtNum2, shortTitle = shortTitle2, modCardBody = modCardBody2, study = study2, modRow = modRow2, topicSets = topicSets2, topicStats = topicStats2, topicCards = topicCards2, topicView = topicView2, moduleView = moduleView2, videoLists = videoLists2, videoItem = videoItem2, practiceList = practiceList2, losList = losList2, watch = watch2, practice = practice2, blockHtml = blockHtml2, blockText = blockText2, formulas = formulas2, tableRows = tableRows2, stuckList = stuckList2, reviewsDue = reviewsDue2, tracker = tracker2, logModule = logModule2, trackerBody = trackerBody2, mergeProgress = mergeProgress2, moveSection = moveSection2, bindMove = bindMove2, promptFor = promptFor2, nextView = nextView2;
+  var loadCss = loadCss2, loadLib = loadLib2, toast = toast2, put = put2, saveColl = saveColl2, saveDoc = saveDoc2, onData = onData2, changed = changed2, studyStart = studyStart2, studyPulse = studyPulse2, studyStop = studyStop2, flushStudy = flushStudy2, examDate = examDate2, TR = TR2, trackMod = trackMod2, statusOf = statusOf2, ext = ext2, topicHref = topicHref2, redirectFor = redirectFor2, vidProgress = vidProgress2, modProgress = modProgress2, attemptsFor = attemptsFor2, bestPct = bestPct2, go = go2, route = route2, thisWeekRow = thisWeekRow2, siteWeekSecs = siteWeekSecs2, nextModule = nextModule2, continueVideo = continueVideo2, home = home2, fmtNum = fmtNum2, shortTitle = shortTitle2, modCardBody = modCardBody2, whereNow = whereNow2, planNote = planNote2, untilNote = untilNote2, journey = journey2, whereCard = whereCard2, study = study2, modRow = modRow2, topicSets = topicSets2, topicStats = topicStats2, topicCards = topicCards2, topicView = topicView2, moduleView = moduleView2, videoLists = videoLists2, videoItem = videoItem2, practiceList = practiceList2, losList = losList2, watch = watch2, practice = practice2, blockHtml = blockHtml2, blockText = blockText2, formulas = formulas2, tableRows = tableRows2, stuckList = stuckList2, reviewsDue = reviewsDue2, tracker = tracker2, logModule = logModule2, trackerBody = trackerBody2, mergeProgress = mergeProgress2, moveSection = moveSection2, bindMove = bindMove2, promptFor = promptFor2, nextView = nextView2;
   "use strict";
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = (s) => String(s != null ? s : "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -868,6 +929,14 @@ ${m.los.map((l, i) => `${i + 1}. ${l.charAt(0).toUpperCase() + l.slice(1)}`).joi
   const CAT = [["lesson", "Lessons"], ["eoc", "End of chapter"], ["practice", "Practice videos"], ["exam", "LOS exam cases"]];
   let leave = null;
   addEventListener("hashchange", route2);
+  const learntM = (m) => {
+    const t = trackMod2(m);
+    return !!(t && (t.learnt === "Yes" || t.practised === "Yes" || t.revised === "Yes"));
+  };
+  const STATtxt = (m) => {
+    const s = statusOf2(m);
+    return s ? ": " + s[0] : "";
+  };
   let studyTopic = "all";
   const pcard = (title, list) => `<section class="card"><h3>${esc(title)}</h3>${practiceList2(list)}</section>`;
   let curTopic = null;
@@ -1023,7 +1092,7 @@ ${secs.length ? secs.map((s) => `<section style="margin:0 0 26px"><h2>${esc(s.ti
     const qlog = tableRows2(rows("QBank log"), "Questions").filter((r) => r["Questions"]).map((r) => ({ date: serial(r["Date"]), module: txt(r["Module"]), source: txt(r["Source"]), n: r["Questions"], c: r["Correct"] }));
     const dates = tableRows2(rows("Key dates"), "What").filter((r) => serial(r["Date"])).map((r) => ({ date: serial(r["Date"]), what: txt(r["What"]), done: txt(r["Done"]) }));
     if (!mods.length && !weeks.length) throw new Error("That file does not look like your study tracker: no Weekly plan or Modules tab.");
-    return { file: file.name, at: Date.now(), kpi, thisWeek: lab("This week"), focus: lab("Focus next"), relearn: lab("Relearn"), weeks, mods, errs: errs.slice(0, 300), qlog: qlog.slice(-300), dates };
+    return { file: file.name, at: Date.now(), mod: file.lastModified || Date.now(), kpi, thisWeek: lab("This week"), focus: lab("Focus next"), relearn: lab("Relearn"), weeks, mods, errs: errs.slice(0, 300), qlog: qlog.slice(-300), dates };
   }
   const isStuck = (e) => e.r1 === "Still stuck" || e.r2 === "Still stuck";
   const b64 = (buf) => {
