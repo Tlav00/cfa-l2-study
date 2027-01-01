@@ -325,7 +325,7 @@ ${tops.filter((t) => studyTopic === "all" || t.id === studyTopic).map((t) => `<s
     const mods = C.modules.filter((m) => m.topic === tid && (m.practice || []).length);
     const mocks = (C.mixed || []).filter((x) => (x.topic || "fi") === tid);
     const eth = tid === "ethics" ? C.ethics || [] : [];
-    const exams = C.modules.filter((m) => m.topic === tid && m.videos).flatMap((m) => m.videos.filter((v) => /-xm$/.test(v.id)));
+    const exams = C.modules.filter((m) => m.topic === tid && m.videos).flatMap((m) => m.videos.filter((v) => v.ready && /-xm$/.test(v.id)));
     return { mods, mocks, eth, exams, all: mods.flatMap((m) => m.practice).concat(eth, mocks) };
   }, topicStats2 = function(t) {
     const mods = C.modules.filter((m) => m.topic === t.id), built = mods.filter((m) => m.videos);
@@ -412,7 +412,7 @@ ${built ? "" : es ? `<div class="card" style="margin:18px 0"><h3>Videos</h3><p c
     }).join("")}</div>`;
   }, losList2 = function(m) {
     const vs = m.videos || [];
-    const find = (cat, n) => vs.filter((v) => v.cat === cat && new RegExp("^LOS " + n + "[ab]?:").test(v.title));
+    const find = (cat, n) => vs.filter((v) => v.ready && v.cat === cat && new RegExp("^LOS " + n + "[a-z]?:").test(v.title));
     return `<ol class="los">${m.los.map((l, i) => {
       const lv = find("lesson", i + 1), xv = find("exam", i + 1);
       return `<li><span>${esc(l.charAt(0).toUpperCase() + l.slice(1))}</span>${lv.length || xv.length ? `<br><span class="small">${lv.map((v) => `<a href="#v-${esc(v.id)}">Lesson ${esc(v.title.split(":")[0].replace("LOS ", ""))}</a>`).join(" \xB7 ")}${lv.length && xv.length ? " \xB7 " : ""}${xv.map((v) => `<a href="#v-${esc(v.id)}">Exam cases</a>`).join("")}</span>` : ""}</li>`;
