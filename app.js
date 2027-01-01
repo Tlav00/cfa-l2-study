@@ -298,7 +298,8 @@ ${w.nxt ? `<a class="btn" href="${esc(ext2(w.nxt.topic, "m-" + w.nxt.id))}">Next
 <p class="small">${first ? `${esc(topicName(scope))} comes next with ${esc(first.short || first.name)}, which ${esc(untilNote2(first))}.` : `Everything in ${esc(topicName(scope))} is learnt.`} ${w.done} of ${w.total} modules learnt overall.</p>
 <div class="row" style="margin-top:10px;flex-wrap:wrap;gap:8px"><a class="btn solid" href="${esc(ext2(cur.topic, "m-" + cur.id))}">Go to ${esc(cur.short || cur.name)}</a>${first ? `<a class="btn" href="#m-${esc(first.id)}">Look ahead: ${esc(first.short || first.name)}</a>` : ""}</div>`;
     }
-    const eth = w.ecur ? `<p class="small" style="margin:12px 0 0">On the train: <a href="${esc(ext2("ethics", "m-" + w.ecur.id))}">Ethics \xB7 ${esc(w.ecur.short || w.ecur.name)}</a></p>` : "";
+    const ep = w.ecur && (w.ecur.practice || [])[0];
+    const eth = w.ecur ? `<p class="small" style="margin:12px 0 0">On the train: <a href="${esc(ext2("ethics", "m-" + w.ecur.id))}">Ethics \xB7 ${esc(w.ecur.short || w.ecur.name)}</a>${ep ? ` \xB7 <a href="${esc(ext2("ethics", "p-" + ep.id))}">its item sets</a>` : ""}</p>` : "";
     return `${css}<section class="where"><div class="row"><span class="tag acc">Where you are</span><span class="tiny mute sp" style="text-align:right">${esc(src)} \xB7 <a href="${esc(C.scope ? HUB() + "#tracker" : "#tracker")}">update</a></span></div>${body}${eth}${journey2(scope)}</section>`;
   }, study2 = function() {
     const tops = C.topics.filter((t) => !C.scope || t.id === C.scope).map((t) => __spreadProps(__spreadValues({}, t), { mods: C.modules.filter((m) => m.topic === t.id) }));
@@ -347,7 +348,7 @@ ${tops.filter((t) => studyTopic === "all" || t.id === studyTopic).map((t) => `<s
 <p class="mute">${esc(t.weight)} of the exam \xB7 ${s.built.length} of ${s.mods.length} modules built${s.vids.length ? ` \xB7 ${s.watched} of ${s.vids.length} videos watched` : ""}${g.all.length ? ` \xB7 ${s.tried} of ${g.all.length} practice sets tried` : ""}</p>${cvT ? `<p><a class="btn solid sm" href="#v-${esc(cvT.id)}">Resume ${esc(shortTitle2(cvT))}</a></p>` : ""}</div>
 ${whereCard2(own ? id : null)}
 <section class="tsec"><h2>Modules</h2><div class="list">${s.mods.map(modRow2).join("")}</div></section>
-<section class="tsec"><h2>Practice</h2>${g.mods.length || g.eth.length ? `<div class="grid" style="align-items:start">${g.mods.map((m) => pcard(m.short, m.practice)).join("")}${g.eth.length ? pcard("Item sets", g.eth) : ""}</div>` : `<p class="mute">Nothing yet. Each module's QBank, item sets and drills land here as it is built.</p>`}</section>
+<section class="tsec"><h2>Practice</h2>${g.mods.length || g.eth.length ? `<div class="grid" style="align-items:start">${g.mods.map((m) => pcard(m.short, m.practice)).join("")}${g.eth.length ? pcard("Mixed-Standard mocks", g.eth) : ""}</div>` : `<p class="mute">Nothing yet. Each module's QBank, item sets and drills land here as it is built.</p>`}</section>
 <section class="tsec"><h2>Mocks</h2>${g.mocks.length || g.exams.length ? `<div class="grid" style="align-items:start">${g.mocks.length ? pcard(`Mixed ${t.name} QBanks`, g.mocks) : ""}${g.exams.length ? `<section class="card"><h3>End-of-module exam videos</h3><div class="list">${g.exams.map((v) => videoItem2(__spreadProps(__spreadValues({}, v), { title: (MOD[v.mod] || {}).short || v.title }))).join("")}</div></section>` : ""}</div>` : '<p class="mute">Mocks for this topic, mixing its modules, come once two or more modules are built.</p>'}</section>
 ${s.built.some((m) => m.formulas) ? `<section class="tsec"><h2>Formulas</h2><div class="row" style="flex-wrap:wrap;gap:8px">${s.built.filter((m) => m.formulas).map((m) => `<a class="btn sm" href="${esc(ext2(m.topic, "f-" + m.id))}">${esc(m.short)}</a>`).join("")}</div></section>` : ""}`;
     onData2(topicRender);
@@ -376,7 +377,7 @@ ${built ? "" : es ? `<div class="card" style="margin:18px 0"><h3>Videos</h3><p c
         body.innerHTML = videoLists2(m);
       });
     } else if (tab === "practice") {
-      const pl = () => es && !built ? `<p class="small mute" style="margin:0 0 12px">Every Ethics set mixes the Standards, so the same sets show on each Ethics module.</p>${practiceList2(C.ethics)}` : practiceList2(m.practice);
+      const pl = () => es && !built ? ethPractice2(m) : practiceList2(m.practice);
       body.innerHTML = pl();
       onData2(() => {
         body.innerHTML = pl();
@@ -394,10 +395,20 @@ ${built ? "" : es ? `<div class="card" style="margin:18px 0"><h3>Videos</h3><p c
     const p = vidProgress2(v), w = S.watch[v.id], done = w && w.done;
     if (!v.ready) return `<div class="item vi" aria-disabled="true"><span class="tick"></span><span class="sp"><span class="t">${esc(v.title)}</span><br><span class="s">${mins(v.dur)} \xB7 being added</span></span></div>`;
     return `<a class="item vi" href="${esc(ext2(topicOfMod(v.mod), "v-" + v.id))}"><span class="tick${done ? " on" : ""}" aria-label="${done ? "Watched" : "Not watched"}">${done ? "\u2713" : ""}</span><span class="sp"><span class="t">${esc(v.title)}</span><span class="s"><span>${mins(v.dur)}${v.ch.length ? " \xB7 " + v.ch.length + " chapters" : ""}</span>${p > 0 && !done ? `<span class="bar"><i style="width:${Math.round(p * 100)}%"></i></span>` : ""}</span></span></a>`;
+  }, ethPractice2 = function(m) {
+    const own = m.practice || [], nm = esc(m.short || m.name);
+    return `${own.length ? `<h3 style="margin:0 0 6px">${nm} only</h3><p class="small mute" style="margin:0 0 10px">Every question in these sets is on ${nm}, tagged by sub-Standard, so you can practise it the week you learn it.</p>${practiceList2(own)}` : `<p class="small mute" style="margin:0 0 12px">Sets with every question on ${nm} land here before its week in your plan.</p>`}
+  <h3 style="margin:24px 0 6px">Mixed-Standard mocks</h3><p class="small mute" style="margin:0 0 10px">Like the exam, these mix the Standards. Each shows Ready once your tracker says you have learnt every Standard it covers.</p>${practiceList2(C.ethics || [])}`;
+  }, readyTag2 = function(p) {
+    if (!p.needs || !p.needs.length || !TR2()) return "";
+    const ms = p.needs.map((id) => MOD[id]).filter(Boolean);
+    if (!ms.length) return "";
+    const todo = ms.filter((m) => !learntM(m)).sort((a, b) => C.modules.indexOf(a) - C.modules.indexOf(b));
+    return todo.length ? `<span class="tag">Ready after ${esc(todo[todo.length - 1].short || todo[todo.length - 1].name)}</span>` : '<span class="tag ok">Ready</span>';
   }, practiceList2 = function(list) {
     return `<div class="list">${list.map((p) => {
       const as = p.key ? attemptsFor2(p.key) : [], last = as[0], best = p.key ? bestPct2(p.key) : null, st = pstateT(p.key);
-      return `<a class="item" href="${esc(ext2(pageTopic(p), "p-" + p.id))}"><span class="sp"><span class="t">${esc(p.title)}</span><br><span class="s">${esc(p.sub || KIND[p.kind] || "")}${last ? ` \xB7 last ${last.c}/${last.n} on ${esc(fmtShort(isoOf(new Date(last.t))))}` : st ? ` \xB7 worked on ${esc(fmtShort(isoOf(new Date(st))))}` : ""}</span></span>${best != null ? `<span class="tag ${best >= 70 ? "ok" : "warn"}">Best ${best}%</span>` : ""}</a>`;
+      return `<a class="item" href="${esc(ext2(pageTopic(p), "p-" + p.id))}"><span class="sp"><span class="t">${esc(p.title)}</span><br><span class="s">${esc(p.sub || KIND[p.kind] || "")}${last ? ` \xB7 last ${last.c}/${last.n} on ${esc(fmtShort(isoOf(new Date(last.t))))}` : st ? ` \xB7 worked on ${esc(fmtShort(isoOf(new Date(st))))}` : ""}</span></span>${readyTag2(p)}${best != null ? `<span class="tag ${best >= 70 ? "ok" : "warn"}">Best ${best}%</span>` : ""}</a>`;
     }).join("")}</div>`;
   }, losList2 = function(m) {
     const vs = m.videos || [];
@@ -546,7 +557,7 @@ ${built ? "" : es ? `<div class="card" style="margin:18px 0"><h3>Videos</h3><p c
     V.innerHTML = `<div style="padding:28px 0 10px"><h1>Practice</h1><p class="mute">QBanks in the official item-set layout, item sets with highlighting, and drills. Answers save as you go; scores save when you submit, on every device.</p></div>
 ${groups.length > 1 ? `<div class="chips" role="group" aria-label="Jump to a topic">${groups.map((gr) => `<button class="chip" data-jump="pt-${esc(gr.t.id)}">${esc(gr.t.name)}</button>`).join("")}</div>` : ""}
 ${groups.map((gr) => `<section class="tsec" id="pt-${esc(gr.t.id)}"><div class="row"><h2 class="sp"><a class="tlink" href="${esc(topicHref2(gr.t.id))}">${esc(gr.t.name)}</a></h2><span class="tag">${esc(gr.t.weight)} of the exam</span></div>
-<div class="grid" style="align-items:start">${gr.mods.map((m) => pcard(m.short, m.practice)).join("")}${gr.eth.length ? pcard("Item sets", gr.eth) : ""}${gr.mocks.length ? pcard(`${gr.t.name} mocks`, gr.mocks) : ""}</div></section>`).join("")}
+<div class="grid" style="align-items:start">${gr.mods.map((m) => pcard(m.short, m.practice)).join("")}${gr.eth.length ? pcard("Mixed-Standard mocks", gr.eth) : ""}${gr.mocks.length ? pcard(`${gr.t.name} mocks`, gr.mocks) : ""}</div></section>`).join("")}
 ${empty.length ? `<p class="small mute">Not built yet: ${empty.map((t) => `<a href="${esc(topicHref2(t.id))}">${esc(t.name)}</a>`).join(", ")}. Each topic gets its own section here as its sets are made.</p>` : ""}
 <section style="margin:34px 0"><div class="row"><h2 class="sp">Your attempts</h2>${all.some((a) => !a.logged) ? '<a class="btn sm" href="#tracker">Copy new scores for your tracker</a>' : ""}</div>
 ${all.length ? `<div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>QBank</th><th>Score</th><th>By item set</th><th></th></tr></thead><tbody>${all.slice(0, 60).map((a) => `<tr><td>${esc(fmtShort(isoOf(new Date(a.t))))}</td><td>${esc(a.title)}</td><td><b>${a.c}/${a.n}</b> (${Math.round(100 * a.c / a.n)}%)</td><td class="small">${(a.sets || []).map((s) => `${esc(s.name)} ${s.c}/${s.n}`).join(" \xB7 ")}</td><td>${a.summary ? `<button class="chip" data-copy="${esc(Object.keys(S.attempts).find((k) => S.attempts[k] === a))}">Copy for Claude</button>` : ""}</td></tr>`).join("")}</tbody></table></div>` : '<p class="mute">No attempts yet. Submit a QBank and it appears here.</p>'}</section>
@@ -772,7 +783,7 @@ ${m.los.map((l, i) => `${i + 1}. ${l.charAt(0).toUpperCase() + l.slice(1)}`).joi
     V.innerHTML = `<div style="padding:28px 0 6px"><h1>Build the next modules</h1><p class="mute">Each button copies a prompt that asks Claude for the full set (study guide, videos, QBank, formula notebook, drills) and tells it to add everything to this site. Paste it into a new chat. The order follows your tracker.</p></div>
 <div class="list" style="margin:16px 0 40px">${todo.map((m) => `<div class="item"><span class="sp"><span class="t">${esc(m.name)}</span><br><span class="s">${esc(topicName(m.topic))} \xB7 ${m.los.length} LOS${m.week ? " \xB7 week of " + esc(fmtShort(m.week)) : ""}</span></span>${STAT(m)}<button class="btn sm solid" data-prompt="${esc(m.id)}">Copy prompt</button></div>`).join("")}</div>`;
   };
-  var loadCss = loadCss2, loadLib = loadLib2, toast = toast2, put = put2, saveColl = saveColl2, saveDoc = saveDoc2, onData = onData2, changed = changed2, studyStart = studyStart2, studyPulse = studyPulse2, studyStop = studyStop2, flushStudy = flushStudy2, examDate = examDate2, TR = TR2, trackMod = trackMod2, statusOf = statusOf2, ext = ext2, topicHref = topicHref2, redirectFor = redirectFor2, vidProgress = vidProgress2, modProgress = modProgress2, attemptsFor = attemptsFor2, bestPct = bestPct2, go = go2, route = route2, thisWeekRow = thisWeekRow2, siteWeekSecs = siteWeekSecs2, nextModule = nextModule2, continueVideo = continueVideo2, home = home2, fmtNum = fmtNum2, shortTitle = shortTitle2, modCardBody = modCardBody2, whereNow = whereNow2, planNote = planNote2, untilNote = untilNote2, journey = journey2, whereCard = whereCard2, study = study2, modRow = modRow2, topicSets = topicSets2, topicStats = topicStats2, topicCards = topicCards2, topicView = topicView2, moduleView = moduleView2, videoLists = videoLists2, videoItem = videoItem2, practiceList = practiceList2, losList = losList2, watch = watch2, practice = practice2, blockHtml = blockHtml2, blockText = blockText2, formulas = formulas2, tableRows = tableRows2, stuckList = stuckList2, reviewsDue = reviewsDue2, tracker = tracker2, logModule = logModule2, trackerBody = trackerBody2, mergeProgress = mergeProgress2, moveSection = moveSection2, bindMove = bindMove2, promptFor = promptFor2, nextView = nextView2;
+  var loadCss = loadCss2, loadLib = loadLib2, toast = toast2, put = put2, saveColl = saveColl2, saveDoc = saveDoc2, onData = onData2, changed = changed2, studyStart = studyStart2, studyPulse = studyPulse2, studyStop = studyStop2, flushStudy = flushStudy2, examDate = examDate2, TR = TR2, trackMod = trackMod2, statusOf = statusOf2, ext = ext2, topicHref = topicHref2, redirectFor = redirectFor2, vidProgress = vidProgress2, modProgress = modProgress2, attemptsFor = attemptsFor2, bestPct = bestPct2, go = go2, route = route2, thisWeekRow = thisWeekRow2, siteWeekSecs = siteWeekSecs2, nextModule = nextModule2, continueVideo = continueVideo2, home = home2, fmtNum = fmtNum2, shortTitle = shortTitle2, modCardBody = modCardBody2, whereNow = whereNow2, planNote = planNote2, untilNote = untilNote2, journey = journey2, whereCard = whereCard2, study = study2, modRow = modRow2, topicSets = topicSets2, topicStats = topicStats2, topicCards = topicCards2, topicView = topicView2, moduleView = moduleView2, videoLists = videoLists2, videoItem = videoItem2, ethPractice = ethPractice2, readyTag = readyTag2, practiceList = practiceList2, losList = losList2, watch = watch2, practice = practice2, blockHtml = blockHtml2, blockText = blockText2, formulas = formulas2, tableRows = tableRows2, stuckList = stuckList2, reviewsDue = reviewsDue2, tracker = tracker2, logModule = logModule2, trackerBody = trackerBody2, mergeProgress = mergeProgress2, moveSection = moveSection2, bindMove = bindMove2, promptFor = promptFor2, nextView = nextView2;
   "use strict";
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = (s) => String(s != null ? s : "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -942,7 +953,7 @@ ${m.los.map((l, i) => `${i + 1}. ${l.charAt(0).toUpperCase() + l.slice(1)}`).joi
   let curTopic = null;
   const topicRender = () => topicView2(curTopic);
   const modTab = {};
-  const ethSets = (m) => m.topic === "ethics" && (C.ethics || []).length > 0;
+  const ethSets = (m) => m.topic === "ethics" && ((m.practice || []).length > 0 || (C.ethics || []).length > 0);
   async function loadWhole(vp, id) {
     const msg = $("#vmsg");
     try {
