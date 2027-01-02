@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ethics full mock (exam mode)</title>
+<meta name="claude:search" content="CFA Level II Ethics practice: Ethics full mock (exam mode), in the official Level II item-set layout.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#ffffff,#141516);--ink:light-dark(#111111,#ececec);--mut:light-dark(#595959,#a9a9a9);--rule:light-dark(#1a1a1a,#cfcfcf);--line:light-dark(#9c9c9c,#575757);--pick:light-dark(#eef2f7,#222a33);--pickb:light-dark(#2b4c7e,#8fb3e8);--ok:light-dark(#0c6b3a,#72d39e);--okbg:light-dark(#e7f4ec,#15301f);--no:light-dark(#a3271c,#ff9b8f);--nobg:light-dark(#fbebe9,#3a1c19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Calibri,Carlito,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+body.noscroll{overflow:hidden}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:1240px;margin:0 auto}.doc{max-width:860px;margin:0 auto}
+h1,h2,h3{line-height:1.15;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pickb);outline-offset:2px}
+.scroll{overflow-x:auto}.m{color:var(--mut)}
+[hidden]{display:none!important}
+mark.hl{background:light-dark(#ffe27a,#6a5412);color:inherit;border-radius:2px;padding:0 1px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{padding-bottom:10px}
+.hd h1{font-size:clamp(26px,3.6vw,36px);font-weight:700;text-align:center;line-height:1.2}
+.rule{border:0;border-top:1.5px solid var(--rule);margin:14px 0 18px}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;color:var(--mut);margin:0 0 14px;padding:0;list-style:none}
+.how p{margin:0 0 8px}
+.bar{position:sticky;top:0;z-index:30;background:var(--bg);border-block:1px solid var(--line)}
+.barin{display:flex;align-items:center;gap:10px;padding:6px max(5vw,16px)}
+#prog{flex:1 1 auto;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#timerbtn,.go{flex:none}
+@media(max-width:600px){#timerbtn,.go{padding:6px 12px;font-size:15px}}
+#timerbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+#timerbtn.on{border-color:var(--pickb);color:var(--pickb);font-variant-numeric:tabular-nums}
+#timerbtn.over{border-color:var(--no);color:var(--no)}
+@media(max-width:600px){.barin:has(#treset:not([hidden])) .aw{display:none}}
+#timerbtn .ti{display:none;vertical-align:-1px;margin-right:8px}#timerbtn.on .ti{display:inline-block;width:9px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor}#timerbtn.paused{border-color:var(--pickb);color:var(--pickb);background:var(--pick);font-variant-numeric:tabular-nums}#timerbtn.paused .ti{display:inline-block;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:10px solid currentColor}#treset{flex:none;background:none;border:0;color:var(--mut);text-decoration:underline;padding:8px 4px;min-height:44px;font:inherit}@media(max-width:600px){#timerbtn .lw,#timerbtn .pw{display:none}#treset{padding:8px 2px}}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700}
+</style>
+<header class="band hd"><div class="doc">
+<h1>CFA Level II Practice<br>Item-Set Questions</h1>
+<hr class="rule">
+<ul class="facts"><li>Ethical and Professional Standards</li><li>8 item sets</li><li>32 questions</li><li>96 minutes at exam pace</li></ul>
+<div class="how">
+<p>Read each vignette, then choose A, B or C for every question. Nothing is marked until you submit at the end, and your answers stay in this browser until then.</p>
+<p class="m">To highlight, select words in a vignette, exhibit or question and tap <b>Highlight</b>; tap a highlight to remove it. On a wide screen the vignette stays beside its questions. On a phone, tap <b>Vignette</b> at the bottom of the screen to read it again.</p>
+</div>
+</div></header>
+<div class="bar"><div class="barin"><span id="prog" aria-live="polite">Answered 0 of 32</span><button type="button" id="timerbtn" title="Start a 96-minute timer"><span class="ti" aria-hidden="true"></span><span id="tt">Start timer</span></button><button type="button" id="treset" hidden>Reset</button><a class="go" id="golink" href="#submit">Submit</a></div></div>
+
+<style>
+.set{border-bottom:1px solid var(--line)}
+.setlbl{font-size:15px;font-weight:700;color:var(--mut);margin:0 0 12px}
+.topic{color:var(--mut);font-size:15.5px;line-height:1.35;margin:0 0 18px}
+.vig p{margin:0 0 14px}.vig ul{margin:0 0 14px;padding-left:1.4em}.vig li{margin:0 0 5px}
+.ex{margin:4px 0 20px}
+.ex figcaption{text-align:center;margin:0 0 6px}.ex figcaption b{display:block}
+.ex table{border-collapse:collapse;width:100%;font-size:15.5px}
+.ex th,.ex td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.ex th{font-weight:700}.ex .n{text-align:right;white-space:nowrap}.ex th.n{white-space:normal}.ex .tot td{font-weight:700}
+.qrule{border:0;border-top:1.5px solid var(--rule);margin:4px 0 22px}
+.q{margin:0 0 28px}
+.stem{margin:0 0 10px}.qn{font-weight:700;margin-right:6px}
+.opts{display:grid;gap:6px;margin-left:clamp(0px,2vw,22px)}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid transparent;border-radius:8px;min-height:44px;cursor:pointer}
+.opt:hover{background:var(--pick)}
+.opt input{margin:4px 0 0;width:18px;height:18px;flex:none;accent-color:var(--pickb)}
+.opt .L{font-weight:700;flex:none;width:1.5em}
+.opt.picked{background:var(--pick);border-color:var(--pickb)}
+.locked .opt{cursor:default}.locked .opt:hover{background:none}
+.locked .opt.picked{background:var(--pick)}
+.opt.is-ans{background:var(--okbg)!important;border-color:var(--ok)}
+.opt.is-wrong{background:var(--nobg)!important;border-color:var(--no)}
+.mk{margin:8px 0 0 clamp(0px,2vw,22px);font-weight:700}.mk.ok{color:var(--ok)}.mk.no{color:var(--no)}
+.casefab{position:fixed;z-index:40;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+@media(min-width:1080px){.sgrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start}.ccol{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding-right:28px}.qcol{border-left:1.5px solid var(--rule);padding-left:28px}.qrule{display:none}.casefab{display:none!important}}
+@media(max-width:600px){.ex table{font-size:14px}.ex th,.ex td{padding:4px 6px}}
+</style>
+
+<section class="band set" id="set-1" data-set="1"><div class="w">
+<h2 class="setlbl">Item set 1 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-1"><div class="cin" id="cin-1">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 1 vignette" id="hb-1-c0">Ana Horvat, CFA, is a portfolio manager at Zagreb Capital Advisers (Zagreb). She lives and works in Country A, whose securities laws do not prohibit trading on material nonpublic information. Most of her clients live in Country B, whose laws prohibit it. Zagreb's code of ethics follows the laws of Country A.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c1">Horvat discovers that a colleague, Ivo Babić, has been changing the dates on client trade tickets so that losing trades appear in the accounts of clients who did not order them. She raises it with Babić, who says it is “only paperwork.”</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c2">Horvat's neighbour, also a charterholder, declares personal bankruptcy after large medical bills. There is no suggestion of fraud or dishonesty.</p><p data-hl data-hll="Item set 1 vignette" id="hb-1-c3">CFA Institute's Professional Conduct Program asks Horvat for records of two client accounts in connection with a complaint against Babić.</p>
+</div></div></div><div class="qcol" id="qcol-1"><hr class="qrule">
+<div class="q" id="q-1" data-n="1" data-set="1">
+<p class="stem" data-hl data-hll="Question 1" id="hb-1-s1"><span class="qn">1.</span>Regarding trading on material nonpublic information, Horvat must follow:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s1"><label class="opt" id="o-1-0"><input type="radio" name="q1" id="r1a" value="0"><span class="L">A.</span><span class="ot">Zagreb's code of ethics, because her employer's code governs her conduct.</span></label><label class="opt" id="o-1-1"><input type="radio" name="q1" id="r1b" value="1"><span class="L">B.</span><span class="ot">the Code and Standards, because they are stricter than the laws of Country A.</span></label><label class="opt" id="o-1-2"><input type="radio" name="q1" id="r1c" value="2"><span class="L">C.</span><span class="ot">the laws of Country A, because that is where she lives and works.</span></label></div>
+<p class="mk" id="mk-1" hidden></p></div>
+<div class="q" id="q-2" data-n="2" data-set="1">
+<p class="stem" data-hl data-hll="Question 2" id="hb-1-s2"><span class="qn">2.</span>After Babić dismisses her concern, Horvat's best course of action is to:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s2"><label class="opt" id="o-2-0"><input type="radio" name="q2" id="r2a" value="0"><span class="L">A.</span><span class="ot">report the matter to her supervisor or Zagreb's compliance department and refuse to take part in the practice.</span></label><label class="opt" id="o-2-1"><input type="radio" name="q2" id="r2b" value="1"><span class="L">B.</span><span class="ot">report the matter directly to the regulator, because the Standards require members to report violations to the authorities.</span></label><label class="opt" id="o-2-2"><input type="radio" name="q2" id="r2c" value="2"><span class="L">C.</span><span class="ot">take no further action, because the trades are not hers.</span></label></div>
+<p class="mk" id="mk-2" hidden></p></div>
+<div class="q" id="q-3" data-n="3" data-set="1">
+<p class="stem" data-hl data-hll="Question 3" id="hb-1-s3"><span class="qn">3.</span>Does the neighbour's bankruptcy violate Standard I(D)?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s3"><label class="opt" id="o-3-0"><input type="radio" name="q3" id="r3a" value="0"><span class="L">A.</span><span class="ot">Yes, because bankruptcy reflects adversely on professional competence.</span></label><label class="opt" id="o-3-1"><input type="radio" name="q3" id="r3b" value="1"><span class="L">B.</span><span class="ot">Yes, because charterholders must disclose their bankruptcy to clients.</span></label><label class="opt" id="o-3-2"><input type="radio" name="q3" id="r3c" value="2"><span class="L">C.</span><span class="ot">No, because a personal bankruptcy without fraud or dishonesty does not necessarily reflect on professional integrity.</span></label></div>
+<p class="mk" id="mk-3" hidden></p></div>
+<div class="q" id="q-4" data-n="4" data-set="1">
+<p class="stem" data-hl data-hll="Question 4" id="hb-1-s4"><span class="qn">4.</span>In response to the Professional Conduct Program's request, Horvat:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-1-s4"><label class="opt" id="o-4-0"><input type="radio" name="q4" id="r4a" value="0"><span class="L">A.</span><span class="ot">must refuse, because client information is confidential.</span></label><label class="opt" id="o-4-1"><input type="radio" name="q4" id="r4b" value="1"><span class="L">B.</span><span class="ot">may provide the records, because cooperating with the Professional Conduct Program is allowed under Standard III(E).</span></label><label class="opt" id="o-4-2"><input type="radio" name="q4" id="r4c" value="2"><span class="L">C.</span><span class="ot">may provide the records only after each client consents in writing.</span></label></div>
+<p class="mk" id="mk-4" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-2" data-set="2"><div class="w">
+<h2 class="setlbl">Item set 2 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-2"><div class="cin" id="cin-2">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 2 vignette" id="hb-2-c0">Luka Marković, CFA, is an analyst at Dubrovnik Securities (Dubrovnik) covering Split Shipyards. He visits Split's suppliers, talks to port workers, and combines what he learns with Split's published accounts. He concludes that Split's orders are falling and changes his rating to Sell.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c1">Later, Split's head of investor relations tells Marković privately that the chief executive will resign next week, before it is announced.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c2">Dubrovnik trader Nikola Perić, CFA, buys large amounts of thinly traded Kotor Cement shares in the last minutes of each quarter, to lift the value of Dubrovnik's managed portfolios, which hold Kotor.</p><p data-hl data-hll="Item set 2 vignette" id="hb-2-c3">Dubrovnik's head of trading writes two statements for new staff. Statement 1: “A trading strategy that exploits price patterns is not manipulation unless it is intended to mislead other market participants.” Statement 2: “Trades that create the appearance of activity in a share are manipulation if they are meant to mislead.”</p>
+</div></div></div><div class="qcol" id="qcol-2"><hr class="qrule">
+<div class="q" id="q-5" data-n="5" data-set="2">
+<p class="stem" data-hl data-hll="Question 5" id="hb-2-s5"><span class="qn">5.</span>By changing his rating to Sell, as described in paragraph 1, Marković:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s5"><label class="opt" id="o-5-0"><input type="radio" name="q5" id="r5a" value="0"><span class="L">A.</span><span class="ot">did not violate Standard II(A), because he combined public information with nonmaterial nonpublic information.</span></label><label class="opt" id="o-5-1"><input type="radio" name="q5" id="r5b" value="1"><span class="L">B.</span><span class="ot">violated Standard II(A), because information from suppliers is nonpublic.</span></label><label class="opt" id="o-5-2"><input type="radio" name="q5" id="r5c" value="2"><span class="L">C.</span><span class="ot">violated Standard II(A), because his conclusion was material and nonpublic.</span></label></div>
+<p class="mk" id="mk-5" hidden></p></div>
+<div class="q" id="q-6" data-n="6" data-set="2">
+<p class="stem" data-hl data-hll="Question 6" id="hb-2-s6"><span class="qn">6.</span>After learning of the chief executive's resignation, Marković should most appropriately:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s6"><label class="opt" id="o-6-0"><input type="radio" name="q6" id="r6a" value="0"><span class="L">A.</span><span class="ot">change his rating to reflect the news, because clients need timely research.</span></label><label class="opt" id="o-6-1"><input type="radio" name="q6" id="r6b" value="1"><span class="L">B.</span><span class="ot">tell his largest clients privately, so they can protect their positions.</span></label><label class="opt" id="o-6-2"><input type="radio" name="q6" id="r6c" value="2"><span class="L">C.</span><span class="ot">not act on the information, tell Dubrovnik's compliance department, and encourage Split to announce it.</span></label></div>
+<p class="mk" id="mk-6" hidden></p></div>
+<div class="q" id="q-7" data-n="7" data-set="2">
+<p class="stem" data-hl data-hll="Question 7" id="hb-2-s7"><span class="qn">7.</span>Perić's trading in Kotor Cement most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s7"><label class="opt" id="o-7-0"><input type="radio" name="q7" id="r7a" value="0"><span class="L">A.</span><span class="ot">did not violate Standard II(B), because he traded real shares at market prices.</span></label><label class="opt" id="o-7-1"><input type="radio" name="q7" id="r7b" value="1"><span class="L">B.</span><span class="ot">violated Standard II(B), because he traded to distort the price used to value the portfolios.</span></label><label class="opt" id="o-7-2"><input type="radio" name="q7" id="r7c" value="2"><span class="L">C.</span><span class="ot">did not violate Standard II(B), because the portfolios already held Kotor.</span></label></div>
+<p class="mk" id="mk-7" hidden></p></div>
+<div class="q" id="q-8" data-n="8" data-set="2">
+<p class="stem" data-hl data-hll="Question 8" id="hb-2-s8"><span class="qn">8.</span>Which of the head of trading's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-2-s8"><label class="opt" id="o-8-0"><input type="radio" name="q8" id="r8a" value="0"><span class="L">A.</span><span class="ot">Both statements</span></label><label class="opt" id="o-8-1"><input type="radio" name="q8" id="r8b" value="1"><span class="L">B.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-8-2"><input type="radio" name="q8" id="r8c" value="2"><span class="L">C.</span><span class="ot">Statement 2 only</span></label></div>
+<p class="mk" id="mk-8" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-3" data-set="3"><div class="w">
+<h2 class="setlbl">Item set 3 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-3"><div class="cin" id="cin-3">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 3 vignette" id="hb-3-c0">Maja Zupančič, CFA, manages discretionary portfolios at Ljubljana Wealth (Ljubljana). One client, a retired teacher, has an investment policy statement (IPS) that calls for low risk and steady income. The client phones and insists that Zupančič put 40% of the portfolio into a new cryptocurrency fund that a friend recommended.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c1">Ljubljana's written proxy policy says it will not vote proxies on routine matters for small holdings when the cost of researching and voting exceeds the likely benefit to clients. Zupančič follows the policy.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c2">The teacher's husband calls Zupančič to ask how much is in his wife's account. He is not named on the account, and she has not authorised Ljubljana to discuss it with him.</p><p data-hl data-hll="Item set 3 vignette" id="hb-3-c3">Another client tells Zupančič to send all his trades through a broker who is a family friend, whose commissions are higher than the market rate.</p>
+</div></div></div><div class="qcol" id="qcol-3"><hr class="qrule">
+<div class="q" id="q-9" data-n="9" data-set="3">
+<p class="stem" data-hl data-hll="Question 9" id="hb-3-s9"><span class="qn">9.</span>Regarding the cryptocurrency request, Zupančič should most appropriately:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s9"><label class="opt" id="o-9-0"><input type="radio" name="q9" id="r9a" value="0"><span class="L">A.</span><span class="ot">carry out the trade at once, because it is the client's money.</span></label><label class="opt" id="o-9-1"><input type="radio" name="q9" id="r9b" value="1"><span class="L">B.</span><span class="ot">refuse to discuss the request, because it breaches the IPS.</span></label><label class="opt" id="o-9-2"><input type="radio" name="q9" id="r9c" value="2"><span class="L">C.</span><span class="ot">not make the trade until she has discussed how it would affect the portfolio's risk and whether the IPS should change.</span></label></div>
+<p class="mk" id="mk-9" hidden></p></div>
+<div class="q" id="q-10" data-n="10" data-set="3">
+<p class="stem" data-hl data-hll="Question 10" id="hb-3-s10"><span class="qn">10.</span>By not voting proxies on routine matters for small holdings, Zupančič most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s10"><label class="opt" id="o-10-0"><input type="radio" name="q10" id="r10a" value="0"><span class="L">A.</span><span class="ot">violated Standard III(A), because every proxy must be voted.</span></label><label class="opt" id="o-10-1"><input type="radio" name="q10" id="r10b" value="1"><span class="L">B.</span><span class="ot">complied with Standard III(A), because a cost-benefit analysis can show that voting is not in the client's interest.</span></label><label class="opt" id="o-10-2"><input type="radio" name="q10" id="r10c" value="2"><span class="L">C.</span><span class="ot">violated Standard III(A), because the policy benefits Ljubljana rather than clients.</span></label></div>
+<p class="mk" id="mk-10" hidden></p></div>
+<div class="q" id="q-11" data-n="11" data-set="3">
+<p class="stem" data-hl data-hll="Question 11" id="hb-3-s11"><span class="qn">11.</span>In response to the husband's call, Zupančič should:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s11"><label class="opt" id="o-11-0"><input type="radio" name="q11" id="r11a" value="0"><span class="L">A.</span><span class="ot">decline to discuss the account, because the client has not authorised it.</span></label><label class="opt" id="o-11-1"><input type="radio" name="q11" id="r11b" value="1"><span class="L">B.</span><span class="ot">give him the balance, because spouses share household finances.</span></label><label class="opt" id="o-11-2"><input type="radio" name="q11" id="r11c" value="2"><span class="L">C.</span><span class="ot">give him the balance only if he can prove his identity.</span></label></div>
+<p class="mk" id="mk-11" hidden></p></div>
+<div class="q" id="q-12" data-n="12" data-set="3">
+<p class="stem" data-hl data-hll="Question 12" id="hb-3-s12"><span class="qn">12.</span>Regarding the client who directs his trades to the family friend's broker, Zupančič should most appropriately:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-3-s12"><label class="opt" id="o-12-0"><input type="radio" name="q12" id="r12a" value="0"><span class="L">A.</span><span class="ot">refuse the instruction, because she must always seek best execution.</span></label><label class="opt" id="o-12-1"><input type="radio" name="q12" id="r12b" value="1"><span class="L">B.</span><span class="ot">follow the instruction only if the broker agrees to cut its commissions.</span></label><label class="opt" id="o-12-2"><input type="radio" name="q12" id="r12c" value="2"><span class="L">C.</span><span class="ot">follow the instruction, but tell the client that it may cost him more and may not give him best execution.</span></label></div>
+<p class="mk" id="mk-12" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-4" data-set="4"><div class="w">
+<h2 class="setlbl">Item set 4 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-4"><div class="cin" id="cin-4">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 4 vignette" id="hb-4-c0">Emir Hadžić, CFA, is head of marketing at Sarajevo Asset Management (Sarajevo). He prepares a brochure for the firm's European equity composite. To improve the record, he leaves out three accounts that left the firm after poor results.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c1">The brochure also shows a ten-year record for the composite. The first six years are the returns of portfolio manager Stefan Ivanov, CFA, at his previous employer, but the brochure presents the whole ten years as Sarajevo's results.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c2">When Sarajevo buys a block of shares at several prices during a day, a trader gives the lowest prices to the accounts that pay the highest fees.</p><p data-hl data-hll="Item set 4 vignette" id="hb-4-c3">Hadžić's colleague drafts a revised brochure. It includes all accounts, shows returns gross and net of fees with a clear statement of which is which, and separates Ivanov's earlier record, clearly labelled as achieved at his previous firm.</p>
+</div></div></div><div class="qcol" id="qcol-4"><hr class="qrule">
+<div class="q" id="q-13" data-n="13" data-set="4">
+<p class="stem" data-hl data-hll="Question 13" id="hb-4-s13"><span class="qn">13.</span>By leaving the three accounts out of the composite, Hadžić:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s13"><label class="opt" id="o-13-0"><input type="radio" name="q13" id="r13a" value="0"><span class="L">A.</span><span class="ot">did not violate Standard III(D), because the accounts are no longer clients.</span></label><label class="opt" id="o-13-1"><input type="radio" name="q13" id="r13b" value="1"><span class="L">B.</span><span class="ot">violated Standard III(D), because removing poorly performing former accounts overstates the composite's results.</span></label><label class="opt" id="o-13-2"><input type="radio" name="q13" id="r13c" value="2"><span class="L">C.</span><span class="ot">did not violate Standard III(D), because the remaining returns are accurate.</span></label></div>
+<p class="mk" id="mk-13" hidden></p></div>
+<div class="q" id="q-14" data-n="14" data-set="4">
+<p class="stem" data-hl data-hll="Question 14" id="hb-4-s14"><span class="qn">14.</span>Presenting the ten-year record as Sarajevo's results most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s14"><label class="opt" id="o-14-0"><input type="radio" name="q14" id="r14a" value="0"><span class="L">A.</span><span class="ot">complied with Standard III(D), because Ivanov managed the portfolios for the full ten years.</span></label><label class="opt" id="o-14-1"><input type="radio" name="q14" id="r14b" value="1"><span class="L">B.</span><span class="ot">complied with Standard III(D), because the strategy did not change when Ivanov moved.</span></label><label class="opt" id="o-14-2"><input type="radio" name="q14" id="r14c" value="2"><span class="L">C.</span><span class="ot">violated Standard III(D), because it presents results achieved at another firm as Sarajevo's own.</span></label></div>
+<p class="mk" id="mk-14" hidden></p></div>
+<div class="q" id="q-15" data-n="15" data-set="4">
+<p class="stem" data-hl data-hll="Question 15" id="hb-4-s15"><span class="qn">15.</span>The trader's allocation of the block trade most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s15"><label class="opt" id="o-15-0"><input type="radio" name="q15" id="r15a" value="0"><span class="L">A.</span><span class="ot">violated Standard III(B), because the fills should be shared fairly among all the accounts in the block.</span></label><label class="opt" id="o-15-1"><input type="radio" name="q15" id="r15b" value="1"><span class="L">B.</span><span class="ot">complied with Standard III(B), because higher-fee accounts pay for better service.</span></label><label class="opt" id="o-15-2"><input type="radio" name="q15" id="r15c" value="2"><span class="L">C.</span><span class="ot">complied with Standard III(B), because every account received some shares.</span></label></div>
+<p class="mk" id="mk-15" hidden></p></div>
+<div class="q" id="q-16" data-n="16" data-set="4">
+<p class="stem" data-hl data-hll="Question 16" id="hb-4-s16"><span class="qn">16.</span>The colleague's revised brochure is best described as:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-4-s16"><label class="opt" id="o-16-0"><input type="radio" name="q16" id="r16a" value="0"><span class="L">A.</span><span class="ot">still inconsistent with Standard III(D), because a firm may never mention a manager's record at a previous employer.</span></label><label class="opt" id="o-16-1"><input type="radio" name="q16" id="r16b" value="1"><span class="L">B.</span><span class="ot">consistent with Standard III(D), because it is complete, says whether returns are before or after fees, and labels the earlier record clearly.</span></label><label class="opt" id="o-16-2"><input type="radio" name="q16" id="r16c" value="2"><span class="L">C.</span><span class="ot">still inconsistent with Standard III(D), because net returns must not be shown.</span></label></div>
+<p class="mk" id="mk-16" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-5" data-set="5"><div class="w">
+<h2 class="setlbl">Item set 5 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-5"><div class="cin" id="cin-5">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 5 vignette" id="hb-5-c0">Petra Kovač, CFA, is head of equities at Bled Alpine Investments (Bled), where she supervises six portfolio managers. She asks Bled's compliance officer, Matej Zupan, to review the managers' personal trading reports each month, and she does not look at the reports herself.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c1">Portfolio manager Jure Petek, CFA, is invited to speak at the investor day of a company whose shares Bled holds for clients. The company offers him a fee of €15,000. Petek accepts without telling Bled.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c2">At weekends, Petek uses Bled's proprietary stock-selection model, on a copy he saved to his home computer, to manage his brother-in-law's portfolio without charge.</p><p data-hl data-hll="Item set 5 vignette" id="hb-5-c3">Kovač writes two statements for a training session. Statement 1: “The duty of loyalty to Bled means putting Bled's interests ahead of its clients' interests.” Statement 2: “The duty of loyalty does not require anyone to act illegally or against clients' interests.”</p>
+</div></div></div><div class="qcol" id="qcol-5"><hr class="qrule">
+<div class="q" id="q-17" data-n="17" data-set="5">
+<p class="stem" data-hl data-hll="Question 17" id="hb-5-s17"><span class="qn">17.</span>By asking Zupan to review the personal trading reports, Kovač:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s17"><label class="opt" id="o-17-0"><input type="radio" name="q17" id="r17a" value="0"><span class="L">A.</span><span class="ot">remains responsible for making reasonable efforts to supervise her managers.</span></label><label class="opt" id="o-17-1"><input type="radio" name="q17" id="r17b" value="1"><span class="L">B.</span><span class="ot">transfers her supervisory responsibility to Zupan.</span></label><label class="opt" id="o-17-2"><input type="radio" name="q17" id="r17c" value="2"><span class="L">C.</span><span class="ot">violated Standard IV(C), because supervisors may not delegate any monitoring.</span></label></div>
+<p class="mk" id="mk-17" hidden></p></div>
+<div class="q" id="q-18" data-n="18" data-set="5">
+<p class="stem" data-hl data-hll="Question 18" id="hb-5-s18"><span class="qn">18.</span>By accepting the speaking fee without telling Bled, Petek most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s18"><label class="opt" id="o-18-0"><input type="radio" name="q18" id="r18a" value="0"><span class="L">A.</span><span class="ot">complied with the Standards, because speaking at investor days is part of his job.</span></label><label class="opt" id="o-18-1"><input type="radio" name="q18" id="r18b" value="1"><span class="L">B.</span><span class="ot">violated Standard IV(B), because compensation from a company Bled holds could create a conflict with his employer's interest and needs written consent.</span></label><label class="opt" id="o-18-2"><input type="radio" name="q18" id="r18c" value="2"><span class="L">C.</span><span class="ot">complied with the Standards, because the fee is paid by the company, not by a client.</span></label></div>
+<p class="mk" id="mk-18" hidden></p></div>
+<div class="q" id="q-19" data-n="19" data-set="5">
+<p class="stem" data-hl data-hll="Question 19" id="hb-5-s19"><span class="qn">19.</span>By using Bled's model for his brother-in-law's portfolio, Petek:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s19"><label class="opt" id="o-19-0"><input type="radio" name="q19" id="r19a" value="0"><span class="L">A.</span><span class="ot">did not violate Standard IV(A), because he charged no fee.</span></label><label class="opt" id="o-19-1"><input type="radio" name="q19" id="r19b" value="1"><span class="L">B.</span><span class="ot">did not violate Standard IV(A), because the work was done at weekends.</span></label><label class="opt" id="o-19-2"><input type="radio" name="q19" id="r19c" value="2"><span class="L">C.</span><span class="ot">violated Standard IV(A), because he used his employer's proprietary property for purposes other than his work for Bled.</span></label></div>
+<p class="mk" id="mk-19" hidden></p></div>
+<div class="q" id="q-20" data-n="20" data-set="5">
+<p class="stem" data-hl data-hll="Question 20" id="hb-5-s20"><span class="qn">20.</span>Which of Kovač's statements is correct?</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-5-s20"><label class="opt" id="o-20-0"><input type="radio" name="q20" id="r20a" value="0"><span class="L">A.</span><span class="ot">Statement 2 only</span></label><label class="opt" id="o-20-1"><input type="radio" name="q20" id="r20b" value="1"><span class="L">B.</span><span class="ot">Statement 1 only</span></label><label class="opt" id="o-20-2"><input type="radio" name="q20" id="r20c" value="2"><span class="L">C.</span><span class="ot">Both statements</span></label></div>
+<p class="mk" id="mk-20" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-6" data-set="6"><div class="w">
+<h2 class="setlbl">Item set 6 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-6"><div class="cin" id="cin-6">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 6 vignette" id="hb-6-c0">Ivana Dimitrova, CFA, is a bank analyst at Ohrid Research (Ohrid). She publishes a Buy recommendation on Varna Savings Bank using an earnings model she last updated a year ago, before Varna bought a large consumer lender.</p><p data-hl data-hll="Item set 6 vignette" id="hb-6-c1">Dimitrova also includes an environmental, social and governance score for Varna, taken from an outside data provider. She does not know how the provider calculates its scores or what data it uses.</p><p data-hl data-hll="Item set 6 vignette" id="hb-6-c2">The summary of her report says: “Varna's share price will double within two years.”</p><p data-hl data-hll="Item set 6 vignette" id="hb-6-c3">Ohrid's country has no rule on how long research records must be kept, and Ohrid keeps them for two years.</p>
+</div></div></div><div class="qcol" id="qcol-6"><hr class="qrule">
+<div class="q" id="q-21" data-n="21" data-set="6">
+<p class="stem" data-hl data-hll="Question 21" id="hb-6-s21"><span class="qn">21.</span>Publishing the Varna recommendation with the old model most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s21"><label class="opt" id="o-21-0"><input type="radio" name="q21" id="r21a" value="0"><span class="L">A.</span><span class="ot">complied with Standard V(A), because the model had been reviewed the year before.</span></label><label class="opt" id="o-21-1"><input type="radio" name="q21" id="r21b" value="1"><span class="L">B.</span><span class="ot">complied with Standard V(A), because bank earnings change slowly.</span></label><label class="opt" id="o-21-2"><input type="radio" name="q21" id="r21c" value="2"><span class="L">C.</span><span class="ot">violated Standard V(A), because a model that ignores a major acquisition does not give a reasonable and adequate basis.</span></label></div>
+<p class="mk" id="mk-21" hidden></p></div>
+<div class="q" id="q-22" data-n="22" data-set="6">
+<p class="stem" data-hl data-hll="Question 22" id="hb-6-s22"><span class="qn">22.</span>Regarding the outside ESG score, Dimitrova should have:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s22"><label class="opt" id="o-22-0"><input type="radio" name="q22" id="r22a" value="0"><span class="L">A.</span><span class="ot">made reasonable efforts to understand the provider's method and data before relying on the score.</span></label><label class="opt" id="o-22-1"><input type="radio" name="q22" id="r22b" value="1"><span class="L">B.</span><span class="ot">left the score out, because outside scores may not be used in research.</span></label><label class="opt" id="o-22-2"><input type="radio" name="q22" id="r22c" value="2"><span class="L">C.</span><span class="ot">used the score only if it agreed with her own view of Varna.</span></label></div>
+<p class="mk" id="mk-22" hidden></p></div>
+<div class="q" id="q-23" data-n="23" data-set="6">
+<p class="stem" data-hl data-hll="Question 23" id="hb-6-s23"><span class="qn">23.</span>The summary statement about Varna's share price most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s23"><label class="opt" id="o-23-0"><input type="radio" name="q23" id="r23a" value="0"><span class="L">A.</span><span class="ot">complied with Standard V(B), because it summarises her view clearly.</span></label><label class="opt" id="o-23-1"><input type="radio" name="q23" id="r23b" value="1"><span class="L">B.</span><span class="ot">violated Standard V(B), because it presents a forecast as a fact.</span></label><label class="opt" id="o-23-2"><input type="radio" name="q23" id="r23c" value="2"><span class="L">C.</span><span class="ot">complied with Standard V(B), because the full report explains her assumptions.</span></label></div>
+<p class="mk" id="mk-23" hidden></p></div>
+<div class="q" id="q-24" data-n="24" data-set="6">
+<p class="stem" data-hl data-hll="Question 24" id="hb-6-s24"><span class="qn">24.</span>Ohrid's two-year record retention period is best described as:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-6-s24"><label class="opt" id="o-24-0"><input type="radio" name="q24" id="r24a" value="0"><span class="L">A.</span><span class="ot">consistent with Standard V(C), because no rule applies.</span></label><label class="opt" id="o-24-1"><input type="radio" name="q24" id="r24b" value="1"><span class="L">B.</span><span class="ot">consistent with Standard V(C), because two years covers a typical holding period.</span></label><label class="opt" id="o-24-2"><input type="radio" name="q24" id="r24c" value="2"><span class="L">C.</span><span class="ot">shorter than CFA Institute recommends, which is at least seven years where no rule applies.</span></label></div>
+<p class="mk" id="mk-24" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-7" data-set="7"><div class="w">
+<h2 class="setlbl">Item set 7 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-7"><div class="cin" id="cin-7">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 7 vignette" id="hb-7-c0">Boris Georgiev, CFA, is a portfolio manager at Plovdiv Partners (Plovdiv). Plovdiv's code of ethics prohibits employees from buying shares in initial public offerings for accounts in which they have a beneficial interest. Georgiev buys shares in a popular IPO for a joint account he holds with his wife, who is not a Plovdiv client.</p><p data-hl data-hll="Item set 7 vignette" id="hb-7-c1">Analyst Mila Petrova, CFA, is asked to cover Brno Brewing. Her husband is its finance director.</p><p data-hl data-hll="Item set 7 vignette" id="hb-7-c2">Georgiev refers clients who need life insurance to Brno Insurance Brokers, which pays him 10% of the first year's premium. He tells clients about the payment after they have bought a policy.</p><p data-hl data-hll="Item set 7 vignette" id="hb-7-c3">Plovdiv is considering new personal trading rules, including a period before and after client trades and research releases during which staff may not trade the same securities.</p>
+</div></div></div><div class="qcol" id="qcol-7"><hr class="qrule">
+<div class="q" id="q-25" data-n="25" data-set="7">
+<p class="stem" data-hl data-hll="Question 25" id="hb-7-s25"><span class="qn">25.</span>By buying IPO shares for the joint account, Georgiev:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-7-s25"><label class="opt" id="o-25-0"><input type="radio" name="q25" id="r25a" value="0"><span class="L">A.</span><span class="ot">complied with Standard VI(B), because the account is not a client account.</span></label><label class="opt" id="o-25-1"><input type="radio" name="q25" id="r25b" value="1"><span class="L">B.</span><span class="ot">violated Standard VI(B), because he has a beneficial interest in the account and broke Plovdiv's rule on IPOs.</span></label><label class="opt" id="o-25-2"><input type="radio" name="q25" id="r25c" value="2"><span class="L">C.</span><span class="ot">complied with Standard VI(B), because his wife owns half the account.</span></label></div>
+<p class="mk" id="mk-25" hidden></p></div>
+<div class="q" id="q-26" data-n="26" data-set="7">
+<p class="stem" data-hl data-hll="Question 26" id="hb-7-s26"><span class="qn">26.</span>Regarding the Brno Brewing coverage, Petrova should most appropriately:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-7-s26"><label class="opt" id="o-26-0"><input type="radio" name="q26" id="r26a" value="0"><span class="L">A.</span><span class="ot">disclose her husband's role to Plovdiv and, if she covers the company, prominently to readers, or decline the coverage.</span></label><label class="opt" id="o-26-1"><input type="radio" name="q26" id="r26b" value="1"><span class="L">B.</span><span class="ot">cover the company without disclosure, because her husband's job is a private matter.</span></label><label class="opt" id="o-26-2"><input type="radio" name="q26" id="r26c" value="2"><span class="L">C.</span><span class="ot">cover the company, but only publish Hold ratings.</span></label></div>
+<p class="mk" id="mk-26" hidden></p></div>
+<div class="q" id="q-27" data-n="27" data-set="7">
+<p class="stem" data-hl data-hll="Question 27" id="hb-7-s27"><span class="qn">27.</span>By telling clients about the broker's payment after they have bought a policy, Georgiev:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-7-s27"><label class="opt" id="o-27-0"><input type="radio" name="q27" id="r27a" value="0"><span class="L">A.</span><span class="ot">complied with Standard VI(C), because he disclosed the payment.</span></label><label class="opt" id="o-27-1"><input type="radio" name="q27" id="r27b" value="1"><span class="L">B.</span><span class="ot">complied with Standard VI(C), because the broker, not the client, pays him.</span></label><label class="opt" id="o-27-2"><input type="radio" name="q27" id="r27c" value="2"><span class="L">C.</span><span class="ot">violated Standard VI(C), because the payment should be disclosed before clients decide.</span></label></div>
+<p class="mk" id="mk-27" hidden></p></div>
+<div class="q" id="q-28" data-n="28" data-set="7">
+<p class="stem" data-hl data-hll="Question 28" id="hb-7-s28"><span class="qn">28.</span>The proposed rule in paragraph 4 is best described as:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-7-s28"><label class="opt" id="o-28-0"><input type="radio" name="q28" id="r28a" value="0"><span class="L">A.</span><span class="ot">a blackout period, one of the recommended procedures for Standard VI(B).</span></label><label class="opt" id="o-28-1"><input type="radio" name="q28" id="r28b" value="1"><span class="L">B.</span><span class="ot">more than the Standards recommend, because personal trading needs only annual reporting.</span></label><label class="opt" id="o-28-2"><input type="radio" name="q28" id="r28c" value="2"><span class="L">C.</span><span class="ot">a breach of employees' rights, because firms may not restrict personal trading.</span></label></div>
+<p class="mk" id="mk-28" hidden></p></div>
+</div></div></div></section>
+<section class="band set" id="set-8" data-set="8"><div class="w">
+<h2 class="setlbl">Item set 8 of 8</h2>
+<div class="sgrid"><div class="ccol" id="ccol-8"><div class="cin" id="cin-8">
+<p class="topic">TOPIC: ETHICAL AND PROFESSIONAL STANDARDS<br>TOTAL POINT VALUE OF THIS QUESTION SET IS 12 POINTS</p><div class="vig">
+<p data-hl data-hll="Item set 8 vignette" id="hb-8-c0">Davao Asset Partners (Davao) advertises its portfolio process as a “CFA-approved investment methodology,” because all of its portfolio managers are charterholders.</p><p data-hl data-hll="Item set 8 vignette" id="hb-8-c1">Miguel Santos, CFA, a Davao analyst, accepts an invitation from Cebu Resorts, a company he covers, to a three-day site visit. Cebu pays for first-class flights, a luxury suite and a golf weekend. Commercial flights and ordinary hotels were available.</p><p data-hl data-hll="Item set 8 vignette" id="hb-8-c2">In a report on the hotel sector, Santos copies a chart and two paragraphs of analysis from another firm's research without saying where they came from.</p><p data-hl data-hll="Item set 8 vignette" id="hb-8-c3">Santos's colleague Paolo Fernando, a Level II candidate, keeps writing an answer after the proctor announces that time is up in the exam.</p>
+</div></div></div><div class="qcol" id="qcol-8"><hr class="qrule">
+<div class="q" id="q-29" data-n="29" data-set="8">
+<p class="stem" data-hl data-hll="Question 29" id="hb-8-s29"><span class="qn">29.</span>Davao's description of its process as a “CFA-approved investment methodology” most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-8-s29"><label class="opt" id="o-29-0"><input type="radio" name="q29" id="r29a" value="0"><span class="L">A.</span><span class="ot">complied with Standard VII(B), because all its portfolio managers are charterholders.</span></label><label class="opt" id="o-29-1"><input type="radio" name="q29" id="r29b" value="1"><span class="L">B.</span><span class="ot">complied with Standard VII(B), because the charterholders designed the process.</span></label><label class="opt" id="o-29-2"><input type="radio" name="q29" id="r29c" value="2"><span class="L">C.</span><span class="ot">violated Standard VII(B), because CFA Institute does not approve investment methodologies, so the claim misrepresents the designation.</span></label></div>
+<p class="mk" id="mk-29" hidden></p></div>
+<div class="q" id="q-30" data-n="30" data-set="8">
+<p class="stem" data-hl data-hll="Question 30" id="hb-8-s30"><span class="qn">30.</span>By accepting Cebu's hospitality, Santos most likely:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-8-s30"><label class="opt" id="o-30-0"><input type="radio" name="q30" id="r30a" value="0"><span class="L">A.</span><span class="ot">complied with Standard I(B), because site visits are a normal part of research.</span></label><label class="opt" id="o-30-1"><input type="radio" name="q30" id="r30b" value="1"><span class="L">B.</span><span class="ot">violated Standard I(B), because lavish travel and entertainment from a covered company could reasonably be expected to affect his independence.</span></label><label class="opt" id="o-30-2"><input type="radio" name="q30" id="r30c" value="2"><span class="L">C.</span><span class="ot">complied with Standard I(B), because he will disclose the trip in his report.</span></label></div>
+<p class="mk" id="mk-30" hidden></p></div>
+<div class="q" id="q-31" data-n="31" data-set="8">
+<p class="stem" data-hl data-hll="Question 31" id="hb-8-s31"><span class="qn">31.</span>By copying the chart and paragraphs without attribution, Santos:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-8-s31"><label class="opt" id="o-31-0"><input type="radio" name="q31" id="r31a" value="0"><span class="L">A.</span><span class="ot">violated Standard I(C), because presenting another firm's work as his own is plagiarism.</span></label><label class="opt" id="o-31-1"><input type="radio" name="q31" id="r31b" value="1"><span class="L">B.</span><span class="ot">did not violate Standard I(C), because the information is about a public sector.</span></label><label class="opt" id="o-31-2"><input type="radio" name="q31" id="r31c" value="2"><span class="L">C.</span><span class="ot">did not violate Standard I(C), because the other firm published it.</span></label></div>
+<p class="mk" id="mk-31" hidden></p></div>
+<div class="q" id="q-32" data-n="32" data-set="8">
+<p class="stem" data-hl data-hll="Question 32" id="hb-8-s32"><span class="qn">32.</span>By continuing to write after time was called, Fernando:</p>
+<div class="opts" role="radiogroup" aria-labelledby="hb-8-s32"><label class="opt" id="o-32-0"><input type="radio" name="q32" id="r32a" value="0"><span class="L">A.</span><span class="ot">did not violate the Standards, because candidates are not members.</span></label><label class="opt" id="o-32-1"><input type="radio" name="q32" id="r32b" value="1"><span class="L">B.</span><span class="ot">violated Standard VII(A), because breaking the exam rules compromises the integrity of the CFA exam.</span></label><label class="opt" id="o-32-2"><input type="radio" name="q32" id="r32c" value="2"><span class="L">C.</span><span class="ot">did not violate Standard VII(A), because a few extra seconds give no advantage.</span></label></div>
+<p class="mk" id="mk-32" hidden></p></div>
+</div></div></div></section>
+<style>
+.subsec .doc{text-align:left}
+.sbtns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+#submitbtn{background:var(--ink);color:var(--bg);border:0;border-radius:10px;padding:14px 26px;min-height:52px;font-weight:700;font-size:17px}
+#submitbtn.warn{background:var(--no);color:#fff}
+#restartbtn{background:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;color:var(--mut)}
+</style>
+<section class="band subsec" id="submit"><div class="doc">
+<h2>End of test</h2>
+<p id="submitmsg">When you have answered all 32 questions, submit. Your score and the answers appear below once you do.</p>
+<div class="sbtns"><button type="button" id="submitbtn">Submit all answers</button><button type="button" id="restartbtn" hidden>Clear my answers and start again</button></div>
+</div></section>
+<style>
+#results{border-top:1.5px solid var(--rule)}
+#results h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}
+.score{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 14px}
+.big{font-size:clamp(44px,7vw,60px);font-weight:700;line-height:1}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,160px) 3em;gap:12px;align-items:center;margin:6px 0}
+.tr{height:10px;background:var(--pick);border-radius:999px;overflow:hidden}.fl{height:100%;background:var(--ok)}
+.kh{margin-top:34px!important}
+.ka{border-top:1px solid var(--line);padding:18px 0 8px}
+.ka p{margin:0 0 10px}
+.kopt{display:flex;gap:8px;margin:0 0 4px clamp(0px,2vw,22px)}
+.kopt .L{font-weight:700;flex:none;width:1.5em}
+.kopt.ok{color:var(--ok);font-weight:700}.kopt.no{color:var(--no)}
+.tag{font-size:13px;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:0 8px;margin-left:8px;white-space:nowrap}
+.ans{margin-top:12px!important}
+.calc{border-collapse:collapse;margin:2px 0 12px;font-size:15.5px;width:100%;max-width:680px}
+.calc td{border:1px solid var(--line);padding:5px 10px;vertical-align:top}.calc td+td{text-align:right}
+.keys{font-size:15px}
+.copy{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+#copybtn{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 20px;min-height:48px;font-weight:700}
+#copytext{width:100%;margin-top:10px;padding:10px;font:14px/1.45 Consolas,ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.hls{margin-top:26px}.hls ul{padding-left:20px}.hls li{margin:6px 0}
+.hltool{position:fixed;z-index:70;left:0;top:0}
+.hltool button{background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25);white-space:nowrap}
+.shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.4)}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;background:var(--bg);border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+.shhead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.shhead p{margin:0;font-weight:700}
+#sheetx{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px}
+.shbody{overflow:auto;overscroll-behavior:contain;padding:14px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+</style>
+<section class="band" id="results" hidden><div class="doc">
+<h2>Your results</h2>
+<p class="score"><span class="big" id="score"></span><span id="pct" class="m"></span></p>
+<div id="bysets"></div>
+<h2 class="kh">Answers to the item-set questions</h2>
+<div id="key"></div>
+<div class="copy"><button type="button" id="copybtn">Copy my results for Claude</button><span id="copymsg" class="m" aria-live="polite"></span></div>
+<textarea id="copytext" rows="9" hidden aria-label="Your results as text"></textarea>
+<div class="hls"><h3>Your highlights</h3><ul id="hllist"></ul></div>
+</div></section>
+<div class="hltool" id="hltool" hidden><button type="button" id="hlbtn">Highlight</button></div>
+<button type="button" class="casefab" id="casefab" hidden aria-haspopup="dialog">Vignette</button>
+<div class="shade" id="shade" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+<div class="shhead"><p id="sheett">Vignette</p><button type="button" id="sheetx">Close</button></div>
+<div class="shbody" id="shbody"></div>
+</div>
+
+<script>
+{
+
+const ENC = 'eyJ0aXRsZSI6ICJFdGhpY3MgZnVsbCBtb2NrIChleGFtIG1vZGUpIiwgInNldHMiOiBbeyJuYW1lIjogIlphZ3JlYiBDYXBpdGFsIEFkdmlzZXJzIiwgInFzIjogWzEsIDIsIDMsIDRdfSwgeyJuYW1lIjogIkR1YnJvdm5payBTZWN1cml0aWVzIiwgInFzIjogWzUsIDYsIDcsIDhdfSwgeyJuYW1lIjogIkxqdWJsamFuYSBXZWFsdGgiLCAicXMiOiBbOSwgMTAsIDExLCAxMl19LCB7Im5hbWUiOiAiU2FyYWpldm8gQXNzZXQgTWFuYWdlbWVudCIsICJxcyI6IFsxMywgMTQsIDE1LCAxNl19LCB7Im5hbWUiOiAiQmxlZCBBbHBpbmUgSW52ZXN0bWVudHMiLCAicXMiOiBbMTcsIDE4LCAxOSwgMjBdfSwgeyJuYW1lIjogIk9ocmlkIFJlc2VhcmNoIiwgInFzIjogWzIxLCAyMiwgMjMsIDI0XX0sIHsibmFtZSI6ICJQbG92ZGl2IFBhcnRuZXJzIiwgInFzIjogWzI1LCAyNiwgMjcsIDI4XX0sIHsibmFtZSI6ICJEYXZhbyBBc3NldCBQYXJ0bmVycyIsICJxcyI6IFsyOSwgMzAsIDMxLCAzMl19XSwgInFzIjogeyIxIjogeyJhbnMiOiAxLCAidGFnIjogIkkoQSkgS25vd2xlZGdlIG9mIHRoZSBMYXciLCAidHJhcHMiOiBbIkZvbGxvd2VkIHRoZSBlbXBsb3llcidzIGNvZGUiLCAiIiwgIkZvbGxvd2VkIHRoZSB3ZWFrZXIgbG9jYWwgbGF3Il0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgYW4gZW1wbG95ZXIncyBjb2RlIGRvZXMgbm90IG92ZXJyaWRlIHRoZSBDb2RlIGFuZCBTdGFuZGFyZHMuIFphZ3JlYidzIGNvZGUgaXMgb25seSBhcyBzdHJpY3QgYXMgQ291bnRyeSBBJ3MgbGF3LCB3aGljaCBpcyB3ZWFrZXIgdGhhbiB0aGUgQ29kZS4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgU3RhbmRhcmQgSShBKSByZXF1aXJlcyBtZW1iZXJzIHRvIGZvbGxvdyB0aGUgc3RyaWN0ZXIgb2YgYXBwbGljYWJsZSBsYXcgYW5kIHRoZSBDb2RlIGFuZCBTdGFuZGFyZHMuIFRoZSBDb2RlIGFuZCBTdGFuZGFyZHMgcHJvaGliaXQgdHJhZGluZyBvbiBtYXRlcmlhbCBub25wdWJsaWMgaW5mb3JtYXRpb24sIHdoYXRldmVyIENvdW50cnkgQSdzIGxhdyBzYXlzLiBDb3VudHJ5IEIncyBsYXcgYWxzbyBwcm9oaWJpdHMgaXQuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIGxhdyB3aGVyZSBzaGUgd29ya3MgaXMgdGhlIG1pbmltdW0uIFdoZXJlIHRoZSBDb2RlIGFuZCBTdGFuZGFyZHMgYXJlIHN0cmljdGVyLCBtZW1iZXJzIG11c3QgZm9sbG93IHRoZW0uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMiI6IHsiYW5zIjogMCwgInRhZyI6ICJJKEEpIEtub3dsZWRnZSBvZiB0aGUgTGF3IiwgInRyYXBzIjogWyIiLCAiVGhvdWdodCB0aGUgU3RhbmRhcmRzIHJlcXVpcmUgcmVwb3J0aW5nIiwgIklnbm9yZWQgdGhlIHZpb2xhdGlvbiJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBTdGFuZGFyZCBJKEEpIHJlcXVpcmVzIG1lbWJlcnMgdG8gZGlzc29jaWF0ZSBmcm9tIHZpb2xhdGlvbnMgdGhleSBrbm93IGFib3V0LiBUaGUgZmlyc3Qgc3RlcCBpcyB1c3VhbGx5IHRvIHJhaXNlIGl0IHdpdGggYSBzdXBlcnZpc29yIG9yIGNvbXBsaWFuY2UsIGFuZCB0byByZWZ1c2UgdG8gdGFrZSBwYXJ0OyBpZiB0aGUgcHJhY3RpY2UgY29udGludWVzLCBzdHJvbmdlciBzdGVwcyBtYXkgYmUgbmVlZGVkLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSBTdGFuZGFyZHMgZG8gbm90IHJlcXVpcmUgbWVtYmVycyB0byByZXBvcnQgdmlvbGF0aW9ucyB0byB0aGUgYXV0aG9yaXRpZXMsIGFsdGhvdWdoIHRoZSBsYXcgbWF5LCBhbmQgaXQgY2FuIHNvbWV0aW1lcyBiZSBwcnVkZW50LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGEgbWVtYmVyIHdobyBrbm93cyBvZiBhIHZpb2xhdGlvbiBhdCBoZXIgZmlybSBtdXN0IG5vdCBpZ25vcmUgaXQuIFN0YXlpbmcgc2lsZW50IHJpc2tzIGFzc2lzdGluZyB0aGUgcHJhY3RpY2UuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMyI6IHsiYW5zIjogMiwgInRhZyI6ICJJKEQpIE1pc2NvbmR1Y3QiLCAidHJhcHMiOiBbIkNvbmZ1c2VkIG1pc2ZvcnR1bmUgd2l0aCBtaXNjb25kdWN0IiwgIkludmVudGVkIGEgZGlzY2xvc3VyZSBydWxlIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIFN0YW5kYXJkIEkoRCkgdGFyZ2V0cyBkaXNob25lc3R5LCBmcmF1ZCBhbmQgZGVjZWl0LCBhbmQgYWN0cyB0aGF0IHJlZmxlY3QgYWR2ZXJzZWx5IG9uIHByb2Zlc3Npb25hbCByZXB1dGF0aW9uLCBpbnRlZ3JpdHkgb3IgY29tcGV0ZW5jZS4gQmFua3J1cHRjeSBhZnRlciBtZWRpY2FsIGJpbGxzIGlzIG5vbmUgb2YgdGhlc2UuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIFN0YW5kYXJkIGNvbnRhaW5zIG5vIHN1Y2ggZGlzY2xvc3VyZSByZXF1aXJlbWVudC4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgdGhlIGd1aWRhbmNlIGZvciBTdGFuZGFyZCBJKEQpIHJlY29nbmlzZXMgdGhhdCBwZXJzb25hbCBmaW5hbmNpYWwgZGlmZmljdWx0eSwgc3VjaCBhcyBhIGJhbmtydXB0Y3kgdGhhdCBpbnZvbHZlcyBubyBmcmF1ZCwgZG9lcyBub3QgaW4gaXRzZWxmIHJlZmxlY3Qgb24gYSBtZW1iZXIncyBwcm9mZXNzaW9uYWwgaW50ZWdyaXR5LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjQiOiB7ImFucyI6IDEsICJ0YWciOiAiSUlJKEUpIFByZXNlcnZhdGlvbiBvZiBDb25maWRlbnRpYWxpdHkiLCAidHJhcHMiOiBbIlRob3VnaHQgdGhlIFBDUCBpcyBibG9ja2VkIiwgIiIsICJEZW1hbmRlZCBjbGllbnQgY29uc2VudCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGNvbmZpZGVudGlhbGl0eSBkb2VzIG5vdCBzdG9wIG1lbWJlcnMgZnJvbSBjb29wZXJhdGluZyB3aXRoIGFuIGludmVzdGlnYXRpb24gYnkgdGhlIFByb2Zlc3Npb25hbCBDb25kdWN0IFByb2dyYW0uIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSBndWlkYW5jZSBmb3IgU3RhbmRhcmQgSUlJKEUpIHNheXMgdGhhdCB0aGUgU3RhbmRhcmQgZG9lcyBub3QgcHJldmVudCBtZW1iZXJzIGZyb20gY29vcGVyYXRpbmcgd2l0aCB0aGUgUHJvZmVzc2lvbmFsIENvbmR1Y3QgUHJvZ3JhbSwgd2hpY2gga2VlcHMgdGhlIGluZm9ybWF0aW9uIGNvbmZpZGVudGlhbC4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBjbGllbnQgY29uc2VudCBpcyBub3QgcmVxdWlyZWQgZm9yIGRpc2Nsb3N1cmUgdG8gdGhlIFByb2Zlc3Npb25hbCBDb25kdWN0IFByb2dyYW0uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiNSI6IHsiYW5zIjogMCwgInRhZyI6ICJJSShBKSBNYXRlcmlhbCBOb25wdWJsaWMgSW5mb3JtYXRpb24iLCAidHJhcHMiOiBbIiIsICJUaG91Z2h0IGFsbCBub25wdWJsaWMgaW5mb3JtYXRpb24gaXMgYmFubmVkIiwgIlRob3VnaHQgYSBtYXRlcmlhbCBjb25jbHVzaW9uIGlzIGJhbm5lZCJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSB0aGUgbW9zYWljIHRoZW9yeSBhbGxvd3MgYW5hbHlzdHMgdG8gcmVhY2ggY29uY2x1c2lvbnMgZnJvbSBwdWJsaWMgaW5mb3JtYXRpb24gYW5kIG5vbm1hdGVyaWFsIG5vbnB1YmxpYyBpbmZvcm1hdGlvbiwgc3VjaCBhcyBzdXBwbGllciBhbmQgd29ya2VyIGNvbW1lbnRzLiBUaGUgY29uY2x1c2lvbiBtYXkgYmUgbWF0ZXJpYWwgd2l0aG91dCBicmVhY2hpbmcgU3RhbmRhcmQgSUkoQSkuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2Ugbm9ucHVibGljIGluZm9ybWF0aW9uIHRoYXQgaXMgbm90IG1hdGVyaWFsLCBzdWNoIGFzIGdlbmVyYWwgY29tbWVudHMgZnJvbSBzdXBwbGllcnMsIG1heSBiZSB1c2VkIGFzIHBhcnQgb2YgYSBtb3NhaWMuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgYSBtYXRlcmlhbCBjb25jbHVzaW9uIGJ1aWx0IGZyb20gYSBtb3NhaWMgb2YgcHVibGljIGFuZCBub25tYXRlcmlhbCBpbmZvcm1hdGlvbiBkb2VzIG5vdCBicmVhY2ggdGhlIFN0YW5kYXJkLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjYiOiB7ImFucyI6IDIsICJ0YWciOiAiSUkoQSkgTWF0ZXJpYWwgTm9ucHVibGljIEluZm9ybWF0aW9uIiwgInRyYXBzIjogWyJBY3RlZCBvbiB0aGUgbmV3cyIsICJUaXBwZWQgY2xpZW50cyIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBjaGFuZ2luZyB0aGUgcmF0aW5nIGJlZm9yZSB0aGUgbmV3cyBpcyBwdWJsaWMgd291bGQgYmUgYWN0aW5nIG9uIG1hdGVyaWFsIG5vbnB1YmxpYyBpbmZvcm1hdGlvbi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBwYXNzaW5nIHRoZSBpbmZvcm1hdGlvbiB0byBjbGllbnRzIGNhdXNlcyBvdGhlcnMgdG8gYWN0IG9uIGl0LCB3aGljaCBTdGFuZGFyZCBJSShBKSBwcm9oaWJpdHMuIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlIGEgbWVtYmVyIHdpdGggbWF0ZXJpYWwgbm9ucHVibGljIGluZm9ybWF0aW9uIG11c3Qgbm90IGFjdCBvciBjYXVzZSBvdGhlcnMgdG8gYWN0IG9uIGl0LiBUZWxsaW5nIGNvbXBsaWFuY2UgYW5kIGVuY291cmFnaW5nIHRoZSBjb21wYW55IHRvIG1ha2UgcHVibGljIGRpc2Nsb3N1cmUgYXJlIHRoZSByZWNvbW1lbmRlZCBzdGVwcy4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICI3IjogeyJhbnMiOiAxLCAidGFnIjogIklJKEIpIE1hcmtldCBNYW5pcHVsYXRpb24iLCAidHJhcHMiOiBbIlRob3VnaHQgcmVhbCB0cmFkZXMgY2Fubm90IG1hbmlwdWxhdGUiLCAiIiwgIlRob3VnaHQgaG9sZGluZyB0aGUgc2hhcmVzIGV4Y3VzZXMgaXQiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBnZW51aW5lIHRyYWRlcyBjYW4gc3RpbGwgYmUgbWFuaXB1bGF0aW9uIGlmIHRoZWlyIHB1cnBvc2UgaXMgdG8gZGlzdG9ydCBwcmljZXMuIEJ1eWluZyBhIHRoaW5seSB0cmFkZWQgc2hhcmUgYXQgdGhlIGNsb3NlIHRvIGxpZnQgdmFsdWF0aW9ucyBpcyBzdWNoIGEgcHVycG9zZS4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgU3RhbmRhcmQgSUkoQikgcHJvaGliaXRzIHRyYW5zYWN0aW9ucyB0aGF0IGRpc3RvcnQgcHJpY2VzIHdpdGggdGhlIGludGVudCB0byBtaXNsZWFkIG1hcmtldCBwYXJ0aWNpcGFudHMuIFB1c2hpbmcgdXAgdGhlIGNsb3NpbmcgcHJpY2UgdG8gaW5mbGF0ZSBwb3J0Zm9saW8gdmFsdWVzIGlzIHRyYW5zYWN0aW9uLWJhc2VkIG1hbmlwdWxhdGlvbi4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBvd25pbmcgdGhlIHNoYXJlcyBpcyB3aGF0IGdpdmVzIGhpbSB0aGUgbW90aXZlLiBJdCBkb2VzIG5vdCBtYWtlIHRoZSB0cmFkaW5nIGxlZ2l0aW1hdGUuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiOCI6IHsiYW5zIjogMCwgInRhZyI6ICJJSShCKSBNYXJrZXQgTWFuaXB1bGF0aW9uIiwgInRyYXBzIjogWyIiLCAiTWlzc2VkIHRoZSB2b2x1bWUgcG9pbnQiLCAiVGhvdWdodCBhbGwgcGF0dGVybiB0cmFkaW5nIGlzIG1hbmlwdWxhdGlvbiJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBTdGFuZGFyZCBJSShCKSBpcyBhYm91dCBpbnRlbnQgdG8gbWlzbGVhZC4gTGVnaXRpbWF0ZSBzdHJhdGVnaWVzIHRoYXQgZXhwbG9pdCBpbmVmZmljaWVuY2llcyBhcmUgYWxsb3dlZCwgc28gU3RhdGVtZW50IDEgaXMgY29ycmVjdCwgYW5kIHRyYWRlcyBtZWFudCB0byBjcmVhdGUgYSBmYWxzZSBhcHBlYXJhbmNlIG9mIGFjdGl2aXR5IGFyZSBtYW5pcHVsYXRpb24sIHNvIFN0YXRlbWVudCAyIGlzIGNvcnJlY3QgdG9vLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIFN0YXRlbWVudCAyIGlzIGFsc28gY29ycmVjdDogdHJhZGluZyB0byBjcmVhdGUgbWlzbGVhZGluZyBhY3Rpdml0eSBpcyBhIGNsYXNzaWMgZm9ybSBvZiBtYW5pcHVsYXRpb24uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgU3RhdGVtZW50IDEgaXMgYWxzbyBjb3JyZWN0OiBhIHN0cmF0ZWd5IHRoYXQgZXhwbG9pdHMgcHJpY2UgcGF0dGVybnMgd2l0aG91dCBpbnRlbnQgdG8gbWlzbGVhZCBpcyBub3QgbWFuaXB1bGF0aW9uLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjkiOiB7ImFucyI6IDIsICJ0YWciOiAiSUlJKEMpIFN1aXRhYmlsaXR5IiwgInRyYXBzIjogWyJKdXN0IGZvbGxvd2VkIHRoZSBjbGllbnQiLCAiUmVmdXNlZCB0byBlbmdhZ2UiLCAiIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgYW4gdW5zb2xpY2l0ZWQgcmVxdWVzdCB0aGF0IGlzIHVuc3VpdGFibGUgZm9yIHRoZSBjbGllbnQncyBJUFMgc2hvdWxkIG5vdCBzaW1wbHkgYmUgZXhlY3V0ZWQuIEEgNDAlIGFsbG9jYXRpb24gd291bGQgdHJhbnNmb3JtIHRoZSBwb3J0Zm9saW8ncyByaXNrLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIHNoZSBzaG91bGQgZGlzY3VzcyB0aGUgcmVxdWVzdCB3aXRoIHRoZSBjbGllbnQgcmF0aGVyIHRoYW4gZGlzbWlzcyBpdC4gVGhlIGNsaWVudCBtYXkgaGF2ZSBuZXcgb2JqZWN0aXZlcyB0aGF0IHJlcXVpcmUgYW4gdXBkYXRlZCBJUFMuIiwgIkMgaXMgY29ycmVjdCBiZWNhdXNlLCBmb3IgYW4gdW5zb2xpY2l0ZWQgdHJhZGUgdGhhdCBzaGUga25vd3MgaXMgdW5zdWl0YWJsZSwgdGhlIGd1aWRhbmNlIGZvciBTdGFuZGFyZCBJSUkoQykgaXMgdG8gcmVmcmFpbiB1bnRpbCBzaGUgaGFzIGRpc2N1c3NlZCBpdHMgaW1wYWN0IHdpdGggdGhlIGNsaWVudC4gSWYgdGhlIGNsaWVudCdzIG9iamVjdGl2ZXMgaGF2ZSBjaGFuZ2VkLCB0aGUgSVBTIG1heSBuZWVkIHVwZGF0aW5nLCBvciB0aGUgY2xpZW50IG1heSBvcGVuIGEgc2VwYXJhdGUgYWNjb3VudC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxMCI6IHsiYW5zIjogMSwgInRhZyI6ICJJSUkoQSkgTG95YWx0eSwgUHJ1ZGVuY2UsIGFuZCBDYXJlIiwgInRyYXBzIjogWyJUaG91Z2h0IGV2ZXJ5IHByb3h5IG11c3QgYmUgdm90ZWQiLCAiIiwgIkFzc3VtZWQgaXQgc2VydmVzIHRoZSBmaXJtIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIFN0YW5kYXJkIGRvZXMgbm90IHJlcXVpcmUgZXZlcnkgcHJveHkgdG8gYmUgdm90ZWQuIFByb3h5IHZvdGluZyBpcyBwYXJ0IG9mIHRoZSBkdXR5IG9mIGxveWFsdHkgYW5kIGNhcmUsIGp1ZGdlZCBieSB3aGF0IHNlcnZlcyB0aGUgY2xpZW50LiIsICJCIGlzIGNvcnJlY3QgYmVjYXVzZSB0aGUgZ3VpZGFuY2UgZm9yIFN0YW5kYXJkIElJSShBKSBhbGxvd3MgYSBmaXJtIHRvIGRlY2lkZSwgYWZ0ZXIgd2VpZ2hpbmcgY29zdHMgYW5kIGJlbmVmaXRzLCB0aGF0IHZvdGluZyBzb21lIHByb3hpZXMgaXMgbm90IHdvcnRod2hpbGUgZm9yIGNsaWVudHMsIHByb3ZpZGVkIHRoZSBwb2xpY3kgaXMgd3JpdHRlbiBhbmQgZGlzY2xvc2VkLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSBwb2xpY3kgaXMgYmFzZWQgb24gd2hhdCBpcyB3b3J0aHdoaWxlIGZvciBjbGllbnRzLCBub3Qgb24gc2F2aW5nIHRoZSBmaXJtIGVmZm9ydC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxMSI6IHsiYW5zIjogMCwgInRhZyI6ICJJSUkoRSkgUHJlc2VydmF0aW9uIG9mIENvbmZpZGVudGlhbGl0eSIsICJ0cmFwcyI6IFsiIiwgIlRob3VnaHQgc3BvdXNlcyBhcmUgYXV0aG9yaXNlZCIsICJDb25mdXNlZCBpZGVudGl0eSB3aXRoIHBlcm1pc3Npb24iXSwgImV4cCI6IFsiQSBpcyBjb3JyZWN0IGJlY2F1c2UgU3RhbmRhcmQgSUlJKEUpIHJlcXVpcmVzIG1lbWJlcnMgdG8ga2VlcCBpbmZvcm1hdGlvbiBhYm91dCBjdXJyZW50IGNsaWVudHMgY29uZmlkZW50aWFsIHVubGVzcyB0aGUgY2xpZW50IHBlcm1pdHMgZGlzY2xvc3VyZSBvciBhbiBleGNlcHRpb24gYXBwbGllcy4gVGhlIGh1c2JhbmQgaXMgbm90IG9uIHRoZSBhY2NvdW50IGFuZCBoYXMgbm8gYXV0aG9yaXNhdGlvbi4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBiZWluZyBtYXJyaWVkIHRvIHRoZSBjbGllbnQgZG9lcyBub3QgZ2l2ZSB0aGUgaHVzYmFuZCBhIHJpZ2h0IHRvIGhlciBpbmZvcm1hdGlvbi4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBwcm92aW5nIHdobyBoZSBpcyBkb2VzIG5vdCBtYWtlIGhpbSBhdXRob3Jpc2VkLiBUaGUgaXNzdWUgaXMgcGVybWlzc2lvbiwgbm90IGlkZW50aXR5LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjEyIjogeyJhbnMiOiAyLCAidGFnIjogIklJSShBKSBMb3lhbHR5LCBQcnVkZW5jZSwgYW5kIENhcmUiLCAidHJhcHMiOiBbIk92ZXJyb2RlIHRoZSBjbGllbnQiLCAiU2V0IGhlciBvd24gY29uZGl0aW9ucyIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBicm9rZXJhZ2UgYmVsb25ncyB0byB0aGUgY2xpZW50LCB3aG8gbWF5IGRpcmVjdCBpdC4gVGhlIG1lbWJlcidzIGR1dHkgaXMgdG8gbWFrZSBzdXJlIHRoZSBjbGllbnQgdW5kZXJzdGFuZHMgdGhlIGNvbnNlcXVlbmNlcy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBzaGUgY2Fubm90IG1ha2UgdGhlIGNsaWVudCdzIGluc3RydWN0aW9uIGRlcGVuZCBvbiB0ZXJtcyBoZSBkaWQgbm90IGFzayBmb3IuIFNoZSBzaG91bGQgZXhwbGFpbiB0aGUgY29zdHMgYW5kIHJlc3BlY3QgaGlzIGRlY2lzaW9uLiIsICJDIGlzIGNvcnJlY3QgYmVjYXVzZSwgdW5kZXIgdGhlIGd1aWRhbmNlIGZvciBTdGFuZGFyZCBJSUkoQSkgb24gZGlyZWN0ZWQgYnJva2VyYWdlLCB0aGUgbWVtYmVyIG1heSBmb2xsb3cgdGhlIGNsaWVudCdzIGRpcmVjdGlvbiBidXQgc2hvdWxkIHRlbGwgdGhlIGNsaWVudCB0aGF0IGl0IG1heSByZXN1bHQgaW4gaGlnaGVyIGNvc3RzIGFuZCB3b3JzZSBleGVjdXRpb24uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTMiOiB7ImFucyI6IDEsICJ0YWciOiAiSUlJKEQpIFBlcmZvcm1hbmNlIFByZXNlbnRhdGlvbiIsICJ0cmFwcyI6IFsiRHJvcHBlZCBmb3JtZXIgYWNjb3VudHMiLCAiIiwgIlRob3VnaHQgYWNjdXJhY3kgaXMgZW5vdWdoIl0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgYWNjb3VudHMgdGhhdCB3ZXJlIG1hbmFnZWQgZHVyaW5nIGEgcGVyaW9kIGJlbG9uZyBpbiB0aGUgY29tcG9zaXRlIGZvciB0aGF0IHBlcmlvZCwgZXZlbiBhZnRlciB0aGV5IGxlYXZlLiIsICJCIGlzIGNvcnJlY3QgYmVjYXVzZSBTdGFuZGFyZCBJSUkoRCkgcmVxdWlyZXMgZmFpciwgYWNjdXJhdGUgYW5kIGNvbXBsZXRlIHBlcmZvcm1hbmNlIHByZXNlbnRhdGlvbi4gTGVhdmluZyBvdXQgYWNjb3VudHMgYmVjYXVzZSB0aGV5IGRpZCBiYWRseSBjcmVhdGVzIHN1cnZpdm9yc2hpcCBiaWFzIGFuZCBtaXNsZWFkcyByZWFkZXJzLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGFjY3VyYXRlIGZpZ3VyZXMgcHJlc2VudGVkIHNlbGVjdGl2ZWx5IHN0aWxsIGdpdmUgYSBtaXNsZWFkaW5nIHBpY3R1cmUuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTQiOiB7ImFucyI6IDIsICJ0YWciOiAiSUlJKEQpIFBlcmZvcm1hbmNlIFByZXNlbnRhdGlvbiIsICJ0cmFwcyI6IFsiVGhvdWdodCB0aGUgc2FtZSBtYW5hZ2VyIGlzIGVub3VnaCIsICJUaG91Z2h0IHRoZSBzYW1lIHN0cmF0ZWd5IGlzIGVub3VnaCIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgc2FtZSBtYW5hZ2VyIGRvZXMgbm90IG1ha2UgaXQgdGhlIHNhbWUgZmlybSdzIHJlY29yZC4gUmVhZGVycyBhcmUgdG9sZCB0aGF0IFNhcmFqZXZvIGFjaGlldmVkIHJlc3VsdHMgaXQgZGlkIG5vdC4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBhbiB1bmNoYW5nZWQgc3RyYXRlZ3kgZG9lcyBub3QgY2hhbmdlIHdobyBhY2hpZXZlZCB0aGUgZWFybGllciByZXN1bHRzLiIsICJDIGlzIGNvcnJlY3QgYmVjYXVzZSBwZXJmb3JtYW5jZSBtdXN0IG5vdCBiZSBtaXNyZXByZXNlbnRlZC4gUmVzdWx0cyBmcm9tIGEgcHJldmlvdXMgZW1wbG95ZXIgbXVzdCBiZSBjbGVhcmx5IGlkZW50aWZpZWQgYXMgc3VjaCByYXRoZXIgdGhhbiBwcmVzZW50ZWQgYXMgdGhlIGN1cnJlbnQgZmlybSdzLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjE1IjogeyJhbnMiOiAwLCAidGFnIjogIklJSShCKSBGYWlyIERlYWxpbmciLCAidHJhcHMiOiBbIiIsICJMZXQgZmVlcyBidXkgcHJpb3JpdHkiLCAiVGhvdWdodCBhbnkgZmlsbCBpcyBmYWlyIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIFN0YW5kYXJkIElJSShCKSByZXF1aXJlcyBmYWlyIHRyZWF0bWVudCBvZiBhbGwgY2xpZW50cyBpbiB0cmFkZSBhbGxvY2F0aW9ucy4gRmlsbHMgYXQgZGlmZmVyZW50IHByaWNlcyBzaG91bGQgYmUgc2hhcmVkIGZhaXJseSwgZm9yIGV4YW1wbGUgYnkgZ2l2aW5nIGVhY2ggYWNjb3VudCB0aGUgYXZlcmFnZSBwcmljZS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBwYXlpbmcgaGlnaGVyIGZlZXMgY2FuIGJ1eSBleHRyYSBzZXJ2aWNlcywgYnV0IG5vdCBiZXR0ZXIgcHJpY2VzIGF0IHRoZSBleHBlbnNlIG9mIG90aGVyIGNsaWVudHMuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgcmVjZWl2aW5nIHNvbWUgc2hhcmVzIGRvZXMgbm90IG1ha2UgdGhlIHByaWNlcyBmYWlyLiBUaGUgaGlnaGVyLWZlZSBhY2NvdW50cyBnb3QgdGhlIGJlc3QgcHJpY2VzIGF0IG90aGVycycgZXhwZW5zZS4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIxNiI6IHsiYW5zIjogMSwgInRhZyI6ICJJSUkoRCkgUGVyZm9ybWFuY2UgUHJlc2VudGF0aW9uIiwgInRyYXBzIjogWyJCYW5uZWQgdGhlIGVhcmxpZXIgcmVjb3JkIiwgIiIsICJCYW5uZWQgbmV0IHJldHVybnMiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBhIHByZXZpb3VzIHJlY29yZCBtYXkgYmUgc2hvd24gaWYgaXQgaXMgY2xlYXJseSBpZGVudGlmaWVkIGFzIGFjaGlldmVkIGVsc2V3aGVyZSBhbmQgbm90IHByZXNlbnRlZCBhcyB0aGUgZmlybSdzIG93bi4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgYSBmYWlyIGFuZCBjb21wbGV0ZSBwcmVzZW50YXRpb24gaW5jbHVkZXMgYWxsIHJlbGV2YW50IGFjY291bnRzLCBtYWtlcyBjbGVhciB3aGV0aGVyIHJldHVybnMgYXJlIGdyb3NzIG9yIG5ldCBvZiBmZWVzLCBhbmQgY2xlYXJseSBzZXBhcmF0ZXMgcmVzdWx0cyBhY2hpZXZlZCBhdCBhbm90aGVyIGZpcm0uIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2Ugc2hvd2luZyBuZXQgcmV0dXJucyBpcyBlbmNvdXJhZ2VkOyB0aGUgU3RhbmRhcmQgcmVxdWlyZXMgY2xhcml0eSBhYm91dCB3aGF0IGlzIHNob3duLCBub3QgdGhhdCBuZXQgcmV0dXJucyBiZSBoaWRkZW4uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTciOiB7ImFucyI6IDAsICJ0YWciOiAiSVYoQykgUmVzcG9uc2liaWxpdGllcyBvZiBTdXBlcnZpc29ycyIsICJ0cmFwcyI6IFsiIiwgIlRob3VnaHQgZGVsZWdhdGlvbiB0cmFuc2ZlcnMgdGhlIGR1dHkiLCAiQmFubmVkIGRlbGVnYXRpb24iXSwgImV4cCI6IFsiQSBpcyBjb3JyZWN0IGJlY2F1c2UgYSBzdXBlcnZpc29yIG1heSBkZWxlZ2F0ZSB0YXNrcywgYnV0IGRlbGVnYXRpb24gZG9lcyBub3QgcmVtb3ZlIGhlciByZXNwb25zaWJpbGl0eSB1bmRlciBTdGFuZGFyZCBJVihDKSB0byBtYWtlIHJlYXNvbmFibGUgZWZmb3J0cyB0byBlbnN1cmUgY29tcGxpYW5jZSBieSB0aG9zZSBzaGUgc3VwZXJ2aXNlcy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBzdXBlcnZpc29yeSByZXNwb25zaWJpbGl0eSBzdGF5cyB3aXRoIHRoZSBzdXBlcnZpc29yIGV2ZW4gd2hlbiBvdGhlcnMgY2Fycnkgb3V0IHBhcnRzIG9mIHRoZSB3b3JrLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGRlbGVnYXRpbmcgbW9uaXRvcmluZyB0byBhIGNvbXBsaWFuY2Ugb2ZmaWNlciBpcyBhIG5vcm1hbCBwYXJ0IG9mIGEgY29tcGxpYW5jZSBzeXN0ZW0uIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTgiOiB7ImFucyI6IDEsICJ0YWciOiAiSVYoQikgQWRkaXRpb25hbCBDb21wZW5zYXRpb24gQXJyYW5nZW1lbnRzIiwgInRyYXBzIjogWyJUaG91Z2h0IHRoZSBqb2IgY292ZXJzIGl0IiwgIiIsICJUaG91Z2h0IG9ubHkgY2xpZW50IHBheW1lbnRzIGNvdW50Il0sICJleHAiOiBbIkEgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIGlzc3VlIGlzIHRoZSBmZWUsIG5vdCB0aGUgc3BlYWtpbmcuIEEgcGF5bWVudCBmcm9tIGEgY29tcGFueSBCbGVkIGludmVzdHMgaW4gY291bGQgaW5mbHVlbmNlIGhpcyBkZWNpc2lvbnMgYWJvdXQgaXRzIHNoYXJlcy4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgU3RhbmRhcmQgSVYoQikgcmVxdWlyZXMgd3JpdHRlbiBjb25zZW50IGZyb20gYWxsIHBhcnRpZXMgaW52b2x2ZWQgYmVmb3JlIGFjY2VwdGluZyBjb21wZW5zYXRpb24gdGhhdCBjb21wZXRlcyB3aXRoLCBvciBtaWdodCByZWFzb25hYmx5IGJlIGV4cGVjdGVkIHRvIGNyZWF0ZSBhIGNvbmZsaWN0IHdpdGgsIHRoZSBlbXBsb3llcidzIGludGVyZXN0LiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSBTdGFuZGFyZCBjb3ZlcnMgY29tcGVuc2F0aW9uIGZyb20gYW55IG91dHNpZGUgcGFydHksIG5vdCBvbmx5IGNsaWVudHMuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMTkiOiB7ImFucyI6IDIsICJ0YWciOiAiSVYoQSkgTG95YWx0eSIsICJ0cmFwcyI6IFsiVGhvdWdodCBubyBmZWUgbWFrZXMgaXQgZmluZSIsICJUaG91Z2h0IHdlZWtlbmRzIG1ha2UgaXQgcHJpdmF0ZSIsICIiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBjaGFyZ2luZyBub3RoaW5nIGRvZXMgbm90IG1ha2UgdGhlIHVzZSBvZiBCbGVkJ3MgcHJvcGVydHkgYWNjZXB0YWJsZS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgdGltaW5nIG9mIHRoZSB3b3JrIGRvZXMgbm90IG1hdHRlci4gVGhlIG1vZGVsIGJlbG9uZ3MgdG8gQmxlZCB3aGVuZXZlciBpdCBpcyB1c2VkLiIsICJDIGlzIGNvcnJlY3QgYmVjYXVzZSBTdGFuZGFyZCBJVihBKSByZXF1aXJlcyBtZW1iZXJzIG5vdCB0byBoYXJtIHRoZWlyIGVtcGxveWVyLCBpbmNsdWRpbmcgYnkgdGFraW5nIG9yIG1pc3VzaW5nIGl0cyBwcm9wZXJ0eS4gQ29weWluZyBhbmQgdXNpbmcgYSBwcm9wcmlldGFyeSBtb2RlbCBvdXRzaWRlIHdvcmsgYnJlYWNoZXMgdGhhdCBkdXR5LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjIwIjogeyJhbnMiOiAwLCAidGFnIjogIklWKEEpIExveWFsdHkiLCAidHJhcHMiOiBbIiIsICJQdXQgdGhlIGVtcGxveWVyIGZpcnN0IiwgIkFjY2VwdGVkIGJvdGggc3RhdGVtZW50cyJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBsb3lhbHR5IHRvIGFuIGVtcGxveWVyIGRvZXMgbm90IG92ZXJyaWRlIGR1dGllcyB0byBjbGllbnRzLCBhbmQgaXQgbmV2ZXIgcmVxdWlyZXMgaWxsZWdhbCBvciB1bmV0aGljYWwgY29uZHVjdC4gU3RhdGVtZW50IDIgaXMgY29ycmVjdDsgU3RhdGVtZW50IDEgaXMgbm90LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIFN0YXRlbWVudCAxIGlzIHdyb25nLiBDbGllbnRzJyBpbnRlcmVzdHMgY29tZSBiZWZvcmUgdGhlIGVtcGxveWVyJ3MuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgU3RhdGVtZW50IDEgaXMgd3JvbmcsIHNvIGJvdGggY2Fubm90IGJlIGNvcnJlY3QuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMjEiOiB7ImFucyI6IDIsICJ0YWciOiAiVihBKSBEaWxpZ2VuY2UgYW5kIFJlYXNvbmFibGUgQmFzaXMiLCAidHJhcHMiOiBbIlJlbGllZCBvbiBhbiBvbGQgcmV2aWV3IiwgIkFzc3VtZWQgbm90aGluZyBjaGFuZ2VkIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGFuIGVhcmxpZXIgcmV2aWV3IGRvZXMgbm90IGNvdmVyIGEgbGFyZ2UgY2hhbmdlIHNpbmNlIHRoZW4uIFRoZSBhY3F1aXNpdGlvbiBjaGFuZ2VzIHRoZSBiYW5rJ3Mgcmlza3MgYW5kIGVhcm5pbmdzLiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSBpc3N1ZSBpcyBub3QgaG93IGZhc3QgZWFybmluZ3MgdXN1YWxseSBjaGFuZ2UsIGJ1dCB0aGF0IGEgbWFqb3IgYWNxdWlzaXRpb24gaXMgbWlzc2luZyBmcm9tIHRoZSBhbmFseXNpcy4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgU3RhbmRhcmQgVihBKSByZXF1aXJlcyBkaWxpZ2VuY2UgYW5kIGEgcmVhc29uYWJsZSBhbmQgYWRlcXVhdGUgYmFzaXMuIEEgcmVjb21tZW5kYXRpb24gYmFzZWQgb24gYSBtb2RlbCB0aGF0IGlnbm9yZXMgYSBsYXJnZSBhY3F1aXNpdGlvbiBsYWNrcyB0aGF0IGJhc2lzLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjIyIjogeyJhbnMiOiAwLCAidGFnIjogIlYoQSkgRGlsaWdlbmNlIGFuZCBSZWFzb25hYmxlIEJhc2lzIiwgInRyYXBzIjogWyIiLCAiQmFubmVkIG91dHNpZGUgZGF0YSIsICJDaGVycnktcGlja2VkIHRoZSBkYXRhIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSBndWlkYW5jZSBmb3IgU3RhbmRhcmQgVihBKSBvbiB0aGlyZC1wYXJ0eSByZXNlYXJjaCBhcHBsaWVzIHRvIG91dHNpZGUgZGF0YSBhbmQgc2NvcmVzOiBtZW1iZXJzIHNob3VsZCBtYWtlIHJlYXNvbmFibGUgZWZmb3J0cyB0byBjaGVjayB0aGUgbWV0aG9kLCBhc3N1bXB0aW9ucyBhbmQgb2JqZWN0aXZpdHkgYmVmb3JlIHJlbHlpbmcgb24gdGhlbS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBvdXRzaWRlIGRhdGEgY2FuIGJlIHVzZWQsIGFmdGVyIHJlYXNvbmFibGUgY2hlY2tzLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGNob29zaW5nIGRhdGEgZm9yIGFncmVlaW5nIHdpdGggaGVyIHZpZXcgaXMgbm90IGRpbGlnZW5jZTsgaXQgaXMgYmlhcy4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIyMyI6IHsiYW5zIjogMSwgInRhZyI6ICJWKEIpIENvbW11bmljYXRpb24gd2l0aCBDbGllbnRzIGFuZCBQcm9zcGVjdGl2ZSBDbGllbnRzIiwgInRyYXBzIjogWyJUaG91Z2h0IGNsYXJpdHkgZXhjdXNlcyBpdCIsICIiLCAiUmVsaWVkIG9uIHRoZSBmdWxsIHJlcG9ydCJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGEgY2xlYXIgdmlldyBtdXN0IHN0aWxsIGJlIHByZXNlbnRlZCBhcyBhbiBvcGluaW9uLiDigJxXaWxsIGRvdWJsZeKAnSBzdGF0ZXMgYSBmb3JlY2FzdCBhcyBhIGNlcnRhaW50eS4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgU3RhbmRhcmQgVihCKSByZXF1aXJlcyBtZW1iZXJzIHRvIGRpc3Rpbmd1aXNoIGJldHdlZW4gZmFjdCBhbmQgb3BpbmlvbiBpbiB0aGVpciBjb21tdW5pY2F0aW9ucy4gQSBwcmljZSBmb3JlY2FzdCBpcyBhbiBvcGluaW9uLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSBzdW1tYXJ5IGlzIG9mdGVuIGFsbCB0aGF0IHJlYWRlcnMgc2VlLCBzbyBpdCBtdXN0IG5vdCBzdGF0ZSBhbiBvcGluaW9uIGFzIGZhY3QsIHdoYXRldmVyIHRoZSBmdWxsIHJlcG9ydCBzYXlzLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjI0IjogeyJhbnMiOiAyLCAidGFnIjogIlYoQykgUmVjb3JkIFJldGVudGlvbiIsICJ0cmFwcyI6IFsiVGhvdWdodCBubyBydWxlIG1lYW5zIG5vIHN0YW5kYXJkIiwgIlRpZWQgaXQgdG8gaG9sZGluZyBwZXJpb2RzIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlLCB3aGVyZSBubyByZWd1bGF0aW9uIGFwcGxpZXMsIENGQSBJbnN0aXR1dGUgc3RpbGwgcmVjb21tZW5kcyBhIG1pbmltdW0gcGVyaW9kLCBhbmQgdHdvIHllYXJzIGZhbGxzIHNob3J0IG9mIGl0LiIsICJCIGlzIGluY29ycmVjdCBiZWNhdXNlIHJlY29yZHMgc3VwcG9ydCByZXNlYXJjaCBsb25nIGFmdGVyIGEgdHlwaWNhbCBob2xkaW5nIHBlcmlvZCwgZm9yIGV4YW1wbGUgaWYgcXVlc3Rpb25zIGFyaXNlIGxhdGVyLiIsICJDIGlzIGNvcnJlY3QgYmVjYXVzZSwgaW4gdGhlIGFic2VuY2Ugb2YgcmVndWxhdG9yeSBndWlkYW5jZSwgQ0ZBIEluc3RpdHV0ZSByZWNvbW1lbmRzIGtlZXBpbmcgcmVjb3JkcyBmb3IgYXQgbGVhc3Qgc2V2ZW4geWVhcnMuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMjUiOiB7ImFucyI6IDEsICJ0YWciOiAiVkkoQikgUHJpb3JpdHkgb2YgVHJhbnNhY3Rpb25zIiwgInRyYXBzIjogWyJUaG91Z2h0IG9ubHkgY2xpZW50IGFjY291bnRzIGNvdW50IiwgIiIsICJUaG91Z2h0IGpvaW50IG93bmVyc2hpcCBpcyBleGVtcHQiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBhbiBhY2NvdW50IGluIHdoaWNoIGhlIGhhcyBhIGJlbmVmaWNpYWwgaW50ZXJlc3QgY291bnRzIGFzIGhpcyBvd24gcGVyc29uYWwgYWNjb3VudCBmb3IgU3RhbmRhcmQgVkkoQiksIHdoZXRoZXIgb3Igbm90IGl0IGlzIGEgY2xpZW50IGFjY291bnQuIiwgIkIgaXMgY29ycmVjdCBiZWNhdXNlIHRoZSBqb2ludCBhY2NvdW50IGlzIGEgcGVyc29uYWwgYWNjb3VudC4gQnV5aW5nIElQTyBzaGFyZXMgdGhyb3VnaCBpdCBicmVha3MgUGxvdmRpdidzIHJ1bGUgYW5kIHRha2VzIGFuIG9wcG9ydHVuaXR5IHRoYXQgbWF5IGJlIGxpbWl0ZWQgZm9yIGNsaWVudHMsIHdoaWNoIFN0YW5kYXJkIFZJKEIpIHNlZWtzIHRvIHByZXZlbnQuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2Ugam9pbnQgb3duZXJzaGlwIHN0aWxsIGdpdmVzIGhpbSBhIGJlbmVmaWNpYWwgaW50ZXJlc3QuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMjYiOiB7ImFucyI6IDAsICJ0YWciOiAiVkkoQSkgQXZvaWQgb3IgRGlzY2xvc2UgQ29uZmxpY3RzIiwgInRyYXBzIjogWyIiLCAiVGhvdWdodCBpdCB3YXMgcHJpdmF0ZSIsICJGaXhlZCB0aGUgcmF0aW5nIl0sICJleHAiOiBbIkEgaXMgY29ycmVjdCBiZWNhdXNlIFN0YW5kYXJkIFZJKEEpIHJlcXVpcmVzIGZ1bGwgYW5kIGZhaXIgZGlzY2xvc3VyZSBvZiByZWxhdGlvbnNoaXBzIHRoYXQgY291bGQgcmVhc29uYWJseSBiZSBleHBlY3RlZCB0byBpbXBhaXIgaGVyIG9iamVjdGl2aXR5LiBBIGNvbmZsaWN0IHRoaXMgY2xvc2UgbWF5IGJlIGJldHRlciBhdm9pZGVkIGJ5IG5vdCBjb3ZlcmluZyB0aGUgY29tcGFueS4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSBhIHNwb3VzZSB3aG8gaXMgZmluYW5jZSBkaXJlY3RvciBvZiBhIGNvdmVyZWQgY29tcGFueSBpcyBhIGNvbmZsaWN0IHRoYXQgcmVhZGVycyBuZWVkIHRvIGtub3cgYWJvdXQuIiwgIkMgaXMgaW5jb3JyZWN0IGJlY2F1c2UgZml4aW5nIHRoZSByYXRpbmcgaW4gYWR2YW5jZSBhYmFuZG9ucyBvYmplY3Rpdml0eSwgd2hpY2ggdGhlIFN0YW5kYXJkIGlzIG1lYW50IHRvIHByb3RlY3QuIl0sICJjYWxjIjogW10sICJrZXlzIjogIiJ9LCAiMjciOiB7ImFucyI6IDIsICJ0YWciOiAiVkkoQykgUmVmZXJyYWwgRmVlcyIsICJ0cmFwcyI6IFsiVGhvdWdodCBsYXRlIGRpc2Nsb3N1cmUgY291bnRzIiwgIlRob3VnaHQgb25seSBjbGllbnQtcGFpZCBmZWVzIGNvdW50IiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIGRpc2Nsb3N1cmUgYWZ0ZXIgdGhlIHB1cmNoYXNlIGlzIHRvbyBsYXRlIGZvciBjbGllbnRzIHRvIHdlaWdoIHRoZSBjb25mbGljdC4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSB3aG8gcGF5cyBkb2VzIG5vdCBtYXR0ZXI7IHRoZSBwYXltZW50IGdpdmVzIEdlb3JnaWV2IGEgcmVhc29uIHRvIHJlY29tbWVuZCB0aGlzIGJyb2tlci4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgU3RhbmRhcmQgVkkoQykgcmVxdWlyZXMgZGlzY2xvc3VyZSBvZiByZWZlcnJhbCBjb21wZW5zYXRpb24sIHdpdGggaXRzIG5hdHVyZSBhbmQgdmFsdWUsIGJlZm9yZSB0aGUgY2xpZW50IGVudGVycyBpbnRvIHRoZSBhcnJhbmdlbWVudC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIyOCI6IHsiYW5zIjogMCwgInRhZyI6ICJWSShCKSBQcmlvcml0eSBvZiBUcmFuc2FjdGlvbnMiLCAidHJhcHMiOiBbIiIsICJUaG91Z2h0IHJlcG9ydGluZyBpcyBlbm91Z2giLCAiVGhvdWdodCBmaXJtcyBjYW5ub3QgcmVzdHJpY3QgdHJhZGluZyJdLCAiZXhwIjogWyJBIGlzIGNvcnJlY3QgYmVjYXVzZSBibGFja291dCBvciByZXN0cmljdGVkIHBlcmlvZHMgYXJvdW5kIGNsaWVudCB0cmFkZXMgYW5kIHJlc2VhcmNoIHJlbGVhc2VzIGFyZSBhbW9uZyB0aGUgcmVjb21tZW5kZWQgcHJvY2VkdXJlcyBmb3IgU3RhbmRhcmQgVkkoQiksIHJlZHVjaW5nIHRoZSByaXNrIHRoYXQgc3RhZmYgdHJhZGUgYWhlYWQgb2YgY2xpZW50cy4iLCAiQiBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgcmVjb21tZW5kZWQgcHJvY2VkdXJlcyBnbyBiZXlvbmQgYW5udWFsIHJlcG9ydGluZyBhbmQgaW5jbHVkZSBwcmUtY2xlYXJhbmNlIGFuZCBibGFja291dCBwZXJpb2RzLiIsICJDIGlzIGluY29ycmVjdCBiZWNhdXNlIGZpcm1zIG1heSByZXN0cmljdCBwZXJzb25hbCB0cmFkaW5nIHRvIHByb3RlY3QgY2xpZW50cywgYW5kIHRoZSBTdGFuZGFyZHMgcmVjb21tZW5kIGl0LiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjI5IjogeyJhbnMiOiAyLCAidGFnIjogIlZJSShCKSBSZWZlcmVuY2UgdG8gQ0ZBIEluc3RpdHV0ZSwgdGhlIENGQSBEZXNpZ25hdGlvbiwgYW5kIHRoZSBDRkEgUHJvZ3JhbSIsICJ0cmFwcyI6IFsiVGhvdWdodCBjaGFydGVyaG9sZGVycyBtYWtlIGl0IGFwcHJvdmVkIiwgIlRob3VnaHQgZGVzaWduIG1ha2VzIGl0IGFwcHJvdmVkIiwgIiJdLCAiZXhwIjogWyJBIGlzIGluY29ycmVjdCBiZWNhdXNlIHRoZSBtYW5hZ2VycycgY2hhcnRlcnMgZG8gbm90IG1lYW4gdGhhdCBDRkEgSW5zdGl0dXRlIGhhcyBhcHByb3ZlZCBhbnl0aGluZyBhYm91dCB0aGUgZmlybSdzIHByb2Nlc3MuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2Ugd2hvIGRlc2lnbmVkIHRoZSBwcm9jZXNzIGRvZXMgbm90IG1ha2UgaXQgYXBwcm92ZWQgYnkgQ0ZBIEluc3RpdHV0ZS4iLCAiQyBpcyBjb3JyZWN0IGJlY2F1c2UgU3RhbmRhcmQgVklJKEIpIHByb2hpYml0cyBtaXNyZXByZXNlbnRpbmcgb3IgZXhhZ2dlcmF0aW5nIHRoZSBtZWFuaW5nIG9mIHRoZSBDRkEgZGVzaWduYXRpb24gb3IgQ0ZBIEluc3RpdHV0ZSdzIHJvbGUuIENGQSBJbnN0aXR1dGUgZG9lcyBub3QgZW5kb3JzZSBvciBhcHByb3ZlIGZpcm1zJyBtZXRob2RvbG9naWVzLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjMwIjogeyJhbnMiOiAxLCAidGFnIjogIkkoQikgSW5kZXBlbmRlbmNlIGFuZCBPYmplY3Rpdml0eSIsICJ0cmFwcyI6IFsiQ29uZnVzZWQgdGhlIHZpc2l0IHdpdGggdGhlIHBlcmtzIiwgIiIsICJUaG91Z2h0IGRpc2Nsb3N1cmUgY3VyZXMgaXQiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgdmlzaXQgaXRzZWxmIGlzIGZpbmU7IHRoZSBwcm9ibGVtIGlzIHRoZSBsYXZpc2ggaG9zcGl0YWxpdHkgcGFpZCBmb3IgYnkgdGhlIGNvbXBhbnkgaGUgY292ZXJzLiIsICJCIGlzIGNvcnJlY3QgYmVjYXVzZSBTdGFuZGFyZCBJKEIpIHJlcXVpcmVzIG1lbWJlcnMgbm90IHRvIGFjY2VwdCBnaWZ0cyBvciBiZW5lZml0cyB0aGF0IGNvdWxkIHJlYXNvbmFibHkgYmUgZXhwZWN0ZWQgdG8gY29tcHJvbWlzZSB0aGVpciBpbmRlcGVuZGVuY2UuIFdoZXJlIGNvbW1lcmNpYWwgdHJhdmVsIGlzIGF2YWlsYWJsZSwgYW5hbHlzdHMgc2hvdWxkIHVzZSBpdCBhbmQgdGhlaXIgZmlybSBzaG91bGQgcGF5OyBtb2Rlc3QgaG9zcGl0YWxpdHkgaXMgYWNjZXB0YWJsZSwgYnV0IGZpcnN0LWNsYXNzIGZsaWdodHMsIGEgc3VpdGUgYW5kIGdvbGYgYXJlIG5vdC4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBkaXNjbG9zdXJlIGRvZXMgbm90IGN1cmUgYSBiZW5lZml0IHRoYXQgY291bGQgY29tcHJvbWlzZSBoaXMgaW5kZXBlbmRlbmNlLiBIZSBzaG91bGQgbm90IGFjY2VwdCBpdC4iXSwgImNhbGMiOiBbXSwgImtleXMiOiAiIn0sICIzMSI6IHsiYW5zIjogMCwgInRhZyI6ICJJKEMpIE1pc3JlcHJlc2VudGF0aW9uIiwgInRyYXBzIjogWyIiLCAiVGhvdWdodCBhIHB1YmxpYyBzdWJqZWN0IGV4Y3VzZXMgaXQiLCAiVGhvdWdodCBwdWJsaXNoZWQgd29yayBpcyBmcmVlIHRvIGNvcHkiXSwgImV4cCI6IFsiQSBpcyBjb3JyZWN0IGJlY2F1c2UgU3RhbmRhcmQgSShDKSBwcm9oaWJpdHMgbWlzcmVwcmVzZW50YXRpb24sIGluY2x1ZGluZyBwbGFnaWFyaXNtOiB1c2luZyBvdGhlcnMnIHdvcmsgd2l0aG91dCBhY2tub3dsZWRnaW5nIHRoZSBzb3VyY2UuIiwgIkIgaXMgaW5jb3JyZWN0IGJlY2F1c2UgdGhlIHN1YmplY3QgYmVpbmcgcHVibGljIGRvZXMgbm90IG1ha2Ugc29tZW9uZSBlbHNlJ3MgYW5hbHlzaXMgaGlzIG93bi4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSBwdWJsaXNoZWQgd29yayBjYW4gYmUgdXNlZCBvbmx5IHdpdGggcHJvcGVyIGF0dHJpYnV0aW9uLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifSwgIjMyIjogeyJhbnMiOiAxLCAidGFnIjogIlZJSShBKSBDb25kdWN0IGFzIFBhcnRpY2lwYW50cyBpbiBDRkEgSW5zdGl0dXRlIFByb2dyYW1zIiwgInRyYXBzIjogWyJUaG91Z2h0IGNhbmRpZGF0ZXMgYXJlIGV4ZW1wdCIsICIiLCAiSnVkZ2VkIGJ5IHRoZSBhZHZhbnRhZ2UiXSwgImV4cCI6IFsiQSBpcyBpbmNvcnJlY3QgYmVjYXVzZSBTdGFuZGFyZCBWSUkoQSkgYXBwbGllcyB0byBjYW5kaWRhdGVzIGFzIHdlbGwgYXMgbWVtYmVycy4iLCAiQiBpcyBjb3JyZWN0IGJlY2F1c2UgU3RhbmRhcmQgVklJKEEpIHByb2hpYml0cyBjb25kdWN0IHRoYXQgY29tcHJvbWlzZXMgdGhlIGludGVncml0eSwgdmFsaWRpdHkgb3Igc2VjdXJpdHkgb2YgQ0ZBIEluc3RpdHV0ZSBwcm9ncmFtcywgd2hpY2ggaW5jbHVkZXMgYnJlYWtpbmcgdGhlIGV4YW0gcnVsZXMsIHN1Y2ggYXMgd3JpdGluZyBhZnRlciB0aW1lIGlzIGNhbGxlZC4iLCAiQyBpcyBpbmNvcnJlY3QgYmVjYXVzZSB0aGUgc2l6ZSBvZiBhbnkgYWR2YW50YWdlIGRvZXMgbm90IG1hdHRlci4gVGhlIHJ1bGVzIGFwcGx5IGVxdWFsbHkgdG8gZXZlcnkgY2FuZGlkYXRlLiJdLCAiY2FsYyI6IFtdLCAia2V5cyI6ICIifX19';
+const CFG = { key: 'ethics2-fullmock-v1', mins: 96 };
+let state = {};
+try { state = JSON.parse(localStorage.getItem(CFG.key) || '{}') || {}; } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(CFG.key, JSON.stringify(state)); } catch (e) {} };
+const hot = window.claude && window.claude.hot;
+let started = false;
+function go(d) { if (started) return; started = true; start(d || {}); }
+function start(d) {
+if (!state.p && d && d.p) state = d;
+if (!state.p || typeof state.p !== 'object') state.p = {};
+if (hot && hot.snapshot) { try { hot.snapshot(() => state); } catch (e) {} }
+const DATA = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(ENC), c => c.charCodeAt(0))));
+const L = 'ABC';
+const cards = [...document.querySelectorAll('.q')];
+const total = cards.length;
+const $ = id => document.getElementById(id);
+const el = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const done = () => !!state.sub;
+const pick = n => (state.p[n] == null ? null : +state.p[n]);
+const answered = () => cards.filter(q => pick(q.dataset.n) != null).length;
+const right = () => cards.filter(q => pick(q.dataset.n) === DATA.qs[q.dataset.n].ans).length;
+const golink = $('golink'), prog = $('prog'), sbtn = $('submitbtn'), smsg = $('submitmsg'), rbtn = $('restartbtn'), res = $('results'), tbtn = $('timerbtn');
+const MSG = smsg.textContent;
+
+function syncPicks() {
+  cards.forEach(q => {
+    const p = pick(q.dataset.n);
+    q.querySelectorAll('input').forEach(r => { r.checked = p === +r.value; r.closest('.opt').classList.toggle('picked', r.checked); });
+  });
+}
+function progress() {
+  prog.innerHTML = done() ? 'Score: ' + right() + '/' + total : '<span class="aw">Answered </span>' + answered() + ' of ' + total;
+}
+cards.forEach(q => q.querySelectorAll('input').forEach(r => r.addEventListener('change', () => {
+  if (done()) { syncPicks(); return; }
+  state.p[q.dataset.n] = +r.value; save(); syncPicks(); progress();
+  if (armed) { armed = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG; }
+})));
+
+function mark(on) {
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n), mk = $('mk-' + n);
+    q.classList.toggle('locked', on);
+    q.querySelectorAll('input').forEach(r => { r.disabled = on; });
+    q.querySelectorAll('.opt').forEach((o, i) => { o.classList.toggle('is-ans', on && i === K.ans); o.classList.toggle('is-wrong', on && p === i && p !== K.ans); });
+    mk.hidden = !on; mk.className = 'mk';
+    if (on) {
+      mk.classList.add(p === K.ans ? 'ok' : 'no');
+      mk.textContent = p === K.ans ? 'Correct: ' + L[K.ans] + '.' : (p == null ? 'Not answered. ' : 'Your answer: ' + L[p] + '. ') + (p === K.ans ? '' : 'Correct answer: ' + L[K.ans] + '.');
+    }
+  });
+}
+function renderKey() {
+  const bys = $('bysets'); bys.textContent = '';
+  DATA.sets.forEach((S, i) => {
+    const r = S.qs.filter(n => pick(n) === DATA.qs[n].ans).length;
+    const row = el('div', 'row'); row.append(el('span', null, 'Item set ' + (i + 1) + ': ' + S.name + ' (Questions ' + S.qs[0] + ' to ' + S.qs[S.qs.length - 1] + ')'));
+    const tr = el('span', 'tr'), fl = el('span', 'fl'); fl.style.width = (100 * r / S.qs.length) + '%'; tr.append(fl); row.append(tr);
+    row.append(el('span', null, r + '/' + S.qs.length)); bys.append(row);
+  });
+  const c = right();
+  $('score').textContent = c + '/' + total;
+  $('pct').textContent = Math.round(100 * c / total) + '% correct';
+  const out = [];
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    const stem = q.querySelector('.stem').textContent.replace(/^\s*\d+\.\s*/, '');
+    const opts = [...q.querySelectorAll('.ot')].map(o => o.textContent);
+    let h = '<div class="ka" id="ka-' + n + '"><p><span class="qn">' + n + '.</span>' + esc(stem) + '</p>';
+    opts.forEach((t, i) => {
+      const cls = i === K.ans ? ' ok' : (i === p ? ' no' : '');
+      h += '<div class="kopt' + cls + '"><span class="L">' + L[i] + '.</span><span>' + esc(t) +
+        (i === K.ans ? '<span class="tag">Correct</span>' : '') + (i === p ? '<span class="tag">Your answer</span>' : '') + '</span></div>';
+    });
+    h += '<p class="ans"><b>Answer: ' + L[K.ans] + '</b>' + (p == null ? ' <span class="m">(not answered)</span>' : '') + '</p>';
+    h += '<p>' + K.exp[K.ans] + '</p>';
+    if (K.calc.length) h += '<table class="calc"><tbody>' + K.calc.map(r => '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>').join('') + '</tbody></table>';
+    if (K.keys) h += '<p class="keys m">' + K.keys + '</p>';
+    [0, 1, 2].filter(i => i !== K.ans).forEach(i => { h += '<p>' + K.exp[i] + '</p>'; });
+    out.push(h + '</div>');
+  });
+  $('key').innerHTML = out.join('');
+}
+let th = 0;
+const tt = $('tt'), treset = $('treset');
+const EXAM = /exam/i.test(document.title);
+function mmss(ms) { const s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+function tlabel() {
+  treset.hidden = !state.tLeft;
+  if (state.tLeft) { tbtn.className = 'paused'; tt.innerHTML = mmss(state.tLeft) + '<span class="lw"> left</span><span class="pw"> \u00b7 paused</span>'; tbtn.title = 'Paused. Tap to carry on'; return; }
+  if (!state.tEnd) { tbtn.className = ''; tt.textContent = 'Start timer'; tbtn.title = 'Start a ' + CFG.mins + '-minute timer'; return; }
+  const left = state.tEnd - Date.now();
+  if (left <= 0) { clearInterval(th); th = 0; tbtn.className = 'over'; tt.textContent = 'Time\u2019s up'; tbtn.title = 'Tap to reset the timer'; return; }
+  tbtn.className = 'on'; tbtn.title = 'Tap to pause'; tt.innerHTML = mmss(left) + '<span class="lw"> left</span>';
+}
+function runTimer() { clearInterval(th); th = 0; if (state.tEnd && Date.now() < state.tEnd) th = setInterval(tlabel, 1000); tlabel(); }
+function pauseTimer() { if (state.tEnd && Date.now() < state.tEnd && !done()) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; save(); runTimer(); } }
+tbtn.addEventListener('click', () => {
+  if (done()) return;
+  if (state.tLeft) { state.tEnd = Date.now() + state.tLeft; state.tLeft = 0; }
+  else if (state.tEnd && Date.now() < state.tEnd) { state.tLeft = state.tEnd - Date.now(); state.tEnd = 0; }
+  else if (state.tEnd) state.tEnd = 0;
+  else state.tEnd = Date.now() + CFG.mins * 60000;
+  save(); runTimer();
+});
+treset.addEventListener('click', () => { state.tEnd = 0; state.tLeft = 0; save(); runTimer(); });
+// practice sets pause by themselves when you leave; the exam-mode ones keep running, like the real exam
+window.__pauseTimer = EXAM ? () => {} : pauseTimer;
+if (!EXAM) { document.addEventListener('visibilitychange', () => { if (document.hidden) pauseTimer(); }); window.addEventListener('pagehide', pauseTimer); }
+function applySubmitted(scroll) {
+  state.tEnd = 0; state.tLeft = 0; runTimer(); tbtn.disabled = true; tt.textContent = 'Timer off';
+  mark(true); renderKey();
+  sbtn.hidden = true; rbtn.hidden = false; res.hidden = false; golink.textContent = 'Results'; golink.href = '#results';
+  smsg.textContent = 'Submitted. Your score and the answers are below.';
+  progress(); renderHL();
+  if (scroll) res.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+let armed = false;
+sbtn.addEventListener('click', () => {
+  if (done()) return;
+  const un = total - answered();
+  if (un && !armed) {
+    armed = true; sbtn.classList.add('warn'); sbtn.textContent = 'Submit anyway';
+    smsg.textContent = 'You have ' + un + ' unanswered question' + (un > 1 ? 's' : '') + '. There is no penalty for guessing in the exam, so answer ' + (un > 1 ? 'them' : 'it') + ' first, or tap Submit anyway.';
+    return;
+  }
+  state.sub = true; save(); applySubmitted(true); report();
+});
+let rarmed = false;
+rbtn.addEventListener('click', () => {
+  if (!rarmed) { rarmed = true; rbtn.textContent = 'Tap again to clear every answer'; return; }
+  rarmed = false; rbtn.textContent = 'Clear my answers and start again';
+  state.p = {}; state.sub = false; state.tEnd = 0; state.tLeft = 0; save();
+  mark(false); syncPicks(); $('key').textContent = '';
+  armed = false; sbtn.hidden = false; sbtn.classList.remove('warn'); sbtn.textContent = 'Submit all answers'; smsg.textContent = MSG;
+  rbtn.hidden = true; res.hidden = true; tbtn.disabled = false; golink.textContent = 'Submit'; golink.href = '#submit'; runTimer(); progress();
+  $('set-1').scrollIntoView({ block: 'start' });
+});
+function summary() {
+  const c = right(), lines = [DATA.title + ': my results', 'Score ' + c + '/' + total + ' (' + Math.round(100 * c / total) + '%)'];
+  DATA.sets.forEach((S, i) => lines.push('Item set ' + (i + 1) + ' (' + S.name + '): ' + S.qs.filter(n => pick(n) === DATA.qs[n].ans).length + '/' + S.qs.length));
+  lines.push('');
+  cards.forEach(q => {
+    const n = q.dataset.n, K = DATA.qs[n], p = pick(n);
+    lines.push('Q' + n + ' [' + K.tag + ']: ' + (p == null ? 'not answered (answer ' + L[K.ans] + ')' :
+      'picked ' + L[p] + (p === K.ans ? ' (right)' : ' (wrong, answer ' + L[K.ans] + (K.traps[p] ? '; trap: ' + K.traps[p] : '') + ')')));
+  });
+  const hs = hlItems();
+  if (hs.length) { lines.push('', 'My highlights:'); hs.forEach(h => lines.push('- ' + h.label + ': \u201c' + h.text + '\u201d')); }
+  return lines.join('\n');
+}
+function report() {
+  try {
+    const sets = DATA.sets.map(S => ({ name: S.name, c: S.qs.filter(n => pick(n) === DATA.qs[n].ans).length, n: S.qs.length }));
+    const qs = cards.map(q => { const n = q.dataset.n, K = DATA.qs[n], p = pick(n); return { n: +n, tag: K.tag || '', ok: p === K.ans }; });
+    if (window.parent !== window) window.parent.postMessage({ kind: 'cfa-result', key: CFG.key, title: DATA.title, c: right(), n: total, sets, qs, summary: summary() }, location.origin);
+  } catch (e) {}
+}
+$('copybtn').addEventListener('click', () => {
+  const t = summary(), ta = $('copytext'), msg = $('copymsg');
+  ta.value = t;
+  const fallback = () => { ta.hidden = false; ta.focus(); ta.select(); msg.textContent = 'Copy the text below, then paste it into the chat.'; };
+  try { navigator.clipboard.writeText(t).then(() => { msg.textContent = 'Copied. Paste it into the chat with Claude.'; ta.hidden = false; }, fallback); } catch (e) { fallback(); }
+});
+/* ---------- highlighting ---------- */
+if (!state._hl || typeof state._hl !== 'object') state._hl = {};
+const HL = state._hl;
+const tool = document.getElementById('hltool'), hbtn = document.getElementById('hlbtn');
+const BAD = /^(TABLE|THEAD|TBODY|TR|OL|UL)$/;
+function texts(block) {
+  const w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT), a = []; let n;
+  while ((n = w.nextNode())) if (!BAD.test(n.parentNode.nodeName)) a.push(n);
+  return a;
+}
+function offsetIn(block, node, off) {
+  const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off);
+  return r.toString().length;
+}
+function unwrap(block) {
+  block.querySelectorAll('mark.hl').forEach(m => { const p = m.parentNode; while (m.firstChild) p.insertBefore(m.firstChild, m); p.removeChild(m); });
+  block.normalize();
+}
+function paint(block) {
+  unwrap(block);
+  const rs = HL[block.id]; if (!rs || !rs.length) return;
+  rs.forEach(([s, e]) => {
+    let pos = 0;
+    texts(block).forEach(n => {
+      const len = n.length, a = Math.max(s, pos) - pos, b = Math.min(e, pos + len) - pos; pos += len;
+      if (a >= b || !n.data.slice(a, b).trim()) return;
+      let mid = n; if (a > 0) mid = n.splitText(a); if (b - a < mid.length) mid.splitText(b - a);
+      const m = document.createElement('mark'); m.className = 'hl'; mid.parentNode.insertBefore(m, mid); m.append(mid);
+    });
+  });
+}
+function addRange(id, s, e) {
+  const rs = (HL[id] || []).concat([[s, e]]).sort((x, y) => x[0] - y[0]), out = [];
+  rs.forEach(r => { const last = out[out.length - 1]; if (last && r[0] <= last[1]) last[1] = Math.max(last[1], r[1]); else out.push([r[0], r[1]]); });
+  HL[id] = out;
+}
+let pend = null, hideT = 0;
+function hideTool() { tool.hidden = true; pend = null; }
+function place(rect) {
+  tool.hidden = false;
+  const w = tool.offsetWidth || 130, h = tool.offsetHeight || 46;
+  let x = rect.left + rect.width / 2 - w / 2, y = rect.bottom + 10;
+  if (y + h > innerHeight - 8) y = rect.top - h - 10;
+  x = Math.max(8, Math.min(innerWidth - w - 8, x)); y = Math.max(8, Math.min(innerHeight - h - 8, y));
+  tool.style.left = x + 'px'; tool.style.top = y + 'px';
+}
+function blockOf(node) { const e = node.nodeType === 1 ? node : node.parentNode; return e && e.closest ? e.closest('[data-hl]') : null; }
+function onSel() {
+  const sel = getSelection();
+  if (!sel || !sel.rangeCount || sel.isCollapsed) { if (pend && pend.add) { clearTimeout(hideT); hideT = setTimeout(hideTool, 450); } return; }
+  const r = sel.getRangeAt(0), b = blockOf(r.startContainer);
+  if (!b || b !== blockOf(r.endContainer) || !b.id) { hideTool(); return; }
+  let s = offsetIn(b, r.startContainer, r.startOffset), e = offsetIn(b, r.endContainer, r.endOffset);
+  const txt = b.textContent;
+  while (s < e && /\s/.test(txt[s])) s++;
+  while (e > s && /\s/.test(txt[e - 1])) e--;
+  if (e - s < 1) { hideTool(); return; }
+  clearTimeout(hideT);
+  pend = { add: true, block: b, s, e };
+  hbtn.textContent = 'Highlight';
+  place(r.getBoundingClientRect());
+}
+let selT = 0;
+document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(onSel, 140); });
+tool.addEventListener('pointerdown', ev => { ev.preventDefault(); clearTimeout(hideT); });
+tool.addEventListener('mousedown', ev => ev.preventDefault());
+hbtn.addEventListener('click', () => {
+  if (!pend) return;
+  const b = pend.block;
+  if (pend.add) addRange(b.id, pend.s, pend.e);
+  else HL[b.id] = (HL[b.id] || []).filter(r => !(r[0] <= pend.at && pend.at < r[1]));
+  if (HL[b.id] && !HL[b.id].length) delete HL[b.id];
+  paint(b); save();
+  try { getSelection().removeAllRanges(); } catch (e) {}
+  hideTool(); renderHL();
+});
+document.addEventListener('click', ev => {
+  const m = ev.target.closest && ev.target.closest('mark.hl');
+  if (!m) { if (pend && !pend.add && !tool.contains(ev.target)) hideTool(); return; }
+  const sel = getSelection(); if (sel && !sel.isCollapsed) return;
+  const b = blockOf(m); if (!b) return;
+  pend = { add: false, block: b, mark: m, at: offsetIn(b, m.firstChild || m, 0) };
+  hbtn.textContent = 'Remove highlight';
+  place(m.getBoundingClientRect());
+});
+addEventListener('scroll', () => {
+  if (tool.hidden || !pend) return;
+  if (pend.add) { onSel(); return; }
+  const r = pend.mark && pend.mark.isConnected ? pend.mark.getBoundingClientRect() : null;
+  if (!r || r.bottom < 0 || r.top > innerHeight) hideTool(); else place(r);
+}, { passive: true });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && !tool.hidden) hideTool(); });
+function hlItems() {
+  const out = [];
+  document.querySelectorAll('[data-hl]').forEach(b => (HL[b.id] || []).forEach(([s, e]) => {
+    let pos = 0, t = '', last = null;
+    texts(b).forEach(n => {
+      const L = n.length, a0 = Math.max(s, pos) - pos, b0 = Math.min(e, pos + L) - pos; pos += L;
+      const seg = n.data.slice(a0, b0);
+      if (a0 >= b0 || !seg.trim()) return;
+      const box = n.parentNode.closest('td,th,li,p,h4,figcaption,div');
+      t += (last && box !== last ? ' \u00b7 ' : '') + seg; last = box;
+    });
+    t = t.replace(/\s+/g, ' ').trim(); if (t.length > 160) t = t.slice(0, 157) + '\u2026';
+    out.push({ label: b.dataset.hll || b.id, text: t, id: b.id });
+  }));
+  return out;
+}
+function renderHL() {
+  const ul = document.getElementById('hllist'); if (!ul) return;
+  ul.textContent = '';
+  const hs = hlItems();
+  if (!hs.length) { ul.append(el('li', 'm', 'None. Select any words in a vignette, exhibit or question, then tap Highlight.')); return; }
+  hs.forEach(h => { const li = el('li'); li.append(el('b', null, h.label + ': '), el('mark', 'hl', h.text)); ul.append(li); });
+}
+document.querySelectorAll('[data-hl]').forEach(b => { if (HL[b.id]) paint(b); });
+Object.keys(HL).forEach(id => { if (!document.getElementById(id)) delete HL[id]; });
+document.querySelectorAll('.hlreset').forEach(btn => btn.addEventListener('click', () => {
+  const pre = 'hb-' + btn.dataset.set + '-';
+  Object.keys(HL).filter(id => id.startsWith(pre)).forEach(id => { delete HL[id]; const b = document.getElementById(id); if (b) paint(b); });
+  save(); renderHL();
+}));
+
+/* ---------- case sheet on narrow screens ---------- */
+const wideMQ = matchMedia('(min-width: 1080px)');
+const fab = document.getElementById('casefab'), sheet = document.getElementById('sheet'), shade = document.getElementById('shade');
+const shbody = document.getElementById('shbody'), sheett = document.getElementById('sheett'), sheetx = document.getElementById('sheetx');
+let curSet = null, openSet = null;
+const visQ = new Set(), visC = new Set();
+function updFab() {
+  if (wideMQ.matches || openSet) { fab.hidden = true; return; }
+  const ns = [...visQ].sort((a, b) => a - b);
+  curSet = ns.length ? ns[0] : null;
+  fab.hidden = !curSet || visC.has(curSet);
+  if (curSet) fab.textContent = 'Vignette \u00b7 set ' + curSet;
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => {
+    es.forEach(en => {
+      const n = +en.target.id.split('-')[1], bag = en.target.classList.contains('qcol') ? visQ : visC;
+      if (en.isIntersecting) bag.add(n); else bag.delete(n);
+    });
+    updFab();
+  }, { rootMargin: '-35% 0px -35% 0px' });
+  document.querySelectorAll('.qcol,.ccol').forEach(x => io.observe(x));
+}
+function openSheet(n) {
+  const cin = document.getElementById('cin-' + n), col = document.getElementById('ccol-' + n);
+  col.style.minHeight = col.offsetHeight + 'px';
+  shbody.append(cin); openSet = n;
+  sheett.textContent = document.querySelector('#set-' + n + ' h2').textContent;
+  sheet.hidden = false; shade.hidden = false; fab.hidden = true;
+  document.body.classList.add('noscroll');
+  shbody.scrollTop = 0; sheetx.focus();
+}
+function closeSheet() {
+  if (!openSet) return;
+  const n = openSet, col = document.getElementById('ccol-' + n);
+  col.append(document.getElementById('cin-' + n)); col.style.minHeight = '';
+  openSet = null; sheet.hidden = true; shade.hidden = true;
+  document.body.classList.remove('noscroll');
+  hideTool(); updFab(); if (!fab.hidden) fab.focus();
+}
+fab.addEventListener('click', () => { if (curSet) openSheet(curSet); });
+sheetx.addEventListener('click', closeSheet);
+shade.addEventListener('click', closeSheet);
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && openSet) closeSheet(); });
+const onMQ = () => { if (wideMQ.matches) closeSheet(); updFab(); };
+if (wideMQ.addEventListener) wideMQ.addEventListener('change', onMQ); else if (wideMQ.addListener) wideMQ.addListener(onMQ);
+
+syncPicks(); progress(); runTimer();
+if (done()) applySubmitted(false); else renderHL();
+}
+if (hot && hot.ready) { try { hot.ready(go); } catch (e) { go({}); } setTimeout(() => go({}), 1500); } else go({});
+}
+</script>
+</body>
+</html>
